@@ -139,3 +139,31 @@ Permet de modifier les Actions Matricielles de l'`Actor`. Pour chaque Action, il
 - _**Limite**_
 - _**Réserves de dés de la défense**_
 
+### Programmes
+La valeur Programmes Maximum permet de modifier le nombre de programmes maximum de l'`appareil` (rappel, les attributs de l'`appareil` équipé sont copiés sur le modèle de l'`Actor`)
+
+Les autres choix possibles correspondent aux différents programmes de Shadowrun.
+TODO: a déplacer dans _Effets sur le système_
+
+### Magie
+Permet de modifier les différentes actions liées à la magie.
+- **_Dommages astraux_** correspond à la valeur de dommages qu'inflige le personnage.
+- **_Points de pouvoir [Maximum]_** permet d'éditer les Points de pouvoir maximum des adeptes.
+- Les autres sont des réserves de dés.
+
+### Test de Pilotage
+Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
+
+###**Vision**
+TODO: _Cette partie va changer_
+
+### Cas spécial
+Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plupart d'entre eux correspondent à un `Item` précis:
+- _**Câblage de contrôle de véhicule**_: permet de définir que l'`Item` confère un bonus de Câblage de contrôle.
+- _**Concentration**_: permet de simuler le trait Concentration accrue.
+- _**Smartlink**_: permet de simuler le fonctionnement du samrtlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
+
+### Armes
+- _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
+- _**Valeur de dommages**_: permet d'ajouter un bonus ou un malus à la VD de toutes les armes que possède l'`Acteur` liées à la compétence sélectionnée.
+
