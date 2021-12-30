@@ -1,5 +1,8 @@
 Préambule : le système d'effets "maison" permet de modifier les valeurs d'un `Actor`, d'un `Item`, ou provoquer un fonctionnement particulier du système (car malheureusement tout n'est pas très "carré" dans Shadowrun 5...)
 
+- Nous appelons `Actor` tous les types de personnages (PJ, Grunt, Esprit...).
+- Nous appelons `Item` tous les types d'objet qu'un personnage peut posséder (Armes, traits, programmes, contacts...).
+
 Même si nous avons essayé de rendre les choses le plus lisible pour un humain, le système repose tout de même sur une connaissance correcte du modèle de données des `Actors`. Vous pouvez observer le modèle de données via le fichier `template.json` à la racine du dossier du système.
 
 ## Où enregistrer un effet ?
