@@ -154,7 +154,7 @@ Permet de modifier les différentes actions liées à la magie.
 ### Test de Pilotage
 Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
 
-###**Vision**
+### Vision
 TODO: _Cette partie va changer_
 
 ### Cas spécial
@@ -167,3 +167,5 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 - _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
 - _**Valeur de dommages**_: permet d'ajouter un bonus ou un malus à la VD de toutes les armes que possède l'`Acteur` liées à la compétence sélectionnée.
 
+### Personnalisé
+Permet de rentrer manuellement le chemin de la `clé` a modifier.
