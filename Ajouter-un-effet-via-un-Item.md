@@ -1,0 +1,141 @@
+Préambule : le système d'effets "maison" permet de modifier les valeurs d'un `Actor`, d'un `Item`, ou provoquer un fonctionnement particulier du système (car malheureusement tout n'est pas très "carré" dans Shadowrun 5...)
+
+Même si nous avons essayé de rendre les choses le plus lisible pour un humain, le système repose tout de même sur une connaissance correcte du modèle de données des `Actors`. Vous pouvez observer le modèle de données via le fichier `template.json` à la racine du dossier du système.
+
+## Où enregistrer un effet ?
+La plupart des `Items `comporte un onglet _Effet_
+
+![](https://github.com/shadowfoundry/sr5-doc/blob/main/effects/effects_tabs.jpg)
+
+Cet onglet est divisé en 3 sections : 
+- les _**Effets sur le propriétaire**_: c'est à dire les effets qui vont s'appliquer à l'`Actor` qui possède l'`Item` sur lequel est ajouté l'effet.
+- les _**Effets sur l'objet**_: c'est à dire les effets qui vont modifier le modèle de données de l'`Item`, et non de l'`Actor`, sur lequel est ajouté l'effet.
+- les _**Effets sur le système**_: des effets particuliers, pour les cas particuliers...
+
+# Effets sur le propriétaire
+Pour ajouter un effet sur le propriétaire de l'objet, cliquez sur l'icone `+` en bout de ligne.
+Vous pouvez ajouter plusieurs effets sur le même objet, ils s'appliqueront tous.
+
+La plupart des effets sont liés au fait que l'`Item` soit équipé ou non.
+
+## Description des champs
+### Champ Catégorie
+Il s'agit d'un filtre pour commencer à définir quelle `clé` de l'`Actor` doit être modifiée.
+
+Le choix de la `Catégorie` va déterminer le contenu du second champ: `Propriété`.
+
+### Champ Propriété
+Son contenu change en fonction du choix de la `Catégorie`.
+
+Il permet de choisir précisément quelle `clé` de l'`Actor` va être modifiée.
+
+### Champ Type
+Permet de définir la nature du champ suivant `V` pour Valeur.
+
+En fonction du choix de la `Propriété`, le champ Type peut contenir les choix suivants:
+- _**Valeur**_: le nombre définit dans le champ `V` est ajouté à la valeur actuelle de la `clé` choisie en `Propriété`
+- _**Indice**_:  le champ `V` est automatiquement rempli avec la valeur d'Indice de l'`Item` sur lequel l'effet est appliqué.
+- _**Succès**_: le champ `V` est automatiquement rempli avec la valeur de Succès de l'`Item` sur lequel l'effet est appliqué (pour les sorts, par ex).
+- Valeur (remplace): le nombre définit dans le champ `V` remplace la valeur actuelle de la `clé` choisie en `Propriété`
+- Booléen: le champ `V` proposera un booléen.
+
+### Champ V
+Il s'agit de la Valeur qui est appliquée à la `clé`.
+
+Suivant le choix effectué dans `Type`, le champs peut être automatiquement rempli.
+
+Si vous devez saisir une valeur, celle-ci peut être positive ou négative.
+
+### Champ M
+Il s'agit d'un Multiplicateur appliqué à la valeur de `V`. Par défaut, si la case est vide, le multiplicateur est de 1.
+
+### Champ Wifi
+Détermine si l'effet s'applique en fonction du Wifi de l'`Item` sur lequel l'effet est placé.
+
+En d'autres termes, si la case Wifi est cochée, l'effet ne s'applique _que_ si l'`Item` est en mode Wifi. Sinon, l'effet ne sera pas appliqué.
+
+## Détails des champs Catégorie et Propriété
+
+### Attributs
+Permet de modifier les valeurs naturelles et/ou augmentée des Attributs de l'`Actor`.
+
+### Attributs spéciaux
+Permet de modifier les valeurs naturelles et/ou augmentée des Attributs spéciaux (Chance, Magie, Résonance) de l'`Actor`.
+
+### Essence
+Permet de modifier la valeur d'essence de l'`Actor`. Pas besoin d'utiliser ceci pour les Augmentations, la perte d'Essence est calculée automatiquement via le champ Essence de la fiche d'`Item`
+
+### Initiatives
+Permet de modifier l'Indice ou le nombre de Dés d'initiative, pour chaque initiative.
+
+### Initiatives
+Permet de modifier les limites de l'`Actor`.
+
+### Allonge
+Permet de modifier l'Allonge de base de l'`Actor`. Il ne s'agit pas de l'allonge conférée par l'`Item`, celle-ci se trouve sur la fiche d'`Item`.
+
+### Attributs dérivés
+Permet de modifier les Attributs dérivés de l'`Actor`.
+
+### Mouvements & Poids
+Permet de modifier les Mouvements ou les jets liés au poids, de l'`Actor`.
+Chaque Mouvement/Poids peut être modifié selon:
+- _**Base**_: la valeur de base (par exemple la vitesse de course de base d'un humain est de `Agilité x 4`, si vous ajoutez 1 à la base, la valeur de course devient `(Agilité x 4) + 1 `)
+- _**Extra**_: la valeur du bonus gagné par succès (par exemple, un humain qui sprint gagne 2m par succès, si vous ajoutez 1 à l'extra, le gain par succès et de 3m)
+- _**Maximum**_: certains mouvements on une valeur maximum, cette clé vous permet de la modifier.
+- _**Réserve de dés**_: un bonus à la réserve de dés
+- _**Limite**_: un bonus à la Limite du test (si applicable)
+
+### Compétences
+Permet de modifier une compétence spécifique de l'`Actor`.
+Chaque Compétence peut être modifiée selon: 
+- _**Indice**_: il s'agit de l'Indice de la compétence.
+- _**Réserve de dés**_: il s'agit de l'Indice + Attribut Lié de la compétence (préférez utiliser l'Indice, plutôt que la réserve)
+- _**Limite**_: la limite lié à la compétence.
+
+Certaines compétences contiennent des champs supplémentaires spécifiques à leur usage.
+
+### Groupes de Compétences
+Permet de modifier l'Indice d'un groupe de compétence spécifique de l'`Actor`.
+
+### Défenses
+Permet de modifier les réserves de dés ou les Limites liées aux défenses de l'`Actor`.
+Le jet de défense gratuite de Shadowrun est ici appelé Défense Standard, les autres sont les défenses actives.
+
+### Résistances
+Permet de modifier les réserves de dés liées aux résistances de l'`Actor`.
+
+Le jet d'encaissement standard de shadowrun est ici appelé _Dommages_. Nul besoin d'ajouter ce champs pour une armure, le champs `Indice d'Armure` de l'`Item` est automatiquement pris en compte.
+
+_Accident_ est utilisé pour les tests d'Accident des véhicules. Les autres résistances sont assez explicites.
+
+### Armures
+Permet de modifier les indices d'armure de l'`Actor`.
+
+La valeur _Armure_, correspond à l'armure standard de Shadowrun. Nul besoin d'ajouter ce champs pour une armure, le champs `Indice d'Armure` de l'`Item` est automatiquement pris en compte, mais une augmentation pourrait conférer 1 point d'armure à l'`Actor`, par exemple.
+
+Les autres valeur d'Armures sont utilisées pour les résistances aux dommages spéciaux.
+
+### Moniteurs de condition
+Permet de modifier les moniteurs de condition de l'`Actor`. Pour chaque type de moniteur vous pouvez conférer un bonus à:
+- _**Nombre de cases**_: ajouter ou retirer des cases au moniteur de condition.
+- _**Seuil de Pénalité**_: par défaut, un `Actor` subit une pénalité toutes les 3 cases de dommages. En modifiant ce paramètre de +1, l'`Actor` subit une pénalité toutes les 4 cases de dommages. En mettant un -1, l'`Actor` subit une pénalité toutes les 2 cases de dommages.
+
+Attention: certains types d'acteur n'ont qu'un moniteur de condition au lieu de 2 (étourdissant et physique). Ce moniteur est appelé _Moniteur_.
+Si vous créez un effet qui s'applique au _Moniteur étourdissant_ ou au _Moniteur physique_, pensez à le créer également pour le `Moniteur` afin qu'il fonctionne sur tous les types d'`Actor`.
+
+### Pénalités
+La pénalité _Effet externe_ s'appliquent à tous les jets de dés, sauf ceux de résistances aux dommages et à l'indice d'initiative. Elle permet de simuler certains effets que peuvent subir les `Actors`.
+
+### Attributs Matriciels
+Permet de modifier les valeurs d' Attributs Matriciels de l'`Actor`. Les attributs de l'`appareil` équipé sont copiés sur le modèle de données de l'`Actor`. Donc, si vous créez un programme qui augmente de 1 l'Attribut de corruption du deck, c'est ici que vous devez intervenir, pas sur l'`Item` d'appareil.
+
+### Résistances Matricielles
+Permet de modifier les réserves de dés des Résistances Matricielles de l'`Actor`.
+
+### Actions Matricielles
+Permet de modifier les Actions Matricielles de l'`Actor`. Pour chaque Action, il y a 3 paramètres:
+- _**Réserves de dés**_
+- _**Limite**_
+- _**Réserves de dés de la défense**_
+
