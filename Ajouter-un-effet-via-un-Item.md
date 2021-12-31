@@ -3,7 +3,9 @@ Préambule : le système d'effets "maison" permet de modifier les valeurs d'un `
 - Nous appelons `Actor` tous les types de personnages (PJ, Grunt, Esprit...).
 - Nous appelons `Item` tous les types d'objet qu'un personnage peut posséder (Armes, traits, programmes, contacts...).
 
-Même si nous avons essayé de rendre les choses le plus lisible pour un humain, le système repose tout de même sur une connaissance correcte du modèle de données des `Actors`. Vous pouvez observer le modèle de données via le fichier `template.json` à la racine du dossier du système.
+Même si nous avons essayé de rendre les choses le plus lisible pour un humain, le système repose tout de même sur une connaissance correcte du modèle de données des `Actors`. 
+
+Vous pouvez observer le modèle de données via le fichier `template.json` à la racine du dossier du système ou en tapant `game.actors.getName("Nom_du_perso")` dans la console. Les différentes données se trouvent alors dans `data.data`
 
 ## Où enregistrer un effet ?
 La plupart des `Items `comporte un onglet _Effet_
