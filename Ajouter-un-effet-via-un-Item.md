@@ -167,6 +167,7 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 - _**Câblage de contrôle de véhicule**_: permet de définir que l'`Item` confère un bonus de Câblage de contrôle.
 - _**Concentration**_: permet de simuler le trait Concentration accrue.
 - _**Smartlink**_: permet de simuler le fonctionnement du samrtlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
+- _**Réduction de Dommages**_: réduit les dégats de la valeur choisie s'ils sont supérieur à 1 (=Producteur de plaquettes).
 
 ### Armes
 - _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
