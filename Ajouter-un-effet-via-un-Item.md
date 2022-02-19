@@ -59,6 +59,10 @@ Détermine si l'effet s'applique en fonction du Wifi de l'`Item` sur lequel l'ef
 
 En d'autres termes, si la case Wifi est cochée, l'effet ne s'applique _que_ si l'`Item` est en mode Wifi. Sinon, l'effet ne sera pas appliqué.
 
+### Champ T (Transfert)
+Détermine si l'effet est transférable à un autre `Acteur` que celui qui possède l'`Item`.
+Nécessaire pour les Sorts et les Formes complexes.
+
 ## Détails des champs Catégorie et Propriété
 
 ### Attributs
