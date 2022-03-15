@@ -192,7 +192,6 @@ Ils sont utilisés par les `items` issus des compendiums "officiels" et gèrent 
 ## Cas spécial
 - _**Modificateur de maintien -1**_: change le malus de maintien de -2 à -1.
 - _**Coût d'essence doublé**_: multiplie par 2 toutes les sources de réduction d'essence.
-- _**Réactif**_: considère l'`item` comme un réactif.
 
 ## Jet spécifique
 Permet de provoquer une automatisation particulière lors du jet de dés qui emploie l'`item`.
