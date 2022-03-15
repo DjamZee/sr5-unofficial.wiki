@@ -180,3 +180,31 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 
 ### Personnalisé
 Permet de rentrer manuellement le chemin de la `clé` a modifier.
+
+# Effets sur l'objet
+Permet d'appliquer un effet à un item, plutot qu'à un acteur.
+Ils sont utilisés par les `items` issus des compendiums "officiels" et gèrent essentiellement des cas très particuliers.
+
+# Effets sur le système
+Les effets sur le système modifie la manière dont le système va gérer l'`item`.
+Ils sont utilisés par les `items` issus des compendiums "officiels" et gèrent essentiellement des cas très particuliers.
+
+## Cas spécial
+- _**Modificateur de maintien -1**_: change le malus de maintien de -2 à -1.
+- _**Coût d'essence doublé**_: multiplie par 2 toutes les sources de réduction d'essence.
+- _**Réactif**_: considère l'`item` comme un réactif.
+
+## Jet spécifique
+Permet de provoquer une automatisation particulière lors du jet de dés qui emploie l'`item`.
+
+## Pouvoir d'esprit
+Permet d'identifier l'`item` comme étant un pouvoir d'esprit particulier.
+Nécessaire pour l'ajout automatique des pouvoirs aux esprits invoqués.
+
+## Tradition magique
+Permet d'identifier l'`item` comme étant une tradition particulière.
+Nécessaire pour synchroniser la tradition avec les champs magiques.
+
+## Objet possédé de base par...
+Permet d'identifier l'`item` comme étant ajouté automatiquement à la création d'un nouvel `actor` du type sélectionner dans le champ _Propriété_.
+Fonctionne en conjonction avec des compendiums particuliers.
