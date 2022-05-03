@@ -165,7 +165,11 @@ Permet de modifier les différentes actions liées à la magie.
 Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
 
 ### Vision
-TODO: _Cette partie va changer_
+-_**Type de vision**_: permet d'activer le type de vision spécifiée. Il existe 2 valeurs, naturelle ou augmentée. La valeur augmentée prend systématiquement le dessus sur la valeur naturelle.
+-_**Modificateurs environnementaux**_: correspond au modificateur de ligne dans la table des Modificateurs environnementaux. Une valeur négative signifie qu'on remonte d'un nombre de ligne égal à la valeur. Une valeur positive qu'on descend d'un nombre égal à la valeur.
+
+### Réputation
+
 
 ### Cas spécial
 Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plupart d'entre eux correspondent à un `Item` précis:
@@ -173,6 +177,8 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 - _**Concentration**_: permet de simuler le trait Concentration accrue.
 - _**Smartlink**_: permet de simuler le fonctionnement du samrtlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
 - _**Réduction de Dommages**_: réduit les dégats de la valeur choisie s'ils sont supérieur à 1 (=Producteur de plaquettes).
+- _**Armure renforcée**_: permet de simuler les effets du pouvoir du même nom.
+- _**Armure astrale renforcée**_: permet de simuler les effets du pouvoir armure mystique renforcée.
 
 ### Armes
 - _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
