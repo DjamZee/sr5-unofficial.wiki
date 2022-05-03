@@ -165,8 +165,8 @@ Permet de modifier les différentes actions liées à la magie.
 Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
 
 ### Vision
--_**Type de vision**_: permet d'activer le type de vision spécifiée. Il existe 2 valeurs, naturelle ou augmentée. La valeur augmentée prend systématiquement le dessus sur la valeur naturelle.
--_**Modificateurs environnementaux**_: correspond au modificateur de ligne dans la table des Modificateurs environnementaux. Une valeur négative signifie qu'on remonte d'un nombre de ligne égal à la valeur. Une valeur positive qu'on descend d'un nombre égal à la valeur.
+- _**Type de vision**_: permet d'activer le type de vision spécifiée. Il existe 2 valeurs, naturelle ou augmentée. La valeur augmentée prend systématiquement le dessus sur la valeur naturelle.
+- _**Modificateurs environnementaux**_: correspond au modificateur de ligne dans la table des Modificateurs environnementaux. Une valeur négative signifie qu'on remonte d'un nombre de ligne égal à la valeur. Une valeur positive qu'on descend d'un nombre égal à la valeur.
 
 ### Réputation
 
