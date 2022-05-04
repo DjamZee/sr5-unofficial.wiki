@@ -128,8 +128,11 @@ Les autres valeur d'Armures sont utilisées pour les résistances aux dommages s
 ### Moniteurs de condition
 Permet de modifier les moniteurs de condition de l'`Actor`. Pour chaque type de moniteur vous pouvez conférer un bonus à:
 - _**Nombre de cases**_: ajouter ou retirer des cases au moniteur de condition.
-- _*Case ignorée**_: la valeur entrée est le nombre de cases ignorées avant de calculer les pénalités de dommages. 
+- _**Case ignorée**_: la valeur entrée est le nombre de cases ignorées avant de calculer les pénalités de dommages. 
 - _**Seuil de Pénalité**_: par défaut, un `Actor` subit une pénalité toutes les 3 cases de dommages. En modifiant ce paramètre de +1, l'`Actor` subit une pénalité toutes les 4 cases de dommages. En mettant un -1, l'`Actor` subit une pénalité toutes les 2 cases de dommages.
+- _**Soins**_: soigne un nombre de case égale à la valeur.
+- _**Dommages non résistés**_: inflige un nombre de case égale à la valeur, sans jet d'encaissement.
+- _**Dommages temporaires**_: inflige un nombre de case de dommage temporaire égale à la valeur. C'est à dire que quand l'effet se dissipe, les cases sont annulées.
 
 Attention: certains types d'acteur n'ont qu'un moniteur de condition au lieu de 2 (étourdissant et physique). Ce moniteur est appelé _Moniteur_.
 Si vous créez un effet qui s'applique au _Moniteur étourdissant_ ou au _Moniteur physique_, pensez à le créer également pour le `Moniteur` afin qu'il fonctionne sur tous les types d'`Actor`.
