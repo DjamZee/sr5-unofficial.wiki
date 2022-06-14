@@ -182,6 +182,7 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 - _**Réduction de Dommages**_: réduit les dégats de la valeur choisie s'ils sont supérieur à 1 (=Producteur de plaquettes).
 - _**Armure renforcée**_: permet de simuler les effets du pouvoir du même nom.
 - _**Armure astrale renforcée**_: permet de simuler les effets du pouvoir armure mystique renforcée.
+- _**Aura énergétique**_: permet de simuler les effets du pouvoir aura énergétique.
 
 ### Armes
 - _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
