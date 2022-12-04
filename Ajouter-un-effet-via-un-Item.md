@@ -178,7 +178,7 @@ Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
 Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plupart d'entre eux correspondent à un `Item` précis:
 - _**Câblage de contrôle de véhicule**_: permet de définir que l'`Item` confère un bonus de Câblage de contrôle.
 - _**Concentration**_: permet de simuler le trait Concentration accrue.
-- _**Smartlink**_: permet de simuler le fonctionnement du samrtlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
+- _**Smartlink**_: permet de simuler le fonctionnement du smartlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
 - _**Réduction de Dommages**_: réduit les dégats de la valeur choisie s'ils sont supérieur à 1 (=Producteur de plaquettes).
 - _**Armure renforcée**_: permet de simuler les effets du pouvoir du même nom.
 - _**Armure astrale renforcée**_: permet de simuler les effets du pouvoir armure mystique renforcée.
