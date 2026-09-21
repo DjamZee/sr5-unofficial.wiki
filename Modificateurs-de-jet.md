@@ -1,0 +1,86 @@
+# Modificateurs et dialogue de jet
+
+Le dialogue de jet est l'endroit où l'on assemble la réserve de dés avant de lancer. Il s'adapte au test : un tir n'affiche pas les mêmes lignes qu'un sort ou qu'une négociation.
+
+---
+
+## Lire la fenêtre
+
+En haut, la **réserve de dés** et son détail : attribut + compétence, ou la formule propre au test.
+
+Juste en dessous, la ligne **Modificateurs**, avec son total et une **flèche** qui déplie le détail. Repliée par défaut, elle garde la fenêtre compacte ; dépliée, elle montre chaque ligne et sa valeur.
+
+En bas, la **limite**, puis les boutons **Lancer les dés** et, s'il est disponible, **Repousser les limites**.
+
+Toute modification recalcule le total en direct.
+
+---
+
+## Les modificateurs déjà appliqués
+
+Certaines lignes sont **grisées** : le système les a calculées, vous ne pouvez pas les changer depuis le dialogue. C'est normal — ce sont des conséquences de l'état du personnage ou de la scène :
+
+- le **malus de blessure** des moniteurs ;
+- les **effets actifs** en cours ;
+- les **modificateurs d'environnement** posés sur la scène (voir [Configuration de scène](Configuration-de-scene)) ;
+- le **recul cumulé** ;
+- les **défenses cumulées** d'un même tour — une flèche ↻ permet de les remettre à zéro si besoin.
+
+Pour changer l'une de ces valeurs, il faut changer sa cause : décocher un moniteur, retirer un effet, modifier la scène.
+
+---
+
+## Le modificateur libre
+
+Une ligne **modificateur personnalisé** est toujours disponible. C'est la soupape : tout ce que la règle prévoit mais que le système ne devine pas (une circonstance décidée par le MJ, une règle maison, un bonus narratif) se saisit là, en positif ou en négatif.
+
+---
+
+## Les lignes qui dépendent du test
+
+Le dialogue n'affiche que ce qui a du sens. Voici où chercher quoi.
+
+### Compétences et attributs
+- **choix de l'attribut** — quand un test peut se faire avec plusieurs attributs
+- **spécialisation** — +2 dés si elle s'applique
+
+### Compétences particulières
+Chaque compétence sensible a son bloc d'options :
+
+| Compétence | Options proposées |
+|---|---|
+| Perception | Type de perception, seuil |
+| Médecine, Premiers soins | Conditions de soins |
+| Artiste de l'évasion | Type de lien, seuil |
+| Survie | Conditions, seuil |
+| Étiquette, Baratin, Intimidation, Commandement, Négociation, Imposture, Représentation | Modificateurs sociaux |
+| Métiers techniques (armurier, mécanique, matériel, contrefaçon, cybertechnologie…) | Modificateurs de fabrication |
+
+### Attaque à distance
+Mode de tir, **portée**, réglage de **choke** pour un fusil à pompe, **compensation de recul**, **munitions** employées, et les **attaques ciblées** si la règle _Run & Gun_ est activée.
+
+### Attaque de contact
+Options de mêlée et modificateurs associés.
+
+### Défense
+Défense **active** ou **totale**, options propres à la défense contre une arme à distance ou de contact. Ces choix coûtent de l'initiative, que le système déduit du tracker.
+
+### Magie
+**Force** du sort, **réactifs** dépensés, **indice de fond** (background count), **lancement imprudent**, **mise en forme** du sort, **centrage** si le personnage a la métamagie, **aide d'esprit** (qui consomme un service), et pour l'invocation le **type d'esprit** et les options de liaison.
+
+### Matrice et Résonance
+**Niveau** de la forme complexe, **bruit**, **grille** et grille de la cible, **marques**, options d'actions matricielles et d'actions de Résonance, seuil de recherche matricielle.
+
+### Véhicules
+Options de percussion, **signature** de la cible pour un tir au capteur.
+
+### Tests étendus
+Seuil et suivi du cumul.
+
+---
+
+## Voir aussi
+
+- [Anatomie d'un jet](Anatomie-d-un-jet)
+- [Limites, Edge et glitchs](Limites-Edge-et-glitchs)
+- [Portées, couvert et environnement](Portees-couvert-environnement)

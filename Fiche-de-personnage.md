@@ -73,11 +73,22 @@ Les onglets Magicien et Technomancien ne servent que si le personnage est Éveil
 
 ---
 
+## Mode jeu et mode édition
+
+Dans la barre de titre de la fenêtre, un **cadenas** bascule la fiche entre deux modes :
+
+- 🔒 **mode jeu** — la fiche est en lecture : on clique pour lancer les dés, on coche les moniteurs, mais on ne modifie pas les valeurs par mégarde. C'est le mode à laisser en partie ;
+- 🔓 **mode édition** — les champs deviennent modifiables. C'est le mode de création et de progression du personnage.
+
+Le mode est mémorisé **par joueur et par fiche** : chacun retrouve la sienne comme il l'avait laissée.
+
+---
+
 ## Personnaliser la disposition
 
 La fiche n'est pas figée. Chaque bloc (Attributs, Armes à distance, Contacts…) peut être déplacé d'un onglet à l'autre, réordonné, ou retiré — et vous pouvez créer vos propres onglets.
 
-Ouvrez la **configuration de la fiche** depuis la barre de titre de la fenêtre, puis composez vos panneaux en y faisant glisser les blocs disponibles.
+Passez la fiche en **mode édition**, puis cliquez sur l'icône **🛠 Personnaliser l'affichage** dans la barre de titre. Composez ensuite vos panneaux en y faisant glisser les blocs disponibles. (Le bouton est masqué en mode jeu, pour éviter de déranger sa fiche en pleine partie.)
 
 Deux contraintes à connaître :
 
