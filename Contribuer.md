@@ -51,5 +51,5 @@ Conventions en vigueur :
 
 - **une page = un sujet**, titrée sans accent ni apostrophe dans le nom de fichier (`Anatomie-d-un-jet.md`) ;
 - toute nouvelle page est ajoutée à `_Sidebar.md` **et** au sommaire de `Home.md` ;
-- les liens internes s'écrivent `[Libellé](Nom-De-La-Page)` ;
+- les liens internes s'écrivent avec le nom de la page entre parenthèses, sans extension ni chemin ;
 - **ne renommez pas** une page existante sans raison : cela casse tous les liens qui pointent vers elle.

@@ -7,7 +7,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 > **Version documentée : 13.0.0-alpha.25** — compatible Foundry VTT v13.
 > Les nouveautés de chaque version sont listées dans le **[Changelog](Changelog)**.
 
-> ⚠️ **Wiki en cours de rédaction.** Les liens ci-dessous qui apparaissent en rouge pointent vers des pages pas encore écrites.
+> ⚠️ **Wiki en cours de rédaction.** Les rubriques 1 à 4, 9, 10 et 11 sont écrites. Les pages de règles détaillées (combat, magie, Matrice, rigging) restent à faire : leurs liens apparaissent en rouge tant qu'elles n'existent pas.
 
 ---
 
