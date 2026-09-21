@@ -17,7 +17,7 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 | **Art martial** | Styles et techniques | Combat |
 | **Équipement** | Tout le reste du matériel | Équipement |
 | **Drogue** | Substances et leurs effets | Équipement |
-| **Stockage** | Planque, coffre, paquetage, cache, garage — voir [Stockage](Stockage-et-rangement) | Stockage |
+| **Stockage** | Planque, coffre, paquetage, cache, garage. Ce qui y est rangé sort du jeu — voir [Stockage](Stockage-et-rangement) | Stockage |
 
 ## Le corps
 

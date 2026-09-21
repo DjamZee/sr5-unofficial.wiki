@@ -84,11 +84,13 @@ Le total d'un personnage est **la somme de ses transactions**, jamais une valeur
 
 ---
 
-### Un objet rangé dans un coffre apparaît encore dans l'onglet Combat
+### Mon arme a disparu de l'onglet Combat
 
-C'est voulu à ce stade : ranger dit **où est** l'objet, sans le retirer du jeu.
+Elle est sans doute **rangée dans un stockage**. Ce qui est rangé quitte les listes qui servent à agir — Combat, Matrice, Magie — parce que rien de tout cela n'est à portée de main.
 
-Voir [Stockage et rangement](Stockage-et-rangement#ce-que-ranger-ne-fait-pas-encore).
+Vous la retrouvez dans l'onglet **Équipement**, grisée, suivie de _(rangé dans …)_, et dans l'onglet **Stockage**. Sortez-la et elle revient exactement comme elle était.
+
+Voir [Stockage et rangement](Stockage-et-rangement#ce-que-ranger-change).
 
 ---
 

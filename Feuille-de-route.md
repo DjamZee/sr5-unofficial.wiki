@@ -19,7 +19,7 @@ Les versions `13.0.0-alpha.x` sont les jalons de ce portage.
 - **compagnons** : invoquer un esprit, compiler un sprite, lancer un drone, s'en servir comme acteur puis le ranger ;
 - **aide contextuelle** détaillant chaque calcul ;
 - **boutique** et **revente** appliquant les règles d'achat et de fourgue ;
-- **stockages** : planques, coffres, paquetages, caches, garages.
+- **stockages** : planques, coffres, paquetages, caches, garages, sacs posables sur la carte et fouillables.
 
 ## Fiches d'acteur disponibles
 

@@ -8,16 +8,23 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## 13.0.0-alpha.25
 
-_Version en cours. Entrée à compléter._
+_Version en cours._
 
 ### Ajouts
--
+
+- **Stockages** — un onglet **Stockage** sur la fiche réunit planques, coffres, paquetages, caches et garages. Le contenu s'affiche en cases à icônes ou en liste détaillée, au choix de chaque joueur. Voir [Stockage et rangement](Stockage-et-rangement).
+- **Garages** — un garage abrite un seul véhicule et demande le style de vie qui va avec _(Run Faster, p. 216)_. La fiche annonce l'exigence, le rangement la vérifie, et un réglage de monde permet de s'en passer.
+- **Poser un sac au sol** — un stockage peut être déposé sur la carte, avec tout ce qu'il contient. Il devient un acteur fouillable par n'importe qui : une main prend un objet, une autre prend tout, et ce qui est pris va au personnage sélectionné. Une icône du [Token HUD](Token-HUD-et-statuts) ouvre le sac sans voler la sélection.
+- **Dépouille à la mort** — option de MJ, éteinte par défaut : un personnage qui meurt laisse sur place une part réglable de ce qu'il portait.
+- **Bien immatériel** — case sur l'équipement, pour qu'un contrat ou une licence ne soit pas proposé au rangement.
 
 ### Modifications
--
+
+- ⚠️ **Un objet rangé ne compte plus.** Une armure à la planque ne protège plus, un cyberdeck rangé ne répond plus sur la Matrice, un focus rangé ne donne plus son bonus. L'objet quitte les listes qui servent à agir (Combat, Matrice, Magie) et reste grisé dans celles qui disent ce qu'on possède, avec la mention du stockage où il se trouve. Rien n'est modifié sur l'objet : le sortir le restitue tel qu'il était.
 
 ### Corrections
--
+
+- Le type d'objet **Drogue** n'apparaissait nulle part dans les listes de types : une drogue s'affichait sans type.
 
 ---
 

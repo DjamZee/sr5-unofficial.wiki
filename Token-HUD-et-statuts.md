@@ -11,6 +11,7 @@ Le HUD du token — la couronne d'icônes qui apparaît au clic droit sur un tok
 | **Visibilité** | Masque ou révèle le token aux joueurs |
 | **Effets de statut** | Ouvre la palette des états |
 | **Combat** | Ajoute ou retire le token du combat en cours |
+| **Ouvrir le stockage** | Sur un sac posé au sol uniquement, sous le token : ouvre sa fiche **sans changer la sélection**, pour que celui qui fouille reste celui qui prend. Voir [Stockage et rangement](Stockage-et-rangement#fouiller) |
 
 ## Cibler avant d'attaquer
 
