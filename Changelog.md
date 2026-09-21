@@ -25,6 +25,7 @@ _Version en cours._
 ### Corrections
 
 - Le type d'objet **Drogue** n'apparaissait nulle part dans les listes de types : une drogue s'affichait sans type.
+- **Tirage de table aléatoire** — chaque résultat renvoyait son texte sous son icône, au lieu de tenir sur une ligne : un générateur qui enchaîne dix sous-tables sortait en colonne de trous, deux fois trop haut. La carte est remise en lignes, ses titres de section prennent la typographie du thème, et un résultat qui tire un acteur n'étire plus sa plaque sur toute la largeur.
 
 ---
 
