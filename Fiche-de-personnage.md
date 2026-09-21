@@ -60,7 +60,7 @@ Dix onglets. Les objets qui s'y trouvent viennent des [Items](Panorama-des-objet
 |---|---|
 | **Compétences** | Compétences actives, groupes de compétences, connaissances, langues |
 | **Combat** | Armes à distance, armes de contact, grenades, armures, munitions, arts martiaux |
-| **Équipement** | Équipement divers, véhicules, argent |
+| **Équipement** | Équipement divers, véhicules, argent — comptes et liquide porté, voir [Argent et créditubes](Argent-et-creditubes) |
 | **Stockage** | Conteneurs, sacs, coffres, garage — voir [Stockage et rangement](Stockage-et-rangement) |
 | **Augmentations** | Cyberware et bioware, plus les effets externes subis |
 | **Magicien** | Sorts, pouvoirs d'adepte, esprits invoqués, focus, préparations, rituels, pouvoirs, métamagies |

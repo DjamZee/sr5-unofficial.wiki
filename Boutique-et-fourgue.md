@@ -49,7 +49,7 @@ Le type d'un contact étant du texte libre, cette liste de mots-clés est modifi
 
 ### Ce que l'achat enregistre
 
-Un achat crée **deux documents** : l'objet, et une **transaction** de type dépense. Le solde du personnage est toujours la somme de ses transactions ; le système n'écrit jamais directement dans le total de nuyens. Vous pouvez donc relire l'historique des dépenses dans l'onglet Équipement, et corriger une ligne sans casser le compte.
+Un achat crée **deux documents** : l'objet, et une **transaction** de type dépense. Le paiement sort des **comptes** du personnage, pas du liquide qu'il porte sur lui ([Argent et créditubes](Argent-et-creditubes)). Le solde du personnage est toujours la somme de ses transactions ; le système n'écrit jamais directement dans le total de nuyens. Vous pouvez donc relire l'historique des dépenses dans l'onglet Équipement, et corriger une ligne sans casser le compte.
 
 Les objets qui portent une quantité (munitions, drogues, équipement, armes) sont achetés **en pile**, pas un par un.
 

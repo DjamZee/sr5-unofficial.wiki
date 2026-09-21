@@ -25,6 +25,7 @@
 - [Formes complexes](Formes-complexes-et-programmes)
 - [Contacts et qualités](Contacts-et-qualites)
 - [Stockage](Stockage-et-rangement)
+- [Argent et créditubes](Argent-et-creditubes)
 - [Ajouter un effet](Ajouter-un-effet-via-un-Item)
 
 **Jets de dés**

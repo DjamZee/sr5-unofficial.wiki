@@ -17,6 +17,7 @@ _Version en cours._
 - **Poser un sac au sol** — un stockage peut être déposé sur la carte, avec tout ce qu'il contient. Il devient un acteur fouillable par n'importe qui : une main prend un objet, une autre prend tout, et ce qui est pris va au personnage sélectionné. Une icône du [Token HUD](Token-HUD-et-statuts) ouvre le sac sans voler la sélection.
 - **Dépouille à la mort** — option de MJ, éteinte par défaut : un personnage qui meurt laisse sur place une part réglable de ce qu'il portait.
 - **Bien immatériel** — case sur l'équipement, pour qu'un contrat ou une licence ne soit pas proposé au rangement.
+- **Créditubes certifiés** — un objet d'équipement peut porter une somme au porteur, avec sa contenance _(Livre de base, p. 445)_. Un bloc **Liquide sur soi** sur l'onglet Équipement récapitule ce que le personnage transporte, et deux boutons retirent ou déposent entre les comptes et le tube. Le liquide suit l'objet : il se donne, se planque et se vole. Voir [Argent et créditubes](Argent-et-creditubes).
 
 ### Modifications
 

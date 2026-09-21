@@ -82,6 +82,8 @@ Voir [Navigateur de compendiums](Navigateur-de-compendiums#le-mode-création).
 
 Le total d'un personnage est **la somme de ses transactions**, jamais une valeur écrite directement. Pour corriger, ajoutez ou modifiez une ligne de transaction dans l'onglet Équipement.
 
+Attention à ne pas confondre avec le **liquide** : ce qui est chargé sur un créditube ne fait pas partie de ce total tant qu'il n'a pas été déposé. Voir [Argent et créditubes](Argent-et-creditubes).
+
 ---
 
 ### Mon arme a disparu de l'onglet Combat

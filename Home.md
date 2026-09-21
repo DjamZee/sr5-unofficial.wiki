@@ -90,6 +90,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 - [Outils du MJ](Outils-du-MJ) — vue d'ensemble
 - [Navigateur de compendiums](Navigateur-de-compendiums)
 - [Boutique et fourgue](Boutique-et-fourgue)
+- [Argent et créditubes](Argent-et-creditubes)
 - [Configuration de scène](Configuration-de-scene)
 - [Token HUD et effets de statut](Token-HUD-et-statuts)
 - [Macros fournies](Macros)

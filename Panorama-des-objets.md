@@ -79,6 +79,8 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 
 > Le karma et les nuyens fonctionnent en **transactions** : le total affiché est toujours la somme des lignes. C'est ce qui permet de relire l'historique et de corriger une erreur sans fausser le compte.
 
+> Un objet d'**équipement** peut en plus être marqué **créditube certifié** : il porte alors une somme, qui voyage avec lui d'une fiche à l'autre. Voir [Argent et créditubes](Argent-et-creditubes).
+
 ## Les effets
 
 Le type **Effet** sert à porter une modification : un bonus, un malus, un état. C'est le cœur de la personnalisation du système.
