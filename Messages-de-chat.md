@@ -1,0 +1,70 @@
+# Lire un message de chat
+
+La carte de chat n'est pas qu'un compte-rendu : c'est depuis elle que la suite de l'action se joue. Attaquer, se défendre, résister aux dégâts, encaisser le Drain — chaque étape est un bouton sur la carte précédente.
+
+---
+
+## Anatomie de la carte
+
+### L'en-tête
+Le titre du test. **Cliquez dessus** pour replier ou déplier le détail : pratique quand le chat est chargé.
+
+### Les dés
+Chaque dé est affiché et coloré :
+
+| Couleur | Signification |
+|---|---|
+| Succès | 5 ou 6 |
+| Échec | 1 à 4 |
+| Glitch | un 1, mis en évidence |
+| Explosé | un 6 relancé grâce à l'Edge |
+
+### Le détail
+Selon le test, la carte montre la réserve et ses modificateurs, la limite (succès retenus / succès obtenus), le seuil, les infos d'attaque, le Drain, l'invocation, les dégâts matriciels, l'assensement, et les actions consommées.
+
+### Le résultat
+Le nombre de succès, et le cas échéant la mention **(Glitch)** ou **(Glitch critique)**.
+
+---
+
+## Les boutons
+
+### Pour le propriétaire du jet
+
+| Bouton | Effet |
+|---|---|
+| 🎲 **Seconde chance** | Dépense un point d'Edge pour relancer les dés ratés |
+| 💣 **Repousser les limites** | Dépense un point d'Edge : les dés explosent, la limite saute |
+| 🎯 **Poser un gabarit** | Place la zone d'effet sur la scène |
+| 🚫 **Retirer le gabarit** | L'enlève |
+| **Nouveau jet** | Relance un test étendu, en cumulant les succès |
+
+Les deux boutons d'Edge n'apparaissent que si le personnage en a encore.
+
+### Pour la cible
+
+C'est le cœur du système : une attaque pose sur la carte le bouton de **défense** de la cible, la défense pose le bouton de **résistance aux dégâts**, et ainsi de suite jusqu'au bout de l'échange.
+
+Selon le cas, la carte propose de résister à une attaque de contact ou à distance, au combat astral, à un sort, à une forme complexe, à une attaque matricielle ou de CI, à une percussion, à un toxique, à une décompilation, à une bannissement — ou d'encaisser le **Drain** ou la **Fatigue**.
+
+D'autres boutons **appliquent** un résultat : poser un effet sur la cible ou sur un objet, appliquer les dégâts, déclencher l'effet d'une attaque ciblée (peur, sonné, chancelant, nauséeux, renversé), ou lancer le jet social qui découle d'une intimidation, d'un baratin, d'une négociation.
+
+### Pour le MJ
+
+Une icône ✏️ **Modifier le nombre de succès** permet de corriger un résultat — pour appliquer une circonstance que le système ne connaît pas, ou rattraper une erreur de saisie.
+
+---
+
+## Bon à savoir
+
+- Les boutons sont **réservés** : celui d'une défense n'est cliquable que par le propriétaire de la cible, celui du jet par son auteur. Le MJ peut tout.
+- Un bouton déjà utilisé ne se rejoue pas : l'enchaînement reste lisible.
+- Le **mode de jet** de Foundry (public, privé, aveugle) est respecté.
+
+---
+
+## Voir aussi
+
+- [Anatomie d'un jet](Anatomie-d-un-jet)
+- [Défenses et jets opposés](Defenses-et-jets-opposes)
+- [Gabarits et zones d'effet](Gabarits-et-zones)

@@ -1,0 +1,116 @@
+# FAQ et problèmes courants
+
+---
+
+### Le système n'apparaît pas dans la liste d'installation
+
+Installez-le par son manifeste :
+
+```
+https://github.com/shadowfoundry/sr5/releases/latest/download/system.json
+```
+
+Voir [Installation et mise à jour](Installation-et-mise-a-jour).
+
+---
+
+### Mon monde est en Foundry v12, puis-je installer ce système ?
+
+Non. La branche actuelle exige **Foundry v13**. Mettez d'abord Foundry à jour — après sauvegarde.
+
+---
+
+### Le navigateur de compendiums est vide
+
+Trois causes, dans l'ordre de fréquence :
+
+1. le **module de contenu** n'est pas installé, ou pas activé dans ce monde ;
+2. les compendiums sont **verrouillés** pour votre rôle : un joueur ne voit que ce que le MJ a débloqué ;
+3. vous filtrez sur un type qui n'existe pas dans vos paquets — décochez les filtres.
+
+---
+
+### Un esprit invoqué arrive sans pouvoirs ni attaques
+
+Le système va les chercher dans les compendiums désignés par les réglages **Compendiums de référence**. Vérifiez-les.
+
+Attention : le système reconnaît ces objets à leurs **effets système**, pas à leur nom. Un compendium maison qui se contente de reprendre les intitulés ne fonctionnera pas.
+
+Voir [Réglages du système](Reglages-du-systeme#compendiums-de-reference).
+
+---
+
+### Je ne peux pas modifier les valeurs d'une fiche
+
+La fiche est en **mode jeu**. Cliquez sur le 🔒 dans sa barre de titre pour passer en mode édition.
+
+Voir [Fiche de personnage](Fiche-de-personnage#mode-jeu-et-mode-édition).
+
+---
+
+### Où est passé le bouton « Personnaliser l'affichage » ?
+
+Il est masqué en mode jeu, pour ne pas déranger sa fiche en pleine partie. Passez en mode édition.
+
+---
+
+### La réserve de dés ne correspond pas à ce que j'attends
+
+Dépliez la ligne **Modificateurs** dans le dialogue : chaque terme y est détaillé. Les suspects habituels sont le malus de blessure, le recul cumulé, les modificateurs de scène et les effets actifs.
+
+Si un modificateur vous paraît injustifié, il vient de sa cause — un moniteur coché, un effet actif, un réglage de scène — pas du dialogue.
+
+Voir [Modificateurs et dialogue de jet](Modificateurs-de-jet).
+
+---
+
+### Mon personnage garde un malus de recul alors qu'il ne tire plus
+
+Le recul se remet à zéro quand le personnage consacre une **action simple ou complexe à autre chose que tirer** (SR5 p. 178). Tant qu'il enchaîne les tirs, il s'accumule.
+
+---
+
+### Un achat est « gratuit » et n'apparaît pas dans les dépenses
+
+Le **mode création** du navigateur de compendiums est resté actif. C'est un réglage personnel : décochez-le.
+
+Voir [Navigateur de compendiums](Navigateur-de-compendiums#le-mode-création).
+
+---
+
+### Le solde de nuyens ne bouge pas comme je crois
+
+Le total d'un personnage est **la somme de ses transactions**, jamais une valeur écrite directement. Pour corriger, ajoutez ou modifiez une ligne de transaction dans l'onglet Équipement.
+
+---
+
+### Un objet rangé dans un coffre apparaît encore dans l'onglet Combat
+
+C'est voulu à ce stade : ranger dit **où est** l'objet, sans le retirer du jeu.
+
+Voir [Stockage et rangement](Stockage-et-rangement#ce-que-ranger-ne-fait-pas-encore).
+
+---
+
+### Les tours de combat ne s'enchaînent pas comme prévu
+
+Shadowrun joue en **passes d'initiative** : 10 points sont retirés à chaque passe, et seuls ceux dont l'initiative reste positive rejouent.
+
+Voir [Tracker d'initiative](Tracker-d-initiative).
+
+---
+
+### Après une mise à jour, les fiches ont l'air cassées
+
+Une **migration** est peut-être en cours ou a été interrompue. Rechargez la page et laissez-la finir sans toucher à rien. Si le problème persiste, restaurez la sauvegarde du monde et signalez le bug.
+
+---
+
+### Comment signaler un bug utilement ?
+
+1. Réglages → **Activer le journal de développement**, filtre **Débogage**.
+2. Reproduisez le problème.
+3. Ouvrez la console (F12) et copiez ce qui s'y trouve.
+4. Ouvrez une [issue](https://github.com/shadowfoundry/sr5/issues) avec : version de Foundry, version du système, modules activés, ce que vous faisiez, et le contenu de la console.
+
+Voir [Contribuer](Contribuer).

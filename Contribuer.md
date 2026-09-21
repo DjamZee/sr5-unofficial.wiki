@@ -1,0 +1,55 @@
+# Contribuer
+
+Le système est un projet communautaire. Toute aide est bienvenue — et signaler correctement un bug est déjà une contribution.
+
+---
+
+## Signaler un bug
+
+Sur le [suivi des issues](https://github.com/shadowfoundry/sr5/issues).
+
+Un bon rapport contient :
+
+- la **version de Foundry** et celle du **système** (visible dans la liste des systèmes) ;
+- les **modules activés** — et si possible, une vérification avec tous les modules désactivés ;
+- **ce que vous faisiez** et **ce que vous attendiez** ;
+- le contenu de la **console** (F12), le journal de développement étant réglé sur **Débogage** dans les réglages du système.
+
+Un bug reproductible est un bug à moitié corrigé.
+
+## Proposer une idée
+
+Même endroit. Dites la **règle** que vous voudriez voir gérée, avec son **ouvrage et sa page** : c'est ce qui permet de trancher entre une automatisation et une règle maison.
+
+## Traduire
+
+Les traductions vivent dans `lang/` : un fichier JSON par langue, où chaque clé correspond à un texte de l'interface.
+
+Voir [Traductions](Traductions).
+
+## Contribuer au code
+
+Le dépôt est sur [GitHub](https://github.com/shadowfoundry/sr5).
+
+Dans les grandes lignes : forkez, travaillez sur une branche dédiée, ouvrez une pull request qui explique **quelle règle** est implémentée et **d'où elle vient**. Une PR qui cite son livre et sa page se relit dix fois plus vite.
+
+Quelques repères utiles avant de se lancer :
+
+- `modules/` — le code du système ; `templates/` — les fiches et dialogues ; `lang/` — les textes ; `scripts/` — les outils de vérification ;
+- les blocs de la fiche sont déclarés dans un **registre** unique, et leur disposition par défaut dans un fichier séparé : ajouter un bloc, c'est les toucher tous les deux ;
+- les valeurs chiffrées d'une règle sont des **réglages de monde** quand une table peut vouloir les changer, pas des constantes.
+
+## Contribuer au wiki
+
+Ce wiki est un dépôt Git à part entière. On peut le cloner, l'écrire dans un éditeur confortable, et pousser :
+
+```bash
+git clone https://github.com/shadowfoundry/sr5.wiki.git
+```
+
+Conventions en vigueur :
+
+- **une page = un sujet**, titrée sans accent ni apostrophe dans le nom de fichier (`Anatomie-d-un-jet.md`) ;
+- toute nouvelle page est ajoutée à `_Sidebar.md` **et** au sommaire de `Home.md` ;
+- les liens internes s'écrivent `[Libellé](Nom-De-La-Page)` ;
+- **ne renommez pas** une page existante sans raison : cela casse tous les liens qui pointent vers elle.
