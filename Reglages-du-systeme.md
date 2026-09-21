@@ -1,0 +1,93 @@
+# Réglages du système
+
+Tous ces réglages se trouvent dans **Réglages → Configurer les réglages → Shadowrun 5**.
+
+Deux portées coexistent :
+
+- **Monde** (🌍) — le MJ décide pour toute la table. Ces réglages changent les règles appliquées.
+- **Utilisateur** (👤) — chacun règle pour soi. Ces réglages ne changent que l'affichage.
+
+Les réglages marqués ↻ rechargent la page à la validation : c'est normal.
+
+---
+
+## Règles optionnelles (monde)
+
+Ce sont les interrupteurs qui décident quelles règles le système applique. Ils correspondent à des ouvrages officiels : n'activez que ce que votre table utilise réellement.
+
+| Réglage | Défaut | Ce que ça change |
+|---|---|---|
+| **Utiliser les Grilles matricielles** ↻ | activé | Applique les règles de Grilles (Livre de base p. 234-235) : malus de saut de grille, grilles publiques et locales. |
+| **Utiliser les règles d'attaques ciblées** ↻ | activé | Débloque les attaques ciblées de _Run & Gun_ (p. 125-131) dans le dialogue d'attaque. |
+| **Utiliser les règles de Kill Code** ↻ | désactivé | Ajoute les règles matricielles de _Kill Code_. |
+| **Utiliser les actions matricielles de Rigger 5** ↻ | désactivé | Ajoute les actions matricielles propres au rigging. |
+| **Compétence Vol pour les personnages** ↻ | désactivé | Ajoute la compétence _Vol_ aux fiches de PJ, dans le groupe Athlétisme. Utile pour une table avec des métatypes ailés. |
+
+---
+
+## Boutique et revente (monde)
+
+Ces valeurs chiffrent les règles d'achat et de revente du Livre de base. Les défauts sont exactement ceux du livre : ne les touchez que si votre table joue autrement. Voir [Boutique et fourgue](Boutique-et-fourgue) pour l'usage.
+
+### Achat — test de Disponibilité (SR5 p. 420)
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Surcoût par dé bonus** | 25 % | Pourcentage du prix à proposer en plus pour gagner un dé au test de Disponibilité. |
+| **Dés bonus maximum** | 12 | Plafond de dés achetables (12 = quatre fois le prix). Mettre `0` retire le plafond. |
+| **Types de contacts marchands** | liste de mots-clés | Un contact dont le type contient l'un de ces mots donne la spécialisation _Marchandage_ (+2 dés). Mots séparés par des virgules, accentués ou non. |
+
+### Revente — trouver un acheteur (SR5 p. 421)
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Part du prix listé** | 25 % | Point de départ de la négociation avec un acheteur trouvé. |
+| **Pourcentage par succès net** | 5 % | De combien chaque succès excédentaire déplace le prix, dans un sens comme dans l'autre. |
+| **Seuil pour trouver un acheteur** | 10 | Seuil du test étendu Étiquette + Charisme. |
+| **Part payée par un contact** | 5 % | Pourcentage du prix listé que paie un contact, **par point de Loyauté**. |
+| **Réserve de dés de l'acheteur** | 6 | Dés avec lesquels l'acheteur négocie. Le livre n'en donne pas : c'est à la table de le fixer. |
+
+---
+
+## Compendiums de référence (monde)
+
+Quand le système fabrique un acteur — un esprit invoqué, un sprite compilé — il va chercher ses attaques naturelles et ses pouvoirs dans un compendium. Ces trois réglages disent **où**.
+
+| Réglage | Ce qu'il fournit |
+|---|---|
+| **Compendium des pouvoirs de créatures** | Pouvoirs de base et optionnels des esprits |
+| **Compendium des pouvoirs de sprites** | Pouvoirs de base et optionnels des sprites |
+| **Compendium des armes de base** | Attaques naturelles, mains nues, armes données d'office |
+
+La valeur par défaut, **Automatique**, utilise les paquets du module officiel de compendiums, dans la langue du monde. Choisissez un autre compendium dans la liste si vous utilisez un module de contenu maison.
+
+> Le système reconnaît ces objets à leurs **effets système** (`baseOwnItem`, `spiritPower`…), **pas à leur nom**. Un compendium maison doit donc reproduire ces effets, pas seulement les intitulés. Voir [Créer un module de contenu](Creer-un-module-de-contenu).
+>
+> Si un compendium choisi disparaît (module désactivé), le réglage l'affiche comme _(introuvable)_ et le système avertit dans la console plutôt que d'échouer en silence.
+
+---
+
+## Affichage (utilisateur)
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Apparence** ↻ | Thème Shadowrun 5 | Bascule entre l'habillage graphique SR5 et un habillage SR6. Voir [Thèmes et apparence](Themes-et-apparence). |
+| **Activer la fenêtre d'aide** ↻ | activé | Affiche l'aide contextuelle dans l'interface. Voir [L'aide en jeu](Aide-en-jeu). |
+
+Deux autres préférences d'affichage ne figurent pas dans cette fenêtre : elles se règlent là où elles servent et sont mémorisées pour vous.
+
+- **Affichage des stockages** — cases à icônes ou liste détaillée, depuis l'onglet Stockage d'une fiche. Voir [Stockage et rangement](Stockage-et-rangement).
+- **Mode création du navigateur de compendiums** — ajoute l'équipement sans le débiter. Voir [Navigateur de compendiums](Navigateur-de-compendiums).
+
+---
+
+## Journal de développement (utilisateur)
+
+À n'activer que pour diagnostiquer un problème ou remonter un bug.
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Activer le journal de développement** ↻ | désactivé | Affiche les messages internes du système dans la console du navigateur (F12). |
+| **Filtre du journal** ↻ | Erreurs uniquement | Erreurs / Avertissements / Informations / Débogage, du plus silencieux au plus bavard. |
+
+Si vous ouvrez une [issue](https://github.com/shadowfoundry/sr5/issues), activez le journal en **Débogage**, reproduisez le problème, et joignez le contenu de la console : c'est ce qui fait gagner le plus de temps.
