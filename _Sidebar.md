@@ -69,6 +69,7 @@
 - [Boutique et fourgue](Boutique-et-fourgue)
 - [Tables aléatoires](Tables-aleatoires)
 - [Scènes](Configuration-de-scene)
+- [Types de vision](Types-de-vision)
 - [Token HUD](Token-HUD-et-statuts)
 - [Macros](Macros)
 - [Aide en jeu](Aide-en-jeu)

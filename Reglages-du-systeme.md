@@ -82,6 +82,19 @@ Voir [Stockage et rangement](Stockage-et-rangement).
 
 ---
 
+## Portées de vision (monde)
+
+Distance, en mètres, à laquelle chaque vision porte dans le noir complet. Voir [Types de vision](Types-de-vision) pour ce que chacune permet.
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Portée de la vision nocturne** | 0 | 0 veut dire « seulement ce qui est éclairé » : cette vision sert en lumière partielle ou faible, pas dans le noir _(SR5, p. 176)_. |
+| **Portée de la vision thermographique** | 30 | **Le livre ne donne aucune portée** : 30 m est un confort de table, à changer librement. |
+| **Portée de la vision ultrasonique** | 50 | Valeur du livre _(SR5, p. 176 et p. 449)_. |
+| **Portée de la Perception astrale** | 300 | Valeur du système, inchangée. |
+
+---
+
 ## Affichage (utilisateur)
 
 | Réglage | Défaut | Rôle |

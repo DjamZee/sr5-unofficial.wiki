@@ -48,7 +48,7 @@ N'a de contenu que pour un personnage Éveillé : type de magicien, **points de 
 Le panneau du personnage connecté : appareil actif, **mode silencieux**, initiative matricielle, **grille**, attributs matriciels, programmes en cours, moniteur matriciel, résistances, **PAN**, marques posées et subies, **score de Surveillance**.
 
 ### Qualités
-Les qualités positives et négatives, les modes de **vision**, les **dépendances**.
+Les qualités positives et négatives, les modes de **vision**, les **dépendances**. Allumer une vision change aussitôt ce que voit le jeton du personnage : voir [Types de vision](Types-de-vision).
 
 ---
 

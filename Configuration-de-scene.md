@@ -19,6 +19,8 @@ Chaque menu vous fait choisir une situation. Le système retient **la pire** des
 
 Le modificateur apparaît alors en ligne grisée dans le dialogue de jet, sous le nom _Modificateurs environnementaux_.
 
+> Les visions d'un personnage atténuent ces modificateurs, chacune à sa manière : voir [Types de vision](Types-de-vision).
+
 > La **portée** de tir entre aussi dans cette table : le système la combine avec l'environnement de la scène au moment du jet.
 
 ---
