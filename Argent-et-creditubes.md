@@ -71,5 +71,6 @@ En revanche, **ils peuvent porter un créditube**. C'est ainsi qu'un marchand a 
 ## À côté
 
 - [Boutique et fourgue](Boutique-et-fourgue) — acheter et revendre
+- [Tables aléatoires](Tables-aleatoires) — les nuyens trouvés avec un butin
 - [Stockage et rangement](Stockage-et-rangement) — où laisser ce qu'on ne porte pas
 - [Fiche de personnage](Fiche-de-personnage) — le tour des onglets

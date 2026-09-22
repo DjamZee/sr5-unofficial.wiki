@@ -6,7 +6,7 @@ Sans ça, une planque de gang livre « des munitions » et « une arme ». Avec,
 
 ---
 
-## Les deux champs
+## Les trois champs
 
 ### Nombre de tirages
 
@@ -15,6 +15,22 @@ Sur la fiche de la table, onglet de configuration, **sous « Formule du jet »**
 Une formule — `1d4+1`, `3`, `2d6` — qui dit combien de fois la table est tirée d'un coup. Les résultats arrivent dans **un seul** message de chat, pas un par tirage.
 
 Laissé vide, ou à `1`, la table se comporte comme une table ordinaire.
+
+### Nuyens trouvés
+
+Sur la fiche de la table, **sous « Nombre de tirages »**.
+
+Une formule donnant la somme trouvée avec le butin — `2d6*100`, `500`,
+`1d6*50+200`. Le montant est tiré en même temps que le reste et **écrit dans la
+carte**, avec un bouton pour le verser :
+
+> **Nuyens trouvés : 1 400¥**  [ Verser ]
+
+Laissé vide, la table ne donne pas d'argent et la carte n'affiche rien.
+
+Contrairement à une quantité, **zéro est ici un résultat** : un corps qui ne
+portait rien, ça existe. En revanche une table ne peut jamais retirer d'argent,
+un total négatif compte pour zéro.
 
 ### Quantité
 
@@ -86,6 +102,34 @@ Vous obtenez toujours le nombre demandé.
 
 ---
 
+## Verser les nuyens
+
+Le bouton **Verser** paie les **personnages joueurs sélectionnés**, en parts
+égales. Rien ne se perd à l'arrondi : 1 000¥ pour trois font 334, 333 et 333.
+
+Ce qu'il faut savoir avant de cliquer :
+
+- **Sélectionnez les jetons** de ceux qui touchent, puis cliquez. Un seul
+  personnage sélectionné reçoit tout.
+- **Le bouton est au MJ.** Vos joueurs voient le montant sur la carte, mais pas
+  le bouton : distribuer le butin vous revient.
+- **Seuls les personnages joueurs peuvent recevoir.** Un figurant n'a pas de
+  bourse : le sélectionner donne un avertissement, et rien n'est versé.
+- **Le bouton ne sert qu'une fois.** La carte garde ensuite la trace de qui a
+  été payé. Un versement refusé, lui, ne consomme rien — vous pouvez corriger
+  votre sélection et recliquer.
+- **La somme apparait sur la fiche** du personnage comme un gain ordinaire,
+  daté et nommé d'après la table. Voir
+  [Argent et créditubes](Argent-et-creditubes).
+- **Pour annuler**, supprimez la ligne sur la fiche du personnage : le bouton
+  ne rend pas l'argent.
+
+Le partage en parts égales est un confort de table, pas une règle : le livre ne
+dit pas comment une équipe se répartit ce qu'elle trouve. Si votre table fait
+autrement, sélectionnez un seul personnage et arbitrez.
+
+---
+
 ## Si vous veniez de Better Roll Tables
 
 Ce module, qui portait ces fonctions, n'est plus maintenu et ne fonctionne pas en V13. Ses réglages ne sont **pas** repris : une table montée avec lui garde ses anciens drapeaux, que le système ignore, et se comporte comme une table ordinaire tant que les deux champs ci-dessus ne sont pas remplis.
@@ -97,5 +141,6 @@ Un piège fréquent hérité de cette époque : les renvois vers une sous-table 
 ## Voir aussi
 
 - [Messages de chat](Messages-de-chat) — l'allure de la carte de tirage
+- [Argent et créditubes](Argent-et-creditubes) — où les nuyens versés atterrissent
 - [Créer un module de contenu](Creer-un-module-de-contenu) — les tables imbriquées dans un compendium
 - [Outils du MJ](Outils-du-MJ)
