@@ -79,9 +79,25 @@ Invoqué à Puissance 4, il donne une Constitution de 4 là où l'esprit de l'ai
 
 ---
 
-## Ce que la fiche ne montre pas encore
+## Ce que donne ce type
 
-La fiche affiche **ce que vous saisissez**, pas le résultat de l'héritage. Pour voir les valeurs finales d'un type basé sur un autre, invoquez un esprit dessus et lisez sa fiche.
+En bas de la configuration, un bloc **Ce que donne ce type** montre le résultat, héritage compris : les attributs, les compétences, l'initiative, les moniteurs et les pouvoirs qu'aurait un esprit invoqué sur ce type à une Puissance de 4. Vous voyez donc ce que votre case « Basé sur » apporte sans avoir à invoquer quoi que ce soit.
+
+Ces valeurs ne sont pas recopiées à la main dans le système : elles sont obtenues en préparant un esprit pour de bon. Ce que l'aperçu affiche est ce que votre table lancera.
+
+L'aperçu n'apparaît pas tant que le type est ignoré — voyez ci-dessous.
+
+---
+
+## Quand un type est ignoré
+
+Si l'identifiant est déjà pris, votre type ne rejoint pas la liste. La fiche vous le dit en rouge, en haut de la configuration, et ne montre aucun aperçu :
+
+| Ce que vous lisez | Ce qu'il faut faire |
+|---|---|
+| « Cet identifiant est celui d'un type d'esprit officiel » | Changez l'identifiant : les 33 officiels sont prioritaires. |
+| « Un autre type d'esprit utilise déjà cet identifiant » | Deux de vos types se disputent la même clé ; le premier chargé gagne. |
+| « Donnez un nom à ce type d'esprit » | Un objet sans nom n'a pas d'identifiant. |
 
 ---
 
