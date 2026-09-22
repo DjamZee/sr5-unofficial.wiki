@@ -68,6 +68,7 @@ Un tirage donne trois lignes, dont les quantités varient à chaque fois.
 - **Les champs n'apparaissent qu'en mode édition** de la fiche de table. En mode lecture, la fiche n'a pas de formulaire.
 - **La formule du jet reste celle de Foundry** et doit toujours couvrir les plages de la table. Le nombre de tirages ne la remplace pas : il dit combien de fois elle est lancée.
 - Les sous-tables s'emboîtent sur **cinq niveaux** au maximum.
+- **Afficher le dé ou non se décide par table** (case _Afficher la formule_ de Foundry). Si vous n'en voulez jamais, quelle que soit la provenance de la table, un réglage de monde le fait pour toutes d'un coup : voir [Réglages du système](Reglages-du-systeme).
 
 ---
 
