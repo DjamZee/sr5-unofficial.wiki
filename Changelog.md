@@ -41,6 +41,12 @@ _Version en cours._
 
 - Le type d'objet **Drogue** n'apparaissait nulle part dans les listes de types : une drogue s'affichait sans type.
 - **Tirage de table aléatoire** — chaque résultat renvoyait son texte sous son icône, au lieu de tenir sur une ligne : un générateur qui enchaîne dix sous-tables sortait en colonne de trous, deux fois trop haut. La carte est remise en lignes, ses titres de section prennent la typographie du thème, et un résultat qui tire un acteur n'étire plus sa plaque sur toute la largeur.
+- **Attaques ciblées de mêlée** — Projeter au sol, Feinte, Renversement de situation et Désarmer n'apparaissaient jamais dans la liste, quelle que soit l'arme. Elles sont de retour _(Livre de base, p. 196 ; Run & Gun, p. 125-126)_.
+- **Effets des attaques ciblées** — sonné, projeté, ralenti, aveuglé, hémorragie et les dégâts aux véhicules n'étaient proposés que si la cible avait encaissé au moins une case ; ils l'étaient même quand elle avait tout résisté _(Run & Gun, p. 126 et 128)_.
+- **Techniques d'arts martiaux** — Feinte, Désarmer et Clouer sont ouverts à tous, la technique ne fait que réduire le malus ; Renversement de situation demande désormais la technique, nouvelle dans l'éditeur d'effets d'un art martial _(Run & Gun, p. 125-126)_.
+- **Marqué !** — avec des traceuses, le choix envoyait Éblouissement : la cible était aveuglée et blessée au lieu de porter la balle dans son armure _(Run & Gun, p. 131)_.
+- **Coup double / rafale dans le mille** — la pénétration d'armure comptait la PA de base de l'arme une fois de moins que la règle, et supposait des APDS _(Run & Gun, p. 130)_.
+- **En torche !** — absent avec des gyrojet, et sans modificateur avec des gyrojet taser _(Run & Gun, p. 131)_.
 
 ---
 

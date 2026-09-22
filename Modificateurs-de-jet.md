@@ -62,6 +62,13 @@ Mode de tir, **portée**, réglage de **choke** pour un fusil à pompe, **compen
 ### Attaque de contact
 Options de mêlée et modificateurs associés.
 
+### Attaques ciblées
+La liste dépend de l'arme et de la munition chargée : les localisations (abdomen, genou, œil… et les six points d'un véhicule) sont toujours là, chaque munition ajoute les siennes (Coup double avec des APDS, Sonneuse de cloche avec des balles gel, En torche ! avec des gyrojet…), et la mêlée propose Projeter au sol, Feinte, Renversement de situation, Briser l'arme ; les mains nues ajoutent Désarmer, les fouets et cordes Enchevêtrer. Chaque choix applique le modificateur et la limite de dégâts du livre _(Run & Gun, p. 125-131)_.
+
+Trois attaques demandent une technique d'arts martiaux (Briser l'arme, Enchevêtrer, Renversement de situation) : elles n'apparaissent que si un art martial actif de la fiche porte l'effet correspondant. Les autres techniques réduisent seulement le malus d'une attaque ciblée, et le système applique cette réduction quand la technique est connue.
+
+Après le jet d'attaque sur une localisation, l'attaquant dépense ses succès excédentaires au-delà du premier pour choisir les effets (sonné, projeté, ralenti…) ; ces succès ne comptent plus pour les dégâts. Les effets ne sont proposés que si la cible encaisse au moins une case après sa résistance.
+
 ### Défense
 Défense **active** ou **totale**, options propres à la défense contre une arme à distance ou de contact. Ces choix coûtent de l'initiative, que le système déduit du tracker.
 
