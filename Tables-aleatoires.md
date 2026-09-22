@@ -102,7 +102,29 @@ Vous obtenez toujours le nombre demandé.
 
 ---
 
-## Verser les nuyens
+## Distribuer le butin
+
+La carte d'un tirage porte, sous les résultats, une ligne par chose à remettre :
+le **matériel** et l'**argent**. Chacune a son bouton, et chacune se dépense
+séparément — donner le matériel laisse l'argent à verser.
+
+### Le matériel
+
+Le bouton **Donner** copie sur le personnage sélectionné tout ce que le tirage
+a sorti du compendium. Les lignes de texte ne sont pas concernées : on ne
+distribue que ce qui est un objet.
+
+- **Ce qui s'empile arrive empilé.** Douze balles font une ligne qui en porte
+  douze ; deux épées font deux épées, parce qu'une épée porte son propre état.
+- **Un seul destinataire.** Le butin ne se duplique pas : sélectionnez un seul
+  jeton. Avec deux jetons sélectionnés, rien n'est donné et le bouton reste à
+  cliquer.
+- **N'importe qui peut recevoir** — un personnage, un figurant, une planque.
+  Contrairement à l'argent, le matériel ne demande pas une bourse.
+- Si un compendium a été désactivé depuis le tirage, les objets manquants sont
+  **comptés et signalés** : vous savez ce qui n'a pas été remis.
+
+### L'argent
 
 Le bouton **Verser** paie les **personnages joueurs sélectionnés**, en parts
 égales. Rien ne se perd à l'arrondi : 1 000¥ pour trois font 334, 333 et 333.
