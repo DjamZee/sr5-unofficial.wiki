@@ -72,6 +72,20 @@ Un tirage donne trois lignes, dont les quantités varient à chaque fois.
 
 ---
 
+## Ce qu'un tirage multiple fait de lui-même
+
+Dès qu'une table est tirée plusieurs fois d'un coup, deux choses se règlent toutes seules.
+
+**Les lignes identiques sont regroupées.** Si le même résultat sort trois fois, la carte n'écrit pas trois lignes : elle en écrit une, avec **×3** devant. Les quantités s'additionnent, donc une ligne « 2d6 munitions » qui sort deux fois annonce le total des deux jets, pas l'un des deux.
+
+Deux lignes qui se ressemblent mais viennent de **tables différentes** ne sont jamais fusionnées : ce sont deux lignes de deux tables, et les additionner annoncerait un total que les dés n'ont pas produit.
+
+**Une table sans remise qu'on épuise est remise en jeu.** Une table cochée _sans remise_ retire chaque ligne au fur et à mesure. Lui demander cinq tirages quand elle n'a que trois lignes ne rend donc que trois résultats — sans rien dire. Le système la recycle : les trois lignes sortent d'abord, chacune une fois, puis la table repart et en donne deux de plus.
+
+Vous obtenez toujours le nombre demandé.
+
+---
+
 ## Si vous veniez de Better Roll Tables
 
 Ce module, qui portait ces fonctions, n'est plus maintenu et ne fonctionne pas en V13. Ses réglages ne sont **pas** repris : une table montée avec lui garde ses anciens drapeaux, que le système ignore, et se comporte comme une table ordinaire tant que les deux champs ci-dessus ne sont pas remplis.

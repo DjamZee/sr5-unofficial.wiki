@@ -20,6 +20,7 @@ _Version en cours._
 - **Créditubes certifiés** — un objet d'équipement peut porter une somme au porteur, avec sa contenance _(Livre de base, p. 445)_. Un bloc **Liquide sur soi** sur l'onglet Équipement récapitule ce que le personnage transporte, et deux boutons retirent ou déposent entre les comptes et le tube. Le liquide suit l'objet : il se donne, se planque et se vole. Voir [Argent et créditubes](Argent-et-creditubes).
 
 - **Masquer le jet des tables** — réglage de monde, éteint par défaut : les cartes de tirage n'affichent plus le dé ni la face obtenue, seulement le résultat. Foundry ne le permettait que table par table ; celui-ci parle pour toutes, y compris celles qu'un module livre. Voir [Réglages du système](Reglages-du-systeme).
+- **Tirage multiple plus propre** — les lignes identiques d'un même tirage sont groupées sur la carte, avec leurs quantités additionnées. Et une table _sans remise_ à qui l'on demande plus de tirages qu'elle n'a de lignes est remise en jeu au lieu de s'arrêter court en silence. Voir [Tables aléatoires](Tables-aleatoires).
 - **Tables de butin** — une table aléatoire peut dire combien de fois on tire dessus, et une de ses lignes combien d'exemplaires elle donne. Une quantité posée sur une ligne qui renvoie vers une sous-table relance cette sous-table : « 1d3 armes » donne une à trois armes **différentes**. Reprend nativement ce que faisait le module Better Roll Tables, abandonné et inopérant en V13. Voir [Tables aléatoires](Tables-aleatoires).
 
 ### Modifications
