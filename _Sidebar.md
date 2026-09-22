@@ -67,6 +67,7 @@
 - [Vue d'ensemble](Outils-du-MJ)
 - [Compendiums](Navigateur-de-compendiums)
 - [Boutique et fourgue](Boutique-et-fourgue)
+- [Tables aléatoires](Tables-aleatoires)
 - [Scènes](Configuration-de-scene)
 - [Token HUD](Token-HUD-et-statuts)
 - [Macros](Macros)

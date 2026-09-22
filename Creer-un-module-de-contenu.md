@@ -53,4 +53,5 @@ Des statistiques de jeu saisies pour votre table sont une chose ; republier le t
 ## Voir aussi
 
 - [Navigateur de compendiums](Navigateur-de-compendiums)
+- [Tables aléatoires](Tables-aleatoires)
 - [Contribuer](Contribuer)

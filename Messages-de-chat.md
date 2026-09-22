@@ -61,6 +61,8 @@ Une table lancée depuis l'onglet **Tables** du panneau latéral écrit sa carte
 
 Chaque résultat tient sur une ligne : l'icône que la table s'est choisie à gauche, le texte à droite. Quand un résultat ne porte aucune icône, la pastille de remplacement de Foundry est effacée plutôt qu'affichée vide.
 
+Quand une ligne sort en plusieurs exemplaires, son nombre est écrit devant elle — **×7 Munitions**. C'est la table qui le dit, voir [Tables aléatoires](Tables-aleatoires).
+
 Un générateur qui enchaîne plusieurs sous-tables — un contact, un bâtiment, une rencontre — imprime le titre de chaque section en capitales au-dessus de sa réponse. Et quand une ligne tire un personnage plutôt qu'un texte, son nom devient un lien : cliquez dessus pour ouvrir la fiche.
 
 ---
@@ -76,5 +78,6 @@ Un générateur qui enchaîne plusieurs sous-tables — un contact, un bâtiment
 ## Voir aussi
 
 - [Anatomie d'un jet](Anatomie-d-un-jet)
+- [Tables aléatoires](Tables-aleatoires)
 - [Défenses et jets opposés](Defenses-et-jets-opposes)
 - [Gabarits et zones d'effet](Gabarits-et-zones)

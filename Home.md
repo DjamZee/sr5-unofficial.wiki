@@ -91,6 +91,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 - [Navigateur de compendiums](Navigateur-de-compendiums)
 - [Boutique et fourgue](Boutique-et-fourgue)
 - [Argent et créditubes](Argent-et-creditubes)
+- [Tables aléatoires](Tables-aleatoires) — butin, quantités, sous-tables
 - [Configuration de scène](Configuration-de-scene)
 - [Token HUD et effets de statut](Token-HUD-et-statuts)
 - [Macros fournies](Macros)
