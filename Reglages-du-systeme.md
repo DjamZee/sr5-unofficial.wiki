@@ -62,6 +62,8 @@ Quand le système fabrique un acteur — un esprit invoqué, un sprite compilé 
 
 La valeur par défaut, **Automatique**, utilise les paquets du module officiel de compendiums, dans la langue du monde. Choisissez un autre compendium dans la liste si vous utilisez un module de contenu maison.
 
+> ⚠️ **Si ce module officiel n'est pas installé, _Automatique_ ne trouve rien** — et le silence est total : vos esprits et vos sprites arrivent sans aucun pouvoir et sans leur attaque naturelle, sans le moindre message à l'écran. Le symptôme se confond avec un esprit mal configuré. Si vos invocations arrivent vides, venez d'abord ici et pointez ces trois réglages sur le compendium qui contient réellement vos pouvoirs — celui de votre module de contenu, par exemple.
+
 > Le système reconnaît ces objets à leurs **effets système** (`baseOwnItem`, `spiritPower`…), **pas à leur nom**. Un compendium maison doit donc reproduire ces effets, pas seulement les intitulés. Voir [Créer un module de contenu](Creer-un-module-de-contenu).
 >
 > Si un compendium choisi disparaît (module désactivé), le réglage l'affiche comme _(introuvable)_ et le système avertit dans la console plutôt que d'échouer en silence.

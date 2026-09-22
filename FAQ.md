@@ -34,6 +34,8 @@ Trois causes, dans l'ordre de fréquence :
 
 Le système va les chercher dans les compendiums désignés par les réglages **Compendiums de référence**. Vérifiez-les.
 
+**La cause la plus fréquente, et la plus discrète :** ces trois réglages valent **Automatique** au départ, ce qui désigne les paquets du module officiel de compendiums. Si ce module n'est pas installé — et beaucoup de tables utilisent un module de contenu maison à la place — _Automatique_ ne trouve rien, aucun esprit ni sprite ne reçoit jamais ses pouvoirs, et rien à l'écran ne le dit. Pointez les trois réglages sur le compendium qui contient réellement vos pouvoirs.
+
 Attention : le système reconnaît ces objets à leurs **effets système**, pas à leur nom. Un compendium maison qui se contente de reprendre les intitulés ne fonctionnera pas.
 
 Voir [Réglages du système](Reglages-du-systeme#compendiums-de-reference).

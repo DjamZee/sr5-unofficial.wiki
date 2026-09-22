@@ -38,6 +38,7 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 | **Métamagie** | Métamagies de l'initié | Magicien |
 | **Tradition** | La tradition magique du personnage — **une seule par personnage** | Magie (latéral) |
 | **Esprit** | Un esprit invoqué et ses services | Magicien |
+| **Type d'esprit** | Un type d'esprit décrit par le MJ, en plus des 33 officiels — [Types d'esprit personnalisés](Types-d-esprit-personnalises) | Aucun (objet de référence) |
 | **Pouvoir** | Pouvoirs de créature et d'esprit | Magicien |
 
 ## Matrice et Résonance

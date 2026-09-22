@@ -46,6 +46,7 @@
 **Magie et Résonance**
 - [Lancer un sort](Lancer-un-sort)
 - [Invocation](Invocation-d-esprits)
+- [Types d'esprit](Types-d-esprit-personnalises)
 - [Rituels et alchimie](Rituels-et-alchimie)
 - [Astral](Astral)
 - [Sprites](Compilation-de-sprites)
