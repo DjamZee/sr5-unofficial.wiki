@@ -84,6 +84,16 @@ Voir [Stockage et rangement](Stockage-et-rangement).
 
 ---
 
+## Vision (monde)
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Les yeux cybernétiques remplacent la vision naturelle** ↻ | activé | Un personnage porteur d'yeux cybernétiques perd la vision que lui donnait son métatype, sauf s'il l'a rachetée comme amélioration. Le livre ne tranche pas _(SR5, p. 456)_. |
+
+Voir [Types de vision](Types-de-vision).
+
+---
+
 ## Portées de vision (monde)
 
 Distance, en mètres, à laquelle chaque vision porte dans le noir complet. Voir [Types de vision](Types-de-vision) pour ce que chacune permet.

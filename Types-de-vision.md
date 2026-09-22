@@ -38,9 +38,23 @@ Une vision obtenue par une **augmentation** — yeux cybernétiques, senseur à 
 
 ---
 
+## Les yeux cybernétiques
+
+Les yeux cybernétiques **remplacent** les yeux avec lesquels le personnage est né. Le système les reconnaît tout seul : ce sont les seuls implants oculaires qui portent une **Capacité**, tout le reste de cette catégorie se branche dedans _(Livre de base, p. 456)_.
+
+Par défaut, un personnage qui en porte **perd la vision que lui donnait son métatype** : un nain à cyberyeux ne voit plus en thermographique. Il doit la racheter comme amélioration, branchée dans la Capacité de ses yeux — et elle revient aussitôt.
+
+> Le livre ne tranche pas ce point : il dit seulement que les cyberyeux donnent « une vision parfaite » et reçoivent des améliorations. C'est donc un **réglage de monde**, que vous pouvez éteindre si votre table garde les deux. Voir [Réglages du système](Reglages-du-systeme).
+
+La fiche le dit en clair sous la liste des visions : soit « Vision assurée par des yeux cybernétiques », soit « Yeux cybernétiques : la vision du métatype est remplacée ».
+
+---
+
 ## Changer de vision en jeu
 
-Sur la fiche, onglet **Qualités**, le bloc **Vision** liste les visions dont dispose le personnage. Cliquer sur l'une d'elles l'allume et éteint les autres : **le jeton suit immédiatement**, et le joueur voit la scène autrement.
+Sur la fiche, onglet **Qualités**, le bloc **Vision** liste les visions dont dispose le personnage. Cliquer sur l'épingle de l'une d'elles l'allume et éteint les autres : **le jeton suit immédiatement**, et le joueur voit la scène autrement.
+
+La première ligne, **Vision naturelle**, est toujours là : elle éteint tout et rend la vue ordinaire. Personne n'a envie de jouer une scène entière en ultrasons.
 
 Basculer vers ou depuis la Perception astrale coûte une **action simple** (changement de perception).
 

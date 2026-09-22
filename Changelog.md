@@ -23,6 +23,8 @@ _Version en cours._
 
 - **Compendium de référence introuvable** — le MJ est prévenu à l'écran quand un esprit ou un sprite est créé sans aucun pouvoir ni arme, ou quand le compendium désigné n'existe pas. Jusqu'ici, seule la console le disait, et des invocations nues passaient pour un défaut de configuration du type. Voir [FAQ](FAQ).
 
+- **Retour à la vision naturelle** — la fiche porte une ligne _Vision naturelle_ qui éteint toutes les visions spéciales d'un clic. Et les **yeux cybernétiques** sont reconnus par le système : par défaut ils remplacent la vision du métatype, qu'il faut alors racheter comme amélioration _(Livre de base, p. 456)_. Un réglage de monde permet de garder les deux. Voir [Types de vision](Types-de-vision).
+
 - **Types de vision** — les modes de vision du jeton sont ceux de _Shadowrun_ : vision naturelle, nocturne, thermographique, ultrasonique et Perception astrale. Ceux de Foundry qui venaient d'un autre jeu ont disparu de la liste. Un jeton posé sur la carte reçoit désormais sa vision tout seul : celle qu'il a allumée, ou celle de son métatype _(Livre de base, p. 68)_. Allumer une vision sur la fiche change aussitôt ce que voit le joueur. Quatre réglages de monde donnent les portées. Voir [Types de vision](Types-de-vision).
 
 - **Masquer le jet des tables** — réglage de monde, éteint par défaut : les cartes de tirage n'affichent plus le dé ni la face obtenue, seulement le résultat. Foundry ne le permettait que table par table ; celui-ci parle pour toutes, y compris celles qu'un module livre. Voir [Réglages du système](Reglages-du-systeme).
