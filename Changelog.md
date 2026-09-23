@@ -53,6 +53,7 @@ _Version en cours._
 - **Popup (Cybercombat)** — limité par Attaque, comme la version Hacking l'est par Corruption _(Kill Code, p. 45)_.
 - **Règles des actions matricielles** — le type, les marks, la légalité et l'attribut de limite d'une action viennent désormais du système et non des données enregistrées avec le personnage : une correction de règle s'applique aussi aux personnages existants.
 - **Réserves de défense matricielles** — sept infobulles (Mascarade, Popup, Isoler, Taguer, Watchdog, Cibler un appareil) nommaient « Intuition + Firewall » ; elles nomment maintenant les attributs réellement lancés.
+- **Drain d'un rituel** — le type (physique ou étourdissant) est celui décidé au scellement, d'après les succès du leader et son attribut Magie ; le jet de Drain le recalculait à partir des succès de l'opposition _(Livre de base, p. 299 et errata)_.
 
 ---
 
