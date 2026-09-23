@@ -33,8 +33,11 @@ _Version en cours._
 - **Tirage multiple plus propre** — les lignes identiques d'un même tirage sont groupées sur la carte, avec leurs quantités additionnées. Et une table _sans remise_ à qui l'on demande plus de tirages qu'elle n'a de lignes est remise en jeu au lieu de s'arrêter court en silence. Voir [Tables aléatoires](Tables-aleatoires).
 - **Tables de butin** — une table aléatoire peut dire combien de fois on tire dessus, et une de ses lignes combien d'exemplaires elle donne. Une quantité posée sur une ligne qui renvoie vers une sous-table relance cette sous-table : « 1d3 armes » donne une à trois armes **différentes**. Reprend nativement ce que faisait le module Better Roll Tables, abandonné et inopérant en V13. Voir [Tables aléatoires](Tables-aleatoires).
 
+- **Watchdog ouvre des actions d'interruption** — un hacker qui tient une mark Watchdog sur sa cible peut lancer **Détraquer** ou **Popup** hors de son tour pour −10 d'initiative, et **Isoler** pour −5 _(Kill Code, p. 45)_. Le choix apparaît dans la fenêtre de jet quand la mark est là et que ce n'est pas son tour, et il est refusé si l'initiative ne suffit pas. Voir [Tracker d'initiative](Tracker-d-initiative).
+
 ### Modifications
 
+- **Le coût d'une action d'interruption dépend de l'action.** Le tracker retirait 5 points d'initiative pour toutes ; il retire maintenant le prix propre à chacune — 5 pour la plupart, 10 pour Détraquer et Popup joués sur une mark Watchdog.
 - ⚠️ **Un objet rangé ne compte plus.** Une armure à la planque ne protège plus, un cyberdeck rangé ne répond plus sur la Matrice, un focus rangé ne donne plus son bonus. L'objet quitte les listes qui servent à agir (Combat, Matrice, Magie) et reste grisé dans celles qui disent ce qu'on possède, avec la mention du stockage où il se trouve. Rien n'est modifié sur l'objet : le sortir le restitue tel qu'il était.
 
 ### Corrections

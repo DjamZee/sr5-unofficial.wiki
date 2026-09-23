@@ -43,7 +43,11 @@ Certains choix ne coûtent pas une action mais des **points d'initiative**, et l
 |---|---|
 | Défense totale | −10 |
 | Défense active | selon la défense choisie |
-| Action d'interruption | −5 |
+| Action d'interruption | selon l'action — le plus souvent −5, mais −10 pour certaines |
+
+Une action d'interruption sert à agir **hors de son tour**, pour couper la manœuvre de quelqu'un d'autre. Le système refuse le choix quand le score d'initiative ne suffit pas à en payer le prix, et il dit lequel des deux chiffres manque.
+
+Le cas des −10 est celui des hackers : une **mark Watchdog** permet de lancer **Détraquer** ou **Popup** en pleine action d'un adversaire, ce qui coûte 10 points d'initiative au lieu des 5 habituels _(Kill Code, p. 45)_. Voir plus bas.
 
 ---
 
@@ -61,6 +65,32 @@ Les deux dépensent un point d'Edge, et le système refuse si le personnage n'en
 ## Retarder son action
 
 Un combattant peut **retarder** : il sort de l'ordre et reprend la main quand il le décide.
+
+---
+
+## Couper l'action d'un autre : la mark Watchdog
+
+Un hacker qui a réussi une action **Watchdog** pose une mark particulière sur sa cible. Tant qu'il la garde, il anticipe ce que sa cible s'apprête à faire dans la Matrice et peut la contrer **sans attendre son tour** _(Kill Code, p. 45)_.
+
+Concrètement : quand ce n'est pas son tour et qu'il cible quelqu'un qui porte sa mark Watchdog, sa fenêtre de jet propose un choix supplémentaire, **Type d'action**.
+
+| Action lancée | Type normal | En interruption |
+|---|---|---|
+| Détraquer | action complexe | **−10** d'initiative |
+| Popup _(piratage ou cybercombat)_ | action simple | **−10** d'initiative |
+| Isoler | action simple | **−5** d'initiative |
+
+Le premier choix reste le type habituel de l'action ; le second la joue en interruption, au prix indiqué. Le score d'initiative baisse d'autant dès que le jet part.
+
+Trois cas où le choix **n'apparaît pas**, et c'est normal :
+
+- **c'est le tour du hacker** — on n'interrompt que les autres ;
+- **la cible ne porte qu'une mark ordinaire**, obtenue par Pirater à la volée ou Force brute : seule une mark Watchdog ouvre cette possibilité ;
+- **aucune cible n'est désignée**, ou plusieurs.
+
+Et si l'initiative est trop basse pour payer le prix, le système refuse l'interruption, revient au type d'action normal et dit ce qui manque.
+
+La capacité dure **tant que la mark Watchdog reste en place**. Effacée, elle se referme.
 
 ---
 
