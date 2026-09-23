@@ -47,6 +47,12 @@ _Version en cours._
 - **Marqué !** — avec des traceuses, le choix envoyait Éblouissement : la cible était aveuglée et blessée au lieu de porter la balle dans son armure _(Run & Gun, p. 131)_.
 - **Coup double / rafale dans le mille** — la pénétration d'armure comptait la PA de base de l'arme une fois de moins que la règle, et supposait des APDS _(Run & Gun, p. 130)_.
 - **En torche !** — absent avec des gyrojet, et sans modificateur avec des gyrojet taser _(Run & Gun, p. 131)_.
+- **Détraquer** — le bouton « Appliquer l'effet » ne faisait rien ; il pose désormais l'effet sur le persona, avec le nombre de succès du hacker comme seuil de libération _(Kill Code, p. 43)_.
+- **Cibler un appareil** — se lançait avec Intuition au lieu de Logique _(Rigger 5, p. 34)_.
+- **Embrouiller l'autopilote** — limité par Traitement des données et non plus par Attaque, et ne fait plus monter la Surveillance _(Rigger 5, p. 34 ; Livre de base, p. 232)_.
+- **Popup (Cybercombat)** — limité par Attaque, comme la version Hacking l'est par Corruption _(Kill Code, p. 45)_.
+- **Règles des actions matricielles** — le type, les marks, la légalité et l'attribut de limite d'une action viennent désormais du système et non des données enregistrées avec le personnage : une correction de règle s'applique aussi aux personnages existants.
+- **Réserves de défense matricielles** — sept infobulles (Mascarade, Popup, Isoler, Taguer, Watchdog, Cibler un appareil) nommaient « Intuition + Firewall » ; elles nomment maintenant les attributs réellement lancés.
 
 ---
 
