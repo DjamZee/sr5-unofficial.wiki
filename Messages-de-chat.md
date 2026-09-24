@@ -79,5 +79,3 @@ Un générateur qui enchaîne plusieurs sous-tables — un contact, un bâtiment
 
 - [Anatomie d'un jet](Anatomie-d-un-jet)
 - [Tables aléatoires](Tables-aleatoires)
-- [Défenses et jets opposés](Defenses-et-jets-opposes)
-- [Gabarits et zones d'effet](Gabarits-et-zones)

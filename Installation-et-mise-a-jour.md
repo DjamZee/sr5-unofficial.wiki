@@ -26,7 +26,7 @@ https://github.com/shadowfoundry/sr5/releases/latest/download/system.json
 
 Le système fournit les **règles**, pas le **contenu** : armes, sorts, augmentations et pouvoirs sont livrés par un module de compendiums séparé. Installez-le comme un module classique, puis activez-le dans **Réglages → Gérer les modules** de votre monde.
 
-Sans ce module, le système fonctionne, mais certaines créations automatiques (attaques naturelles d'un esprit, pouvoirs d'un sprite) ne trouveront rien à poser sur la fiche. Voir [Réglages du système](Reglages-du-systeme#compendiums-de-reference) pour indiquer au système où chercher.
+Sans ce module, le système fonctionne, mais certaines créations automatiques (attaques naturelles d'un esprit, pouvoirs d'un sprite) ne trouveront rien à poser sur la fiche. Voir [Réglages du système](Reglages-du-systeme#compendiums-de-référence-monde) pour indiquer au système où chercher.
 
 ## Mettre à jour
 

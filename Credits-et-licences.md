@@ -16,11 +16,11 @@ Le système **ne contient aucun contenu sous droit d'auteur** issu des ouvrages 
 
 ## Marques
 
-Shadowrun et Matrix sont des marques déposées et/ou des copyrights de The Topps Company, Inc. Tous droits réservés. Shadowrun est utilisé sous licence par [Catalyst Game Labs](https://www.catalystgamelabs.com/shadowrun/).
+Shadowrun et Matrix sont des marques déposées et/ou des copyrights de The Topps Company, Inc. Tous droits réservés. Shadowrun est utilisé sous licence par [Catalyst Game Labs](https://www.catalystgamelabs.com/brands/shadowrun).
 
 ## Licence
 
-Voir le fichier [LICENCE.md](https://github.com/shadowfoundry/sr5/blob/main/LICENCE.md) du dépôt.
+Voir le fichier [LICENCE.md](https://github.com/shadowfoundry/sr5/blob/feat/v13/LICENCE.md) du dépôt.
 
 ## Le wiki
 

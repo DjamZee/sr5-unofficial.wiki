@@ -129,6 +129,5 @@ Chaque objet porté a une chance, réglable, d'y finir. Les implants restent dan
 ## Voir aussi
 
 - [Panorama des types d'objet](Panorama-des-objets)
-- [Véhicules et drones](Vehicules-et-drones)
 - [Token HUD et effets de statut](Token-HUD-et-statuts)
 - [Réglages du système](Reglages-du-systeme)

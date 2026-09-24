@@ -21,7 +21,7 @@ La plupart des enchaînements du système reposent sur la **cible** : c'est elle
 
 La palette d'états applique les effets du système : ils modifient réellement les jets du personnage, ils ne sont pas décoratifs.
 
-Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) pour comprendre comment un effet agit, et [Référence des effets](Reference-des-effets) pour le détail des champs.
+Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) pour comprendre comment un effet agit et le détail de ses champs.
 
 ## Voir aussi
 

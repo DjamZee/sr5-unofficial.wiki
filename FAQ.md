@@ -38,7 +38,7 @@ Le système va les chercher dans les compendiums désignés par les réglages **
 
 Attention : le système reconnaît ces objets à leurs **effets système**, pas à leur nom. Un compendium maison qui se contente de reprendre les intitulés ne fonctionnera pas.
 
-Voir [Réglages du système](Reglages-du-systeme#compendiums-de-reference).
+Voir [Réglages du système](Reglages-du-systeme#compendiums-de-référence-monde).
 
 ---
 

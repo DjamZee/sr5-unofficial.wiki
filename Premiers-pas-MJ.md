@@ -24,7 +24,7 @@ Un acteur de type **Personnage** par joueur, assigné à son utilisateur (clic d
 
 Pendant la création, activez le **mode création** du navigateur de compendiums : l'équipement est ajouté sans être débité, puisqu'il est déjà payé par le budget de départ. **Pensez à le rebasculer une fois la création finie.**
 
-Voir [Création de personnage](Creation-de-personnage) et [Fiche de personnage](Fiche-de-personnage).
+Voir [Fiche de personnage](Fiche-de-personnage).
 
 ## 4. Préparer l'opposition
 

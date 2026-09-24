@@ -10,8 +10,6 @@ Vous pouvez observer le modèle de données via le fichier `template.json` à la
 ## Où enregistrer un effet ?
 La plupart des `Items `comporte un onglet _Effet_
 
-![](https://github.com/shadowfoundry/sr5-doc/blob/main/effects/effects_tabs.jpg)
-
 Cet onglet est divisé en 3 sections : 
 - les _**Effets sur le propriétaire**_: c'est à dire les effets qui vont s'appliquer à l'`Actor` qui possède l'`Item` sur lequel est ajouté l'effet.
 - les _**Effets sur l'objet**_: c'est à dire les effets qui vont modifier le modèle de données de l'`Item`, et non de l'`Actor`, sur lequel est ajouté l'effet.

@@ -33,5 +33,4 @@ Voir [Fiche de personnage → Personnaliser la disposition](Fiche-de-personnage#
 ## Voir aussi
 
 - [Fiche de personnage](Fiche-de-personnage)
-- [Esprits, Sprites et Agents](Esprits-Sprites-et-Agents)
 - [Outils du MJ](Outils-du-MJ)

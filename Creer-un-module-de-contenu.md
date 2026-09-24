@@ -10,7 +10,7 @@ Un module de contenu est un module Foundry ordinaire : un `module.json`, des com
 
 ## La règle d'or : les effets, pas les noms
 
-Quand le système fabrique un acteur — un esprit invoqué, un sprite compilé — il va chercher ses attaques naturelles et ses pouvoirs dans les compendiums désignés par les [réglages](Reglages-du-systeme#compendiums-de-reference).
+Quand le système fabrique un acteur — un esprit invoqué, un sprite compilé — il va chercher ses attaques naturelles et ses pouvoirs dans les compendiums désignés par les [réglages](Reglages-du-systeme#compendiums-de-référence-monde).
 
 Il reconnaît ces objets à leurs **effets système**, jamais à leur nom :
 
@@ -22,7 +22,7 @@ Il reconnaît ces objets à leurs **effets système**, jamais à leur nom :
 
 Un compendium maison qui se contente de reprendre les intitulés officiels **ne fonctionnera pas** : les esprits arriveront nus. Reproduisez les effets.
 
-Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) et [Référence des effets](Reference-des-effets).
+Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item).
 
 ## Se faire désigner dans les réglages
 

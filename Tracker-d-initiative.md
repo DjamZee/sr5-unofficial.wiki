@@ -96,6 +96,6 @@ La capacité dure **tant que la mark Watchdog reste en place**. Effacée, elle s
 
 ## Voir aussi
 
-- [Actions et passes d'initiative](Actions-et-passes)
-- [Attaque, défense et résistance aux dégâts](Attaque-defense-degats)
-- [Défenses et jets opposés](Defenses-et-jets-opposes)
+- [Portées, couvert et environnement](Portees-couvert-environnement)
+- [Lire un message de chat](Messages-de-chat)
+- [Moniteurs de condition et guérison](Moniteurs-de-condition)

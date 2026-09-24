@@ -104,6 +104,5 @@ Si l'identifiant est déjà pris, votre type ne rejoint pas la liste. La fiche v
 ## À côté
 
 - [Panorama des objets](Panorama-des-objets) — tous les types d'objets du système
-- [Invocation](Invocation-d-esprits) — invoquer, lier, dépenser des services
 - [Réglages du système](Reglages-du-systeme) — d'où viennent les pouvoirs et les armes naturelles
 - [Créer un module de contenu](Creer-un-module-de-contenu) — livrer ses types d'esprit dans un compendium

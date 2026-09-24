@@ -61,5 +61,4 @@ Certains tests se relancent jusqu'à atteindre un seuil. La carte de chat propos
 
 - [Modificateurs et dialogue de jet](Modificateurs-de-jet) — le détail de chaque case à cocher
 - [Limites, Edge et glitchs](Limites-Edge-et-glitchs) — ce qui plafonne et ce qui déraille
-- [Défenses et jets opposés](Defenses-et-jets-opposes) — l'enchaînement attaque → défense → dégâts
 - [Lire un message de chat](Messages-de-chat) — les boutons de la carte

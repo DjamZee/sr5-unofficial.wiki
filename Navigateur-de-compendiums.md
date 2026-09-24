@@ -40,4 +40,4 @@ Le réglage est mémorisé pour vous, séparément de celui des autres joueurs. 
 ## Voir aussi
 
 - [Boutique et fourgue](Boutique-et-fourgue)
-- [Réglages du système](Reglages-du-systeme#compendiums-de-reference)
+- [Réglages du système](Reglages-du-systeme#compendiums-de-référence-monde)

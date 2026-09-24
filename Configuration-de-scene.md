@@ -31,8 +31,6 @@ Le **niveau de bruit de la zone** — ce que le livre appelle le spam de la zone
 
 Ce bruit est appliqué aux actions matricielles faites depuis la scène, et se combine avec le bruit de distance.
 
-Voir [PANs, réseaux et appareils esclaves](PAN-et-reseaux).
-
 ---
 
 ## Champ magique (background count)

@@ -60,5 +60,4 @@ La compétence **Médecine** utilise le même dialogue de conditions. La récup�
 ## Voir aussi
 
 - [Fiche de personnage](Fiche-de-personnage)
-- [Attaque, défense et résistance aux dégâts](Attaque-defense-degats)
 - [Limites, Edge et glitchs](Limites-Edge-et-glitchs)

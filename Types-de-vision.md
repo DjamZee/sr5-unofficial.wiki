@@ -14,7 +14,7 @@ Dans la configuration d'un jeton, onglet **Vision**, le menu **Mode de vision** 
 | **Vision nocturne** | La pénombre est vue comme de la pleine lumière, en vert amplifié. Ne perce **pas** le noir complet. |
 | **Vision thermographique** | Une image thermique cuivrée : les sources de chaleur se voient dans le noir, et la plupart des fumées ne gênent plus. |
 | **Vision ultrasonique** | Une image sonore en nuances de gris bleuté, parcourue d'ondes. Ni couleur, ni lumière, mais elle révèle ce que l'œil ne peut pas voir — y compris quelqu'un rendu invisible. Elle s'arrête aux murs. |
-| **Perception astrale** | Le plan astral, en bleu froid. Voir [Astral](Astral). |
+| **Perception astrale** | Le plan astral, en bleu froid. |
 
 Les modes _Vision dans le noir_, _Monochrome_, _Sens des vibrations_ et _Amplification de lumière_ ont disparu de la liste : ils ne correspondaient à rien dans le jeu.
 

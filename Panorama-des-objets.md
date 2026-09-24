@@ -86,7 +86,7 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 
 Le type **Effet** sert à porter une modification : un bonus, un malus, un état. C'est le cœur de la personnalisation du système.
 
-Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) et [Référence des effets](Reference-des-effets).
+Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item).
 
 ---
 
@@ -96,6 +96,6 @@ Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) et [Référenc
 |---|---|
 | **Personnage** | Un PJ complet — [Fiche de personnage](Fiche-de-personnage) |
 | **Brute ou créature** | PNJ simplifié — [Grunt](Grunt) |
-| **Esprit**, **Sprite**, **Agent** | [Esprits, Sprites et Agents](Esprits-Sprites-et-Agents) |
-| **Drone ou véhicule** | [Véhicules et drones](Vehicules-et-drones) |
-| **Appareil** | Un nœud matriciel autonome — [Appareils](Appareils) |
+| **Esprit**, **Sprite**, **Agent** | Compagnons invoqués, compilés ou lancés depuis une fiche |
+| **Drone ou véhicule** | Fiche de véhicule ou de drone, pilotée depuis le rigger ou en autonomie |
+| **Appareil** | Un nœud matriciel autonome (hôte, appareil, CI) |
