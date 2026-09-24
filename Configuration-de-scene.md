@@ -25,6 +25,25 @@ Le modificateur apparaît alors en ligne grisée dans le dialogue de jet, sous l
 
 ---
 
+## Unité de distance de la scène
+
+L'onglet **Grille** de Foundry vous laisse choisir l'unité dans laquelle la scène mesure les distances — mètres, pieds, ou ce que vous voulez écrire. **Vous n'avez rien à changer : le système convertit.**
+
+Shadowrun écrit toutes ses distances en mètres — la table des portées d'arme est intitulée « PORTÉE EN MÈTRES » (Livre de base p. 186), une explosion perd ses dommages par mètre parcouru (p. 184), et la zone d'un sort est une sphère dont le rayon vaut en mètres la Puissance du sort (p. 282). L'unité de la scène, elle, ne décide que de l'affichage.
+
+Le système lit donc l'unité de votre scène et fait la traduction dans les deux sens :
+
+- une distance **mesurée sur la carte** devient des mètres avant d'être comparée à une portée d'arme, à la zone d'un sort ou au rayon d'une grenade ;
+- un rayon **venu du livre** redevient l'unité de la scène avant qu'un gabarit ne soit dessiné, pour que le cercle affiché soit le bon.
+
+Sur une scène en pieds, une cible à 40 pieds est donc résolue à 12 mètres — portée moyenne pour un pistolet lourd — et non à 40 mètres, qui l'aurait mise en portée longue.
+
+> **Les unités reconnues sont le mètre et le pied.** Si vous écrivez autre chose dans le champ — des yards, des kilomètres, un mot à vous — le système considère que la scène est en mètres et ne convertit rien.
+
+La **taille d'une case** reste votre choix. La référence de Shadowrun est **1,5 m (5 ft)** par case ; le système ne l'impose pas et se sert de la valeur que vous avez réglée.
+
+---
+
 ## Bruit matriciel
 
 Le **niveau de bruit de la zone** — ce que le livre appelle le spam de la zone. Les choix vont du centre-ville (1) à la zone commerciale (4), en passant par les grands événements et zones publicitaires (3).

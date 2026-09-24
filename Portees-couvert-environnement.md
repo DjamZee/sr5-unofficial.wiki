@@ -6,11 +6,13 @@ Le système mesure lui-même cette distance sur la grille et en tire les malus. 
 
 ---
 
-## La distance est celle de votre grille
+## La distance est celle de votre grille, ramenée en mètres
 
-Le système mesure la distance entre l'attaquant et la cible avec la règle de mesure de Foundry, **dans les unités de votre scène**. Une scène réglée à 5 m par case donne des distances en mètres ; une scène en pieds donne des pieds.
+Le système mesure la distance entre l'attaquant et la cible avec la règle de mesure de Foundry, puis **la ramène en mètres** avant de la comparer à quoi que ce soit — parce que les portées des armes sont écrites en mètres dans le livre _(p. 186)_.
 
-Cela vaut la peine d'être vérifié une fois, dans **Configuration de la scène → Grille → Distance de la case** — voir [Configuration de scène](Configuration-de-scene). Les portées des armes du système sont écrites **en mètres**, donc une scène en pieds fera des jets faux.
+Vous n'avez donc rien à régler : une scène en pieds donne les mêmes paliers qu'une scène en mètres. Une cible à 40 pieds est traitée comme une cible à 12 mètres. Les unités reconnues sont le **mètre** et le **pied** ; si vous écrivez autre chose dans le champ, le système considère que la scène est en mètres — voir [Configuration de scène](Configuration-de-scene).
+
+Ce qui reste votre choix, dans **Configuration de la scène → Grille → Distance de la case**, c'est la **taille** d'une case.
 
 > **Le réglage à recommander pour une battlemap :** celui de Foundry, **1,5 m par case** (5 pieds). C'est ce que la plupart des cartes du commerce supposent.
 
@@ -118,11 +120,15 @@ Un sort de zone, une grenade ou un lanceur posent un **gabarit** sur la carte. L
 
 Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celles d'une arme de jet.
 
+**Le rayon du gabarit est celui du livre**, exprimé en mètres : le rayon de souffle de la grenade, ou la Puissance du sort pour un sort de zone _(p. 282)_. Il est dessiné à la bonne taille quelle que soit l'unité de votre scène.
+
+**Et une grenade qui rate son point de chute dévie du nombre de mètres que la table de déviation donne** _(p. 183)_ — pas d'autant de cases. Sur une grille à 1,5 m, une déviation de 3 mètres déplace le gabarit de deux cases.
+
 ---
 
 ## Brouillage de signal
 
-Un appareil qui brouille le signal pose l'effet **Signal brouillé** sur les jetons **à moins de 100 unités de scène** — 100 m sur une carte en mètres. Les jetons plus éloignés ne sont pas touchés.
+Un appareil qui brouille le signal pose l'effet **Signal brouillé** sur les jetons **à moins de 100 mètres**, quelle que soit l'unité dans laquelle la scène est dessinée. Les jetons plus éloignés ne sont pas touchés.
 
 Ce seuil de 100 est une valeur héritée du système, sans page de référence.
 
