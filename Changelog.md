@@ -42,6 +42,7 @@ _Version en cours._
 
 ### Corrections
 
+- **Borne du brouillage** — un jeton posé exactement à 100 mètres d'un brouilleur était brouillé ou non selon l'événement qui déclenchait le calcul : le seuil était comparé de trois façons différentes dans le même fichier. Il est désormais inclusif partout, comme le livre l'écrit — « dans un rayon de 100 mètres » _(Livre de base, p. 239)_. Ce rayon appartient à l'**action** de brouillage ; le brouilleur que l'on achète suit une autre règle, sans rayon fixe _(p. 443)_. Voir [Portées, couvert et environnement](Portees-couvert-environnement).
 - Le type d'objet **Drogue** n'apparaissait nulle part dans les listes de types : une drogue s'affichait sans type.
 - **Tirage de table aléatoire** — chaque résultat renvoyait son texte sous son icône, au lieu de tenir sur une ligne : un générateur qui enchaîne dix sous-tables sortait en colonne de trous, deux fois trop haut. La carte est remise en lignes, ses titres de section prennent la typographie du thème, et un résultat qui tire un acteur n'étire plus sa plaque sur toute la largeur.
 - **Attaques ciblées de mêlée** — Projeter au sol, Feinte, Renversement de situation et Désarmer n'apparaissaient jamais dans la liste, quelle que soit l'arme. Elles sont de retour _(Livre de base, p. 196 ; Run & Gun, p. 125-126)_.

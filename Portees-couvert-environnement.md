@@ -128,9 +128,15 @@ Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celle
 
 ## Brouillage de signal
 
-Un appareil qui brouille le signal pose l'effet **Signal brouillé** sur les jetons **à moins de 100 mètres**, quelle que soit l'unité dans laquelle la scène est dessinée. Les jetons plus éloignés ne sont pas touchés.
+Un appareil qui brouille le signal pose l'effet **Signal brouillé** sur les jetons situés **dans un rayon de 100 mètres**, quelle que soit l'unité dans laquelle la scène est dessinée. Les jetons plus éloignés ne sont pas touchés.
 
-Ce seuil de 100 est une valeur héritée du système, sans page de référence.
+**Un jeton posé exactement à 100 mètres est brouillé** : le livre écrit ses frontières de distance borne haute comprise — la table des portées d'arme donne `0–5`, puis `6–10`, puis `11–15` _(p. 186)_.
+
+Ce seuil n'est pas une valeur héritée : c'est celui de l'action **« Brouiller des signaux »**, qui ajoute les succès du test à l'indice de bruit « pour toute action matricielle effectuée par ou ciblant n'importe quel appareil se trouvant **dans un rayon de 100 mètres** » _(p. 239)_.
+
+> **Le brouilleur que l'on achète, lui, n'a pas de rayon fixe.** C'est une autre règle _(p. 443)_ : il génère un bruit égal à son **Indice d'appareil**, réduit de 1 tous les 5 mètres en sphère, ou tous les 20 mètres pour un brouilleur directionnel (cône de 30°). Sa portée dépend donc de son indice — un indice 6 en sphère s'éteint à 30 mètres, un indice 1 à 5 mètres. Le rayon de 100 m ne s'y applique pas. Les murs, eux, sont laissés « à la discrétion du meneur de jeu » : le système ne les prend pas en compte.
+
+*Sur une scène dessinée à 1,5 m la case, aucune position ne tombe exactement sur 100 mètres — on passe de 99 à 100,5. La question de la borne ne se pose donc qu'aux échelles où 100 est un multiple de la case.*
 
 ---
 
