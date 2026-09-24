@@ -28,6 +28,7 @@
 - [Portées et couvert](Portees-couvert-environnement)
 
 **Magie et Résonance**
+- [Façonnage de sorts](Faconnage-de-sorts)
 - [Types d'esprit](Types-d-esprit-personnalises)
 
 **Outils du MJ**

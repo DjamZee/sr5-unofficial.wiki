@@ -23,6 +23,7 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Utiliser les actions matricielles de Rigger 5** ↻ | désactivé | Ajoute les actions matricielles propres au rigging. |
 | **Compétence Vol pour les personnages** ↻ | désactivé | Ajoute la compétence _Vol_ aux fiches de PJ, dans le groupe Athlétisme. Utile pour une table avec des métatypes ailés. |
 | **Masquer le jet sur les tables aléatoires** ↻ | désactivé | Retire le dé et la face obtenue des cartes de tirage : il ne reste que le résultat. Le tirage a toujours lieu, et aucune table n'est modifiée. |
+| **Façonnage de sorts : coût d'une bulle** | 1 | Points de façonnage dépensés pour épargner un personnage (Livre de base p. 329). Le livre ne donne aucune conversion entre une bulle d'un mètre et un nombre de personnages : ce réglage est le taux d'approximation de la table. Voir [Façonnage de sorts](Faconnage-de-sorts). |
 
 ---
 
