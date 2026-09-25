@@ -81,9 +81,9 @@ Défense **active** ou **totale**, options propres à la défense contre une arm
 ### Véhicules
 Options de percussion, **signature** de la cible pour un tir au capteur.
 
-**Percuter** — la fenêtre du jet demande la **vitesse relative** de l'attaquant (dégâts infligés à la cible) et celle de la cible (dégâts encaissés par l'attaquant), puis propose une case **Choc de face**.
+**Percuter** — la fenêtre du jet demande l'**angle du choc** (par l'arrière, sur le côté, de face ; _sur le côté_ par défaut) et la **Vitesse actuelle** des deux véhicules, pré-remplies depuis leurs fiches et modifiables. Elle affiche la Valeur de Dégâts tirée du tableau des Dommages de Collision _(Rigger 5, p. 179)_ : Vitesse 1-2 → Structure / 2 ; 3-4 → Structure ; 5-6 → × 2 ; 7-8 → × 3 ; 9-10 → × 5 ; 11 et plus → × 10.
 
-> ⚠️ **À partir de la djamz.8.** Jusque-là, le véhicule qui percute encaissait **toujours la moitié** des dégâts. C'est la règle par l'arrière ou par le côté, mais **de face il les encaisse entiers** _(Rigger 5, p. 179)_. La case **Choc de face**, **décochée par défaut**, laisse la moitié (arrondie au supérieur) ; **cochée**, le véhicule qui percute résiste aux dégâts entiers. Le système ne devine pas l'angle d'après l'orientation des jetons : c'est au MJ de cocher.
+> ⚠️ **À partir de la djamz.8.** Percuter suit _Rigger 5_ p. 179, qui met à jour le livre de base. Les dégâts se calculent sur la **Structure du véhicule qui percute**, plus les succès excédentaires. La Vitesse retenue dépend de l'angle : **la différence** des deux Vitesses par l'arrière, **la Vitesse du véhicule qui percute** sur le côté, **leur somme** de face. Le véhicule qui percute résiste à **la moitié** de ces mêmes dégâts (arrondie au supérieur) par l'arrière ou sur le côté, et à **leur totalité** de face. Jusque-là, la vitesse choisie n'atteignait pas la cible (elle encaissait la Structure de l'attaquant + les succès excédentaires, à n'importe quelle vitesse), et l'attaquant encaissait toujours la moitié de dégâts calculés sur la Structure de la cible. Le système ne devine pas l'angle d'après l'orientation des jetons : c'est au MJ de le choisir.
 
 ### Tests étendus
 Seuil et suivi du cumul.
