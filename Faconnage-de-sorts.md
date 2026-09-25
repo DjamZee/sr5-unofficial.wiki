@@ -56,6 +56,8 @@ Auparavant il se calculait sur la Puissance stockée dans le sort seul, alors qu
 
 Un sort de détection multiplie sa zone par l'indice de Magie du lanceur (et par 10 s'il est à portée étendue). Les mètres de façonnage s'ajoutent **après** cette multiplication : un point vaut un mètre, pas « Magie mètres ».
 
+> ⚠️ **À partir de la djamz.8.** Jusque-là, la fiche **ignorait la Magie du lanceur** : le calcul avait lieu avant qu'elle soit connue. Un sort de détection affichait sa seule Puissance en mètres (6 m au lieu de 36 m pour Puissance 6, Magie 6), et dix fois plus à portée étendue (60 m au lieu de 360 m). C'est corrigé : **Puissance × Magie mètres**, et **× 10 à portée étendue** _(Livre de base, p. 287)_ — soit 36 m puis 360 m pour Puissance 6 et Magie 6. La Magie retenue est la Magie actuelle du lanceur, celle qu'affiche sa fiche.
+
 ---
 
 ## Ce à quoi le façonnage ne s'applique pas
