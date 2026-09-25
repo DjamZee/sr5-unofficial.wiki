@@ -26,6 +26,14 @@ Les cases **grisées** sont verrouillées : le personnage n'a pas cette case-là
 
 ---
 
+## Encaisser des dommages
+
+Quand un jet de résistance applique des dommages, le système coche les cases lui-même, en comptant sur la **longueur réelle** du moniteur : celle que la fiche affiche, calculée depuis la Constitution et la Volonté du moment.
+
+> ⚠️ **À partir de la djamz.8.** Avant cela, un personnage, un PNJ ou un esprit **tout juste créé** encaissait comme si ses moniteurs avaient **0 case** : **5 dommages physiques le tuaient**, alors que sa fiche affichait 10 cases. Et un personnage dont une valeur avait été modifiée par clic gardait la longueur de moniteur **de ce moment-là** : une Constitution montée ensuite ne rallongeait pas le moniteur au moment d'encaisser. Même chose pour la limite physique : avec l'ancienne lecture, **tout dommage mettait à terre**. Rien à faire sur vos fiches : elles sont justes dès cette version, sans migration.
+
+---
+
 ## Les blessures aggravées
 
 Une case marquée comme **blessure aggravée** est signalée visuellement. Elle **compte double pour les soins** : il faut deux succès de guérison pour l'effacer.
