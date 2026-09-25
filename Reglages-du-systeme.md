@@ -90,6 +90,7 @@ Voir [Stockage et rangement](Stockage-et-rangement).
 | Réglage | Défaut | Rôle |
 |---|---|---|
 | **Les yeux cybernétiques remplacent la vision naturelle** ↻ | activé | Un personnage porteur d'yeux cybernétiques perd la vision que lui donnait son métatype, sauf s'il l'a rachetée comme amélioration. Le livre ne tranche pas _(SR5, p. 456)_. |
+| **Vision nocturne teintée de vert** ↻ | désactivé | Teinte verte de lunettes de vision nocturne sur ce que voit un jeton en vision nocturne. Convention visuelle, pas une règle : le livre dit seulement qu'on y voit normalement _(SR5, p. 447)_. Désactivé, le jeton voit en couleurs naturelles. _À partir de la djamz.8._ |
 
 Voir [Types de vision](Types-de-vision).
 

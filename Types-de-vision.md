@@ -11,12 +11,22 @@ Dans la configuration d'un jeton, onglet **Vision**, le menu **Mode de vision** 
 | Mode | Ce que le personnage voit |
 |---|---|
 | **Vision naturelle** | Ce qui est éclairé, en couleurs. La vue d'un humain. |
-| **Vision nocturne** | La pénombre est vue comme de la pleine lumière, en vert amplifié. Ne perce **pas** le noir complet. |
+| **Vision nocturne** | La pénombre est vue comme de la pleine lumière, en couleurs naturelles — ou en vert amplifié si le réglage de monde **Vision nocturne teintée de vert** est activé. Ne perce **pas** le noir complet. |
 | **Vision thermographique** | Une image thermique cuivrée : les sources de chaleur se voient dans le noir, et la plupart des fumées ne gênent plus. |
 | **Vision ultrasonique** | Une image sonore en nuances de gris bleuté, parcourue d'ondes. Ni couleur, ni lumière, mais elle révèle ce que l'œil ne peut pas voir — y compris quelqu'un rendu invisible. Elle s'arrête aux murs. |
 | **Perception astrale** | Le plan astral, en bleu froid. |
 
 Les modes _Vision dans le noir_, _Monochrome_, _Sens des vibrations_ et _Amplification de lumière_ ont disparu de la liste : ils ne correspondaient à rien dans le jeu.
+
+### L'aspect de la vision nocturne
+
+> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Avant cela, sur une scène éclairée par sa **lumière globale**, la vision nocturne paraissait **éblouie** : toute la scène plus claire qu'en plein jour, les couleurs délavées, et **aucune teinte verte**. Le mode de vision surexposait l'éclairage (mesuré : luminosité moyenne 79 contre 67 en plein jour). Le mode d'origine de Foundry, _Amplification de lumière_, faisait la même chose.
+
+Le livre dit seulement que la vision nocturne permet de **voir normalement** sous une lumière faible, et qu'elle traite la lumière partielle et faible comme la pleine lumière _(Livre de base, p. 177 et p. 447)_. C'est tout ce que fait le système par défaut : la pénombre devient de la pleine lumière, en couleurs naturelles.
+
+**La teinte verte des lunettes de vision nocturne est une convention visuelle, pas une règle.** Elle s'active dans les réglages du monde : **Vision nocturne teintée de vert** (désactivé par défaut, recharge la page). L'image est alors verte partout, zones éclairées comprises.
+
+Une limite de Foundry, qui vaut pour toutes les visions teintées : **la teinte ne s'affiche que lorsqu'un seul jeton est sélectionné.** Avec deux jetons sélectionnés, ou en MJ sans jeton sélectionné, on voit la scène sans teinte.
 
 ---
 
