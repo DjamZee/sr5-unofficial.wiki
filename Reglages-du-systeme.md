@@ -7,7 +7,11 @@ Deux portées coexistent :
 - **Monde** (🌍) — le MJ décide pour toute la table. Ces réglages changent les règles appliquées.
 - **Utilisateur** (👤) — chacun règle pour soi. Ces réglages ne changent que l'affichage.
 
-Les réglages marqués ↻ rechargent la page à la validation : c'est normal.
+Les réglages marqués ↻ demandent de recharger la page pour prendre effet : c'est normal.
+
+> _À partir de la djamz.8_ — après **Enregistrer**, Foundry pose **une seule** question « recharger maintenant ? », une fois tous les réglages enregistrés. Pour un réglage de monde, répondre **Oui** recharge aussi la page de tous les joueurs connectés ; répondre **Non** garde les réglages, qui s'appliqueront au prochain rechargement.
+>
+> Avant la djamz.8, la page se rechargeait d'elle-même au premier réglage ↻ modifié, et **les réglages suivants de la fenêtre n'étaient pas enregistrés**. Si vous changez plusieurs réglages ↻ d'un coup sur une version plus ancienne, vérifiez-les après le rechargement.
 
 ---
 
