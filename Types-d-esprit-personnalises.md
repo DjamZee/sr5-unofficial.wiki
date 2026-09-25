@@ -85,6 +85,8 @@ Invoqué à Puissance 4, il donne une Constitution de 4 là où l'esprit de l'ai
 
 En bas de la configuration, un bloc **Ce que donne ce type** montre le résultat, héritage compris : les attributs, les compétences, l'initiative, les moniteurs et les pouvoirs qu'aurait un esprit invoqué sur ce type à une Puissance de 4. Vous voyez donc ce que votre case « Basé sur » apporte sans avoir à invoquer quoi que ce soit.
 
+> ⚠️ **À partir de la djamz.8.** Les compétences y sont regroupées par indice (« Indice 4 : … — Indice 2 : … ») au lieu de répéter l'indice après chacune, et le résumé à gauche n'en donne plus que le décompte : « 5 compétences à l'indice de Puissance · 3 à la moitié ».
+
 Ces valeurs ne sont pas recopiées à la main dans le système : elles sont obtenues en préparant un esprit pour de bon. Ce que l'aperçu affiche est ce que votre table lancera.
 
 L'aperçu n'apparaît pas tant que le type est ignoré — voyez ci-dessous.
