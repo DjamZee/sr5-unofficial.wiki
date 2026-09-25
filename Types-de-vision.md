@@ -70,6 +70,8 @@ La première ligne, **Vision naturelle**, est toujours là : elle éteint tout e
 
 Basculer vers ou depuis la Perception astrale coûte une **action simple** (changement de perception).
 
+> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
+
 ---
 
 ## Ce que chaque vision fait aux jets
