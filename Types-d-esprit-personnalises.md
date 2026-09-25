@@ -12,6 +12,8 @@ Un **Type d'esprit** est un objet, comme une arme ou un sort. Vous le créez dan
 
 Nouvel objet → **Type d'esprit**. Deux blocs vous attendent : un résumé à gauche, la configuration à droite.
 
+> ⚠️ **À partir de la djamz.8.** Un nouveau type reçoit l'icône de l'esprit au lieu d'une image cassée (les types déjà créés sont réparés d'eux-mêmes). Modifier un type ne recalcule plus que les esprits, et non tous les acteurs du monde : dans un grand monde, chaque ajout de compétence ou de pouvoir prenait plusieurs secondes. Le pouvoir **Aura de Mort** porte enfin son nom en français _(Arcanes, p. 50)_ ; il laissait une virgule seule en tête des listes de pouvoirs.
+
 ### Identifiant
 
 Le nom sous lequel vos esprits retiendront ce type. Laissez-le vide : il est déduit du nom de l'objet. Ne le changez plus une fois des esprits créés dessus, sinon ils ne retrouvent plus leur type.
