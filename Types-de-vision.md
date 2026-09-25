@@ -72,6 +72,8 @@ Basculer vers ou depuis la Perception astrale coûte une **action simple** (chan
 
 > ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
 
+> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. **Tous les jetons** d'un personnage lié suivent désormais, **sur toutes les scènes**, y compris celles qui ne sont pas affichées. Avant cela, seul le premier jeton de la scène affichée changeait : un second jeton du même personnage restait en vue ordinaire, portée 0, aveugle dans le noir, et un jeton posé sur une autre scène ne bougeait pas. Un jeton **non lié** ne suit que sa propre fiche.
+
 ---
 
 ## Ce que chaque vision fait aux jets
