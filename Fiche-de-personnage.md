@@ -29,6 +29,8 @@ Cliquez sur une case pour cocher ou décocher les dégâts. Le malus de blessure
 
 Le **métatype** se choisit également depuis le bas de fiche : il pose les limites d'attributs et les bonus raciaux.
 
+> ⚠️ **À partir de la djamz.8.** Sur une fiche de **PJ**, ce choix ne posait en réalité **rien du tout** : le système lisait un champ que seules les fiches de PNJ possèdent. Un elfe joueur n'avait ni sa vision nocturne ni le reste. C'est corrigé — un PJ reçoit désormais la **vision** de son métatype, et un nain ou un troll reçoit aussi ce que le livre lui doit hors de la vision _(Livre de base, p. 68)_. Voir [Types de vision](Types-de-vision). **Les bonus d'attributs des PJ restent à la charge de la création de personnage**, comme avant : le système ne les ajoute pas tout seul.
+
 ---
 
 ## Panneau latéral — les chiffres

@@ -22,17 +22,29 @@ Les modes _Vision dans le noir_, _Monochrome_, _Sens des vibrations_ et _Amplifi
 
 ## La vision par défaut d'un nouveau jeton
 
-Un jeton posé sur la carte reçoit automatiquement sa vision : celle que le personnage a **allumée** sur sa fiche, ou, s'il n'a rien allumé, sa **vision naturelle de métatype**.
+Un jeton reçoit la vision que le personnage a **allumée** sur sa fiche. S'il n'a rien allumé, il voit **normalement** — posséder une vision n'est pas s'en servir.
 
-| Métatype | Vision posée |
+> ⚠️ **À partir de la djamz.8.** Ce qui suit dans cette section, et le paragraphe « Ce que le métatype donne vraiment », ne sont **pas** dans l'alpha que vous jouez. Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
+
+Le métatype ne pose donc plus la vision tout seul : il **donne** la vision, et le joueur l'allume quand il en a besoin.
+
+| Métatype | Vision dont il dispose |
 |---|---|
-| Humain | Vision naturelle |
+| Humain | — |
 | Elfe, Ork | Vision nocturne |
 | Nain, Troll | Vision thermographique |
 
 _(Livre de base, p. 68)_
 
-Une vision obtenue par une **augmentation** — yeux cybernétiques, senseur à ultrasons — compte comme la vision naturelle : c'est elle qui sera posée si rien d'autre n'est allumé.
+### Ce que le métatype donne vraiment
+
+Jusqu'à cette correction, **un personnage joueur ne recevait rien du tout de son métatype** : le système lisait un champ que seules les fiches de PNJ possèdent. Un elfe joueur n'avait aucune vision nocturne, et aucune épingle n'apparaissait sur sa fiche — il n'y avait donc rien entre quoi basculer. C'était la vraie raison pour laquelle le changement de vision paraissait cassé en jeu.
+
+Un PNJ, lui, recevait tout correctement : c'est en comparant les deux que le défaut est apparu.
+
+Une vision obtenue par une **augmentation** — amélioration branchée dans des yeux cybernétiques, senseur à ultrasons, pouvoir d'esprit — s'ajoute de la même façon : le personnage en dispose, et l'allume quand il veut. Elle vient de l'**effet porté par l'objet**, pas du métatype, et le système n'a donc rien à savoir du catalogue : un objet de contenu mal renseigné ne donnera pas sa vision, et c'est dans le module de contenu que cela se corrige.
+
+> ⚠️ **À partir de la djamz.8 — vos fiches de nains et de trolls vont changer de chiffres.** En réparant la lecture du métatype, deux métatypes récupèrent aussi ce que le livre leur doit hors de la vision, et qui n'était appliqué qu'aux PNJ : un **nain** gagne **+2 pour résister aux maladies et aux toxines** (sur les quatre vecteurs de propagation), un **troll** gagne **Allonge +1** et **+1 pour résister aux dommages physiques** _(Livre de base, p. 68)_. Une fiche de nain ou de troll déjà jouée montrera ces dés **dès le prochain rechargement**, sans que personne y ait touché. Les **attributs**, eux, ne changent pas.
 
 > Les jetons **déjà posés** sur vos scènes gardent la configuration qu'ils avaient. Seuls les jetons créés après la mise à jour reçoivent leur vision automatiquement.
 
