@@ -24,7 +24,7 @@ Les modes _Vision dans le noir_, _Monochrome_, _Sens des vibrations_ et _Amplifi
 
 Un jeton reçoit la vision que le personnage a **allumée** sur sa fiche. S'il n'a rien allumé, il voit **normalement** — posséder une vision n'est pas s'en servir.
 
-> ⚠️ **À partir de la djamz.8.** Ce qui suit dans cette section, et le paragraphe « Ce que le métatype donne vraiment », ne sont **pas** dans l'alpha que vous jouez. Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
+> ⚠️ **À partir de la djamz.8** — autrement dit : **pas encore dans l'alpha que vous jouez.** Ce qui suit dans cette section, et le paragraphe « Ce que le métatype donne vraiment », n'y sont pas. Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
 
 Le métatype ne pose donc plus la vision tout seul : il **donne** la vision, et le joueur l'allume quand il en a besoin.
 
