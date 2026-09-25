@@ -81,6 +81,10 @@ Défense **active** ou **totale**, options propres à la défense contre une arm
 ### Véhicules
 Options de percussion, **signature** de la cible pour un tir au capteur.
 
+**Percuter** — la fenêtre du jet demande la **vitesse relative** de l'attaquant (dégâts infligés à la cible) et celle de la cible (dégâts encaissés par l'attaquant), puis propose une case **Choc de face**.
+
+> ⚠️ **À partir de la djamz.8.** Jusque-là, le véhicule qui percute encaissait **toujours la moitié** des dégâts. C'est la règle par l'arrière ou par le côté, mais **de face il les encaisse entiers** _(Rigger 5, p. 179)_. La case **Choc de face**, **décochée par défaut**, laisse la moitié (arrondie au supérieur) ; **cochée**, le véhicule qui percute résiste aux dégâts entiers. Le système ne devine pas l'angle d'après l'orientation des jetons : c'est au MJ de cocher.
+
 ### Tests étendus
 Seuil et suivi du cumul.
 
