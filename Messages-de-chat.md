@@ -23,7 +23,7 @@ Chaque dé est affiché et coloré :
 Selon le test, la carte montre la réserve et ses modificateurs, la limite (succès retenus / succès obtenus), le seuil, les infos d'attaque, le Drain, l'invocation, les dégâts matriciels, l'assensement, et les actions consommées.
 
 ### Le résultat
-Le nombre de succès, et le cas échéant la mention **(Glitch)** ou **(Glitch critique)**.
+Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(Échec critique)** — les noms français du glitch et du glitch critique. Voir [Limites, Edge et glitchs](Limites-Edge-et-glitchs#les-glitchs).
 
 ---
 

@@ -105,7 +105,9 @@ Ce qui s'applique dépend de l'action :
 
 Les visions du personnage atténuent ces malus : voir [Types de vision](Types-de-vision).
 
-> **Sur la version alpha, la mêlée ignore l'éblouissement.** Une modification en attente restreint la mêlée à la visibilité et à la lumière seules. La table du livre n'ayant qu'**une** colonne « Lumière / **Éblouissement** » _(p. 176)_, cette restriction fait perdre l'éblouissement en mêlée — un combattant pris dans un flashbang ne subit plus rien. C'est en cours de discussion ; si votre alpha se comporte ainsi, c'est pour cette raison.
+> **Lumière et éblouissement forment une seule colonne** dans la table du livre _(p. 176)_ : le système retient la pire des deux, sans les additionner. La mêlée garde donc l'éblouissement avec la lumière _(p. 188)_ — un combattant pris dans un flashbang le subit aussi au corps à corps.
+>
+> ⚠️ **À partir de la djamz.8.** Avant cela, lumière et éblouissement comptaient comme deux conditions distinctes : une lumière faible sous un éblouissement modéré montait d'une ligne de trop. Et une version intermédiaire faisait perdre l'éblouissement en mêlée.
 
 > Le livre laisse une latitude au meneur _(p. 188)_ : si les deux combattants ont les mêmes systèmes de vision et donc les mêmes malus, il peut décider de les ignorer et de considérer que ça s'équilibre. Le système, lui, les applique — à vous de trancher à la table.
 

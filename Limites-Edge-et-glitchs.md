@@ -56,12 +56,27 @@ Un **1** sur un dé est un glitch potentiel. Le système les compte pour vous.
 
 | Condition | Résultat |
 |---|---|
-| Plus de la moitié des dés font 1, **et** au moins un succès | **Glitch** — l'action réussit, mais quelque chose tourne mal |
-| Plus de la moitié des dés font 1, **et** aucun succès | **Glitch critique** — échec et conséquence sérieuse |
+| Plus de la moitié des dés font 1, **et** au moins un succès | **Glitch** — la carte dit « Complication » : l'action peut réussir, mais quelque chose tourne mal |
+| Plus de la moitié des dés font 1, **et** aucun succès | **Glitch critique** — la carte dit « Échec critique » : échec et conséquence sérieuse |
+
+_(Livre de base, p. 47)_ — « plus de la moitié » : avec 4 dés, deux 1 ne suffisent pas, il en faut trois.
 
 La carte de chat le signale visuellement, et met en évidence les dés fautifs.
 
-Le système **ne décide pas** de la conséquence : c'est au MJ de l'inventer. Il se contente de dire qu'il y a glitch, et de quel type.
+Le système **ne décide pas** de la conséquence, sauf dans les rares cas où le livre la chiffre (premiers soins et guérison, plus bas) : c'est au MJ de l'inventer. Il se contente de dire qu'il y a glitch, et de quel type.
+
+> ⚠️ **À partir de la djamz.8.** Jusque-là, l'**échec critique n'était jamais détecté** : plus de la moitié de 1 sans aucun succès s'affichait comme une simple complication. Seul ce cas change ; les succès et les autres jets restent les mêmes.
+
+### Après le jet
+
+Les relances qui suivent le jet tiennent compte du glitch :
+
+- **Repousser les limites** après coup relit le glitch sur **tous** les dés lancés, ceux du premier jet comme ceux ajoutés par l'Edge _(p. 47 et 58)_. Si les nouveaux dés apportent un succès, l'échec critique redevient une complication — ou disparaît si les 1 ne sont plus majoritaires.
+- **Seconde chance** ne change rien au glitch : un échec critique reste un échec critique, même si la relance apporte des succès _(p. 58)_.
+- Dans un **test étendu**, chaque jet a son propre glitch, et un échec critique **met fin au test** : le bouton « Nouveau jet » disparaît _(p. 51)_.
+- **Premiers soins et guérison** : un échec critique inflige 1D3 cases, tirées **une seule fois** — relancer par l'Edge ne les retire pas à nouveau. Un échec critique de guérison ne soigne rien, et l'intervalle de guérison n'est doublé qu'une fois _(p. 207-208)_.
+
+> **Limites connues**, en test étendu de guérison : si Repousser les limites efface un échec critique, le test reste clos (pas de « Nouveau jet ») ; et le doublement d'intervalle dû à une complication se perd au jet suivant _(p. 208)_. Gérez ces deux cas à la main.
 
 > Attention au piège classique : un glitch se calcule sur la **réserve réellement lancée**. Plus vous ajoutez de dés, plus il faut de 1 pour glitcher ; plus la réserve est faible, plus le risque est grand. C'est la raison pour laquelle les petites réserves sont dangereuses dans Shadowrun.
 

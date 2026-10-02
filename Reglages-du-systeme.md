@@ -93,7 +93,7 @@ Voir [Stockage et rangement](Stockage-et-rangement).
 
 | Réglage | Défaut | Rôle |
 |---|---|---|
-| **Les yeux cybernétiques remplacent la vision naturelle** ↻ | activé | Un personnage porteur d'yeux cybernétiques perd la vision que lui donnait son métatype, sauf s'il l'a rachetée comme amélioration. Le livre ne tranche pas _(SR5, p. 456)_. |
+| **Les yeux cybernétiques remplacent la vision naturelle** ↻ | activé | Un personnage porteur d'yeux cybernétiques perd la vision que lui donnait son métatype, sauf s'il l'a rachetée comme amélioration : c'est la règle _(SR5, p. 96)_. Ne décochez que si votre table choisit de garder les deux. ⚠️ _À partir de la djamz.8_, décoché, il vaut aussi pour les yeux du module « Shadowrun 5 - Compendiums », qui retiraient la vision malgré lui. Voir [Types de vision](Types-de-vision#les-yeux-cybernétiques). |
 | **Vision nocturne teintée de vert** ↻ | désactivé | Teinte verte de lunettes de vision nocturne sur ce que voit un jeton en vision nocturne. Convention visuelle, pas une règle : le livre dit seulement qu'on y voit normalement _(SR5, p. 447)_. Désactivé, le jeton voit en couleurs naturelles. _À partir de la djamz.8._ |
 
 Voir [Types de vision](Types-de-vision).

@@ -65,6 +65,14 @@ Deux façons de se débarrasser d'un objet.
 
 Le contact prend la marchandise sur-le-champ, pour **5 % du prix listé multiplié par son indice de Loyauté**. Pas de test, pas de question, moins d'argent. Un contact de Loyauté 3 paie donc 15 % du prix.
 
+La vente arrive dans le chat sous forme de carte. Son bouton **Encaisser la vente** retire l'objet de la fiche et verse le prix, **une seule fois** : le fourgue paie ce qu'il prend, et seulement ça _(SR5 p. 421)_.
+
+- Un double clic, ou le joueur et le MJ qui cliquent en même temps, ne paient pas deux fois.
+- Si l'objet a quitté la fiche depuis que la carte a été postée (donné, détruit, vendu ailleurs), rien n'est payé : la carte affiche « Rien de vendu : l'objet n'était plus là. » Une pile dont il reste moins que la quantité vendue n'est ni retirée ni payée.
+- L'encaissement passe toujours par le **MJ connecté** : un joueur peut donc encaisser une vente que le MJ a postée depuis sa fiche. Sans MJ connecté, un joueur n'encaisse que les ventes qu'il a postées lui-même ; pour les autres, le système le prévient qu'il faut un MJ.
+
+> ⚠️ **À partir de la djamz.8.** Avant cela, la carte payait son total quoi qu'il soit advenu de l'objet, et un double clic payait deux fois.
+
 ### Par soi-même — deux tests
 
 1. **Trouver un acheteur** : test étendu **Étiquette + Charisme [Sociale]**, seuil **10**, l'intervalle venant de la table des délais de recherche.

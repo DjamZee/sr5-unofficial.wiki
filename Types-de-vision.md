@@ -64,9 +64,21 @@ Une vision obtenue par une **augmentation** — amélioration branchée dans des
 
 Les yeux cybernétiques **remplacent** les yeux avec lesquels le personnage est né. Le système les reconnaît tout seul : ce sont les seuls implants oculaires qui portent une **Capacité**, tout le reste de cette catégorie se branche dedans _(Livre de base, p. 456)_.
 
-Par défaut, un personnage qui en porte **perd la vision que lui donnait son métatype** : un nain à cyberyeux ne voit plus en thermographique. Il doit la racheter comme amélioration, branchée dans la Capacité de ses yeux — et elle revient aussitôt.
+Un personnage qui en porte **perd la vision que lui donnait son métatype** : un elfe à cyberyeux n'a plus sa vision nocturne, un nain plus sa vision thermographique. Pour la garder, il rachète l'amélioration correspondante, branchée dans la Capacité de ses yeux — et elle revient aussitôt _(Livre de base, p. 96)_.
 
-> Le livre ne tranche pas ce point : il dit seulement que les cyberyeux donnent « une vision parfaite » et reçoivent des améliorations. C'est donc un **réglage de monde**, que vous pouvez éteindre si votre table garde les deux. Voir [Réglages du système](Reglages-du-systeme).
+C'est la règle du livre, et c'est ce que fait le réglage de monde **Les yeux cybernétiques remplacent la vision naturelle**, coché par défaut. Une table qui préfère garder les deux peut le décocher : c'est alors un choix de table, plus la règle. Voir [Réglages du système](Reglages-du-systeme).
+
+Seuls les yeux **portés** comptent : des yeux cybernétiques dont l'épingle est éteinte sur la fiche ne retirent rien.
+
+Une vision perdue s'**éteint** partout — sur la fiche, dans les dés et sur les jetons — même si elle était allumée. L'épingle, elle, est gardée : si le personnage retrouve la vision (amélioration achetée, yeux retirés), elle se rallume d'elle-même. Les jetons suivent dès qu'on ajoute, retire ou épingle un objet qui change ce que voit le personnage.
+
+> ⚠️ **À partir de la djamz.8.** Avant cela :
+> - l'aide du réglage disait que le livre ne tranche pas ; il tranche, p. 96 ;
+> - **décoché**, le réglage ne servait à rien avec les yeux cybernétiques du module « Shadowrun 5 - Compendiums » : leurs propres effets retiraient quand même la vision, et la fiche affirmait le contraire. Le réglage l'emporte désormais sur ces données ;
+> - des yeux **non portés** retiraient la vision du métatype sans rien donner ;
+> - une vision **perdue** restait en service si elle était allumée : un elfe en vision nocturne qui recevait des cyberyeux la gardait sur son jeton, et ses tirs ignoraient le malus de lumière.
+
+> **Limite** : changer le réglage puis recharger laisse les jetons déjà posés dans leur ancienne vision jusqu'au prochain geste sur la fiche (épingle, objet ajouté ou retiré). La fiche et les dés, eux, suivent aussitôt.
 
 La fiche le dit en clair sous la liste des visions : soit « Vision assurée par des yeux cybernétiques », soit « Yeux cybernétiques : la vision du métatype est remplacée ».
 
@@ -88,18 +100,34 @@ Basculer vers ou depuis la Perception astrale coûte une **action simple** (chan
 
 ## Ce que chaque vision fait aux jets
 
-Ces compensations étaient déjà appliquées avant, et n'ont pas changé. Elles jouent sur les [modificateurs environnementaux](Portees-couvert-environnement) de la scène :
+Les visions jouent sur les [modificateurs environnementaux](Portees-couvert-environnement) de la scène, surtout sur la ligne **Lumière**. Le même calcul sert au **tir**, au **test de défense** et à la **perception visuelle** : l'environnement compte pour l'attaquant comme pour le défenseur _(Livre de base, p. 176)_.
 
 | Vision allumée | Effet sur les modificateurs |
 |---|---|
-| Vision nocturne | Lumière −2 |
-| Vision thermographique | Lumière −1 et Visibilité −1 |
-| Vision ultrasonique | Lumière −3 et Visibilité −1 |
-| Perception astrale | Visibilité, Lumière, Éblouissement et Vent −4 chacun |
+| Vision nocturne | Lumière partielle et lumière faible comptent comme de la pleine lumière : **aucun malus de lumière**. En **obscurité totale**, elle ne sert à rien : −6, comme pour un humain _(p. 177 et 447)_. |
+| Vision thermographique | Lumière et Visibilité remontent d'une ligne chacune : l'obscurité totale ne coûte plus que −3 _(p. 177)_. |
+| Vision ultrasonique | Lumière remontée de trois lignes, Visibilité d'une ligne. |
+| Perception astrale | Visibilité, Lumière, Éblouissement et Vent remontent de quatre lignes chacun. |
 
-_(Livre de base, p. 176)_
+Ce que cela donne au tir :
+
+| Tireur | Lumière partielle | Lumière faible | Obscurité totale |
+|---|---|---|---|
+| Humain | −1 | −3 | −6 |
+| Elfe, vision nocturne allumée | 0 | 0 | −6 |
+| Nain, vision thermographique allumée | 0 | −1 | −3 |
+
+> ⚠️ **À partir de la djamz.8.** La vision nocturne retirait en plus deux lignes de lumière : un elfe dans le noir complet ne subissait que **−1** au lieu de −6, au tir comme en défense et en perception. L'onglet des visions de la fiche affichait « Lumière −2 » pour la vision nocturne ; il affiche désormais 0, le bénéfice étant compté directement dans le jet.
 
 > Les fumées **thermiques** aveuglent la vision thermographique, ce que le système ne distingue pas de la fumée ordinaire : c'est au MJ de poser le modificateur à la main.
+
+### La lampe torche à vision nocturne
+
+Montée sur une arme équipée, une **Lampe torche (vision nocturne)** remonte la lumière d'une ligne pour un personnage dont la vision nocturne est allumée _(Run & Gun, p. 69)_. Comme la vision nocturne efface déjà la lumière partielle et faible, la lampe ne compte vraiment qu'en **obscurité totale** : −6 devient **−3**. La **Lampe torche (vision thermographique)** fait de même pour la vision thermographique.
+
+> ⚠️ **À partir de la djamz.8.** Avant cela, la lampe s'ajoutait aux deux lignes retirées à tort par la vision nocturne : un elfe équipé tirait dans le noir complet sans aucun malus.
+
+> Le bonus de la lampe est porté par le **personnage** tant que l'arme qui la porte est équipée : il vaut pour toutes ses armes et pour sa défense, pas seulement pour l'arme éclairée. À votre table d'arbitrer si elle veut le restreindre.
 
 ---
 
