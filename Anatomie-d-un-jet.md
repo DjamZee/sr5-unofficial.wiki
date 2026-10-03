@@ -1,6 +1,6 @@
 # Anatomie d'un jet
 
-Tout Shadowrun tient dans une seule mécanique : on réunit une **réserve de dés**, on lance autant de d6, et chaque **5 ou 6** est un **succès** (le système dit « hit »). Le reste — limites, Chance, complications — vient se greffer là-dessus.
+Tout Shadowrun tient dans une seule mécanique : on réunit une **réserve de dés**, on lance autant de d6, et chaque **5 ou 6** est un **succès**. Le reste — limites, Chance, complications — vient se greffer là-dessus.
 
 Le système applique cette mécanique pour vous. Ce qu'il faut comprendre, c'est ce qu'il met dans la réserve et pourquoi.
 
