@@ -64,7 +64,7 @@ Ce bruit est appliqué aux actions matricielles faites depuis la scène, et se c
 
 ---
 
-## Champ magique (background count)
+## Champ magique
 
 Deux réglages :
 
