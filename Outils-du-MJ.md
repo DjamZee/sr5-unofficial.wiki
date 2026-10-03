@@ -16,7 +16,7 @@ La [**configuration de scène**](Configuration-de-scene) ajoute trois onglets : 
 
 ## Mener un combat
 
-Le [**tracker d'initiative**](Tracker-d-initiative) gère les passes, décompte les actions, applique les coûts en initiative des défenses, et propose les usages d'Edge liés à l'initiative.
+Le [**tracker d'initiative**](Tracker-d-initiative) gère les passes, décompte les actions, applique les coûts en initiative des défenses, et propose les usages de Chance liés à l'initiative.
 
 Le [**Token HUD**](Token-HUD-et-statuts) sert à cibler — et cibler est ce qui permet aux cartes de chat de proposer les défenses.
 

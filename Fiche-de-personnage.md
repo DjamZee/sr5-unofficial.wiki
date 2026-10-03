@@ -27,7 +27,7 @@ Toujours visibles, quel que soit l'onglet ouvert :
 | **Physique** | Dégâts physiques |
 | **Étourdissant** | Dégâts étourdissants |
 | **Matriciel** | Dégâts de la Matrice (si le personnage a un appareil) |
-| **Edge** | Points d'Edge dépensés / disponibles |
+| **Chance** | Points de Chance dépensés / disponibles |
 
 Cliquez sur une case pour cocher ou décocher les dégâts. Le malus de blessure qui en découle est appliqué automatiquement à tous les jets. Voir [Moniteurs de condition et guérison](Moniteurs-de-condition).
 

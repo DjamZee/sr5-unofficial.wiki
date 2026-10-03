@@ -11,7 +11,7 @@ Les moniteurs sont en bas de la fiche, visibles quel que soit l'onglet ouvert. C
 | **Physique** | Balles, lames, chutes — tout ce qui abîme le corps |
 | **Étourdissant** | Coups non létaux, Drain, fatigue |
 | **Matriciel** | Dégâts subis dans la Matrice |
-| **Edge** | Points d'Edge dépensés |
+| **Chance** | Points de Chance dépensés |
 
 Le moniteur physique se prolonge par un **surplus** : les cases au-delà du moniteur, celles où l'on commence à mourir.
 
@@ -88,4 +88,4 @@ Une carte de guérison physique tirée **pendant** l'étourdissement reste valab
 ## Voir aussi
 
 - [Fiche de personnage](Fiche-de-personnage)
-- [Limites, Edge et glitchs](Limites-Edge-et-glitchs)
+- [Limites, Chance et complications](Limites-Chance-et-complications)

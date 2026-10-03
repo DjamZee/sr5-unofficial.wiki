@@ -23,7 +23,7 @@ Au passage à la passe suivante, le système :
 - **remet à zéro les actions** de ceux qui rejouent ;
 - décrémente les effets dont la durée se compte en passes.
 
-Au round suivant, tout est relancé et les dépenses d'Edge du round précédent sont oubliées.
+Au round suivant, tout est relancé et les dépenses de Chance du round précédent sont oubliées.
 
 ---
 
@@ -67,14 +67,14 @@ Le cas des −10 est celui des hackers : une **mark Watchdog** permet de lancer 
 
 ---
 
-## Edge et initiative
+## Chance et initiative
 
-Deux usages d'Edge se déclenchent depuis le tracker :
+Deux usages de Chance se déclenchent depuis le tracker :
 
 - **Prendre l'initiative** — le personnage passe en tête de la passe en cours ;
 - **Blitz** — l'initiative est relancée avec **5d6**.
 
-Les deux dépensent un point d'Edge, et le système refuse si le personnage n'en a plus — en le disant.
+Les deux dépensent un point de Chance, et le système refuse si le personnage n'en a plus — en le disant.
 
 ---
 
@@ -101,7 +101,7 @@ Le premier choix reste le type habituel de l'action ; le second la joue en inter
 Trois cas où le choix **n'apparaît pas**, et c'est normal :
 
 - **c'est le tour du hacker** — on n'interrompt que les autres ;
-- **la cible ne porte qu'une mark ordinaire**, obtenue par Pirater à la volée ou Force brute : seule une mark Watchdog ouvre cette possibilité ;
+- **la cible ne porte qu'une mark ordinaire**, obtenue par Hacker à la volée ou Passer en force : seule une mark Watchdog ouvre cette possibilité ;
 - **aucune cible n'est désignée**, ou plusieurs.
 
 Et si l'initiative est trop basse pour payer le prix, le système refuse l'interruption, revient au type d'action normal et dit ce qui manque.

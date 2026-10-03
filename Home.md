@@ -43,7 +43,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 ### 4. Jets de dés et résolution
 - [Anatomie d'un jet](Anatomie-d-un-jet)
 - [Modificateurs et dialogue de jet](Modificateurs-de-jet)
-- [Limites, Edge et glitchs](Limites-Edge-et-glitchs)
+- [Limites, Chance et complications](Limites-Chance-et-complications)
 - [Lire un message de chat](Messages-de-chat)
 
 ### 5. Combat

@@ -1,6 +1,6 @@
 # Anatomie d'un jet
 
-Tout Shadowrun tient dans une seule mécanique : on réunit une **réserve de dés**, on lance autant de d6, et chaque **5 ou 6** est un **succès** (le système dit « hit »). Le reste — limites, Edge, glitchs — vient se greffer là-dessus.
+Tout Shadowrun tient dans une seule mécanique : on réunit une **réserve de dés**, on lance autant de d6, et chaque **5 ou 6** est un **succès** (le système dit « hit »). Le reste — limites, Chance, complications — vient se greffer là-dessus.
 
 Le système applique cette mécanique pour vous. Ce qu'il faut comprendre, c'est ce qu'il met dans la réserve et pourquoi.
 
@@ -21,14 +21,14 @@ Une fenêtre s'ouvre. Elle affiche :
 - la **réserve de dés** de base et son détail ;
 - la **limite** applicable ;
 - une liste de **modificateurs**, cochables, adaptés au test en cours (portée, couvert, recul, blessures, bruit…) ;
-- selon le test : le mode de tir, la Force du sort, le niveau de la forme complexe, les réactifs, la défense active choisie…
+- selon le test : le mode de tir, la Puissance du sort, le niveau de la forme complexe, les réactifs, la défense active choisie…
 
 Chaque case cochée met à jour la réserve en direct. Voir [Modificateurs et dialogue de jet](Modificateurs-de-jet).
 
 Deux boutons en bas :
 
 - **Lancer les dés** — le jet normal ;
-- **Repousser les limites** — la dépense d'Edge, quand elle est possible. Voir [Limites, Edge et glitchs](Limites-Edge-et-glitchs).
+- **Repousser les limites** — la dépense de Chance, quand elle est possible. Voir [Limites, Chance et complications](Limites-Chance-et-complications).
 
 Fermer la fenêtre sans cliquer annule proprement le test : rien n'est dépensé.
 
@@ -60,5 +60,5 @@ Certains tests se relancent jusqu'à atteindre un seuil. La carte de chat propos
 ## Pour aller plus loin
 
 - [Modificateurs et dialogue de jet](Modificateurs-de-jet) — le détail de chaque case à cocher
-- [Limites, Edge et glitchs](Limites-Edge-et-glitchs) — ce qui plafonne et ce qui déraille
+- [Limites, Chance et complications](Limites-Chance-et-complications) — ce qui plafonne et ce qui déraille
 - [Lire un message de chat](Messages-de-chat) — les boutons de la carte

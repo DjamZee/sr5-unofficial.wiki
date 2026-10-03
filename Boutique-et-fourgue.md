@@ -39,7 +39,7 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 
 ### Le surcoût
 
-La réserve d'achat et celles du fourgue sont **celles de la fiche** (compétence, attribut, modificateurs). Une réserve de **0 dé** ne lance aucun test : la carte dit « Test impossible : aucun dé », et le marchandage n'a pas lieu. Une réserve négative s'affiche sur la carte comme **réserve brute**. Un glitch demande **plus de la moitié** des dés sur 1 : la moitié pile n'en est pas un _(p. 47)_. Dans le dialogue, une limite laissée vide est la limite calculée, et une réserve imposée à 0 est bien un 0.
+La réserve d'achat et celles du fourgue sont **celles de la fiche** (compétence, attribut, modificateurs). Une réserve de **0 dé** ne lance aucun test : la carte dit « Test impossible : aucun dé », et le marchandage n'a pas lieu. Une réserve négative s'affiche sur la carte comme **réserve brute**. Une complication demande **plus de la moitié** des dés sur 1 : la moitié pile n'en est pas une _(p. 47)_. Dans le dialogue, une limite laissée vide est la limite calculée, et une réserve imposée à 0 est bien un 0.
 
 Payer plus, c'est chercher mieux : chaque tranche de **25 %** du prix ajoutée donne **un dé** au test, jusqu'à **+12 dés** (soit quatre fois le prix). Ces deux chiffres sont des [réglages du monde](Reglages-du-systeme#boutique-et-revente-monde).
 

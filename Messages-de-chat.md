@@ -16,14 +16,14 @@ Chaque dé est affiché et coloré :
 |---|---|
 | Succès | 5 ou 6 |
 | Échec | 1 à 4 |
-| Glitch | un 1, mis en évidence |
-| Explosé | un 6 relancé grâce à l'Edge |
+| Complication | un 1, mis en évidence |
+| Explosé | un 6 relancé grâce à la Chance |
 
 ### Le détail
 Selon le test, la carte montre la réserve et ses modificateurs, la limite (succès retenus / succès obtenus), le seuil, les infos d'attaque, le Drain, l'invocation, les dégâts matriciels, l'assensement, et les actions consommées.
 
 ### Le résultat
-Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(Échec critique)** — les noms français du glitch et du glitch critique. Voir [Limites, Edge et glitchs](Limites-Edge-et-glitchs#les-glitchs).
+Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(Échec critique)**, les termes du livre de base _(p. 47)_. Voir [Limites, Chance et complications](Limites-Chance-et-complications#les-complications).
 
 ---
 
@@ -33,13 +33,13 @@ Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(É
 
 | Bouton | Effet |
 |---|---|
-| 🎲 **Seconde chance** | Dépense un point d'Edge pour relancer les dés ratés |
-| 💣 **Repousser les limites** | Dépense un point d'Edge : les dés explosent, la limite saute |
+| 🎲 **Seconde chance** | Dépense un point de Chance pour relancer les dés ratés |
+| 💣 **Repousser les limites** | Dépense un point de Chance : les dés explosent, la limite saute |
 | 🎯 **Poser un gabarit** | Place la zone d'effet sur la scène |
 | 🚫 **Retirer le gabarit** | L'enlève |
 | **Nouveau jet** | Relance un test étendu, en cumulant les succès |
 
-Les deux boutons d'Edge n'apparaissent que si le personnage en a encore.
+Les deux boutons de Chance n'apparaissent que si le personnage en a encore.
 
 ### Pour la cible
 
