@@ -127,7 +127,11 @@ Montée sur une arme équipée, une **Lampe torche (vision nocturne)** remonte l
 
 > ⚠️ **À partir de la djamz.8.** Avant cela, la lampe s'ajoutait aux deux lignes retirées à tort par la vision nocturne : un elfe équipé tirait dans le noir complet sans aucun malus.
 
-> Le bonus de la lampe est porté par le **personnage** tant que l'arme qui la porte est équipée : il vaut pour toutes ses armes et pour sa défense, pas seulement pour l'arme éclairée. À votre table d'arbitrer si elle veut le restreindre.
+**Le bonus d'une lampe ne vaut que pour les tirs faits avec l'arme qui la porte** : ni pour une autre arme, ni pour la défense, ni pour la perception. Si la scène le justifie, le meneur ajoute le modificateur à la main.
+
+La **Lampe torche** ordinaire montée sur une arme donne une **lumière partielle** _(Run & Gun, p. 69)_ : un tir fait avec cette arme ne subit jamais pire que la lumière partielle (−1 en obscurité totale), et la vision nocturne la traite comme une pleine lumière.
+
+> ⚠️ **À partir de la djamz.8.** Avant cela, le bonus d'une lampe était porté par le personnage et valait pour toutes ses armes et pour sa défense ; et la lampe ordinaire ne faisait rien du tout (−6 dans le noir complet).
 
 ---
 

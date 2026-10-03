@@ -56,6 +56,8 @@ Chaque compétence sensible a son bloc d'options :
 | Étiquette, Baratin, Intimidation, Commandement, Négociation, Imposture, Représentation | Modificateurs sociaux |
 | Métiers techniques (armurier, mécanique, matériel, contrefaçon, cybertechnologie…) | Modificateurs de fabrication |
 
+**La résistance à un test social** se lance avec la réserve que donne la table du livre _(p. 143)_, compétence de la fiche comprise (groupe ou improvisation à −1). Elle garde la limite de sa compétence, sauf contre l'**Intimidation** et la **Représentation** : la cible résiste avec Charisme + Volonté, sans limite, et les bonus de limite de sa propre compétence ne la plafonnent pas. La carte de résistance clôt le test opposé. _À partir de la djamz.8_ — avant, la cible résistait sans limite à tout, et la carte proposait de résister encore.
+
 ### Attaque à distance
 Mode de tir, **portée**, réglage de **choke** pour un fusil à pompe, **compensation de recul**, **munitions** employées, et les **attaques ciblées** si la règle _Run & Gun_ est activée.
 

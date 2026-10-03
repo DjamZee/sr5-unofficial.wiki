@@ -35,10 +35,24 @@ _Version en cours._
 
 - **Watchdog ouvre des actions d'interruption** — un hacker qui tient une mark Watchdog sur sa cible peut lancer **Détraquer** ou **Popup** hors de son tour pour −10 d'initiative, et **Isoler** pour −5 _(Kill Code, p. 45)_. Le choix apparaît dans la fenêtre de jet quand la mark est là et que ce n'est pas son tour, et il est refusé si l'initiative ne suffit pas. Voir [Tracker d'initiative](Tracker-d-initiative).
 
+- **Quatre réglages de monde**, tous décochés ou neutres par défaut — ⚠️ _À partir de la djamz.8._ **Mêlée : ignorer l'environnement s'il est égal pour les deux** (option du meneur, _Livre de base p. 188_) ; **Exiger une IND pour basculer le wifi en action gratuite**, avec une case **Relié par IND** sur la fiche (_p. 165 et 167_) ; **Bloquer une action qu'on n'a plus** (_p. 164-165_) ; **IA hors appareil** : Volonté, Intuition ou la plus haute des deux, pour la défense et la résistance (_Data Trails p. 157_). Voir [Réglages du système](Reglages-du-systeme).
+- **Remettre ses actions à neuf** — ⚠️ _À partir de la djamz.8._ une entrée du meneur dans le menu d'un combattant lui rend toutes ses actions. Voir [Tracker d'initiative](Tracker-d-initiative#les-actions).
+- **Déviation au 2D6 selon la ligne de tir** — ⚠️ _À partir de la djamz.8._ la direction se tire sur le diagramme du livre, orienté du tireur vers le point visé, et c'est le gabarit du tir en cours qui bouge _(Livre de base p. 183)_. Le lance-grenades retrouve son bouton Déviation et dévie de 3D6. Voir [Portées, couvert et environnement](Portees-couvert-environnement#la-déviation).
+
 ### Modifications
 
 - **Le coût d'une action d'interruption dépend de l'action.** Le tracker retirait 5 points d'initiative pour toutes ; il retire maintenant le prix propre à chacune — 5 pour la plupart, 10 pour Détraquer et Popup joués sur une mark Watchdog.
 - ⚠️ **Un objet rangé ne compte plus.** Une armure à la planque ne protège plus, un cyberdeck rangé ne répond plus sur la Matrice, un focus rangé ne donne plus son bonus. L'objet quitte les listes qui servent à agir (Combat, Matrice, Magie) et reste grisé dans celles qui disent ce qu'on possède, avec la mention du stockage où il se trouve. Rien n'est modifié sur l'objet : le sortir le restitue tel qu'il était.
+
+- ⚠️ **Simples et complexe sont liées** — ⚠️ _À partir de la djamz.8._ par passe, deux actions simples **ou** une complexe _(p. 164)_ : l'une retire l'autre.
+- **Wifi** — ⚠️ _À partir de la djamz.8._ basculer un appareil coûte une action gratuite, plus une action simple _(p. 165)_.
+- **Distances en mètres** — ⚠️ _À partir de la djamz.8._ la scène est lue dans son unité (mètres ou pieds) et ramenée en mètres ; une scène neuve naît à 1,5 m par case ; un gabarit n'est plus rétréci à la taille de la carte. Voir [Configuration de scène](Configuration-de-scene).
+- **Portée de mêlée** — ⚠️ _À partir de la djamz.8._ comptée en cases entre les cases que couvrent les deux jetons, en hexagones sur une grille hexagonale ; la diagonale adjacente est toujours au contact.
+- **Lampes d'arme** — ⚠️ _À partir de la djamz.8._ leur bonus ne vaut que pour les tirs faits avec l'arme qui les porte, ni pour la défense ni pour la perception _(Run & Gun, p. 69)_. La lampe ordinaire donne enfin sa lumière partielle. Voir [Types de vision](Types-de-vision).
+- **Environnement** — ⚠️ _À partir de la djamz.8._ il se lit sur la scène affichée, avec un avertissement s'il n'y en a pas ; il s'applique aussi à la **défense contre un tir** (visibilité et lumière, avec la vision du défenseur, _p. 176_).
+- **Soigner l'étourdissant d'abord** — ⚠️ _À partir de la djamz.8._ la guérison naturelle des dommages physiques est refusée tant qu'il reste de l'étourdissant _(p. 207)_. Une carte tirée pendant l'étourdissement reste valable ensuite. Voir [Moniteurs de condition](Moniteurs-de-condition).
+- **Redémarrer et se débrancher** — ⚠️ _À partir de la djamz.8._ un redémarrage garde la répartition des attributs du deck, remet la Surveillance à 0 et efface les marks posées ; il est refusé sous verrouillage. Se débrancher sans verrou réussit d'office ; sous verrou, le jet est comparé à chaque verrou, et l'appareil redémarre une fois libre _(p. 244-246)_. Voir [Fiche de personnage](Fiche-de-personnage).
+- **Moniteur plein** — ⚠️ _À partir de la djamz.8._ un esprit dont l'étourdissant est plein est dissipé, comme un guetteur ou un homoncule plein _(p. 305)_ ; une brute pleine n'est morte que si la blessure physique dépassait sa Constitution _(p. 381)_ ; un personnage assommé se réveille quand ses cases redescendent.
 
 ### Corrections
 
@@ -66,6 +80,20 @@ _Version en cours._
 - **Yeux cybernétiques** — ⚠️ _À partir de la djamz.8._ Une vision perdue (cyberyeux posés) restait allumée sur le jeton et dans les dés ; elle s'éteint partout, et se rallume si le personnage la retrouve. Seuls les yeux portés remplacent la vision, et le réglage décoché vaut aussi pour les yeux du module « Shadowrun 5 - Compendiums ». Voir [Types de vision](Types-de-vision).
 - **Sac posé au sol** — ⚠️ _À partir de la djamz.8._ Un sac fouillé puis ramassé rendait à son propriétaire ce qu'un autre venait d'y prendre ; un double clic sur « Prendre » donnait l'objet deux fois ; une armure portée ressortait retirée ; « Qui prend ? » proposait des commlinks et des decks. Voir [Stockage et rangement](Stockage-et-rangement).
 - **Vente à un contact** — ⚠️ _À partir de la djamz.8._ Une vente pouvait être payée deux fois, ou payée pour un objet déjà parti. L'encaissement passe désormais par le MJ connecté. Voir [Boutique et fourgue](Boutique-et-fourgue).
+
+- **Tests étendus** — ⚠️ _À partir de la djamz.8._ chaque nouveau jet repart de la réserve de base, sans relancer les dés d'Edge des jets précédents ; l'Edge d'un jet se lit sur ce jet seul ; un échec critique effacé par l'Edge rouvre le test. Voir [Limites, Edge et glitchs](Limites-Edge-et-glitchs).
+- **Premiers soins** — ⚠️ _À partir de la djamz.8._ le bouton soignait le soigneur au lieu du patient ciblé ; un esprit n'était pas soigné ; le choix du moniteur suit ceux qu'a le patient.
+- **Moniteurs** — ⚠️ _À partir de la djamz.8._ ils pouvaient dépasser leur nombre de cases, et l'excédent mangeait la guérison suivante.
+- **Tests sociaux** — ⚠️ _À partir de la djamz.8._ la résistance prend la réserve et la limite que donne la table _(p. 143)_ ; contre l'Intimidation et la Représentation, les bonus de limite de la cible ne la plafonnent plus ; la carte de résistance clôt le test.
+- **Défense totale** — ⚠️ _À partir de la djamz.8._ cochée dans le dialogue de défense, elle n'appliquait ni son effet ni ses −10 d'initiative ; avec une défense active, leurs coûts se paient ensemble _(p. 170)_.
+- **Encaisser des dommages matriciels** — ⚠️ _À partir de la djamz.8._ la Résonance d'un technomancien et le Volume de nanites d'une tête nanite n'étaient pas lancés.
+- **IA hors appareil** — ⚠️ _À partir de la djamz.8._ elle peut se défendre contre une action matricielle, encaisse sur son moniteur de noyau et garde les marks sur son persona. **Émuler** monte la Surveillance une seule fois par jet, aussi pour une Recherche matricielle, par les succès si l'Edge a repoussé les limites _(Data Trails p. 159)_ ; le score ne passe plus sous 0.
+- **Esprits** — ⚠️ _À partir de la djamz.8._ l'aide d'un esprit lié dépense bien un service, même quand l'esprit appartient au meneur ; l'interrupteur de matérialisation et les champs d'en-tête (Puissance, niveau, indice, type) sont de retour sur la fiche V13.
+- **Drogues** — ⚠️ _À partir de la djamz.8._ la table d'interactions ne reconnaissait que le total 4 (les autres infligeaient 10P) ; un résultat de 7 à 9 déclenche bien les descentes aussitôt ; une drogue reprise pendant sa propre descente ne compte plus dans l'interaction ; la durée tirée n'est plus perdue _(Chrome Flesh, p. 196-197)_.
+- **Feu et acide** — ⚠️ _À partir de la djamz.8._ la VD du feu montait 3, 31, 311… ; celle de l'acide ne baissait jamais.
+- **Boutique et fourgue** — ⚠️ _À partir de la djamz.8._ une réserve de 0 dé ne lance plus de test ; un glitch demande plus de la moitié des dés sur 1 ; les réserves sont celles de la fiche. Voir [Boutique et fourgue](Boutique-et-fourgue).
+- **Jeton non lié** — ⚠️ _À partir de la djamz.8._ le tour suivant ne plante plus, et la Surveillance monte sur le jeton et non sur l'acteur de base.
+- **Aide au survol** — ⚠️ _À partir de la djamz.8._ elle ne capte plus le clic sur le libellé qu'elle recouvrait.
 
 ---
 
