@@ -12,9 +12,9 @@ La fiche de personnage joueur est l'écran central du système. Elle se lit en t
 
 Toute la navigation de la fiche passe par ces icônes. Survolez-les pour en lire le nom.
 
-Selon le type d'acteur, l'en-tête porte aussi ses champs propres : **Puissance** et case _lié_ d'un esprit, avec l'interrupteur de **matérialisation** (passer de l'initiative astrale à l'initiative physique coûte une action complexe dans chaque sens) ; **niveau** et case _inscrit_ d'un sprite ; **indice** d'un agent ; **type** d'un appareil ou d'un véhicule. La Puissance d'un esprit et le niveau d'un sprite restent modifiables par leur propriétaire. _À partir de la djamz.8_ — ces champs avaient disparu de l'en-tête V13.
+Selon le type d'acteur, l'en-tête porte aussi ses champs propres : **Puissance** et case _lié_ d'un esprit, avec l'interrupteur de **matérialisation** (passer de l'initiative astrale à l'initiative physique coûte une action complexe dans chaque sens) ; **niveau** et case _inscrit_ d'un sprite ; **indice** d'un agent ; **type** d'un appareil ou d'un véhicule. La Puissance d'un esprit et le niveau d'un sprite restent modifiables par leur propriétaire. Depuis la djamz.8 — ces champs avaient disparu de l'en-tête V13.
 
-L'aide qui s'affiche au survol, en bas à gauche, ne capte plus les clics : elle ne cache plus le libellé qu'on voulait cliquer. _À partir de la djamz.8._
+L'aide qui s'affiche au survol, en bas à gauche, ne capte plus les clics : elle ne cache plus le libellé qu'on voulait cliquer.
 
 ---
 
@@ -33,7 +33,7 @@ Cliquez sur une case pour cocher ou décocher les dégâts. Le malus de blessure
 
 Le **métatype** se choisit également depuis le bas de fiche : il pose les limites d'attributs et les bonus raciaux.
 
-> ⚠️ **À partir de la djamz.8.** Sur une fiche de **PJ**, ce choix ne posait en réalité **rien du tout** : le système lisait un champ que seules les fiches de PNJ possèdent. Un elfe joueur n'avait ni sa vision nocturne ni le reste. C'est corrigé — un PJ reçoit désormais la **vision** de son métatype, et un nain ou un troll reçoit aussi ce que le livre lui doit hors de la vision _(Livre de base, p. 68)_. Voir [Types de vision](Types-de-vision). **Les bonus d'attributs des PJ restent à la charge de la création de personnage**, comme avant : le système ne les ajoute pas tout seul.
+> **Depuis la djamz.8.** Sur une fiche de **PJ**, ce choix ne posait en réalité **rien du tout** : le système lisait un champ que seules les fiches de PNJ possèdent. Un elfe joueur n'avait ni sa vision nocturne ni le reste. C'est corrigé — un PJ reçoit désormais la **vision** de son métatype, et un nain ou un troll reçoit aussi ce que le livre lui doit hors de la vision _(Livre de base, p. 68)_. Voir [Types de vision](Types-de-vision). **Les bonus d'attributs des PJ restent à la charge de la création de personnage**, comme avant : le système ne les ajoute pas tout seul.
 
 ---
 
@@ -53,7 +53,7 @@ N'a de contenu que pour un personnage Éveillé : type de magicien, **points de 
 ### Matrice
 Le panneau du personnage connecté : appareil actif, **mode silencieux**, initiative matricielle, **grille**, attributs matriciels, programmes en cours, moniteur matriciel, résistances, **PAN**, marques posées et subies, **score de Surveillance**. Avec le réglage de monde qui l'exige, la case **Relié par IND** décide si basculer le wifi est une action gratuite ou simple.
 
-_À partir de la djamz.8_ :
+Depuis la djamz.8 :
 
 - **Redémarrer** remet le score de Surveillance à 0 et efface les marks que le hacker avait posées, avec tous ses appareils ; la répartition des attributs du deck est **gardée** _(Livre de base p. 229 et 244)_. Un personnage sous **verrouillage de connexion** ne peut pas redémarrer : il doit d'abord se débrancher.
 - **Se débrancher** sans verrouillage **réussit d'office** : le jet ne compte que contre un verrou. Sous verrouillage, le jet est comparé à **chaque** verrou, et seuls ceux qu'il bat tombent _(p. 246)_. Une fois libre, l'appareil redémarre de lui-même. Le choc de déconnexion frappe en sim froide comme en sim chaude _(p. 231)_.

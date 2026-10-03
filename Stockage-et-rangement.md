@@ -104,7 +104,7 @@ L'icône de reprise, au même endroit, le ramasse : le stockage et ce qu'il **co
 
 Les objets ressortent tels qu'ils ont été rangés : une armure portée, rangée dans le sac, ressort **portée**.
 
-> ⚠️ **À partir de la djamz.8.** Avant cela, un sac fouillé puis ramassé rendait à son propriétaire ce qu'un autre venait d'y prendre — l'objet existait alors deux fois, et un créditube certifié doublait son argent. Et une armure portée, rangée dans un sac **posé** au sol, ressortait retirée.
+> **Depuis la djamz.8.** Avant cela, un sac fouillé puis ramassé rendait à son propriétaire ce qu'un autre venait d'y prendre — l'objet existait alors deux fois, et un créditube certifié doublait son argent. Et une armure portée, rangée dans un sac **posé** au sol, ressortait retirée.
 >
 > **Un sac posé avant la mise à jour** garde ce défaut pour l'armure qu'il contient déjà : elle ressortira retirée. Rééquipez-la à la main sur la fiche ; les sacs posés ensuite n'ont plus ce souci.
 
@@ -118,7 +118,7 @@ Sur la fiche du stockage posé, une **main** en bout de ligne prend un objet, et
 >
 > Si la sélection ne désigne personne d'utilisable, le système demande **qui prend** plutôt que de deviner. Ne peuvent pas prendre : un autre stockage, le sac lui-même, un appareil (commlink, deck…), un sprite ou un agent — rien de ce qui n'a pas de mains dans le monde physique. Les drones et les esprits restent proposés.
 >
-> ⚠️ **À partir de la djamz.8.** Avant cela, un commlink ou un deck posé sur la carte était proposé dans « Qui prend ? », parfois coché d'office, et pris pour le preneur s'il était seul sélectionné.
+> **Depuis la djamz.8.** Avant cela, un commlink ou un deck posé sur la carte était proposé dans « Qui prend ? », parfois coché d'office, et pris pour le preneur s'il était seul sélectionné.
 
 ---
 

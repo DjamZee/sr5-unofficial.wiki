@@ -20,7 +20,7 @@ Les modes _Vision dans le noir_, _Monochrome_, _Sens des vibrations_ et _Amplifi
 
 ### L'aspect de la vision nocturne
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Avant cela, sur une scène éclairée par sa **lumière globale**, la vision nocturne paraissait **éblouie** : toute la scène plus claire qu'en plein jour, les couleurs délavées, et **aucune teinte verte**. Le mode de vision surexposait l'éclairage (mesuré : luminosité moyenne 79 contre 67 en plein jour). Le mode d'origine de Foundry, _Amplification de lumière_, faisait la même chose.
+> **Depuis la djamz.8.** Avant cela, sur une scène éclairée par sa **lumière globale**, la vision nocturne paraissait **éblouie** : toute la scène plus claire qu'en plein jour, les couleurs délavées, et **aucune teinte verte**. Le mode de vision surexposait l'éclairage (mesuré : luminosité moyenne 79 contre 67 en plein jour). Le mode d'origine de Foundry, _Amplification de lumière_, faisait la même chose.
 
 Le livre dit seulement que la vision nocturne permet de **voir normalement** sous une lumière faible, et qu'elle traite la lumière partielle et faible comme la pleine lumière _(Livre de base, p. 177 et p. 447)_. C'est tout ce que fait le système par défaut : la pénombre devient de la pleine lumière, en couleurs naturelles.
 
@@ -34,7 +34,7 @@ Une limite de Foundry, qui vaut pour toutes les visions teintées : **la teinte 
 
 Un jeton reçoit la vision que le personnage a **allumée** sur sa fiche. S'il n'a rien allumé, il voit **normalement** — posséder une vision n'est pas s'en servir.
 
-> ⚠️ **À partir de la djamz.8** — autrement dit : **pas encore dans l'alpha que vous jouez.** Ce qui suit dans cette section, et le paragraphe « Ce que le métatype donne vraiment », n'y sont pas. Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
+> **Depuis la djamz.8.** Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
 
 Le métatype ne pose donc plus la vision tout seul : il **donne** la vision, et le joueur l'allume quand il en a besoin.
 
@@ -54,7 +54,7 @@ Un PNJ, lui, recevait tout correctement : c'est en comparant les deux que le dé
 
 Une vision obtenue par une **augmentation** — amélioration branchée dans des yeux cybernétiques, senseur à ultrasons, pouvoir d'esprit — s'ajoute de la même façon : le personnage en dispose, et l'allume quand il veut. Elle vient de l'**effet porté par l'objet**, pas du métatype, et le système n'a donc rien à savoir du catalogue : un objet de contenu mal renseigné ne donnera pas sa vision, et c'est dans le module de contenu que cela se corrige.
 
-> ⚠️ **À partir de la djamz.8 — vos fiches de nains et de trolls vont changer de chiffres.** En réparant la lecture du métatype, deux métatypes récupèrent aussi ce que le livre leur doit hors de la vision, et qui n'était appliqué qu'aux PNJ : un **nain** gagne **+2 pour résister aux maladies et aux toxines** (sur les quatre vecteurs de propagation), un **troll** gagne **Allonge +1** et **+1 pour résister aux dommages physiques** _(Livre de base, p. 68)_. Une fiche de nain ou de troll déjà jouée montrera ces dés **dès le prochain rechargement**, sans que personne y ait touché. Les **attributs**, eux, ne changent pas.
+> **Depuis la djamz.8 — vos fiches de nains et de trolls vont changer de chiffres.** En réparant la lecture du métatype, deux métatypes récupèrent aussi ce que le livre leur doit hors de la vision, et qui n'était appliqué qu'aux PNJ : un **nain** gagne **+2 pour résister aux maladies et aux toxines** (sur les quatre vecteurs de propagation), un **troll** gagne **Allonge +1** et **+1 pour résister aux dommages physiques** _(Livre de base, p. 68)_. Une fiche de nain ou de troll déjà jouée montrera ces dés **dès le prochain rechargement**, sans que personne y ait touché. Les **attributs**, eux, ne changent pas.
 
 > Les jetons **déjà posés** sur vos scènes gardent la configuration qu'ils avaient. Seuls les jetons créés après la mise à jour reçoivent leur vision automatiquement.
 
@@ -72,7 +72,7 @@ Seuls les yeux **portés** comptent : des yeux cybernétiques dont l'épingle es
 
 Une vision perdue s'**éteint** partout — sur la fiche, dans les dés et sur les jetons — même si elle était allumée. L'épingle, elle, est gardée : si le personnage retrouve la vision (amélioration achetée, yeux retirés), elle se rallume d'elle-même. Les jetons suivent dès qu'on ajoute, retire ou épingle un objet qui change ce que voit le personnage.
 
-> ⚠️ **À partir de la djamz.8.** Avant cela :
+> **Depuis la djamz.8.** Avant cela :
 > - l'aide du réglage disait que le livre ne tranche pas ; il tranche, p. 96 ;
 > - **décoché**, le réglage ne servait à rien avec les yeux cybernétiques du module « Shadowrun 5 - Compendiums » : leurs propres effets retiraient quand même la vision, et la fiche affirmait le contraire. Le réglage l'emporte désormais sur ces données ;
 > - des yeux **non portés** retiraient la vision du métatype sans rien donner ;
@@ -92,9 +92,9 @@ La première ligne, **Vision naturelle**, est toujours là : elle éteint tout e
 
 Basculer vers ou depuis la Perception astrale coûte une **action simple** (changement de perception).
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
+> **Depuis la djamz.8.** Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. **Tous les jetons** d'un personnage lié suivent désormais, **sur toutes les scènes**, y compris celles qui ne sont pas affichées. Avant cela, seul le premier jeton de la scène affichée changeait : un second jeton du même personnage restait en vue ordinaire, portée 0, aveugle dans le noir, et un jeton posé sur une autre scène ne bougeait pas. Un jeton **non lié** ne suit que sa propre fiche.
+> **Depuis la djamz.8.** **Tous les jetons** d'un personnage lié suivent désormais, **sur toutes les scènes**, y compris celles qui ne sont pas affichées. Avant cela, seul le premier jeton de la scène affichée changeait : un second jeton du même personnage restait en vue ordinaire, portée 0, aveugle dans le noir, et un jeton posé sur une autre scène ne bougeait pas. Un jeton **non lié** ne suit que sa propre fiche.
 
 ---
 
@@ -117,7 +117,7 @@ Ce que cela donne au tir :
 | Elfe, vision nocturne allumée | 0 | 0 | −6 |
 | Nain, vision thermographique allumée | 0 | −1 | −3 |
 
-> ⚠️ **À partir de la djamz.8.** La vision nocturne retirait en plus deux lignes de lumière : un elfe dans le noir complet ne subissait que **−1** au lieu de −6, au tir comme en défense et en perception. L'onglet des visions de la fiche affichait « Lumière −2 » pour la vision nocturne ; il affiche désormais 0, le bénéfice étant compté directement dans le jet.
+> **Depuis la djamz.8.** La vision nocturne retirait en plus deux lignes de lumière : un elfe dans le noir complet ne subissait que **−1** au lieu de −6, au tir comme en défense et en perception. L'onglet des visions de la fiche affichait « Lumière −2 » pour la vision nocturne ; il affiche désormais 0, le bénéfice étant compté directement dans le jet.
 
 > Les fumées **thermiques** aveuglent la vision thermographique, ce que le système ne distingue pas de la fumée ordinaire : c'est au MJ de poser le modificateur à la main.
 
@@ -125,13 +125,13 @@ Ce que cela donne au tir :
 
 Montée sur une arme équipée, une **Lampe torche (vision nocturne)** remonte la lumière d'une ligne pour un personnage dont la vision nocturne est allumée _(Run & Gun, p. 69)_. Comme la vision nocturne efface déjà la lumière partielle et faible, la lampe ne compte vraiment qu'en **obscurité totale** : −6 devient **−3**. La **Lampe torche (vision thermographique)** fait de même pour la vision thermographique.
 
-> ⚠️ **À partir de la djamz.8.** Avant cela, la lampe s'ajoutait aux deux lignes retirées à tort par la vision nocturne : un elfe équipé tirait dans le noir complet sans aucun malus.
+> **Depuis la djamz.8.** Avant cela, la lampe s'ajoutait aux deux lignes retirées à tort par la vision nocturne : un elfe équipé tirait dans le noir complet sans aucun malus.
 
 **Le bonus d'une lampe ne vaut que pour les tirs faits avec l'arme qui la porte** : ni pour une autre arme, ni pour la défense, ni pour la perception. Si la scène le justifie, le meneur ajoute le modificateur à la main.
 
 La **Lampe torche** ordinaire montée sur une arme donne une **lumière partielle** _(Run & Gun, p. 69)_ : un tir fait avec cette arme ne subit jamais pire que la lumière partielle (−1 en obscurité totale), et la vision nocturne la traite comme une pleine lumière.
 
-> ⚠️ **À partir de la djamz.8.** Avant cela, le bonus d'une lampe était porté par le personnage et valait pour toutes ses armes et pour sa défense ; et la lampe ordinaire ne faisait rien du tout (−6 dans le noir complet).
+> **Depuis la djamz.8.** Avant cela, le bonus d'une lampe était porté par le personnage et valait pour toutes ses armes et pour sa défense ; et la lampe ordinaire ne faisait rien du tout (−6 dans le noir complet).
 
 ---
 

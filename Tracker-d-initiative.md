@@ -47,7 +47,7 @@ Quelques coûts à connaître :
 
 **Remettre ses actions à neuf** : dans le menu du clic droit sur un combattant, le meneur peut lui rendre toutes ses actions (gratuite, simples, complexe), comme au début d'une passe. Seul le meneur peut le faire.
 
-> ⚠️ **À partir de la djamz.8.** Avant cela, une action simple et une action complexe se décomptaient séparément, basculer le wifi coûtait une action simple, et les compteurs pouvaient passer sous zéro sans que personne ne puisse les remettre à neuf.
+> **Depuis la djamz.8.** Avant cela, une action simple et une action complexe se décomptaient séparément, basculer le wifi coûtait une action simple, et les compteurs pouvaient passer sous zéro sans que personne ne puisse les remettre à neuf.
 
 ### Ce qui coûte de l'initiative
 
@@ -59,7 +59,7 @@ Certains choix ne coûtent pas une action mais des **points d'initiative**, et l
 | Défense active | selon la défense choisie |
 | Action d'interruption | selon l'action — le plus souvent −5, mais −10 pour certaines |
 
-**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10. _À partir de la djamz.8._
+**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10.
 
 Une action d'interruption sert à agir **hors de son tour**, pour couper la manœuvre de quelqu'un d'autre. Le système refuse le choix quand le score d'initiative ne suffit pas à en payer le prix, et il dit lequel des deux chiffres manque.
 

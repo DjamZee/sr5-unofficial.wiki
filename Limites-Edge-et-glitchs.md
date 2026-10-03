@@ -65,7 +65,7 @@ La carte de chat le signale visuellement, et met en évidence les dés fautifs.
 
 Le système **ne décide pas** de la conséquence, sauf dans les rares cas où le livre la chiffre (premiers soins et guérison, plus bas) : c'est au MJ de l'inventer. Il se contente de dire qu'il y a glitch, et de quel type.
 
-> ⚠️ **À partir de la djamz.8.** Jusque-là, l'**échec critique n'était jamais détecté** : plus de la moitié de 1 sans aucun succès s'affichait comme une simple complication. Seul ce cas change ; les succès et les autres jets restent les mêmes.
+> **Depuis la djamz.8.** Jusque-là, l'**échec critique n'était jamais détecté** : plus de la moitié de 1 sans aucun succès s'affichait comme une simple complication. Seul ce cas change ; les succès et les autres jets restent les mêmes.
 
 ### Après le jet
 
@@ -79,7 +79,7 @@ Les relances qui suivent le jet tiennent compte du glitch :
 - Dans un **test étendu**, chaque **Nouveau jet** repart de la réserve de base moins un dé par jet déjà fait : les dés d'Edge d'un jet précédent ne sont pas relancés. L'Edge d'un jet se lit sur **ce jet seul** : Repousser les limites ne compte pas les succès gardés des jets précédents.
 - Si Repousser les limites efface l'échec critique d'un test étendu, le test **rouvre** et le bouton « Nouveau jet » revient. En guérison, un échec critique sur un jet ultérieur garde les cases soignées par les jets précédents, et chaque complication continue de compter un intervalle de plus jusqu'à la fin du test _(p. 208)_.
 
-> ⚠️ **À partir de la djamz.8.** Avant cela, un échec critique effacé par l'Edge laissait le test étendu clos, le doublement d'intervalle d'une complication se perdait au jet suivant, et les dés d'Edge d'un jet étaient relancés aux jets suivants.
+> **Depuis la djamz.8.** Avant cela, un échec critique effacé par l'Edge laissait le test étendu clos, le doublement d'intervalle d'une complication se perdait au jet suivant, et les dés d'Edge d'un jet étaient relancés aux jets suivants.
 
 > Attention au piège classique : un glitch se calcule sur la **réserve réellement lancée**. Plus vous ajoutez de dés, plus il faut de 1 pour glitcher ; plus la réserve est faible, plus le risque est grand. C'est la raison pour laquelle les petites réserves sont dangereuses dans Shadowrun.
 

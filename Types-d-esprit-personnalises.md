@@ -12,7 +12,7 @@ Un **Type d'esprit** est un objet, comme une arme ou un sort. Vous le créez dan
 
 Nouvel objet → **Type d'esprit**. Deux blocs vous attendent : un résumé à gauche, la configuration à droite.
 
-> ⚠️ **À partir de la djamz.8.** Un nouveau type reçoit l'icône de l'esprit au lieu d'une image cassée (les types déjà créés sont réparés d'eux-mêmes). Modifier un type ne recalcule plus que les esprits, et non tous les acteurs du monde : dans un grand monde, chaque ajout de compétence ou de pouvoir prenait plusieurs secondes. Le pouvoir **Aura de Mort** porte enfin son nom en français _(Arcanes, p. 50)_ ; il laissait une virgule seule en tête des listes de pouvoirs.
+> **Depuis la djamz.8.** Un nouveau type reçoit l'icône de l'esprit au lieu d'une image cassée (les types déjà créés sont réparés d'eux-mêmes). Modifier un type ne recalcule plus que les esprits, et non tous les acteurs du monde : dans un grand monde, chaque ajout de compétence ou de pouvoir prenait plusieurs secondes. Le pouvoir **Aura de Mort** porte enfin son nom en français _(Arcanes, p. 50)_ ; il laissait une virgule seule en tête des listes de pouvoirs.
 
 ### Identifiant
 
@@ -85,7 +85,7 @@ Invoqué à Puissance 4, il donne une Constitution de 4 là où l'esprit de l'ai
 
 En bas de la configuration, un bloc **Ce que donne ce type** montre le résultat, héritage compris : les attributs, les compétences, l'initiative, les moniteurs et les pouvoirs qu'aurait un esprit invoqué sur ce type à une Puissance de 4. Vous voyez donc ce que votre case « Basé sur » apporte sans avoir à invoquer quoi que ce soit.
 
-> ⚠️ **À partir de la djamz.8.** Les compétences y sont regroupées par indice (« Indice 4 : … — Indice 2 : … ») au lieu de répéter l'indice après chacune, et le résumé à gauche n'en donne plus que le décompte : « 5 compétences à l'indice de Puissance · 3 à la moitié ».
+> **Depuis la djamz.8.** Les compétences y sont regroupées par indice (« Indice 4 : … — Indice 2 : … ») au lieu de répéter l'indice après chacune, et le résumé à gauche n'en donne plus que le décompte : « 5 compétences à l'indice de Puissance · 3 à la moitié ».
 
 Ces valeurs ne sont pas recopiées à la main dans le système : elles sont obtenues en préparant un esprit pour de bon. Ce que l'aperçu affiche est ce que votre table lancera.
 

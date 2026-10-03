@@ -154,8 +154,6 @@ autrement, sélectionnez un seul personnage et arbitrez.
 
 ## La fenêtre d’une ligne et l’onglet Résumé
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l’alpha que vous jouez.
-
 - **Le bouton qui ajoute un document à une ligne est lisible.** Sur une ligne de type _Document_, le petit bouton à droite du champ « Document référencé » (celui où l’on colle un UUID) était écrasé à quelques pixels de haut. Il s’affiche maintenant comme le bouton du sélecteur de fichier juste en dessous.
 - **La fenêtre respire.** Les champs ne collent plus au bord, les libellés sont en capitales, et les exemples grisés dans les champs vides (`2d6`, `Enter UUID…`) se lisent.
 - **« Tirage avec remise » s’explique.** Dans l’onglet _Résumé_ de la table, la case porte un texte : **cochée**, un résultat tiré reste dans la table et peut ressortir au tirage suivant ; **décochée**, il est mis de côté jusqu’à « Réinitialiser les résultats » — et une table vidée ainsi se remet d’elle-même en jeu au tirage suivant (voir plus haut).

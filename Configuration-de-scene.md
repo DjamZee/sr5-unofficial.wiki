@@ -42,7 +42,7 @@ Sur une scène en pieds, une cible à 40 pieds est donc résolue à 12 mètres �
 
 La **taille d'une case** reste votre choix. La référence de Shadowrun est **1,5 m (5 ft)** par case ; le système ne l'impose pas et se sert de la valeur que vous avez réglée. **Une scène neuve naît à 1,5 m par case** ; les scènes existantes gardent leur réglage.
 
-> ⚠️ **À partir de la djamz.8.** La conversion des unités et la case de 1,5 m par défaut arrivent avec cette version. Avant, toute scène était lue comme si elle était en mètres, et une scène neuve naissait à 1 m par case : toutes les portées y étaient fausses d'un facteur 1,5.
+> **Depuis la djamz.8.** La conversion des unités et la case de 1,5 m par défaut arrivent avec cette version. Avant, toute scène était lue comme si elle était en mètres, et une scène neuve naissait à 1 m par case : toutes les portées y étaient fausses d'un facteur 1,5.
 
 ### Un gabarit n'est plus rétréci à la taille de la carte
 
@@ -52,7 +52,7 @@ Auparavant, le système rabotait tout rayon plus grand que le plus petit côté 
 
 Aucune règle ne demande cette réduction, et le livre dit même l'inverse : une explosion en espace confiné n'est pas rabotée par les murs, elle **rebondit dessus** et frappe plusieurs fois (Livre de base p. 184).
 
-Un cercle qui dépasse la carte s'affiche simplement en débordant. _À partir de la djamz.8._
+Un cercle qui dépasse la carte s'affiche simplement en débordant.
 
 ---
 
