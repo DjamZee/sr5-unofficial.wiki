@@ -72,6 +72,11 @@ Ces valeurs chiffrent les règles d'achat et de revente du Livre de base. Les d�
 | **Boutique : gamme gamma (Chrome Flesh p. 74)** | décoché | Propose le gammaware à l'achat, jamais en mode création. |
 | **Boutique : GreyWare (Better Than Bad p. 142)** | décoché | Propose la GreyWare, pour le cyberware seul, création comprise. |
 | **Mode création** (case dans la boutique) | décoché | **Réglage de monde, réservé au MJ** (arbitrage de DjamZ) : ajoute sans débiter. Avant, chaque joueur le cochait pour lui-même ; l'ancienne valeur est oubliée à la mise à jour. |
+| **Boutique : niveau de création** | Runner expérimenté (Disponibilité 12, indice 6) | Limites d'équipement du mode création (arbitrage de DjamZ : un réglage, le livre par défaut). Niveau rue 10 / 4 et runner d'élite 15 / 6 _(SR5 p. 66)_, runner expérimenté 12 / 6 _(SR5 p. 420)_, ou **Libre**. L'indice compté est l'indice ou l'Indice d'appareil. Au-delà, la ligne est grisée et la caisse refuse ; le MJ passe outre par Équiper. |
+| **Boutique : Disponibilité maximum à la création (libre)** | 12 | Utilisée seulement au niveau **Libre**. `0` = pas de limite. |
+| **Boutique : indice maximum à la création (libre)** | 6 | Utilisé seulement au niveau **Libre**. `0` = pas de limite. |
+
+Les couleurs de la boutique suivent le réglage client **Style** (SR5 ou SR6) : chaque joueur garde le sien.
 
 ---
 

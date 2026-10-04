@@ -1,31 +1,71 @@
 # Boutique et fourgue
 
-Acheter et revendre du matériel, avec les règles du Livre de base (p. 420-421) appliquées par le système. Tout se passe dans le [navigateur de compendiums](Navigateur-de-compendiums).
+Acheter et revendre du matériel, avec les règles du Livre de base (p. 420-421) appliquées par le système. Tout se passe dans la **fenêtre de la boutique**. _(Après la djamz.10 : avant, la boutique vivait dans le [navigateur de compendiums](Navigateur-de-compendiums), qui sert désormais à consulter.)_
 
 ---
 
-## La barre d'achat
+## La fenêtre de la boutique _(après la djamz.10)_
 
-Quand le navigateur est ouvert, une barre en haut réunit tout ce qui concerne l'argent.
+### L'ouvrir
 
-| Élément | Rôle |
+- **Barre latérale droite** : l'icône chariot 🛒, juste au-dessus de Paramètres.
+- **Fiche du personnage** : bouton **Boutique** dans le bloc Finances de l'onglet Équipement. La fenêtre s'ouvre avec ce personnage déjà choisi comme acheteur.
+- **Navigateur de compendiums** : bouton **Ouvrir la boutique**.
+
+La première ouverture de la séance lit les rayons (« Lecture des rayons… x / y ») : quelques secondes avec le Mégapack, puis la boutique répond tout de suite. Les prix affichés sont calculés par le système exactement comme à la caisse (indice, accessoires, quantité d'une boîte de munitions, véhicule…). **Relire les compendiums** (🔄) relit les rayons après une modification.
+
+La fenêtre suit le réglage **Style** de chaque joueur : fond gris neutre, accent **rouge** en SR5, **violet** en SR6. Elle se redimensionne.
+
+### Trois colonnes
+
+| Colonne | Contenu |
 |---|---|
-| **Acheteur** | Le personnage qui paie. Un joueur ne voit que les personnages dont il est **propriétaire**, le MJ voit tous les acheteurs (voir [Qui peut acheter](#qui-peut-acheter)). |
-| **Solde** | Les nuyens réellement disponibles : total des gains moins le total des dépenses. |
-| **Contact** | Le contact qui fait la recherche, s'il y en a un. |
-| **Réserve** / **Limite** | Pour forcer les valeurs du test, quand la situation les impose. |
-| **Surcoût** | Combien on accepte de payer en plus (voir plus bas). |
-| 💰 **Revendre** | Ouvre la fenêtre de revente. |
-| **Mode création** | Ajoute sans débiter ni tester. Case du **MJ seul**, valable pour toute la table ; un joueur voit seulement l'étiquette quand il est actif. |
-| **Équiper** | MJ seul : pose n'importe quel objet sur n'importe quel acteur (voir plus bas). |
+| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Drones et véhicules, Drogues et toxines, Magie (foci), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
+| **Les objets** (centre) | Une ligne par objet : nom entier, résumé (dégâts, PA, Essence d'un implant…), **Disponibilité** avec sa lettre, **pastille**, **délai**, **gamme** des implants, **prix**, puis quantité, 🎲 tester la Disponibilité et ＋🛒 ajouter au panier. Un clic sur la ligne ouvre la fiche de l'objet ; on peut aussi la glisser sur une fiche. |
+| **La caisse** (droite) | L'acheteur et son **solde**, **qui cherche** (soi-même ou un contact) avec le **surcoût** et la réserve ou la limite imposées, le **panier**, puis **Tester la Disponibilité du panier**, **Payer**, **Revendre du matériel**. Pour le MJ, les cases **Mode création** et **Équiper**. |
+
+Le **solde** est celui des comptes : total des gains moins total des dépenses. Un joueur ne voit que les personnages dont il est **propriétaire**. Le MJ a d'office son personnage assigné, sinon l'acteur du jeton qu'il contrôle.
+
+### Lire une ligne
+
+- **Disponibilité** : `5R` en ambre = restreint, `11P` sur pastille rouge = prohibé, un nombre seul = légal ; un tiret pour un bien courant, qui s'achète sans test _(p. 419-420)_.
+- **La pastille** compare la réserve de celui qui cherche (surcoût compris) à la Disponibilité : **verte** si la réserve la dépasse de 2 dés ou plus, **orange** à un dé près, **rouge** en dessous. C'est un **repère, pas une probabilité** ; « 15 dés contre 11 » s'affiche à côté.
+- **Délai** : celui de la table de recherche pour le prix de la ligne _(p. 420)_, avant le jet ; « immédiat » pour un bien courant.
+- **Prix** en rouge : plus cher que ce qu'il reste une fois le panier payé.
+
+### Rechercher et filtrer
+
+- **Recherche** par le nom, sans tenir compte des accents ni des majuscules.
+- **Prix max** et **Dispo max**.
+- **Légalité** : trois puces **Légal**, **Restreint (R)**, **Prohibé (P)**, toutes allumées au départ ; on éteint ce qu'on ne veut pas voir.
+- **Seulement ce que je peux acheter** : ce que couvre le solde **moins le panier déjà rempli**, et, en mode création, ce que la limite autorise.
+
+Les objets à 0 ¥ (gabarits, notes, armes de créature) ne sont pas en rayon ; le mode Équiper peut toujours les poser.
+
+### Le panier
+
+Il garde une ligne par objet et par gamme (des yeux alphaware et des yeux standard font deux lignes). Sous le total : ce qui reste après l'achat, le **délai le plus long** et l'**Essence** totale des implants. Une ligne qui ne passera pas à la caisse — au-delà de la limite de création, ou dans une gamme qui n'est plus proposée — est **barrée en rouge** ; le survol dit pourquoi.
+
+### Le mode création et ses limites _(après la djamz.10)_
+
+La case **Mode création** (MJ seul, pour toute la table) ajoute sans débiter ni tester. Elle applique aussi les limites d'équipement de la création, au **niveau de jeu** choisi dans les [réglages du monde](Reglages-du-systeme#boutique-et-revente-monde) :
+
+| Niveau | Disponibilité max | Indice max | Source |
+|---|---|---|---|
+| Niveau rue | 10 | 4 | SR5 p. 66 |
+| **Runner expérimenté** (défaut) | **12** | **6** | SR5 p. 420 (et p. 64) |
+| Runner d'élite | 15 | 6 | SR5 p. 66 |
+| Libre | au choix | au choix | votre table ; **0 = pas de limite** |
+
+L'indice compté est l'**indice ou l'Indice d'appareil**, le plus haut des deux _(p. 420)_. Une ligne au-delà est grisée, avec la page citée, et **la caisse la refuse** aussi. Le MJ passe outre avec **Équiper**. En création, seules les gammes occasion, standard et alphaware sont proposées.
 
 ---
 
 ## Ce que la boutique vend _(après la djamz.10)_
 
-- **Les rayons** : le MJ choisit les compendiums vendus dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur, sans bouton d'achat.
+- **Les compendiums vendus** : le MJ les choisit dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur de compendiums.
 - **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
-- **Interdit à la vente / prototype** : dans le menu ⋮ de la fiche d'un objet, le MJ peut le retirer de la vente (le compendium doit être déverrouillé). Les joueurs ne le voient plus ; le MJ le voit, marqué, sans bouton d'achat, et peut toujours le poser en mode Équiper.
+- **Interdit à la vente / prototype** : dans le menu ⋮ de la fiche d'un objet, le MJ peut le retirer de la vente (le compendium doit être déverrouillé). Les joueurs ne le voient plus, ni dans la boutique ni dans le navigateur, et il n'entre dans aucun de leurs comptes ; le MJ le voit, marqué, sans bouton d'achat, et peut toujours le poser en mode Équiper.
 
 ## Qui peut acheter
 
@@ -42,7 +82,7 @@ Dans tous les cas, **un joueur ne voit que les acteurs dont il est propriétaire
 
 ## Le mode Équiper (MJ)
 
-Case **Équiper** de la barre d'achat : la liste des destinataires devient **tous les acteurs du monde**. La pose est **gratuite et sans transaction**, sans test ; prototypes et toutes les gammes sont permis. Un message, visible du MJ seul, garde la trace de la pose.
+Case **Équiper** de la caisse : la liste des destinataires devient **tous les acteurs du monde**. La pose est **gratuite et sans transaction**, sans test ; prototypes et toutes les gammes sont permis. Un message, visible du MJ seul, garde la trace de la pose.
 
 ## Les gammes d'implants (SR5 p. 454)
 
@@ -73,10 +113,10 @@ Sur chaque ligne de cyberware ou de bioware, un sélecteur de gamme. Le prix, la
 
 ## Acheter
 
-1. Sélectionnez l'acheteur.
-2. Trouvez l'objet, ajoutez-le au panier.
+1. Ouvrez la boutique et vérifiez l'acheteur.
+2. Trouvez l'objet (rayon, recherche, filtres), choisissez la gamme d'un implant, ajoutez-le au panier.
 3. Réglez le surcoût et, s'il y a lieu, le contact.
-4. Validez.
+4. Testez la Disponibilité, puis **Payer**.
 
 Chaque ligne du panier fait **son propre test de Disponibilité** — ce sont des recherches distinctes.
 
@@ -112,7 +152,7 @@ Les objets qui portent une quantité (munitions, drogues, équipement, armes) so
 
 ## Revendre (fourguer)
 
-Bouton 💰 de la barre d'achat. La fenêtre liste tout ce que le personnage possède **qui a un prix** — les transactions, contacts et autres lignes sans prix n'y figurent pas.
+Bouton **Revendre du matériel** de la caisse. La fenêtre liste tout ce que le personnage possède **qui a un prix** — les transactions, contacts et autres lignes sans prix n'y figurent pas.
 
 Deux façons de se débarrasser d'un objet.
 
