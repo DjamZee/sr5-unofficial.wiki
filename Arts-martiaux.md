@@ -50,14 +50,15 @@ Le test se lance depuis l'icône à côté du titre du bloc **Arts martiaux** (o
 
 Avec la technique **Contre-prise** sur la fiche, une évasion réussie compte comme un **renversement de situation réussi** : les rôles s'inversent, et c'est le personnage qui a la position avantageuse _(Run & Gun, p. 148-149)_. La carte de chat le dit.
 
-Le système ne suit pas encore la lutte elle-même : qui tient qui, la position avantageuse et le seuil restent au meneur.
+Sans option, le système ne suit pas la lutte elle-même : qui tient qui, la position avantageuse et le seuil restent au meneur. Avec le réglage **Utiliser le système de lutte**, le seuil se remplit seul et la Contre-prise propose de se libérer ou de renverser : voir [Lutte](Lutte).
 
 ## Ce qui reste à la main
 
 - **Narguer** réduit au choix le malus de Renversement de situation ou le seuil de l'action d'interruption du même nom _(Run & Gun, p. 150)_ : livré non épinglé, le meneur l'épingle selon le choix du joueur.
-- La **saisie** et l'**immobilisation** elles-mêmes (statuts, position avantageuse, maintien de la prise) ne sont pas encore automatisées.
+- La **saisie** et l'**immobilisation** elles-mêmes (statuts, position avantageuse, prise) ne sont automatisées qu'avec le réglage de lutte : voir [Lutte](Lutte).
 
 ## Voir aussi
 
+- [Lutte](Lutte)
 - [Modificateurs de jet](Modificateurs-de-jet)
 - [Navigateur de compendiums](Navigateur-de-compendiums)

@@ -24,6 +24,7 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Utiliser les Grilles matricielles** ↻ | activé | Applique les règles de Grilles (Livre de base p. 234-235) : malus de saut de grille, grilles publiques et locales. |
 | **Utiliser les règles d'attaques ciblées** ↻ | activé | Débloque les attaques ciblées de _Run & Gun_ (p. 125-131) dans le dialogue d'attaque. |
 | **Utiliser les règles de Kill Code** ↻ | désactivé | Ajoute les règles matricielles de _Kill Code_. |
+| **Utiliser le système de lutte** ↻ | désactivé | Saisie, immobilisation, évasion et renversement de situation _(Livre de base p. 195-196, Run & Gun p. 126 et 133-138)_ : statuts liés sur les jetons, prise et seuils calculés, position avantageuse et malus appliqués. Décoché, rien ne change. Voir [Lutte](Lutte). _Après la djamz.9._ |
 | **Utiliser les actions matricielles de Rigger 5** ↻ | désactivé | Ajoute les actions matricielles propres au rigging. |
 | **Compétence Vol pour les personnages** ↻ | désactivé | Ajoute la compétence _Vol_ aux fiches de PJ, dans le groupe Athlétisme. Utile pour une table avec des métatypes ailés. |
 | **Masquer le jet sur les tables aléatoires** ↻ | désactivé | Retire le dé et la face obtenue des cartes de tirage : il ne reste que le résultat. Le tirage a toujours lieu, et aucune table n'est modifiée. |
