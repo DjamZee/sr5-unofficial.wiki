@@ -80,7 +80,7 @@ Un troll ajoute son allonge naturelle de +1 à celle de son arme _(p. 187)_ : av
 
 **La portée de mêlée suit donc l'échelle de la carte.** Sur une scène à 1,5 m par case, un couteau porte à 1,5 m ; sur une carte de ville à 20 m par case, il porterait à 20 m. Si vos scènes ont de grandes cases, la mêlée devient généreuse — c'est le prix d'une règle qui marche sur toutes les échelles.
 
-Au-delà, le message **« La cible est trop éloignée »** s'affiche et le jet ne part pas.
+Au-delà, un **avertissement** orange **« La cible est trop éloignée »** s'affiche et le jet ne part pas. _(Après la djamz.10 : c'était une simple information, fugace, qu'on prenait pour une panne du bouton.)_
 
 ---
 

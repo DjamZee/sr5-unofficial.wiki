@@ -15,6 +15,23 @@ Votre carte part **en privé au MJ** : la cible n'en sait rien. Sans Escamotage 
 
 En combat, le vol coûte une **action complexe** (arbitrage de DjamZ ; la p. 422 donne l'action complexe en exemple).
 
+## Déposer un objet sur quelqu'un
+
+C'est le même test dans l'autre sens _(p. 422)_ : glisser un mouchard dans une poche, une preuve dans un sac.
+
+1. Sélectionnez votre jeton, puis faites un clic droit sur la cible voisine. Si vous portez un petit objet, un **second bouton**, **Déposer sur quelqu'un**, s'ajoute à côté de la main.
+2. La fenêtre « Déposer sur… » liste **vos** petits objets. Vous choisissez toujours l'objet, puisque c'est le vôtre, quel que soit le réglage « le voleur choisit l'objet ». Pour une pile, vous choisissez aussi la **quantité déposée**.
+3. Lancez le jet d'Escamotage + Agilité [Physique]. La carte part en privé au MJ.
+
+Le MJ lance la Perception de la cible comme pour un vol. **L'objet et la quantité sont verrouillés** : ce sont ceux du voleur. Les résultats :
+
+| Résultat | Ce qui se passe |
+| --- | --- |
+| Le voleur l'emporte | Bouton MJ **Déposer : objet** ; l'objet passe du voleur à la cible, sans que la cible le sache. |
+| Avec une **complication** | L'objet est déposé, mais la cible sent quelque chose, sans savoir qui. |
+| Égalité ou victoire de la cible | Bouton MJ **Repéré : prévenir la cible**. La cible apprend qui a tenté de lui glisser quelque chose ; rien ne bouge. |
+| **Échec critique** | Pas de Perception. **L'objet tombe à côté de la cible** et la cible apprend qui (arbitrage de DjamZ). Dans le système, il reste au voleur ; c'est au MJ de dire où il atterrit. |
+
 ## Côté MJ : la Perception de la cible
 
 Sur la carte du voleur, le MJ (et lui seul) voit le bouton **Perception de la cible**. Il ouvre une fenêtre :
@@ -32,6 +49,7 @@ Une carte de voleur ne reçoit **qu'une seule** Perception : son bouton dispara�
 - Ce qui se range dans un sac peut se voler : équipement, armes, munitions, appareils, drogues, focus…
 - Pas de véhicule, ni d'armure portée, ni d'arme en main, ni d'implant, de sort, de qualité ou de compétence.
 - Seulement de **petits objets** : jusqu'à +2 de dissimulation (médikit, mitraillette). Au-delà, le MJ peut passer outre en choisissant l'objet lui-même.
+- La **dissimulation** est celle que le système calcule pour chaque objet (valeur de la fiche et modificateurs), sur l'échelle du livre, **de −6 (marqueur RFID) à +10** _(p. 422)_. Elle peut être négative : un pistolet de poche à −4 rend la Perception plus difficile.
 - Un objet rangé dans un **contenant verrouillé** de la cible n'est pas proposé. Dans un sac ouvert ou sans verrou, il reste volable, et le MJ juge.
 
 ## Quantité volée (arbitrage de DjamZ)
@@ -66,14 +84,12 @@ Toutes les écritures (les jets de la cible, le transfert, les avertissements) s
 - la carte de Perception, écrite par le MJ, répond bien à cette carte de voleur ;
 - elles parlent du même voleur et de la même cible ;
 - l'auteur de la carte du voleur joue bien le voleur ;
-- l'objet est toujours sur la cible et peut se voler ;
+- l'objet est toujours sur celui qui le donne (la cible pour un vol, le voleur pour un dépôt) et peut se déplacer ;
 - les deux jetons sont toujours à portée ;
 - aucune des deux cartes n'a déjà servi.
 
 ## Limites connues
 
 - **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol.
-- **Déposer un objet sur quelqu'un** (même test, dans l'autre sens) n'est pas encore jouable. Il est prévu pour un second lot.
-- La dissimulation des objets autres que les armes est lue sur la valeur saisie dans la fiche, car le système ne la calcule que pour les armes.
 
 Voir aussi : [Token HUD et statuts](Token-HUD-et-statuts), [Stockage et rangement](Stockage-et-rangement), [Limites, Chance, complications](Limites-Chance-et-complications).

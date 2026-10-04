@@ -63,14 +63,26 @@ Le livre ne tranche pas ces points ; le système applique ces choix, tous confor
 4. **Ingestion** : le livre la dit « plus lente » sans chiffre ; la rapidité reste celle que le MJ saisit.
 5. **Nausée** : la neutralisation de 3 tours et le doublement des malus de blessure courent ensemble ; deux Nausées ne se cumulent pas.
 6. **Paralysie** : seules les actions physiques sont bloquées ; la Matrice et l'astral restent possibles.
-7. **Antitoxine** _(Chrome Flesh, p. 154)_ : prévue pour un lot suivant.
+7. **Antitoxine** : le livre ne dit pas si deux antitoxines se cumulent ; le système retient **le plus haut indice**, en attendant l'arbitrage de DjamZ.
+
+## Antitoxine
+
+Le nanoware **Antitoxine** _(Chrome Flesh, p. 154)_ réduit la Puissance des toxines de son indice. Si la Puissance tombe sous 1, la toxine n'a plus aucun effet.
+
+**Le préparer.** Sur l'implant, ajoutez un effet de catégorie **Propriétés spéciales**, cible **Antitoxine**, valeur égale à l'indice. L'effet ne compte que si l'implant est **actif**.
+
+**En jeu**, l'indice est retiré de la Puissance **avant** le test de résistance, après les doses. Le titre de la fenêtre l'indique : « Encaisser Narcojet [11E] (Antitoxine −4) ».
+
+Quand la Puissance tombe à 0, le jet a lieu quand même, puisque des doses ajoutées dans la fenêtre peuvent la faire remonter. La carte affiche alors **« Neutralisée par l'antitoxine : aucun effet »**, sans dommage ni statut.
+
+La division de la durée des drogues et de l'alcool, prévue par la même règle, n'est pas automatisée.
 
 ## Défauts anciens corrigés
 
 - Une pénétration plus forte que la protection se changeait en **bonus** (pénétration −6 contre une protection 2 donnait +2 dés) ; elle annule désormais le bonus, sans plus.
 - Avec une toxine personnalisée, **Appliquer l'effet** échouait sans rien poser (ni effets, ni dommages) : le nom de l'effet était cherché dans la liste du livre.
+- Une toxine qui porte à la fois **Nausée et Paralysie** posait deux états « Incapable d'agir ». Elle n'en pose plus qu'**un seul**.
 
 ## Limites connues
 
-- Une toxine qui porte à la fois **Nausée et Paralysie** peut poser deux états « Incapable d'agir » (défaut ancien, hors de ce lot).
-- L'**antitoxine** et les implants qui réduisent la Puissance ne sont pas encore automatisés.
+- Les implants autres que l'antitoxine qui réduisent la Puissance ne sont pas automatisés.
