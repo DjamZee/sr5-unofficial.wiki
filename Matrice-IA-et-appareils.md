@@ -48,7 +48,8 @@ Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** qu
 ## Véhicules et drones asservis
 
 - **Indice d'appareil = indice d'Autopilote**, pour tous les véhicules et pas seulement les drones : « les autopilotes ont un indice indiqué par l'Indice d'appareil » _(SR5 p. 271)_. Une voiture asservie ne se défend donc plus avec un indice fixe de 2.
-- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones dont le **sans-fil est allumé** : asservis au PAN, ils se défendent avec le maître ; sinon, avec leur propre indice _(p. 270)_. Un véhicule hors ligne n'est pas proposé (la fiche n'a pas encore de bascule du sans-fil pour un véhicule). Les dommages matriciels infligés à une IA s'annoncent par une notification lisible.
+- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones dont le **sans-fil est allumé** : asservis au PAN, ils se défendent avec le maître ; sinon, avec leur propre indice _(p. 270)_. Un véhicule hors ligne n'est pas proposé. Les dommages matriciels infligés à une IA s'annoncent par une notification lisible.
+- **Bascule du sans-fil d'un véhicule** _(SR5 p. 165 et 167)_ : dans l'onglet Équipement, chaque ligne du bloc « Véhicules & drones » porte l'icône sans-fil, comme les armes et les armures (pleine = allumé, grisée = éteint). Un clic l'allume ou l'éteint et décompte l'action : gratuite avec une IND, simple sans IND si le réglage « Exiger une IND pour basculer le wifi en action gratuite » est coché ; toujours gratuite s'il ne l'est pas. Éteint, le véhicule disparaît de la défense matricielle ; rallumé, il y revient. La bascule n'est pas encore reliée au drone déployé sur la carte, et la ligne n'affiche pas l'état « briqué ».
 - **Électricité** : un drone court-circuite et encaisse la moitié des dommages physiques en dommages matriciels ; un véhicule, non _(SR5 p. 173)_.
 
 ## Brouillage

@@ -13,6 +13,7 @@ _Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
 ### Ajouts
 
 - **Bandeau « Deck non configuré »** — onglet Matrice, tant que la collection d'attributs du cyberdeck actif n'est pas entièrement répartie _(p. 229)_. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils).
+- **Bascule du sans-fil d'un véhicule** — icône sans-fil sur la ligne du véhicule, onglet Équipement, au même coût que pour les autres appareils _(p. 165 et 167)_ : un véhicule éteint peut revenir dans la défense matricielle. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils).
 
 ---
 
