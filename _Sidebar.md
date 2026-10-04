@@ -25,6 +25,7 @@
 
 **Combat**
 - [Initiative](Tracker-d-initiative)
+- [Course](Course)
 - [Portées et couvert](Portees-couvert-environnement)
 - [Arts martiaux](Arts-martiaux)
 - [Lutte](Lutte)
