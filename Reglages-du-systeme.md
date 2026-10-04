@@ -64,6 +64,15 @@ Ces valeurs chiffrent les règles d'achat et de revente du Livre de base. Les d�
 | **Part payée par un contact** | 5 % | Pourcentage du prix listé que paie un contact, **par point de Loyauté**. |
 | **Réserve de dés de l'acheteur** | 6 | Dés avec lesquels l'acheteur négocie. Le livre n'en donne pas : c'est à la table de le fixer. |
 
+### Rayons, acheteurs et gammes _(après la djamz.10)_
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Boutique : rayons et acheteurs** (bouton _Configurer la boutique_) | tout est vendu ; acheteurs = personnages joueurs | Coche les compendiums vendus (un compendium ajouté plus tard est vendu d'office) et choisit qui peut acheter : les personnages joueurs, un dossier d'acteurs (sous-dossiers compris), la case « Peut acheter », ou le dossier ou la case. |
+| **Boutique : gamme gamma (Chrome Flesh p. 74)** | décoché | Propose le gammaware à l'achat, jamais en mode création. |
+| **Boutique : GreyWare (Better Than Bad p. 142)** | décoché | Propose la GreyWare, pour le cyberware seul, création comprise. |
+| **Mode création** (case dans la boutique) | décoché | **Réglage de monde, réservé au MJ** (arbitrage de DjamZ) : ajoute sans débiter. Avant, chaque joueur le cochait pour lui-même ; l'ancienne valeur est oubliée à la mise à jour. |
+
 ---
 
 ## Compendiums de référence (monde)

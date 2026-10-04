@@ -10,13 +10,64 @@ Quand le navigateur est ouvert, une barre en haut réunit tout ce qui concerne l
 
 | Élément | Rôle |
 |---|---|
-| **Acheteur** | Le personnage qui paie. Un joueur ne voit que ses personnages, le MJ voit toute la table. |
+| **Acheteur** | Le personnage qui paie. Un joueur ne voit que les personnages dont il est **propriétaire**, le MJ voit tous les acheteurs (voir [Qui peut acheter](#qui-peut-acheter)). |
 | **Solde** | Les nuyens réellement disponibles : total des gains moins le total des dépenses. |
 | **Contact** | Le contact qui fait la recherche, s'il y en a un. |
 | **Réserve** / **Limite** | Pour forcer les valeurs du test, quand la situation les impose. |
 | **Surcoût** | Combien on accepte de payer en plus (voir plus bas). |
 | 💰 **Revendre** | Ouvre la fenêtre de revente. |
-| **Mode création** | Ajoute sans débiter ni tester. |
+| **Mode création** | Ajoute sans débiter ni tester. Case du **MJ seul**, valable pour toute la table ; un joueur voit seulement l'étiquette quand il est actif. |
+| **Équiper** | MJ seul : pose n'importe quel objet sur n'importe quel acteur (voir plus bas). |
+
+---
+
+## Ce que la boutique vend _(après la djamz.10)_
+
+- **Les rayons** : le MJ choisit les compendiums vendus dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur, sans bouton d'achat.
+- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
+- **Interdit à la vente / prototype** : dans le menu ⋮ de la fiche d'un objet, le MJ peut le retirer de la vente (le compendium doit être déverrouillé). Les joueurs ne le voient plus ; le MJ le voit, marqué, sans bouton d'achat, et peut toujours le poser en mode Équiper.
+
+## Qui peut acheter
+
+Le MJ choisit dans le même menu :
+
+| Choix | Acheteurs |
+|---|---|
+| Les personnages joueurs (défaut) | Tous les personnages de type PJ |
+| Le dossier | Les acteurs du **dossier des personnages joueurs**, sous-dossiers compris |
+| La case « Peut acheter » | Les acteurs où le MJ l'a cochée (menu ⋮ de la fiche d'acteur : PNJ, créature, drone…) |
+| Le dossier ou la case | L'un ou l'autre |
+
+Dans tous les cas, **un joueur ne voit que les acteurs dont il est propriétaire**. La règle est revérifiée au moment de payer : une carte de Disponibilité encaissée plus tard pour un acteur sorti des acheteurs est refusée.
+
+## Le mode Équiper (MJ)
+
+Case **Équiper** de la barre d'achat : la liste des destinataires devient **tous les acteurs du monde**. La pose est **gratuite et sans transaction**, sans test ; prototypes et toutes les gammes sont permis. Un message, visible du MJ seul, garde la trace de la pose.
+
+## Les gammes d'implants (SR5 p. 454)
+
+Sur chaque ligne de cyberware ou de bioware, un sélecteur de gamme. Le prix, la Disponibilité (avec sa lettre **R** ou **P**) et l'Essence affichés suivent la gamme choisie, et l'implant posé la porte : sa fiche calcule le reste.
+
+| Gamme | Essence | Disponibilité | Prix | Source |
+|---|---|---|---|---|
+| Occasion | ×1,25 | −4 | ×0,75 | SR5 p. 454 |
+| Standard | ×1 | — | ×1 | SR5 p. 454 |
+| Alphaware | ×0,8 | +2 | ×1,2 | SR5 p. 454 |
+| Betaware | ×0,7 | +4 | ×1,5 | SR5 p. 454 |
+| Deltaware | ×0,5 | +8 | ×2,5 | SR5 p. 454 |
+| Gamma _(option)_ | ×0,4 | +12 | ×5 | Chrome Flesh p. 74 |
+| GreyWare _(option, cyberware seul)_ | ×0,75 | — | ×1,3 | Better Than Bad p. 142 |
+
+- **Mode création** : seulement occasion, standard et alphaware (p. 454), plus la GreyWare si l'option est cochée (le livre l'autorise). **Jamais de gamma** (arbitrage de DjamZ).
+- **Indices d'appareil** : le livre ne les donne pas pour les deux options. Gamma vaut **6**, GreyWare **2** (arbitrage de DjamZ). L'absence de sans-fil de la GreyWare n'est pas automatisée.
+
+### La GreyWare sur un Éveillé (BTB p. 142)
+
+« En plus de la perte de Magie due à la réduction d'Essence, les personnages Éveillés perdent un point de Magie supplémentaire ainsi qu'une réduction d'un point de leur maximum de Magie, par implant GreyWare installé. »
+
+- Avant l'achat (ou la pose en mode Équiper), une **confirmation** rappelle la pénalité ; on peut annuler.
+- **−1 Magie par implant GreyWare** est appliqué **automatiquement**, en plus de la perte due à l'Essence (ligne « GreyWare (BTB p. 142) » dans le détail de la Magie). Retirer l'implant rend le point. Cela vaut aussi pour un implant passé en GreyWare à la main sur la fiche.
+- **Le maximum de Magie n'est pas suivi par le système** : ce −1-là est à **reporter à la main**.
 
 ---
 
