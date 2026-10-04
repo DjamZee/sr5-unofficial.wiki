@@ -82,7 +82,7 @@ Les relances qui suivent le jet tiennent compte de la complication :
 - Dans un **test étendu**, chaque jet a sa propre complication, et un échec critique **met fin au test** : le bouton « Nouveau jet » disparaît _(p. 51)_.
 - **Premiers soins et guérison** : un échec critique inflige 1D3 cases, tirées **une seule fois** — relancer par la Chance ne les retire pas à nouveau. Un échec critique de guérison ne soigne rien, et l'intervalle de guérison n'est doublé qu'une fois _(p. 207-208)_.
 
-- Dans un **test étendu**, chaque **Nouveau jet** repart de la réserve de base moins un dé par jet déjà fait : les dés de Chance d'un jet précédent ne sont pas relancés. La Chance d'un jet se lit sur **ce jet seul** : Repousser les limites ne compte pas les succès gardés des jets précédents.
+- Dans un **test étendu**, chaque **Nouveau jet** repart de la réserve de base moins un dé par jet déjà fait. Repousser les limites ne se dépense qu'au **premier** jet : la Chance entre alors dans la réserve de départ et suit tous les jets du test, sans nouvelle dépense _(depuis la djamz.9)_.
 - Si Repousser les limites efface l'échec critique d'un test étendu, le test **rouvre** et le bouton « Nouveau jet » revient. En guérison, un échec critique sur un jet ultérieur garde les cases soignées par les jets précédents, et chaque complication continue de compter un intervalle de plus jusqu'à la fin du test _(p. 208)_.
 
 > **Depuis la djamz.8.** Avant cela, un échec critique effacé par la Chance laissait le test étendu clos, le doublement d'intervalle d'une complication se perdait au jet suivant, et les dés de Chance d'un jet étaient relancés aux jets suivants.
