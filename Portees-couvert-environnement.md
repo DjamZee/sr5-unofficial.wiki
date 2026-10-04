@@ -48,6 +48,12 @@ Conséquence pratique : **les portées d'un même arc changent selon qui le tien
 
 Le palier de portée alimente aussi le réglage de **dispersion** : il modifie les dommages, la limite et la réserve de défense de la cible. Un shotgun change donc de comportement quand la cible change de palier.
 
+**Sans réglage choisi, une arme est en petite dispersion** — celle qu'affiche sa fiche. Le livre ne donne pas de défaut _(p. 182)_ : c'est une décision du meneur. _(djamz.9)_
+
+### Arcs et armes de jet
+
+Tirer à l'arc ou lancer une arme est une **action simple** _(p. 166-167)_, et ne cumule **aucun recul progressif** : le recul est celui des armes à feu _(p. 177-180)_. _(djamz.9)_
+
 ---
 
 ## Mêlée : l'allonge se compte en cases
@@ -103,6 +109,8 @@ Ce qui s'applique dépend de l'action :
 | Mêlée | Visibilité, lumière, éblouissement — **pas le vent** |
 | Perception visuelle | Visibilité, lumière, éblouissement |
 
+**La portée se cumule avec l'environnement.** « Notez que la portée est un modificateur environnemental » _(p. 176)_ : seule la condition la plus pénalisante compte, un cran plus haut si plusieurs sont aussi sévères. La fenêtre de jet garde la ligne **Environnement** et affiche une ligne **Portée (cumulée avec l'environnement)** qui ne donne que ce que la portée ajoute. Exemples : portée moyenne (−1) dans un brouillard modéré (−3) donne −3 et non −4 ; portée moyenne dans un brouillard léger, deux conditions légères à égalité, donne −3 et non −2. _(djamz.9)_
+
 Les visions du personnage atténuent ces malus : voir [Types de vision](Types-de-vision).
 
 > **Sur la version alpha, la mêlée ignore l'éblouissement.** Une modification en attente restreint la mêlée à la visibilité et à la lumière seules. La table du livre n'ayant qu'**une** colonne « Lumière / **Éblouissement** » _(p. 176)_, cette restriction fait perdre l'éblouissement en mêlée — un combattant pris dans un flashbang ne subit plus rien. C'est en cours de discussion ; si votre alpha se comporte ainsi, c'est pour cette raison.
@@ -120,6 +128,8 @@ Un sort de zone, une grenade ou un lanceur posent un **gabarit** sur la carte. L
 
 Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celles d'une arme de jet.
 
+**Sorts de zone indirects** — ils se lancent avec un seuil de 3 et dévient comme une grenade quand le seuil est manqué : voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort). _(djamz.9)_
+
 **Le rayon du gabarit est celui du livre**, exprimé en mètres : le rayon de souffle de la grenade, ou la Puissance du sort pour un sort de zone _(p. 282)_. Il est dessiné à la bonne taille quelle que soit l'unité de votre scène.
 
 **Et une grenade qui rate son point de chute dévie du nombre de mètres que la table de déviation donne** _(p. 183)_ — pas d'autant de cases. Sur une grille à 1,5 m, une déviation de 3 mètres déplace le gabarit de deux cases.
@@ -136,12 +146,16 @@ Ce seuil n'est pas une valeur héritée : c'est celui de l'action **« Brouiller
 
 > **Le brouilleur que l'on achète, lui, n'a pas de rayon fixe.** C'est une autre règle _(p. 443)_ : il génère un bruit égal à son **Indice d'appareil**, réduit de 1 tous les 5 mètres en sphère, ou tous les 20 mètres pour un brouilleur directionnel (cône de 30°). Sa portée dépend donc de son indice — un indice 6 en sphère s'éteint à 30 mètres, un indice 1 à 5 mètres. Le rayon de 100 m ne s'y applique pas. Les murs, eux, sont laissés « à la discrétion du meneur de jeu » : le système ne les prend pas en compte.
 
+Le signe est corrigé : le brouillage **ajoute** ses succès au bruit _(p. 239)_, et il s'applique sur la scène du brouilleur quelle que soit la scène affichée par le meneur. ⚠️ Un brouillage lancé avant l'alpha djamz.9 garde l'ancien signe jusqu'à son arrêt : **arrêtez-le et relancez-le**.
+
 *Sur une scène dessinée à 1,5 m la case, aucune position ne tombe exactement sur 100 mètres — on passe de 99 à 100,5. La question de la borne ne se pose donc qu'aux échelles où 100 est un multiple de la case.*
 
 ---
 
 ## Voir aussi
 
+- [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort)
+- [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils)
 - [Anatomie d'un jet](Anatomie-d-un-jet)
 - [Modificateurs de jet](Modificateurs-de-jet)
 - [Configuration de scène](Configuration-de-scene)

@@ -1,0 +1,56 @@
+# Sorts de zone, résistance et contresort
+
+Ce que l'alpha automatise quand un sort couvre une zone, quand une cible lui résiste et quand un focus de Contresort entre en jeu. Pages du Livre de base (SR5). _(djamz.9)_
+
+## Sorts de zone indirects : seuil et déviation
+
+Un sort de Combat indirect de zone se lance comme une grenade : **Lancement de sorts + Magie [Puissance] (3)**, avec une déviation de 2D6 mètres _(p. 285, renvoi aux grenades p. 182-183)_. Une préparation alchimique de zone suit la même règle _(p. 307)_.
+
+| Succès du lanceur | Ce qui se passe |
+|---|---|
+| 0 | Le sort échoue, rien ne part (décision du meneur). |
+| 1 ou 2 (seuil manqué) | Le sort **dévie** et explose quand même, à VD = Puissance. Pas de test de défense. La carte porte le bouton **Déviation** de la grenade : 2D6 m moins les succès, direction tirée, et c'est le gabarit de ce lancer qui bouge. |
+| 3 ou plus | La cible se défend normalement (Réaction + Intuition, comme contre une attaque à distance) ; VD = Puissance + succès excédentaires au-delà du seuil. |
+
+Une carte de sort qui n'a posé aucun gabarit n'emprunte plus celui d'un autre lancer : elle prévient (« Aucun gabarit posé pour ce sort de zone »).
+
+## Préparations de zone
+
+Le rayon d'une préparation de zone est son **Potentiel**, en mètres, et une préparation de détection porte à Puissance × Puissance (× 10 en portée étendue) — quel que soit le porteur, même un profane _(p. 309)_.
+
+## Gabarits et scènes
+
+- Un gabarit ne compte que sur **sa** scène : fumée, bruit matriciel et champ magique d'un gabarit ne suivent plus un acteur lié sur les autres scènes.
+- La défense se mesure sur la scène du lancer, même si le défenseur regarde une autre scène.
+- Un gros jeton est mesuré depuis sa case la plus proche.
+- **Deux gabarits du même sort** : un jeton garde l'effet tant qu'un des gabarits le couvre ; supprimer l'un ne retire que sa propre copie.
+- L'**aperçu** d'un gabarit (avant de le poser) ne donne plus aucun effet.
+
+> **Pour un acteur lié, la scène est celle du canevas.** Un acteur lié est un seul document pour tous ses jetons : le système prend la scène affichée. Si le meneur regarde une autre scène, le bruit et le champ magique du gabarit ne sont pas comptés pour lui à ce moment-là.
+
+> ⚠️ **Pas de migration pour les gabarits d'avant cette alpha.** Un acteur déjà dans un gabarit garde son ancien bruit (au signe faux) tant que le gabarit existe, et les effets orphelins laissés par d'anciens aperçus restent. Supprimez le gabarit et reposez-le ; retirez les orphelins à la main.
+
+## Résister à un sort de zone
+
+Un jeton qui entre dans la zone d'un sort résisté est invité à résister **une seule fois par lancer**. Ses déplacements dans la zone ne rouvrent plus la demande ; elle revient s'il sort de tous les gabarits du sort puis rentre.
+
+> **Dialogue de résistance fermé sans lancer les dés** : rien n'est redemandé tant que le jeton reste dans la zone. Passez par le bouton **Résister au sort** de la carte du lancer.
+
+## Focus de Contresort
+
+Un focus de Contresort ajoute sa Puissance aux tests de Contresort et à la réserve de **Défense contre sorts** _(p. 323)_.
+
+- **Seul le plus puissant compte** : plusieurs focus de Contresort ne s'additionnent pas.
+- **La catégorie est à vérifier à la main.** Le livre réserve le bonus aux sorts de la catégorie du focus, mais la réserve de défense ne connaît pas la catégorie du sort : le focus s'applique toujours. Si la catégorie ne colle pas, le meneur retire le bonus dans la fenêtre de jet (décision du meneur).
+
+## Esprits
+
+- Le **veilleur** liste **Manifestation** parmi ses pouvoirs de base _(p. 301)_. Le Mégapack 2.0.14 livre l'objet pouvoir « Manifestation » _(p. 317)_ ; le compendium officiel ne l'a pas. Limite connue : en réglage automatique des pouvoirs de créature, le système ne lit que le compendium officiel. Glissez l'objet du Mégapack sur la fiche du veilleur.
+- **Homoncule** et **esprit de boue** retrouvent leurs pouvoirs (leurs noms étaient mal orthographiés). L'homoncule suit son bloc de la p. 301, Charisme 3.
+
+## Voir aussi
+
+- [Façonnage de sorts](Faconnage-de-sorts)
+- [Rituels](Rituels)
+- [Portées, couvert et environnement](Portees-couvert-environnement)
+- [Configuration de scène](Configuration-de-scene)

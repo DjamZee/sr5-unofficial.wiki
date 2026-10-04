@@ -20,7 +20,7 @@ Les modes _Vision dans le noir_, _Monochrome_, _Sens des vibrations_ et _Amplifi
 
 ### L'aspect de la vision nocturne
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Avant cela, sur une scène éclairée par sa **lumière globale**, la vision nocturne paraissait **éblouie** : toute la scène plus claire qu'en plein jour, les couleurs délavées, et **aucune teinte verte**. Le mode de vision surexposait l'éclairage (mesuré : luminosité moyenne 79 contre 67 en plein jour). Le mode d'origine de Foundry, _Amplification de lumière_, faisait la même chose.
+> **Depuis la djamz.8.** Avant cela, sur une scène éclairée par sa **lumière globale**, la vision nocturne paraissait **éblouie** : toute la scène plus claire qu'en plein jour, les couleurs délavées, et **aucune teinte verte**. Le mode de vision surexposait l'éclairage (mesuré : luminosité moyenne 79 contre 67 en plein jour). Le mode d'origine de Foundry, _Amplification de lumière_, faisait la même chose.
 
 Le livre dit seulement que la vision nocturne permet de **voir normalement** sous une lumière faible, et qu'elle traite la lumière partielle et faible comme la pleine lumière _(Livre de base, p. 177 et p. 447)_. C'est tout ce que fait le système par défaut : la pénombre devient de la pleine lumière, en couleurs naturelles.
 
@@ -34,7 +34,7 @@ Une limite de Foundry, qui vaut pour toutes les visions teintées : **la teinte 
 
 Un jeton reçoit la vision que le personnage a **allumée** sur sa fiche. S'il n'a rien allumé, il voit **normalement** — posséder une vision n'est pas s'en servir.
 
-> ⚠️ **À partir de la djamz.8** — autrement dit : **pas encore dans l'alpha que vous jouez.** Ce qui suit dans cette section, et le paragraphe « Ce que le métatype donne vraiment », n'y sont pas. Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
+> **Depuis la djamz.8.** Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
 
 Le métatype ne pose donc plus la vision tout seul : il **donne** la vision, et le joueur l'allume quand il en a besoin.
 
@@ -80,9 +80,9 @@ La première ligne, **Vision naturelle**, est toujours là : elle éteint tout e
 
 Basculer vers ou depuis la Perception astrale coûte une **action simple** (changement de perception).
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
+> **Depuis la djamz.8.** Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
 
-> ⚠️ **À partir de la djamz.8** — pas encore dans l'alpha que vous jouez. **Tous les jetons** d'un personnage lié suivent désormais, **sur toutes les scènes**, y compris celles qui ne sont pas affichées. Avant cela, seul le premier jeton de la scène affichée changeait : un second jeton du même personnage restait en vue ordinaire, portée 0, aveugle dans le noir, et un jeton posé sur une autre scène ne bougeait pas. Un jeton **non lié** ne suit que sa propre fiche.
+> **Depuis la djamz.8.** **Tous les jetons** d'un personnage lié suivent désormais, **sur toutes les scènes**, y compris celles qui ne sont pas affichées. Avant cela, seul le premier jeton de la scène affichée changeait : un second jeton du même personnage restait en vue ordinaire, portée 0, aveugle dans le noir, et un jeton posé sur une autre scène ne bougeait pas. Un jeton **non lié** ne suit que sa propre fiche.
 
 ---
 
@@ -113,5 +113,7 @@ Chaque vision porte à une certaine distance dans le noir. Ces distances sont de
 | Vision thermographique | 30 m | **Le livre ne donne aucune portée.** 30 m est un choix de confort de table, à changer librement. |
 | Vision ultrasonique | 50 m | Le livre _(p. 176 et p. 449)_. |
 | Perception astrale | 300 m | Valeur du système, inchangée. |
+
+**Ces portées sont en mètres**, et le jeton les reçoit converties dans l'unité de sa scène : sur une scène en pieds, 50 m d'ultrasons ne deviennent plus 50 pieds. Les jetons posés avant cette correction sont remis à la bonne portée quand le meneur affiche leur scène ; une portée tapée à la main n'est pas touchée. _(djamz.9)_
 
 Un senseur à ultrasons ne voit pas à travers le verre _(p. 449)_ ; Foundry ne sait pas faire cette différence, elle reste à votre arbitrage.

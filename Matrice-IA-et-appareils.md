@@ -1,0 +1,67 @@
+# Matrice : IA, appareils et véhicules
+
+Ce que l'alpha automatise pour les intelligences artificielles, les appareils détruits et les véhicules asservis. Les pages citées sont celles du Livre de base (SR5) et de _Data Trails_ (DT). _(djamz.9)_
+
+## Les IA
+
+Une IA est une fiche de personnage dont la **Profondeur** est active.
+
+### Programmes actifs : un plafond
+
+Le livre ne fixe aucun plafond propre aux IA ; le meneur a tranché :
+
+- **IA chargée sur un appareil** : au plus **Profondeur × 2** programmes actifs, et jamais plus que les emplacements de l'appareil — le plus petit des deux.
+- **IA hors appareil** : **aucun** programme. « Une IA sans appareil […] ne peut charger aucun programme » _(DT p. 157)_. La fiche l'indique.
+
+Dépasser le plafond n'est pas bloqué : la fiche affiche un avertissement (« Plafond de programmes actifs dépassé ») et le meneur arbitre.
+
+### Changer d'appareil : les marks restent derrière
+
+Quand une IA se charge sur un autre appareil, les marks posées sur elle **restent sur l'ancien appareil** (ou sur l'ancien persona). Elles ne sont ni transférées, ni effacées, et le nouvel appareil n'en porte aucune. C'est une façon de fuir propre aux IA (décision du meneur).
+
+Si l'IA redevient sans appareil, elle **retrouve** les marks restées sur son ancien persona.
+
+Se charger sur un appareil ne redémarre pas non plus le persona : seul un redémarrage (par un hacker ou par l'IA elle-même) touche aux marks.
+
+### Hors appareil
+
+- **Défense** : la Volonté ou l'Intuition, selon le réglage de monde **IA hors appareil : attribut de défense** (par défaut, la plus haute des deux) — y compris contre une CI _(DT p. 157)_.
+- **Pas de redémarrage** : il n'y a rien à redémarrer. Le bouton disparaît ; l'IA doit d'abord se charger sur un appareil _(DT p. 157)_.
+
+### Appareil grillé : l'IA est dissipée
+
+Une IA partage le moniteur matriciel de son appareil. Quand il est plein, l'appareil grille et l'IA est **dissipée** : elle reçoit le statut Mort, sans carte de choc d'éjection _(DT p. 161)_. Le dommage peut venir d'un joueur : le meneur connecté applique le statut.
+
+Restent à faire à la main : la résistance au surplus, la perte d'Essence et de Profondeur _(DT p. 161)_.
+
+## Appareils
+
+- **Un appareil ne grille que quand son moniteur matriciel est plein** _(SR5 p. 229)_. Jusqu'ici, la première case suffisait.
+- **Choc d'éjection** : un hacker en RV dont le deck grille est éjecté et reçoit sa carte de choc d'éjection _(SR5 p. 229 et 231)_.
+- **Appareil supprimé entre l'attaque et le clic** : la défense, la résistance ou les dommages ne partent pas, avec un avertissement. Les dommages ne retombent plus sur un autre appareil.
+
+### Actions de propriétaire
+
+Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** quand le personnage a créé l'appareil ou le drone visé. Pour tout autre personnage, un avertissement s'affiche et le meneur arbitre ; rien n'est bloqué.
+
+## Véhicules et drones asservis
+
+- **Indice d'appareil = indice d'Autopilote**, pour tous les véhicules et pas seulement les drones : « les autopilotes ont un indice indiqué par l'Indice d'appareil » _(SR5 p. 271)_. Une voiture asservie ne se défend donc plus avec un indice fixe de 2.
+- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones connectés.
+- **Électricité** : un drone court-circuite et encaisse la moitié des dommages physiques en dommages matriciels ; un véhicule, non _(SR5 p. 173)_.
+
+## Brouillage
+
+Brouiller des signaux **ajoute** ses succès à l'indice de bruit _(SR5 p. 239)_ ; il les retranchait. Le brouillage s'applique sur la scène du brouilleur, quelle que soit la scène qu'affiche le meneur.
+
+> ⚠️ Un brouillage lancé **avant cette alpha** garde l'ancien signe jusqu'à son arrêt : arrêtez-le et relancez-le.
+
+## I Am the Firewall
+
+Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Limite connue : un meneur qui change le tour à la main dans le tracker (clic sur un combattant, tour précédent) ne le retire pas.
+
+## Voir aussi
+
+- [Configuration de scène](Configuration-de-scene) — bruit matriciel
+- [Réglages du système](Reglages-du-systeme)
+- [Tracker d'initiative](Tracker-d-initiative)

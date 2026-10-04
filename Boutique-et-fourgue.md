@@ -37,6 +37,8 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
 - **Échec** : il faut attendre deux fois le délai avant de réessayer.
 
+Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur). _(djamz.9)_
+
 ### Le surcoût
 
 Payer plus, c'est chercher mieux : chaque tranche de **25 %** du prix ajoutée donne **un dé** au test, jusqu'à **+12 dés** (soit quatre fois le prix). Ces deux chiffres sont des [réglages du monde](Reglages-du-systeme#boutique-et-revente-monde).

@@ -26,11 +26,16 @@
 **Combat**
 - [Initiative](Tracker-d-initiative)
 - [Portées et couvert](Portees-couvert-environnement)
+- [Arts martiaux](Arts-martiaux)
+
+**Matrice**
+- [IA, appareils et véhicules](Matrice-IA-et-appareils)
 
 **Magie et Résonance**
 - [Façonnage de sorts](Faconnage-de-sorts)
 - [Types d'esprit](Types-d-esprit-personnalises)
 - [Rituels](Rituels)
+- [Sorts de zone et contresort](Sorts-de-zone-et-contresort)
 
 **Outils du MJ**
 - [Vue d'ensemble](Outils-du-MJ)

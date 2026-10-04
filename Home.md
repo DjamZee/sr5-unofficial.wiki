@@ -49,10 +49,13 @@ Ce wiki est la documentation de référence du système : il explique comment in
 ### 5. Combat
 - [Tracker d'initiative](Tracker-d-initiative)
 - [Portées, couvert et environnement](Portees-couvert-environnement)
+- [Arts martiaux](Arts-martiaux)
+- [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils)
 
 ### 6. Magie et Résonance
 - [Types d'esprit personnalisés](Types-d-esprit-personnalises)
 - [Rituels](Rituels)
+- [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort)
 
 ### 7. Outils du MJ
 - [Outils du MJ](Outils-du-MJ) — vue d'ensemble
