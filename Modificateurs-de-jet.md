@@ -85,7 +85,32 @@ Défense **active** ou **totale**, options propres à la défense contre une arm
 ### Véhicules
 Options de percussion, **signature** de la cible pour un tir au capteur.
 
-**Percuter** — la fenêtre du jet demande l'**angle du choc** (par l'arrière, sur le côté, de face ; _sur le côté_ par défaut) et la **Vitesse actuelle** des deux véhicules, pré-remplies depuis leurs fiches et modifiables. Elle affiche la Valeur de Dégâts tirée du tableau des Dommages de Collision _(Rigger 5, p. 179)_ : Vitesse 1-2 → Structure / 2 ; 3-4 → Structure ; 5-6 → × 2 ; 7-8 → × 3 ; 9-10 → × 5 ; 11 et plus → × 10.
+**Percuter** — la fenêtre du jet change selon la cible visée.
+
+- **Contre un véhicule ou un drone** — elle demande :
+  - l'**angle du choc** (par l'arrière, sur le côté, de face ; _sur le côté_ par défaut) ;
+  - la **Vitesse actuelle** des deux véhicules, pré-remplie depuis leurs fiches et modifiable ;
+  - le **mode de déplacement** de chacun.
+
+  Elle affiche la Valeur de Dégâts tirée du tableau des Dommages de Collision _(Rigger 5, p. 179)_ : Vitesse 1-2 → Structure / 2 ; 3-4 → Structure ; 5-6 → × 2 ; 7-8 → × 3 ; 9-10 → × 5 ; 11 et plus → × 10.
+- **Contre un piéton ou un objet** — elle demande l'**allure** du véhicule (marche ou course ; **-3 dés** à la course, _p. 203_). L'allure pré-remplit la **vitesse relative en mètres par tour**, que le MJ peut corriger. Les dégâts suivent le tableau du livre de base _(p. 203-204)_ : 1-10 m → Structure / 2 ; 11-50 → Structure ; 51-200 → × 2 ; 201-300 → × 3 ; 301-500 → × 5 ; 501 et plus → × 10. La vitesse pré-remplie vient de la Vitesse du véhicule, convertie par le tableau de déplacement _(p. 203)_ : 5 m à la marche et 10 m à la course pour une Vitesse de 1, doublés à chaque point.
+
+**Mode de déplacement** _(Rigger 5, p. 184)_ — la Vitesse est multipliée avant le tableau. Le menu est pré-rempli depuis la catégorie de l'objet véhicule d'origine, ou depuis la propulsion secondaire quand elle est active. Sans catégorie connue (un drone créé à la main), il vaut **terrestre**.
+
+| Mode | Multiplicateur | Source |
+|---|---|---|
+| Nautique | × 0,8 | p. 184 |
+| Terrestre | × 1 | p. 184 |
+| Aéronef à rotors | × 3 | p. 184 |
+| Avion à réaction | × 4 | p. 184 |
+| Poussée vectorielle | × 3 | **arbitrage de DjamZ** |
+| Dirigeable | × 1 | **arbitrage de DjamZ** |
+
+Le livre se tait sur la poussée vectorielle et le dirigeable. La p. 179 donne × 3 pour « un avion » ; **DjamZ a retenu le × 4 de la p. 184**, plus détaillé. Le × 0,8 n'est pas arrondi par le livre. **Arbitrage de DjamZ** : arrondi au plus proche, au moins 1 dès que le véhicule avance.
+
+**Vitesse relative nulle** — aucun dégât, ni pour la cible ni pour le véhicule qui percute, même avec des succès excédentaires. La carte l'indique : « Aucun dégât : vitesse relative nulle ».
+
+C'est le **type réel de la cible qui se défend** qui choisit le tableau. Contre un piéton, les succès excédentaires s'ajoutent comme pour une attaque de mêlée, et le véhicule qui percute encaisse la moitié des dégâts tirés du tableau en mètres par tour, lus avec la Constitution du piéton.
 
 > **Depuis la djamz.8.** Percuter suit _Rigger 5_ p. 179, qui met à jour le livre de base. Les dégâts se calculent sur la **Structure du véhicule qui percute**, plus les succès excédentaires. La Vitesse retenue dépend de l'angle : **la différence** des deux Vitesses par l'arrière, **la Vitesse du véhicule qui percute** sur le côté, **leur somme** de face. Le véhicule qui percute résiste à **la moitié** de ces mêmes dégâts (arrondie au supérieur) par l'arrière ou sur le côté, et à **leur totalité** de face. Jusque-là, la vitesse choisie n'atteignait pas la cible (elle encaissait la Structure de l'attaquant + les succès excédentaires, à n'importe quelle vitesse), et l'attaquant encaissait toujours la moitié de dégâts calculés sur la Structure de la cible. Contre une cible qui n'est **pas un véhicule** (un piéton), c'est le livre de base qui s'applique _(p. 204)_ : le véhicule qui percute résiste à la moitié (arrondie au supérieur) des dégâts du tableau lus avec la **Constitution de la cible**, quel que soit l'angle. Le système ne devine pas l'angle d'après l'orientation des jetons : c'est au MJ de le choisir.
 

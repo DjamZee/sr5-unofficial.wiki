@@ -19,6 +19,7 @@ _Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
 
 ### Corrections
 
+- **Percuter** — contre un piéton, les dégâts suivent de nouveau le tableau en mètres par tour, avec l'allure du véhicule (marche ou course, -3 dés à la course) _(p. 203-204)_. Entre véhicules, la Vitesse est multipliée selon le mode de déplacement _(Rigger 5, p. 184)_ ; × 4 pour l'avion à réaction, alors que la p. 179 dit × 3. Les arbitrages de DjamZ comblent les silences du livre : poussée vectorielle × 3, dirigeable × 1, arrondi au plus proche. Une vitesse relative nulle ne fait plus de dégâts. Les angles s'affichent dans l'ordre du livre. Voir [Modificateurs de jet](Modificateurs-de-jet#véhicules).
 - **Briser l'arme** — la fenêtre du test de résistance n'affichait aucune arme, et la carte plantait dès que la VD atteignait la Structure. On choisit de nouveau l'arme et son matériau ; une Structure supérieure à la VD clôt le test, l'arme intacte _(Run & Gun, p. 125 ; Livre de base, p. 198)_. Voir [Modificateurs de jet](Modificateurs-de-jet#attaques-ciblées).
 
 ---
