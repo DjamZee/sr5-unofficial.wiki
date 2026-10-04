@@ -30,6 +30,7 @@
 **Magie et Résonance**
 - [Façonnage de sorts](Faconnage-de-sorts)
 - [Types d'esprit](Types-d-esprit-personnalises)
+- [Rituels](Rituels)
 
 **Outils du MJ**
 - [Vue d'ensemble](Outils-du-MJ)

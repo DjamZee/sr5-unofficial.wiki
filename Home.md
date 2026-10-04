@@ -52,6 +52,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 
 ### 6. Magie et Résonance
 - [Types d'esprit personnalisés](Types-d-esprit-personnalises)
+- [Rituels](Rituels)
 
 ### 7. Outils du MJ
 - [Outils du MJ](Outils-du-MJ) — vue d'ensemble

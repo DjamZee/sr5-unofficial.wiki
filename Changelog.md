@@ -35,6 +35,8 @@ _Version en cours._
 
 - **Watchdog ouvre des actions d'interruption** — un hacker qui tient une mark Watchdog sur sa cible peut lancer **Détraquer** ou **Popup** hors de son tour pour −10 d'initiative, et **Isoler** pour −5 _(Kill Code, p. 45)_. Le choix apparaît dans la fenêtre de jet quand la mark est là et que ce n'est pas son tour, et il est refusé si l'initiative ne suffit pas. Voir [Tracker d'initiative](Tracker-d-initiative).
 
+- **Participants d'un rituel** _(djamz.9)_ — le leader ouvre le rituel par une carte de chat ; les autres magiciens cliquent **Participer** et lancent leur aide (−2 dés hors de la tradition du leader). Au scellement, leurs succès s'ajoutent en dés et relèvent la limite selon le test d'équipe, et chacun résiste ensuite à son propre Drain. Les rituels Adepte restent solitaires, les rituels Contractuels exigent un participant _(Livre de base, p. 51 et 298-299 ; Grimoire des Ombres, p. 122)_. Voir [Rituels](Rituels).
+
 ### Modifications
 
 - **Le coût d'une action d'interruption dépend de l'action.** Le tracker retirait 5 points d'initiative pour toutes ; il retire maintenant le prix propre à chacune — 5 pour la plupart, 10 pour Détraquer et Popup joués sur une mark Watchdog.

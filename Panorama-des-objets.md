@@ -33,7 +33,7 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 | **Sort** | Sorts lancés | Magicien |
 | **Pouvoir d'adepte** | Pouvoirs achetés en points de pouvoir | Magicien |
 | **Focus** | Focus liés | Magicien |
-| **Rituel** | Rituels | Magicien |
+| **Rituel** | Rituels — voir [Rituels](Rituels) | Magicien |
 | **Préparation** | Préparations alchimiques | Magicien |
 | **Métamagie** | Métamagies de l'initié | Magicien |
 | **Tradition** | La tradition magique du personnage — **une seule par personnage** | Magie (latéral) |

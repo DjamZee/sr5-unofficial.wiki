@@ -32,7 +32,7 @@ Le sommaire de l'accueil ne renvoie qu'aux pages qui existent. Celles-ci sont pr
 - **Combat** : Défenses et jets opposés ; Attaque, défense et résistance aux dégâts ; Actions et passes d'initiative ; Gabarits et zones d'effet ; Combat astral et matriciel.
 - **Acteurs** : Esprits, Sprites et Agents ; Véhicules et drones ; Appareils ; Création de personnage.
 - **Objets** : Référence des effets ; Armes, munitions et accessoires ; Armures et protections ; Augmentations et Essence ; Équipement, drogues et focus ; Sorts et pouvoirs d'adepte ; Formes complexes, échos et programmes ; Contacts, qualités, connaissances et SIN.
-- **Magie et Résonance** : Lancer un sort et le Drain ; Invocation et liaison d'esprits ; Rituels et alchimie ; Perception et projection astrale ; Compilation de sprites ; Profondeur, IA et monades.
+- **Magie et Résonance** : Lancer un sort et le Drain ; Invocation et liaison d'esprits ; Alchimie (la page [Rituels](Rituels) existe) ; Perception et projection astrale ; Compilation de sprites ; Profondeur, IA et monades.
 - **Matrice** : Attributs matriciels et cyberdecks ; Marques, cibles et vecteurs ; Actions matricielles et Répercussion ; PANs, réseaux et appareils esclaves ; Réalité virtuelle et biofeedback.
 - **Rigging** : Contrôler un véhicule ou un drone ; Jumping-in et autopilote ; Poursuites et dégâts véhicule.
 
