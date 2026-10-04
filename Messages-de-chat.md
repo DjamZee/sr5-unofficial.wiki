@@ -23,7 +23,7 @@ Chaque dé est affiché et coloré :
 Selon le test, la carte montre la réserve et ses modificateurs, la limite (succès retenus / succès obtenus), le seuil, les infos d'attaque, le Drain, l'invocation, les dégâts matriciels, l'assensement, et les actions consommées.
 
 ### Le résultat
-Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(Échec critique)**.
+Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(Échec critique)**, les termes du livre de base _(p. 47)_. Voir [Limites, Chance et complications](Limites-Chance-et-complications#les-complications).
 
 ---
 

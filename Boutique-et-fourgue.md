@@ -41,6 +41,8 @@ Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé
 
 ### Le surcoût
 
+La réserve d'achat et celles du fourgue sont **celles de la fiche** (compétence, attribut, modificateurs). Une réserve de **0 dé** ne lance aucun test : la carte dit « Test impossible : aucun dé », et le marchandage n'a pas lieu. Une réserve négative s'affiche sur la carte comme **réserve brute**. Une complication demande **plus de la moitié** des dés sur 1 : la moitié pile n'en est pas une _(p. 47)_. Dans le dialogue, une limite laissée vide est la limite calculée, et une réserve imposée à 0 est bien un 0.
+
 Payer plus, c'est chercher mieux : chaque tranche de **25 %** du prix ajoutée donne **un dé** au test, jusqu'à **+12 dés** (soit quatre fois le prix). Ces deux chiffres sont des [réglages du monde](Reglages-du-systeme#boutique-et-revente-monde).
 
 ### Passer par un contact
@@ -66,6 +68,14 @@ Deux façons de se débarrasser d'un objet.
 ### Par un contact — immédiat
 
 Le contact prend la marchandise sur-le-champ, pour **5 % du prix listé multiplié par son indice de Loyauté**. Pas de test, pas de question, moins d'argent. Un contact de Loyauté 3 paie donc 15 % du prix.
+
+La vente arrive dans le chat sous forme de carte. Son bouton **Encaisser la vente** retire l'objet de la fiche et verse le prix, **une seule fois** : le fourgue paie ce qu'il prend, et seulement ça _(SR5 p. 421)_.
+
+- Un double clic, ou le joueur et le MJ qui cliquent en même temps, ne paient pas deux fois.
+- Si l'objet a quitté la fiche depuis que la carte a été postée (donné, détruit, vendu ailleurs), rien n'est payé : la carte affiche « Rien de vendu : l'objet n'était plus là. » Une pile dont il reste moins que la quantité vendue n'est ni retirée ni payée.
+- L'encaissement passe toujours par le **MJ connecté** : un joueur peut donc encaisser une vente que le MJ a postée depuis sa fiche. Sans MJ connecté, un joueur n'encaisse que les ventes qu'il a postées lui-même ; pour les autres, le système le prévient qu'il faut un MJ.
+
+> **Depuis la djamz.8.** Avant cela, la carte payait son total quoi qu'il soit advenu de l'objet, et un double clic payait deux fois.
 
 ### Par soi-même — deux tests
 

@@ -100,17 +100,25 @@ Un stockage dont la case **Peut être posé sur la carte** est cochée porte une
 
 Le sac devient alors un acteur à part entière, avec son propre jeton — de la taille d'une demi-case, et qu'on pousse plutôt qu'il ne marche. Sa fiche s'ouvre comme celle de n'importe qui.
 
-L'icône de reprise, au même endroit, le ramasse : le stockage et son contenu reviennent sur la fiche, chaque objet toujours rangé dedans.
+L'icône de reprise, au même endroit, le ramasse : le stockage et ce qu'il **contient encore** reviennent sur la fiche, chaque objet toujours rangé dedans. Ce que d'autres y ont pris entre-temps ne revient pas.
+
+Les objets ressortent tels qu'ils ont été rangés : une armure portée, rangée dans le sac, ressort **portée**.
+
+> **Depuis la djamz.8.** Avant cela, un sac fouillé puis ramassé rendait à son propriétaire ce qu'un autre venait d'y prendre — l'objet existait alors deux fois, et un créditube certifié doublait son argent. Et une armure portée, rangée dans un sac **posé** au sol, ressortait retirée.
+>
+> **Un sac posé avant la mise à jour** garde ce défaut pour l'armure qu'il contient déjà : elle ressortira retirée. Rééquipez-la à la main sur la fiche ; les sacs posés ensuite n'ont plus ce souci.
 
 ### Fouiller
 
 C'est tout l'intérêt : **n'importe qui peut fouiller un sac trouvé par terre**, pas seulement celui qui l'a posé.
 
-Sur la fiche du stockage posé, une **main** en bout de ligne prend un objet, et une main dans le bandeau prend tout. Ce qui est pris va au personnage dont le **jeton est sélectionné**, et arrive **porté**, pas rangé : on vient de le ramasser.
+Sur la fiche du stockage posé, une **main** en bout de ligne prend un objet, et une main dans le bandeau prend tout. Ce qui est pris va au personnage dont le **jeton est sélectionné**, et arrive **porté**, pas rangé : on vient de le ramasser. L'objet quitte le sac **avant** d'arriver : un double clic sur « Prendre » ne le donne qu'une fois.
 
-> Ouvrez le sac par l'**icône de malle du HUD du jeton**, sous le jeton. Cliquer directement sur le jeton du sac le sélectionnerait, et c'est alors lui qui prendrait tout. Voir [Token HUD et effets de statut](Token-HUD-et-statuts).
+> Ouvrez le sac par l'**icône de malle du HUD du jeton**, sous le jeton. Voir [Token HUD et effets de statut](Token-HUD-et-statuts).
 >
-> Si la sélection ne désigne personne d'utilisable, le système demande **qui prend** plutôt que de deviner.
+> Si la sélection ne désigne personne d'utilisable, le système demande **qui prend** plutôt que de deviner. Ne peuvent pas prendre : un autre stockage, le sac lui-même, un appareil (commlink, deck…), un sprite ou un agent — rien de ce qui n'a pas de mains dans le monde physique. Les drones et les esprits restent proposés.
+>
+> **Depuis la djamz.8.** Avant cela, un commlink ou un deck posé sur la carte était proposé dans « Qui prend ? », parfois coché d'office, et pris pour le preneur s'il était seul sélectionné.
 
 ---
 

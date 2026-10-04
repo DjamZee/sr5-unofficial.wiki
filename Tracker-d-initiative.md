@@ -35,6 +35,20 @@ Ils se décomptent **automatiquement** quand le personnage agit depuis sa fiche 
 
 Vous pouvez aussi cliquer directement sur un compteur pour l'ajuster à la main — le système signale alors que l'ajustement est manuel.
 
+**Simples et complexe sont liées** : par passe, deux actions simples **ou** une action complexe _(Livre de base p. 164)_. Une action simple dépensée retire l'action complexe, et une action complexe retire les deux simples.
+
+Quelques coûts à connaître :
+
+- **Basculer le wifi** d'un appareil est une **action gratuite** _(p. 165)_. Avec le réglage de monde qui exige une IND, il ne l'est que si la case **Relié par IND** du personnage est cochée, une action simple sinon _(p. 167)_.
+- **Redémarrer** son appareil depuis le bouton de la fiche coûte une action complexe. Un redémarrage imposé par une CI n'en coûte aucune.
+- **Résister** à un test opposé n'est pas une action et ne dépense rien.
+
+**Une action qu'on n'a plus.** Par défaut, elle passe quand même : c'est au meneur de faire respecter le décompte. Le réglage de monde **Bloquer une action qu'on n'a plus** la refuse avec un avertissement, sans rien dépenser. Voir [Réglages du système](Reglages-du-systeme).
+
+**Remettre ses actions à neuf** : dans le menu du clic droit sur un combattant, le meneur peut lui rendre toutes ses actions (gratuite, simples, complexe), comme au début d'une passe. Seul le meneur peut le faire.
+
+> **Depuis la djamz.8.** Avant cela, une action simple et une action complexe se décomptaient séparément, basculer le wifi coûtait une action simple, et les compteurs pouvaient passer sous zéro sans que personne ne puisse les remettre à neuf.
+
 ### Ce qui coûte de l'initiative
 
 Certains choix ne coûtent pas une action mais des **points d'initiative**, et le tracker les applique :
@@ -45,6 +59,8 @@ Certains choix ne coûtent pas une action mais des **points d'initiative**, et l
 | Défense active | selon la défense choisie |
 | Action d'interruption | selon l'action — le plus souvent −5, mais −10 pour certaines |
 
+**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10.
+
 Une action d'interruption sert à agir **hors de son tour**, pour couper la manœuvre de quelqu'un d'autre. Le système refuse le choix quand le score d'initiative ne suffit pas à en payer le prix, et il dit lequel des deux chiffres manque.
 
 Le cas des −10 est celui des hackers : une **mark Watchdog** permet de lancer **Détraquer** ou **Popup** en pleine action d'un adversaire, ce qui coûte 10 points d'initiative au lieu des 5 habituels _(Kill Code, p. 45)_. Voir plus bas.
@@ -53,7 +69,7 @@ Le cas des −10 est celui des hackers : une **mark Watchdog** permet de lancer 
 
 ## Chance et initiative
 
-Deux usages de la Chance se déclenchent depuis le tracker :
+Deux usages de Chance se déclenchent depuis le tracker :
 
 - **Prendre l'initiative** — le personnage passe en tête de la passe en cours ;
 - **Blitz** — l'initiative est relancée avec **5d6**.
@@ -85,7 +101,7 @@ Le premier choix reste le type habituel de l'action ; le second la joue en inter
 Trois cas où le choix **n'apparaît pas**, et c'est normal :
 
 - **c'est le tour du hacker** — on n'interrompt que les autres ;
-- **la cible ne porte qu'une mark ordinaire**, obtenue par Pirater à la volée ou Force brute : seule une mark Watchdog ouvre cette possibilité ;
+- **la cible ne porte qu'une mark ordinaire**, obtenue par Hacker à la volée ou Passer en force : seule une mark Watchdog ouvre cette possibilité ;
 - **aucune cible n'est désignée**, ou plusieurs.
 
 Et si l'initiative est trop basse pour payer le prix, le système refuse l'interruption, revient au type d'action normal et dit ce qui manque.

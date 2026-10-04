@@ -40,7 +40,9 @@ Sur une scène en pieds, une cible à 40 pieds est donc résolue à 12 mètres �
 
 > **Les unités reconnues sont le mètre et le pied.** Si vous écrivez autre chose dans le champ — des yards, des kilomètres, un mot à vous — le système considère que la scène est en mètres et ne convertit rien.
 
-La **taille d'une case** reste votre choix. La référence de Shadowrun est **1,5 m (5 ft)** par case ; le système ne l'impose pas et se sert de la valeur que vous avez réglée.
+La **taille d'une case** reste votre choix. La référence de Shadowrun est **1,5 m (5 ft)** par case ; le système ne l'impose pas et se sert de la valeur que vous avez réglée. **Une scène neuve naît à 1,5 m par case** ; les scènes existantes gardent leur réglage.
+
+> **Depuis la djamz.8.** La conversion des unités et la case de 1,5 m par défaut arrivent avec cette version. Avant, toute scène était lue comme si elle était en mètres, et une scène neuve naissait à 1 m par case : toutes les portées y étaient fausses d'un facteur 1,5.
 
 ### Un gabarit n'est plus rétréci à la taille de la carte
 

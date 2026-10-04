@@ -8,6 +8,8 @@ Le système mesure lui-même cette distance sur la grille et en tire les malus. 
 
 ## La distance est celle de votre grille, ramenée en mètres
 
+> **Depuis la djamz.8.** Les versions précédentes lisaient toute scène comme si elle était en mètres.
+
 Le système mesure la distance entre l'attaquant et la cible avec la règle de mesure de Foundry, puis **la ramène en mètres** avant de la comparer à quoi que ce soit — parce que les portées des armes sont écrites en mètres dans le livre _(p. 186)_.
 
 Vous n'avez donc rien à régler : une scène en pieds donne les mêmes paliers qu'une scène en mètres. Une cible à 40 pieds est traitée comme une cible à 12 mètres. Les unités reconnues sont le **mètre** et le **pied** ; si vous écrivez autre chose dans le champ, le système considère que la scène est en mètres — voir [Configuration de scène](Configuration-de-scene).
@@ -64,6 +66,10 @@ Il faut pourtant bien décider qui est à portée sur une carte. La convention d
 
 > **Une cible adjacente est toujours à portée, et chaque point d'Allonge ajoute une case.**
 
+La case en diagonale compte comme adjacente, quelle que soit la règle de diagonale de la scène. Un gros jeton (2×2 et plus) se mesure depuis **la case qu'il occupe la plus proche** de l'autre, et non depuis son coin. Sur une grille hexagonale, on compte en hexagones : les six voisins sont tous au contact.
+
+> **Depuis la djamz.8.** Avant cela, un couteau ne pouvait pas atteindre une cible en diagonale sous certaines règles de diagonale, un jeton 2×2 était refusé quand il touchait sa cible par la droite ou par le bas, et deux des six voisins d'un hexagone étaient jugés trop loin.
+
 | Arme | Portée d'attaque |
 |---|---|
 | Mains nues, couteau (Allonge —) | la case voisine |
@@ -106,16 +112,23 @@ Ce qui s'applique dépend de l'action :
 | Action | Colonnes retenues |
 |---|---|
 | Tir | Visibilité, lumière, éblouissement, **vent**, portée |
+| Défense contre un tir | Visibilité, lumière, éblouissement — **ni le vent ni la portée**, qui ne regardent que le tireur |
 | Mêlée | Visibilité, lumière, éblouissement — **pas le vent** |
 | Perception visuelle | Visibilité, lumière, éblouissement |
 
 **La portée se cumule avec l'environnement.** « Notez que la portée est un modificateur environnemental » _(p. 176)_ : seule la condition la plus pénalisante compte, un cran plus haut si plusieurs sont aussi sévères. La fenêtre de jet garde la ligne **Environnement** et affiche une ligne **Portée (cumulée avec l'environnement)** qui ne donne que ce que la portée ajoute. Exemples : portée moyenne (−1) dans un brouillard modéré (−3) donne −3 et non −4 ; portée moyenne dans un brouillard léger, deux conditions légères à égalité, donne −3 et non −2. _(djamz.9)_
 
-Les visions du personnage atténuent ces malus : voir [Types de vision](Types-de-vision).
+Les visions du personnage atténuent ces malus : voir [Types de vision](Types-de-vision). La défense est calculée avec la vision **du défenseur**, sur la scène où l'attaque a été lancée _(p. 176)_.
 
-> **La mêlée compte l'éblouissement.** Elle retient la visibilité et la lumière _(p. 188)_, et l'éblouissement fait partie de la colonne « Lumière / Éblouissement » de la table _(p. 176)_ : un combattant pris dans un flash subit son malus.
+**La scène lue est celle qui est affichée** à l'écran, celle où se mesurent aussi les distances. Si aucune scène n'est affichée, le jet part sans modificateur environnemental et un avertissement le dit. Si la scène de l'attaque a été supprimée entre-temps, la défense lit la scène affichée, avec un avertissement. Une scène dont l'onglet SR5 n'a jamais été enregistré compte comme « rien » sur chaque ligne.
 
-> Le livre laisse une latitude au meneur _(p. 188)_ : si les deux combattants subissent le même malus, il peut l'ignorer. C'est le réglage de monde **Mêlée : ignorer l'environnement s'il est égal pour les deux**, décoché par défaut : voir [Réglages du système](Reglages-du-systeme).
+> **Depuis la djamz.8.** Avant cela, la défense contre un tir se lançait sans aucun malus d'environnement, même dans le noir complet ; une scène jamais réglée annulait tout l'environnement, obscurité comprise ; et un test de perception visuelle plantait sans fixer son type ni sa limite.
+
+> **Lumière et éblouissement forment une seule colonne** dans la table du livre _(p. 176)_ : le système retient la pire des deux, sans les additionner. La mêlée garde donc l'éblouissement avec la lumière _(p. 188)_ — un combattant pris dans un flashbang le subit aussi au corps à corps.
+>
+> **Depuis la djamz.8.** Avant cela, lumière et éblouissement comptaient comme deux conditions distinctes : une lumière faible sous un éblouissement modéré montait d'une ligne de trop. Et une version intermédiaire faisait perdre l'éblouissement en mêlée.
+
+> Le livre laisse une latitude au meneur _(p. 188)_ : si les deux combattants subissent les mêmes malus, il peut décider de les ignorer et de considérer que ça s'équilibre. C'est un **réglage de monde**, décoché par défaut : **Mêlée : ignorer l'environnement s'il est égal pour les deux**. Coché, le malus de lumière et de visibilité de chacun est calculé avec sa propre vision, puis ignoré des deux côtés s'il est le même. Décoché, il s'applique à tout le monde. Voir [Réglages du système](Reglages-du-systeme).
 
 ---
 
@@ -133,6 +146,20 @@ Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celle
 **Le rayon du gabarit est celui du livre**, exprimé en mètres : le rayon de souffle de la grenade, ou la Puissance du sort pour un sort de zone _(p. 282)_. Il est dessiné à la bonne taille quelle que soit l'unité de votre scène.
 
 **Et une grenade qui rate son point de chute dévie du nombre de mètres que la table de déviation donne** _(p. 183)_ — pas d'autant de cases. Sur une grille à 1,5 m, une déviation de 3 mètres déplace le gabarit de deux cases.
+
+> **Depuis la djamz.8.** Avant cela, la scène était lue comme si elle était en mètres, quelle que soit son unité, et une grenade déviait d'autant de cases que de mètres. Un gabarit plus grand que la carte était aussi raboté : voir [Configuration de scène](Configuration-de-scene#un-gabarit-nest-plus-rétréci-à-la-taille-de-la-carte).
+
+### La déviation
+
+Le bouton **Déviation** de la carte d'attaque déplace le gabarit **du tir en cours**, même si d'autres cercles de la même grenade sont encore sur la carte.
+
+- **La distance** : 1D6 mètres pour une grenade standard, 2D6 pour une grenade aérodynamique, **3D6 pour une grenade tirée au lance-grenades**, moins les succès du lanceur _(p. 183)_.
+- **La direction** se tire au **2D6** sur le diagramme du livre, orienté selon la **ligne de tir** (du tireur vers le point visé) : un 7 part au-delà de la cible, un 2 ou un 12 revient vers le tireur, les autres résultats s'écartent de part et d'autre.
+- Le lance-grenades a son bouton Déviation, et pas de bouton « Se défendre » : on ne se défend pas d'un souffle, on l'encaisse.
+- Seul **celui qui a posé le gabarit**, ou le meneur, peut le dévier ou le retirer : les autres sont prévenus et le bouton reste sur la carte.
+- Si le gabarit a été retiré, l'encaissement du souffle est refusé avec un avertissement : sans gabarit, il n'y a plus de point d'où mesurer la distance. Replacez-le, ou réglez les dommages à la main.
+
+> **Depuis la djamz.8.** Avant cela, la direction se tirait au 1D8 sur une rose des vents fixe, le lance-grenades déviait de 1D6, et après deux lancers c'était le premier cercle qui déviait.
 
 ---
 

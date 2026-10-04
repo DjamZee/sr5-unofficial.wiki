@@ -28,7 +28,7 @@ Chaque case cochée met à jour la réserve en direct. Voir [Modificateurs et di
 Deux boutons en bas :
 
 - **Lancer les dés** — le jet normal ;
-- **Repousser les limites** — la dépense de Chance, quand elle est possible. Voir [Limites, Chance et complications](Limites-Edge-et-glitchs).
+- **Repousser les limites** — la dépense de Chance, quand elle est possible. Voir [Limites, Chance et complications](Limites-Chance-et-complications).
 
 Fermer la fenêtre sans cliquer annule proprement le test : rien n'est dépensé.
 
@@ -60,5 +60,5 @@ Certains tests se relancent jusqu'à atteindre un seuil. La carte de chat propos
 ## Pour aller plus loin
 
 - [Modificateurs et dialogue de jet](Modificateurs-de-jet) — le détail de chaque case à cocher
-- [Limites, Chance et complications](Limites-Edge-et-glitchs) — ce qui plafonne et ce qui déraille
+- [Limites, Chance et complications](Limites-Chance-et-complications) — ce qui plafonne et ce qui déraille
 - [Lire un message de chat](Messages-de-chat) — les boutons de la carte

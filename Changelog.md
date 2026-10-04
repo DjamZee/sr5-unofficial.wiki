@@ -23,7 +23,7 @@ _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Méga
 
 - **La portée se cumule avec l'environnement** _(p. 176)_. Voir [Portées, couvert et environnement](Portees-couvert-environnement).
 - **Dispersion par défaut : petite** (décision du meneur, _p. 182_).
-- **Test étendu** : seule Repousser les limites, au premier jet, ajoutée à la réserve de départ. Voir [Limites, Chance et complications](Limites-Edge-et-glitchs).
+- **Test étendu** : seule Repousser les limites, au premier jet, ajoutée à la réserve de départ. Voir [Limites, Chance et complications](Limites-Chance-et-complications).
 - **Règle des six** : les 1 relancés ne comptent pas pour la complication _(p. 58)_.
 - **IA qui change d'appareil** : ses marks restent sur l'ancien ; elle les retrouve si elle redevient sans appareil.
 - **Véhicules** : Indice d'appareil = indice d'Autopilote _(p. 271)_ ; la défense matricielle propose les véhicules dont le sans-fil est allumé, asservis ou non _(p. 270)_.
@@ -46,9 +46,9 @@ _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Méga
 
 ---
 
-## 13.0.0-alpha.25
+## 13.0.0-djamz.8
 
-_Version en cours._
+_Version en cours, publiée le 4 octobre 2026. Alpha de test bâtie sur la 13.0.0-alpha.25 officielle._
 
 ### Ajouts
 
@@ -63,7 +63,7 @@ _Version en cours._
 
 - **Compendium de référence introuvable** — le MJ est prévenu à l'écran quand un esprit ou un sprite est créé sans aucun pouvoir ni arme, ou quand le compendium désigné n'existe pas. Jusqu'ici, seule la console le disait, et des invocations nues passaient pour un défaut de configuration du type. Voir [FAQ](FAQ).
 
-- **Retour à la vision naturelle** — la fiche porte une ligne _Vision naturelle_ qui éteint toutes les visions spéciales d'un clic. Et les **yeux cybernétiques** sont reconnus par le système : par défaut ils remplacent la vision du métatype, qu'il faut alors racheter comme amélioration _(Livre de base, p. 456)_. Un réglage de monde permet de garder les deux. Voir [Types de vision](Types-de-vision).
+- **Retour à la vision naturelle** — la fiche porte une ligne _Vision naturelle_ qui éteint toutes les visions spéciales d'un clic. Et les **yeux cybernétiques** sont reconnus par le système : comme le veut le livre, ils remplacent la vision du métatype, qu'il faut alors racheter comme amélioration _(Livre de base, p. 96 et 456)_. Un réglage de monde permet à une table de garder les deux. Voir [Types de vision](Types-de-vision).
 
 - **Types de vision** — les modes de vision du jeton sont ceux de _Shadowrun_ : vision naturelle, nocturne, thermographique, ultrasonique et Perception astrale. Ceux de Foundry qui venaient d'un autre jeu ont disparu de la liste. Un jeton posé sur la carte reçoit désormais sa vision tout seul : celle qu'il a allumée, ou celle de son métatype _(Livre de base, p. 68)_. Allumer une vision sur la fiche change aussitôt ce que voit le joueur. Quatre réglages de monde donnent les portées. Voir [Types de vision](Types-de-vision).
 
@@ -75,10 +75,25 @@ _Version en cours._
 
 - **Watchdog ouvre des actions d'interruption** — un hacker qui tient une mark Watchdog sur sa cible peut lancer **Détraquer** ou **Popup** hors de son tour pour −10 d'initiative, et **Isoler** pour −5 _(Kill Code, p. 45)_. Le choix apparaît dans la fenêtre de jet quand la mark est là et que ce n'est pas son tour, et il est refusé si l'initiative ne suffit pas. Voir [Tracker d'initiative](Tracker-d-initiative).
 
+- **Quatre réglages de monde**, tous décochés ou neutres par défaut — **Mêlée : ignorer l'environnement s'il est égal pour les deux** (option du meneur, _Livre de base p. 188_) ; **Exiger une IND pour basculer le wifi en action gratuite**, avec une case **Relié par IND** sur la fiche (_p. 165 et 167_) ; **Bloquer une action qu'on n'a plus** (_p. 164-165_) ; **IA hors appareil** : Volonté, Intuition ou la plus haute des deux, pour la défense et la résistance (_Data Trails p. 157_). Voir [Réglages du système](Reglages-du-systeme).
+- **Vision nocturne teintée de vert** — réglage de monde, décoché par défaut : la teinte des lunettes de vision nocturne, convention visuelle et non règle. La vision nocturne ne délave plus les scènes éclairées. Voir [Types de vision](Types-de-vision).
+- **Remettre ses actions à neuf** — une entrée du meneur dans le menu d'un combattant lui rend toutes ses actions. Voir [Tracker d'initiative](Tracker-d-initiative#les-actions).
+- **Déviation au 2D6 selon la ligne de tir** — la direction se tire sur le diagramme du livre, orienté du tireur vers le point visé, et c'est le gabarit du tir en cours qui bouge _(Livre de base p. 183)_. Le lance-grenades retrouve son bouton Déviation et dévie de 3D6. Voir [Portées, couvert et environnement](Portees-couvert-environnement#la-déviation).
+
 ### Modifications
 
 - **Le coût d'une action d'interruption dépend de l'action.** Le tracker retirait 5 points d'initiative pour toutes ; il retire maintenant le prix propre à chacune — 5 pour la plupart, 10 pour Détraquer et Popup joués sur une mark Watchdog.
 - ⚠️ **Un objet rangé ne compte plus.** Une armure à la planque ne protège plus, un cyberdeck rangé ne répond plus sur la Matrice, un focus rangé ne donne plus son bonus. L'objet quitte les listes qui servent à agir (Combat, Matrice, Magie) et reste grisé dans celles qui disent ce qu'on possède, avec la mention du stockage où il se trouve. Rien n'est modifié sur l'objet : le sortir le restitue tel qu'il était.
+
+- ⚠️ **Simples et complexe sont liées** — par passe, deux actions simples **ou** une complexe _(p. 164)_ : l'une retire l'autre.
+- **Wifi** — basculer un appareil coûte une action gratuite, plus une action simple _(p. 165)_.
+- **Distances en mètres** — la scène est lue dans son unité (mètres ou pieds) et ramenée en mètres ; une scène neuve naît à 1,5 m par case ; un gabarit n'est plus rétréci à la taille de la carte. Voir [Configuration de scène](Configuration-de-scene).
+- **Portée de mêlée** — comptée en cases entre les cases que couvrent les deux jetons, en hexagones sur une grille hexagonale ; la diagonale adjacente est toujours au contact.
+- **Lampes d'arme** — leur bonus ne vaut que pour les tirs faits avec l'arme qui les porte, ni pour la défense ni pour la perception _(Run & Gun, p. 69)_. La lampe ordinaire donne enfin sa lumière partielle. Voir [Types de vision](Types-de-vision).
+- **Environnement** — il se lit sur la scène affichée, avec un avertissement s'il n'y en a pas ; il s'applique aussi à la **défense contre un tir** (visibilité et lumière, avec la vision du défenseur, _p. 176_).
+- **Soigner l'étourdissant d'abord** — la guérison naturelle des dommages physiques est refusée tant qu'il reste de l'étourdissant _(p. 207)_. Une carte tirée pendant l'étourdissement reste valable ensuite. Voir [Moniteurs de condition](Moniteurs-de-condition).
+- **Redémarrer et se débrancher** — un redémarrage garde la répartition des attributs du deck, remet la Surveillance à 0 et efface les marks posées ; il est refusé sous verrouillage. Se débrancher sans verrou réussit d'office ; sous verrou, le jet est comparé à chaque verrou, et l'appareil redémarre une fois libre _(p. 244-246)_. Voir [Fiche de personnage](Fiche-de-personnage).
+- **Moniteur plein** — un esprit dont l'étourdissant est plein est dissipé, comme un guetteur ou un homoncule plein _(p. 305)_ ; une brute pleine n'est morte que si la blessure physique dépassait sa Constitution _(p. 381)_ ; un personnage assommé se réveille quand ses cases redescendent.
 
 ### Corrections
 
@@ -100,6 +115,28 @@ _Version en cours._
 - **Drain d'un rituel** — le type (physique ou étourdissant) est celui décidé au scellement, d'après les succès du leader et son attribut Magie ; le jet de Drain le recalculait à partir des succès de l'opposition _(Livre de base, p. 299 et errata)_.
 - **Attaques ciblées, précisions** — les deux yeux aveuglés ou les deux oreilles assourdies pénalisent toutes les actions ; Bandit manchot reste jusqu'aux soins ; une nouvelle Feinte remplace la précédente ; un Désarmer insuffisant pose le malus sur la prochaine phase de la cible ; Clouer retient les succès excédentaires de l'attaque ; Poignée de porte et Moteur de vitre ne font pas de dégâts _(Run & Gun, p. 125-129)_.
 - **Watchdog** pose sa mark sur la cible _(Kill Code, p. 45)_ ; **Détecter le ciblage** affiche son seuil de 2 _(Rigger 5, p. 34)_.
+- **Marks exigées par une action matricielle** — Une seule mark sur la cible suffisait pour lancer n'importe quelle action, même Rebooter ou Formater un appareil, qui en demandent trois. Le nombre de marks est maintenant vérifié avant le jet : sans assez de marks, le message « La cible n'a pas assez de marks » s'affiche et rien n'est lancé _(Livre de base, p. 240-244)_. Effacer une mark demande trois marks sur l'icône qui la porte _(Livre de base, p. 240)_. Deux limites restent : une action réservée au propriétaire demande une seule mark, car le système ne sait pas à qui appartient une icône _(Livre de base, p. 238)_ ; et les marks posées sur n'importe quel objet de la cible comptent, même un objet qui n'est pas asservi à son appareil _(Kill Code, p. 39)_.
+- **Échec critique** — Il n'était jamais détecté : plus de la moitié de 1 sans aucun succès s'affichait comme une simple complication. La carte dit maintenant « Échec critique » _(Livre de base, p. 47)_, et les relances après coup le respectent : Repousser les limites relit la complication sur tous les dés lancés, Seconde chance garde l'échec critique, un échec critique met fin à un test étendu, et le 1D3 des premiers soins et de la guérison n'est tiré qu'une fois. Voir [Limites, Chance et complications](Limites-Chance-et-complications).
+- **Vision nocturne en obscurité totale** — Elle retirait deux lignes de lumière en plus : un elfe dans le noir complet ne subissait que −1 au lieu de −6, au tir, en défense et en perception _(Livre de base, p. 447)_. La lampe torche à vision nocturne remonte toujours d'une ligne, donc −3 dans le noir _(Run & Gun, p. 69)_. Voir [Types de vision](Types-de-vision).
+- **Yeux cybernétiques** — Une vision perdue (cyberyeux posés) restait allumée sur le jeton et dans les dés ; elle s'éteint partout, et se rallume si le personnage la retrouve. Seuls les yeux portés remplacent la vision, et le réglage décoché vaut aussi pour les yeux du module « Shadowrun 5 - Compendiums ». Voir [Types de vision](Types-de-vision).
+- **Sac posé au sol** — Un sac fouillé puis ramassé rendait à son propriétaire ce qu'un autre venait d'y prendre ; un double clic sur « Prendre » donnait l'objet deux fois ; une armure portée ressortait retirée ; « Qui prend ? » proposait des commlinks et des decks. Voir [Stockage et rangement](Stockage-et-rangement).
+- **Vente à un contact** — Une vente pouvait être payée deux fois, ou payée pour un objet déjà parti. L'encaissement passe désormais par le MJ connecté. Voir [Boutique et fourgue](Boutique-et-fourgue).
+
+- **Tests étendus** — chaque nouveau jet repart de la réserve de base, sans relancer les dés de Chance des jets précédents ; la Chance d'un jet se lit sur ce jet seul ; un échec critique effacé par la Chance rouvre le test. Voir [Limites, Chance et complications](Limites-Chance-et-complications).
+- **Premiers soins** — le bouton soignait le soigneur au lieu du patient ciblé ; un esprit n'était pas soigné ; le choix du moniteur suit ceux qu'a le patient.
+- **Moniteurs** — ils pouvaient dépasser leur nombre de cases, et l'excédent mangeait la guérison suivante.
+- **Tests sociaux** — la résistance prend la réserve et la limite que donne la table _(p. 143)_ ; contre l'Intimidation et la Représentation, ni les bonus de limite ni les bonus de dés de la compétence de la cible ne comptent plus (elle résiste avec Charisme + Volonté) ; la carte de résistance clôt le test, et celle de l'Escroquerie s'intitule « Test opposé ».
+- **Renversement** — seules les attaques renversent : armes, grenades, CI Catapulte, attaques matricielles et formes complexes offensives. Une drogue (la descente du Cram), le Drain, une toxine ou le choc de déconnexion ne renversent plus.
+- **Défense totale** — cochée dans le dialogue de défense, elle n'appliquait ni son effet ni ses −10 d'initiative ; avec une défense active, leurs coûts se paient ensemble _(p. 170)_.
+- **Encaisser des dommages matriciels** — la Résonance d'un technomancien et le Volume de nanites d'une tête nanite n'étaient pas lancés.
+- **IA hors appareil** — elle peut se défendre contre une action matricielle, encaisse sur son moniteur de noyau et garde les marks sur son persona. **Émuler** monte la Surveillance une seule fois par jet, aussi pour une Recherche matricielle, par les succès si la Chance a repoussé les limites _(Data Trails p. 159)_ ; le score ne passe plus sous 0.
+- **Esprits** — l'aide d'un esprit lié dépense bien un service, même quand l'esprit appartient au meneur ; l'interrupteur de matérialisation et les champs d'en-tête (Puissance, niveau, indice, type) sont de retour sur la fiche V13.
+- **Drogues** — la table d'interactions ne reconnaissait que le total 4 (les autres infligeaient 10P) ; un résultat de 7 à 9 déclenche bien les descentes aussitôt ; une drogue reprise pendant sa propre descente ne compte plus dans l'interaction ; la durée tirée n'est plus perdue _(Chrome Flesh, p. 196-197)_.
+- **Feu et acide** — la VD du feu montait 3, 31, 311… ; celle de l'acide ne baissait jamais.
+- **Boutique et fourgue** — une réserve de 0 dé ne lance plus de test ; une complication demande plus de la moitié des dés sur 1 ; les réserves sont celles de la fiche. Voir [Boutique et fourgue](Boutique-et-fourgue).
+- **Jeton non lié** — le tour suivant ne plante plus, et la Surveillance monte sur le jeton et non sur l'acteur de base.
+- **Verrou des actions** — désactiver un focus faisait passer l'action gratuite sous zéro, et deux bascules rapides (focus, wifi) pouvaient laisser le verrou coincé. Chaque bascule attend la précédente, et le verrou se libère quelle que soit l'issue.
+- **Aide au survol** — elle ne capte plus le clic sur le libellé qu'elle recouvrait.
 
 ---
 
