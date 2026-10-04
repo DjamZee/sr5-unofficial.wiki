@@ -65,6 +65,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 - [Tables aléatoires](Tables-aleatoires) — butin, quantités, sous-tables
 - [Configuration de scène](Configuration-de-scene)
 - [Types de vision](Types-de-vision) — vision nocturne, thermographique, ultrasons
+- [Vision partagée et caméras](Vision-partagee) — voir par un drone ou une caméra, Fureter, plongée
 - [Token HUD et effets de statut](Token-HUD-et-statuts)
 - [Macros fournies](Macros)
 - [L'aide en jeu](Aide-en-jeu)

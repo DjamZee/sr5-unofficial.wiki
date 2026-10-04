@@ -45,6 +45,7 @@
 - [Tables aléatoires](Tables-aleatoires)
 - [Scènes](Configuration-de-scene)
 - [Types de vision](Types-de-vision)
+- [Vision partagée](Vision-partagee)
 - [Token HUD](Token-HUD-et-statuts)
 - [Macros](Macros)
 - [Aide en jeu](Aide-en-jeu)
