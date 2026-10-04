@@ -28,6 +28,10 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Compétence Vol pour les personnages** ↻ | désactivé | Ajoute la compétence _Vol_ aux fiches de PJ, dans le groupe Athlétisme. Utile pour une table avec des métatypes ailés. |
 | **Masquer le jet sur les tables aléatoires** ↻ | désactivé | Retire le dé et la face obtenue des cartes de tirage : il ne reste que le résultat. Le tirage a toujours lieu, et aucune table n'est modifiée. |
 | **Façonnage de sorts : coût d'une bulle** | 1 | Points de façonnage dépensés pour épargner un personnage (Livre de base p. 329). Le livre ne donne aucune conversion entre une bulle d'un mètre et un nombre de personnages : ce réglage est le taux d'approximation de la table. Voir [Façonnage de sorts](Faconnage-de-sorts). |
+| **Mêlée : ignorer l'environnement s'il est égal pour les deux** | désactivé | Option du meneur _(Livre de base p. 188)_ : en mêlée, quand l'attaquant et le défenseur subissent le même modificateur de lumière et de visibilité (calculé pour chacun avec sa vision), il est ignoré des deux côtés. Décoché, il s'applique à tous. _Depuis la djamz.8._ |
+| **Exiger une IND pour basculer le wifi en action gratuite** | désactivé | Basculer un appareil est une action gratuite par interface neurale directe, une action simple sinon _(Livre de base p. 165 et 167)_. Coché, la case **Relié par IND** de chaque fiche décide. Décoché, c'est une action gratuite pour tous. _Depuis la djamz.8._ |
+| **Bloquer une action qu'on n'a plus** | désactivé | Par passe, une action gratuite, et deux simples ou une complexe _(Livre de base p. 164-165)_. Coché, une action qui n'est plus disponible en combat est refusée, rien n'est dépensé. Décoché, elle passe et le meneur arbitre. _Depuis la djamz.8._ |
+| **IA hors appareil : attribut qui remplace la Logique en défense et en résistance** ↻ | la plus haute | Une IA hors appareil se défend avec sa seule Volonté ou Intuition _(Data Trails p. 157)_ ; le livre ne dit pas laquelle remplace la Logique. Choix : la plus haute des deux, l'Intuition ou la Volonté. Sert aussi à résister aux dommages matriciels et contre une CI. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils). _Depuis la djamz.8._ |
 
 ---
 
@@ -96,7 +100,7 @@ Voir [Stockage et rangement](Stockage-et-rangement).
 | Réglage | Défaut | Rôle |
 |---|---|---|
 | **Les yeux cybernétiques remplacent la vision naturelle** ↻ | activé | Un personnage porteur d'yeux cybernétiques perd la vision que lui donnait son métatype, sauf s'il l'a rachetée comme amélioration. Le livre ne tranche pas _(SR5, p. 456)_. |
-| **Vision nocturne teintée de vert** ↻ | désactivé | Teinte verte de lunettes de vision nocturne sur ce que voit un jeton en vision nocturne. Convention visuelle, pas une règle : le livre dit seulement qu'on y voit normalement _(SR5, p. 447)_. Désactivé, le jeton voit en couleurs naturelles. _À partir de la djamz.8._ |
+| **Vision nocturne teintée de vert** ↻ | désactivé | Teinte verte de lunettes de vision nocturne sur ce que voit un jeton en vision nocturne. Convention visuelle, pas une règle : le livre dit seulement qu'on y voit normalement _(SR5, p. 447)_. Désactivé, le jeton voit en couleurs naturelles. _Depuis la djamz.8._ |
 
 Voir [Types de vision](Types-de-vision).
 
