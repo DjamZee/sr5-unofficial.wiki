@@ -21,7 +21,7 @@ Quand une IA se charge sur un autre appareil, les marks posées sur elle **reste
 
 Si l'IA redevient sans appareil, elle **retrouve** les marks restées sur son ancien persona.
 
-Se charger sur un appareil ne redémarre pas non plus le persona : seul un redémarrage (par un hacker ou par l'IA elle-même) touche aux marks.
+Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redémarre ensuite l'appareil _(DT p. 157)_. Seul un redémarrage (par un hacker ou par l'IA elle-même) touche aux marks.
 
 ### Hors appareil
 
@@ -58,7 +58,7 @@ Brouiller des signaux **ajoute** ses succès à l'indice de bruit _(SR5 p. 239)_
 
 ## I Am the Firewall
 
-Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Il tombe aussi à tout changement de tour fait à la main par le meneur, retour au tour précédent compris.
+Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Il tombe aussi quand le meneur amène le tour du hacker à la main dans le tracker (tour précédent, ou combattant choisi).
 
 ## Voir aussi
 

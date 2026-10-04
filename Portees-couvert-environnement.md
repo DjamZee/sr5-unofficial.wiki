@@ -113,9 +113,9 @@ Ce qui s'applique dépend de l'action :
 
 Les visions du personnage atténuent ces malus : voir [Types de vision](Types-de-vision).
 
-> **Sur la version alpha, la mêlée ignore l'éblouissement.** Une modification en attente restreint la mêlée à la visibilité et à la lumière seules. La table du livre n'ayant qu'**une** colonne « Lumière / **Éblouissement** » _(p. 176)_, cette restriction fait perdre l'éblouissement en mêlée — un combattant pris dans un flashbang ne subit plus rien. C'est en cours de discussion ; si votre alpha se comporte ainsi, c'est pour cette raison.
+> **La mêlée compte l'éblouissement.** Elle retient la visibilité et la lumière _(p. 188)_, et l'éblouissement fait partie de la colonne « Lumière / Éblouissement » de la table _(p. 176)_ : un combattant pris dans un flash subit son malus.
 
-> Le livre laisse une latitude au meneur _(p. 188)_ : si les deux combattants ont les mêmes systèmes de vision et donc les mêmes malus, il peut décider de les ignorer et de considérer que ça s'équilibre. Le système, lui, les applique — à vous de trancher à la table.
+> Le livre laisse une latitude au meneur _(p. 188)_ : si les deux combattants subissent le même malus, il peut l'ignorer. C'est le réglage de monde **Mêlée : ignorer l'environnement s'il est égal pour les deux**, décoché par défaut : voir [Réglages du système](Reglages-du-systeme).
 
 ---
 

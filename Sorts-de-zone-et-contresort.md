@@ -43,7 +43,7 @@ Un focus de Contresort ajoute sa Puissance aux tests de Contresort et à la rés
 - **Seul le plus puissant compte** : plusieurs focus de Contresort ne s'additionnent pas.
 - **La catégorie est à vérifier à la main.** Le livre réserve le bonus aux sorts de la catégorie du focus, mais la réserve de défense ne connaît pas la catégorie du sort : le focus s'applique toujours. Si la catégorie ne colle pas, le meneur retire le bonus dans la fenêtre de jet (décision du meneur).
 
-Une cible qui **résiste totalement** à un sort n'en subit pas les malus. Si le gabarit est supprimé pendant la résistance, aucun effet n'est posé et un avertissement le dit. Dans la fenêtre de jet, la **limite** d'un sort ou d'un rituel suit la Puissance qu'on y change _(p. 285 et 299)_.
+Une cible qui **résiste totalement** à un sort de zone n'en subit pas l'effet. Si le gabarit est supprimé pendant la résistance, « Appliquer l'effet » est refusé avec un avertissement, et le lancer suivant redemande bien la résistance. Dans la fenêtre de jet, la **limite** d'un sort ou d'un rituel suit la Puissance qu'on y change _(p. 285 et 299)_.
 
 ## Esprits
 

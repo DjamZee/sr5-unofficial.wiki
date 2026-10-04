@@ -40,7 +40,8 @@ _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Méga
 - Défenses actives, armure renforcée (arrondi au supérieur, _p. 397_), premiers soins (ni appareil ni drone), Seconde chance plafonnée par la limite _(p. 58)_.
 - Portées de vision en mètres, converties dans l'unité de la scène. Voir [Types de vision](Types-de-vision).
 - Résistance à un sort de zone demandée une fois par lancer ; résistance totale sans malus ; limite qui suit la Puissance changée.
-- I Am the Firewall retiré au bon moment, y compris aux changements de tour faits à la main.
+- I Am the Firewall retiré au début de la passe du hacker, y compris quand le meneur y amène le tour à la main.
+- Contresort : choisir le sort visé lit sa catégorie, le focus compte (10 dés au lieu de 4 dans le cas mesuré).
 - Une soixantaine de plantages et de cas limites (appareil ou auteur supprimés, jeton non lié, meneur absent) : le détail est dans le rapport PDF de l'alpha.
 
 ---
@@ -73,10 +74,6 @@ _Version en cours._
 - **Tables de butin** — une table aléatoire peut dire combien de fois on tire dessus, et une de ses lignes combien d'exemplaires elle donne. Une quantité posée sur une ligne qui renvoie vers une sous-table relance cette sous-table : « 1d3 armes » donne une à trois armes **différentes**. Reprend nativement ce que faisait le module Better Roll Tables, abandonné et inopérant en V13. Voir [Tables aléatoires](Tables-aleatoires).
 
 - **Watchdog ouvre des actions d'interruption** — un hacker qui tient une mark Watchdog sur sa cible peut lancer **Détraquer** ou **Popup** hors de son tour pour −10 d'initiative, et **Isoler** pour −5 _(Kill Code, p. 45)_. Le choix apparaît dans la fenêtre de jet quand la mark est là et que ce n'est pas son tour, et il est refusé si l'initiative ne suffit pas. Voir [Tracker d'initiative](Tracker-d-initiative).
-
-- **Participants d'un rituel** _(djamz.9)_ — le leader ouvre le rituel par une carte de chat ; les autres magiciens cliquent **Participer** et lancent leur aide (−2 dés hors de la tradition du leader). Au scellement, leurs succès s'ajoutent en dés et relèvent la limite selon le test d'équipe, et chacun résiste ensuite à son propre Drain. Les rituels Adepte restent solitaires, les rituels Contractuels exigent un participant _(Livre de base, p. 51 et 298-299 ; Grimoire des Ombres, p. 122)_. Voir [Rituels](Rituels).
-
-- **Premiers soins à travers une armure complète** _(djamz.9)_ — une case **Armure complète** sur l'armure ; quand le blessé en porte une, les cases soignées sont divisées par deux, arrondies au supérieur, avant le plafond de la compétence _(Livre de base, p. 207)_. Patient ciblé : la carte affiche le bon nombre ; patient sélectionné au clic : une notification annonce la réduction. Voir [Moniteurs de condition](Moniteurs-de-condition).
 
 ### Modifications
 
