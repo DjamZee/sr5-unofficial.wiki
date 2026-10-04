@@ -64,6 +64,39 @@ Brouiller des signaux **ajoute** ses succès à l'indice de bruit _(SR5 p. 239)_
 
 > ⚠️ Un brouillage lancé **avant cette alpha** garde l'ancien signe jusqu'à son arrêt : arrêtez-le et relancez-le.
 
+### Brouilleur matériel
+
+Le brouilleur acheté _(SR5 p. 443)_ génère un bruit égal à son **Indice d'appareil**. Si cet indice est vide, c'est l'indice de l'objet qui compte.
+
+**Le préparer** : sur la fiche de l'équipement, choisissez le type dans la liste **Brouilleur** :
+
+| Type | Zone touchée | Perte de bruit | Portée |
+|---|---|---|---|
+| Zone | Cercle autour du porteur, qui le suit | −1 tous les 5 m | Indice × 5 m |
+| Directionnel | Cône de 30°, visé à l'allumage | −1 tous les 20 m | Indice × 20 m |
+| Crânien | Le porteur seul | aucune | — |
+
+**L'allumer** : cliquez sur l'icône d'antenne, devant le nom de l'objet, dans l'onglet Équipement de la fiche du personnage. Cliquez de nouveau pour l'éteindre.
+- Pour un brouilleur directionnel, le cône se pose comme le gabarit d'une grenade : la molette le fait tourner, le clic gauche le pose. Un clic droit annule la visée, et le brouilleur reste éteint.
+
+**Ce qui se passe** : chaque acteur touché reçoit l'effet « Signal brouillé ». Son bruit est recalculé à chaque déplacement d'un jeton. Le brouilleur s'éteint quand :
+- on clique de nouveau sur l'icône ;
+- on supprime l'objet ;
+- on supprime le gabarit du cône.
+
+**Épargner des alliés** : si le mode sans fil de l'objet est allumé, ciblez les jetons à épargner. Cliquez ensuite sur **Épargner les jetons ciblés** dans la fiche de l'objet.
+- Un jeton non lié est épargné seul, pas les autres jetons du même PNJ.
+- Si l'on coupe le sans-fil, les épargnés subissent de nouveau le bruit.
+
+**Arbitrages de DjamZ**, là où le livre se tait :
+- **Q1** : le bruit baisse dès la tranche franchie. À 5 m pile, un brouilleur de zone donne déjà 1 de moins.
+- **Q2** : le porteur subit son propre brouilleur. Le mode sans fil sert à s'épargner, soi et ses alliés.
+- **Q3** : plusieurs brouilleurs s'additionnent sur une même cible, y compris avec l'action Brouiller des signaux.
+- **Q4** : le cône directionnel reste là où il a été posé. Il ne suit pas le jeton.
+- **Q5** : le brouilleur crânien est automatisé, sur son seul porteur.
+
+Les murs, que la page laisse au meneur, ne sont pas pris en compte : à lui d'ajuster.
+
 ## I Am the Firewall
 
 Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Il tombe aussi quand le meneur amène le tour du hacker à la main dans le tracker (tour précédent, ou combattant choisi).

@@ -16,6 +16,7 @@ _Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
 - **Bascule du sans-fil d'un véhicule** — icône sans-fil sur la ligne du véhicule, onglet Équipement, au même coût que pour les autres appareils _(p. 165 et 167)_ : un véhicule éteint peut revenir dans la défense matricielle. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils).
 - **Matériau de l'homoncule** — liste sur sa fiche, tirée de la table des barrières _(p. 198)_ : la Constitution prend la Structure du matériau, le moniteur suit _(p. 301)_ ; « Autre » pour une saisie libre. Nouveau réglage de monde, décoché par défaut comme le livre : le Blindage du matériau en Armure. Voir [Fiche de personnage](Fiche-de-personnage).
 - **Actions matricielles d'une IA hors appareil** — l'onglet Matrice liste ses actions ; chacune se lance par Émuler, imposé et proposé à la Profondeur _(Data Trails, p. 157 et 159)_. Nouvelle case **Action légale** dans la fenêtre de jet : cochée, l'émulation ne fait pas monter la Surveillance. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils).
+- **Brouilleur matériel** — un équipement peut être un brouilleur de zone, directionnel ou crânien _(p. 443)_. Il s'allume depuis la fiche, son bruit baisse avec la distance et un cône de 30° se pose pour le directionnel. Le porteur le subit aussi, et le mode sans fil permet d'épargner des jetons ciblés. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils#brouilleur-matériel).
 
 ### Corrections
 
