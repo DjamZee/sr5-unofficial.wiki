@@ -6,6 +6,16 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
+## Après la djamz.9
+
+_Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
+
+### Ajouts
+
+- **Bandeau « Deck non configuré »** — onglet Matrice, tant que la collection d'attributs du cyberdeck actif n'est pas entièrement répartie _(p. 229)_. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils).
+
+---
+
 ## 13.0.0-djamz.9
 
 _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Mégapack 2.0.14._

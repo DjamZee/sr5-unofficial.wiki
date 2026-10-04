@@ -39,6 +39,7 @@ Restent à faire à la main : la résistance au surplus, la perte d'Essence et d
 - **Un appareil ne grille que quand son moniteur matriciel est plein** _(SR5 p. 229)_. Jusqu'ici, la première case suffisait.
 - **Choc d'éjection** : un hacker en RV dont le deck grille est éjecté et reçoit sa carte de choc d'éjection _(SR5 p. 229 et 231)_.
 - **Appareil supprimé entre l'attaque et le clic** : la défense, la résistance ou les dommages ne partent pas, avec un avertissement. Les dommages ne retombent plus sur un autre appareil.
+- **Bandeau « Deck non configuré »** _(SR5 p. 229)_ : dans l'onglet Matrice, un bandeau rouge s'affiche au-dessus de la collection d'attributs tant qu'une valeur du cyberdeck actif n'est pas posée sur Attaque, Corruption, Traitement de données ou Firewall. Un attribut non assigné vaut 0, et la Limite qui en dépend aussi. Glissez les valeurs sur les attributs : le bandeau disparaît quand les quatre sont posées. Il ne configure rien lui-même. Attention : le glisser ne fonctionne que si une scène est affichée.
 
 ### Actions de propriétaire
 
