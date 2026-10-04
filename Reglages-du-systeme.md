@@ -103,6 +103,7 @@ La valeur par défaut, **Automatique**, utilise les paquets du module officiel d
 |---|---|---|
 | **Vérifier le Niveau de vie des garages** | activé | Un garage est un Atout de style de vie avec un niveau minimum selon le véhicule _(Run Faster, p. 216)_. Décochez si votre table ne suit pas les styles de vie. |
 | **Laisser une dépouille à la mort** | désactivé | À la mort d'un personnage, un sac apparaît sur son corps avec une partie de ce qu'il portait. |
+| **Le crochetage exige un kit de serrurerie** | activé | Sans kit de serrurerie ni autocrocheteur dans l'inventaire, pas de crochetage _(Livre de base, p. 450)_. Voir [Verrou des contenants](Verrou-des-contenants). |
 | **Part du matériel laissée (%)** | 50 | Chance, pour chaque objet porté, de finir dans la dépouille. |
 
 > La dépouille est un **confort de table** : aucune règle de _Shadowrun 5_ ne la prévoit. D'où le réglage éteint par défaut. Le matériel tombé quitte le corps, donc annuler une mort demande de ramasser le sac.

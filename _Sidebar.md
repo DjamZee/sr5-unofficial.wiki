@@ -15,6 +15,7 @@
 **Objets**
 - [Panorama des objets](Panorama-des-objets)
 - [Stockage](Stockage-et-rangement)
+  - [Verrou des contenants](Verrou-des-contenants)
 - [Argent et créditubes](Argent-et-creditubes)
 - [Ajouter un effet](Ajouter-un-effet-via-un-Item)
 
