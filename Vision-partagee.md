@@ -2,7 +2,7 @@
 
 Voir par les yeux d'un drone, d'une caméra ou de n'importe quel appareil qui a des senseurs : parce qu'on en est le propriétaire et qu'on partage son flux, parce qu'on l'a piraté avec **Fureter**, ou parce qu'on est plongé dedans.
 
-> **Depuis l'alpha qui suit la djamz.9.**
+> **Depuis la djamz.10.**
 
 ---
 

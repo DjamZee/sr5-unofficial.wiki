@@ -2,7 +2,7 @@
 
 Les arts martiaux de _Run & Gun_ arrivent avec leurs techniques dans le **Mégapack 2.0.14**. Le système lit leurs effets au moment de l'attaque : une technique connue réduit le malus de l'attaque ciblée qu'elle concerne. _(depuis la djamz.9)_
 
-Depuis la djamz.9, le système gère aussi le **bonus par localisation** (Dim Mak, Choquer, Randori) et l'**évasion** d'une saisie, avec la **Contre-prise**. Les données qui vont avec arrivent dans le **Mégapack 2.0.15**. _(après la djamz.9)_
+Depuis la djamz.10, le système gère aussi le **bonus par localisation** (Dim Mak, Choquer, Randori) et l'**évasion** d'une saisie, avec la **Contre-prise**. Les données qui vont avec arrivent dans le **Mégapack 2.0.15**. _(depuis la djamz.10)_
 
 ## Ce qu'une technique fait
 

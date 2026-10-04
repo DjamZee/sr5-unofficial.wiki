@@ -1,6 +1,6 @@
 # Lutte
 
-Le système sait suivre une lutte : qui tient qui, la valeur de la prise, les malus et les bonus qui en découlent, et la façon d'en sortir. C'est une **option de monde**, décochée par défaut. _(après la djamz.9)_
+Le système sait suivre une lutte : qui tient qui, la valeur de la prise, les malus et les bonus qui en découlent, et la façon d'en sortir. C'est une **option de monde**, décochée par défaut. _(depuis la djamz.10)_
 
 Règles appliquées : _Livre de base, p. 188 et 195-196_ (maîtriser, position avantageuse) ; _Run & Gun, p. 126, 128, 132-135, 138 et 148-149_ (saisie, évasion, renversement de situation, Contre-prise). Les errata de _Run & Gun_ ne touchent pas à la lutte.
 
