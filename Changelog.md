@@ -24,6 +24,7 @@ _Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
 
 - **Percuter** — contre un piéton, les dégâts suivent de nouveau le tableau en mètres par tour, avec l'allure du véhicule (marche ou course, -3 dés à la course) _(p. 203-204)_. Entre véhicules, la Vitesse est multipliée selon le mode de déplacement _(Rigger 5, p. 184)_ ; × 4 pour l'avion à réaction, alors que la p. 179 dit × 3. Les arbitrages de DjamZ comblent les silences du livre : poussée vectorielle × 3, dirigeable × 1, arrondi au plus proche. Une vitesse relative nulle ne fait plus de dégâts. Les angles s'affichent dans l'ordre du livre. Voir [Modificateurs de jet](Modificateurs-de-jet#véhicules).
 - **Briser l'arme** — la fenêtre du test de résistance n'affichait aucune arme, et la carte plantait dès que la VD atteignait la Structure. On choisit de nouveau l'arme et son matériau ; une Structure supérieure à la VD clôt le test, l'arme intacte _(Run & Gun, p. 125 ; Livre de base, p. 198)_. Voir [Modificateurs de jet](Modificateurs-de-jet#attaques-ciblées).
+- **Deck, véhicule briqué, drone déployé** — la collection d'attributs d'un deck se répartit et deux attributs s'échangent sans scène affichée ; un véhicule au moniteur matriciel plein montre le triangle « briqué » et coupe son sans-fil _(p. 229)_ ; le drone déployé porte l'état sans-fil de son objet véhicule et le lui rend au rappel _(p. 265-270)_. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils#véhicules-et-drones-asservis).
 
 ---
 
