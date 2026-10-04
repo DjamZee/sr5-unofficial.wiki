@@ -32,6 +32,7 @@
 - [Arts martiaux](Arts-martiaux)
 - [Lutte](Lutte)
 - [Toxines](Toxines)
+- [Vol à la tire](Vol-a-la-tire)
 
 **Matrice**
 - [IA, appareils et véhicules](Matrice-IA-et-appareils)
