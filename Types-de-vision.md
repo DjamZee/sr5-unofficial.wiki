@@ -149,3 +149,25 @@ Chaque vision porte à une certaine distance dans le noir. Ces distances sont de
 **Ces portées sont en mètres**, et le jeton les reçoit converties dans l'unité de sa scène : sur une scène en pieds, 50 m d'ultrasons ne deviennent plus 50 pieds. Les jetons posés avant cette correction sont remis à la bonne portée quand le meneur affiche leur scène ; une portée tapée à la main n'est pas touchée. _(depuis la djamz.9)_
 
 Un senseur à ultrasons ne voit pas à travers le verre _(p. 449)_ ; Foundry ne sait pas faire cette différence, elle reste à votre arbitrage.
+
+---
+
+## L'ultrason et l'état Invisible
+
+Les ultrasons repèrent « des personnes cachées par un sort d'Invisibilité » _(p. 449)_. Pour que la carte le montre, le système a un état **Invisible**, dans la palette des états du HUD du jeton (voir [Token HUD et effets de statut](Token-HUD-et-statuts)).
+
+**Comment ça se joue :**
+
+1. Le meneur pose l'état **Invisible** sur le jeton du personnage caché.
+2. La vision ordinaire, la vision nocturne et la vision thermographique **ne voient plus** ce jeton.
+3. Un personnage dont la **vision ultrasonique est allumée** le voit dans sa portée (50 m par défaut), entouré d'un **halo bleu** ; les murs l'arrêtent.
+4. La **perception astrale** le voit aussi : son aura reste visible _(p. 294)_.
+5. Quand le sort prend fin, le meneur retire l'état.
+
+**Arbitrages de DjamZ**, là où le livre se tait :
+
+- **L'ultrason perce aussi l'Invisibilité physique.** Le livre dit que celle-ci trompe aussi les senseurs technologiques _(p. 294)_ ; mais le sort ne touche que la vue, et l'ultrason n'est pas une vision lumineuse. C'est une lecture de la p. 449, pas une citation.
+- **La résistance au sort reste manuelle.** Celui qui résiste voit le sujet _(p. 294)_ ; Foundry ne sait pas montrer un jeton à un observateur et pas à un autre. Le meneur retire l'état si la scène le demande.
+- **L'état se pose à la main.** Un sort n'a pas d'identifiant fiable dans le système (Invisibilité et Silence sont tous deux des illusions réalistes unisensorielles), donc lancer le sort ne pose rien tout seul.
+
+Hors périmètre pour l'instant : le **mode passif** du senseur _(p. 456)_ et le verre.
