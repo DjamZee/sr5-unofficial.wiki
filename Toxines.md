@@ -63,7 +63,7 @@ Le livre ne tranche pas ces points ; le système applique ces choix, tous confor
 4. **Ingestion** : le livre la dit « plus lente » sans chiffre ; la rapidité reste celle que le MJ saisit.
 5. **Nausée** : la neutralisation de 3 tours et le doublement des malus de blessure courent ensemble ; deux Nausées ne se cumulent pas.
 6. **Paralysie** : seules les actions physiques sont bloquées ; la Matrice et l'astral restent possibles.
-7. **Antitoxine** : le livre ne dit pas si deux antitoxines se cumulent ; le système retient **le plus haut indice**, en attendant l'arbitrage de DjamZ.
+7. **Antitoxine** : le livre ne dit pas si deux antitoxines se cumulent ; le système retient **le plus haut indice**, comme les autres bonus de SR5 (arbitrage de DjamZ).
 
 ## Antitoxine
 
