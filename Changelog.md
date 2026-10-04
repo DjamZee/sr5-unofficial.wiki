@@ -13,6 +13,7 @@ _Versé dans l'alpha, pas encore publié._
 ### Ajouts
 
 - Barres des jetons lisibles (rouge, ambre, bleu, or pâle sur cases grises), fiches redimensionnables qui retiennent leur taille, moniteurs dont les cases s'adaptent à leur nombre. Voir [Barres, moniteurs et fenêtres](Barres-moniteurs-et-fenetres).
+- **Plafond des augmentations et rechargement sans action** — réglage de monde à trois choix : +4 au plus sur l'attribut naturel (défaut, livre), maximum augmenté seulement, ou aucun plafond ; la bulle de l'attribut montre la valeur réelle et la valeur retenue ; le sort et le pouvoir d'adepte Augmentation d'attribut restent bornés au maximum augmenté. Règle maison décochée par défaut : recharger sans dépenser d'action quand les munitions sont dans l'inventaire. Les grunts trolls reçoivent leur −1 en Intuition _(Livre de base p. 68, 96, 167, 169, 290, 312)_. Voir [Plafond des augmentations et rechargement](Plafond-des-augmentations-et-rechargement).
 
 ---
 

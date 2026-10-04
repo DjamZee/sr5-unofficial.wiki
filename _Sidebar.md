@@ -10,6 +10,7 @@
 - [Fiche de personnage](Fiche-de-personnage)
 - [Grunt](Grunt)
 - [Condition et guérison](Moniteurs-de-condition)
+- [Plafond des augmentations](Plafond-des-augmentations-et-rechargement)
 
 **Objets**
 - [Panorama des objets](Panorama-des-objets)
