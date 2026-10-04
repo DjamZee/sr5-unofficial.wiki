@@ -20,7 +20,7 @@
 **Jets de dés**
 - [Anatomie d'un jet](Anatomie-d-un-jet)
 - [Modificateurs](Modificateurs-de-jet)
-- [Limites, Edge, glitchs](Limites-Edge-et-glitchs)
+- [Limites, Chance, complications](Limites-Edge-et-glitchs)
 - [Messages de chat](Messages-de-chat)
 
 **Combat**

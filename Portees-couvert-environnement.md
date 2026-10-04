@@ -46,7 +46,7 @@ Conséquence pratique : **les portées d'un même arc changent selon qui le tien
 
 ### Fusils à pompe
 
-Le palier de portée alimente aussi le réglage de **choke** : il modifie les dommages, la limite et la réserve de défense de la cible. Un shotgun change donc de comportement quand la cible change de palier.
+Le palier de portée alimente aussi le réglage de **dispersion** : il modifie les dommages, la limite et la réserve de défense de la cible. Un shotgun change donc de comportement quand la cible change de palier.
 
 ---
 

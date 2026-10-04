@@ -57,7 +57,7 @@ Chaque compétence sensible a son bloc d'options :
 | Métiers techniques (armurier, mécanique, matériel, contrefaçon, cybertechnologie…) | Modificateurs de fabrication |
 
 ### Attaque à distance
-Mode de tir, **portée**, réglage de **choke** pour un fusil à pompe, **compensation de recul**, **munitions** employées, et les **attaques ciblées** si la règle _Run & Gun_ est activée.
+Mode de tir, **portée**, réglage de **dispersion** pour un fusil à pompe, **compensation de recul**, **munitions** employées, et les **attaques ciblées** si la règle _Run & Gun_ est activée.
 
 ### Attaque de contact
 Options de mêlée et modificateurs associés.
@@ -73,7 +73,7 @@ Après le jet d'attaque sur une localisation, l'attaquant dépense ses succès e
 Défense **active** ou **totale**, options propres à la défense contre une arme à distance ou de contact. Ces choix coûtent de l'initiative, que le système déduit du tracker.
 
 ### Magie
-**Force** du sort, **réactifs** dépensés, **indice de fond** (background count), **lancement imprudent**, **mise en forme** du sort, **centrage** si le personnage a la métamagie, **aide d'esprit** (qui consomme un service), et pour l'invocation le **type d'esprit** et les options de liaison.
+**Puissance** du sort, **réactifs** dépensés, **champ magique**, **lancement imprudent**, **mise en forme** du sort, **centrage** si le personnage a la métamagie, **aide d'esprit** (qui consomme un service), et pour l'invocation le **type d'esprit** et les options de liaison.
 
 ### Matrice et Résonance
 **Niveau** de la forme complexe, **bruit**, **grille** et grille de la cible, **marques**, options d'actions matricielles et d'actions de Résonance, seuil de recherche matricielle.
@@ -89,5 +89,5 @@ Seuil et suivi du cumul.
 ## Voir aussi
 
 - [Anatomie d'un jet](Anatomie-d-un-jet)
-- [Limites, Edge et glitchs](Limites-Edge-et-glitchs)
+- [Limites, Chance et complications](Limites-Edge-et-glitchs)
 - [Portées, couvert et environnement](Portees-couvert-environnement)

@@ -12,7 +12,7 @@ La fiche reprend celle d'un personnage, à trois détails près :
 
 | | PJ | Grunt |
 |---|---|---|
-| Edge | Points d'**Edge** | **Professionnalisme** — l'indice qui tient lieu d'Edge aux grunts |
+| Chance | Points de **Chance** | **Professionnalisme** — l'indice qui tient lieu de Chance aux grunts |
 | Onglet Équipement | avec l'argent | sans l'argent : un figurant ne tient pas de comptabilité |
 | Onglet Biographie | biographie, description, historique, karma | contact, description, historique — pas de karma |
 
@@ -20,7 +20,7 @@ Tout le reste est identique : attributs, compétences, combat, magie, Matrice, m
 
 ## Le professionnalisme
 
-L'indice de Professionnalisme occupe la place de l'Edge, en bas de fiche comme dans l'onglet Attributs. Il sert de jauge de compétence et de ténacité pour le PNJ.
+L'indice de Professionnalisme occupe la place de la Chance, en bas de fiche comme dans l'onglet Attributs. Il sert de jauge de compétence et de ténacité pour le PNJ.
 
 ## Simplifier la fiche
 

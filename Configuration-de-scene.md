@@ -46,7 +46,7 @@ La **taille d'une case** reste votre choix. La référence de Shadowrun est **1,
 
 Le cercle posé sur la scène fait **le rayon que le livre donne**, même s'il déborde de la carte.
 
-Auparavant, le système rabotait tout rayon plus grand que le plus petit côté de la carte. Comme c'est ce cercle qui décide **qui se trouve dans la zone**, une carte trop petite rétrécissait la zone d'effet en silence : un personnage pouvait se retrouver hors de la zone **parce que la carte était petite**, pas parce que la règle le disait. Le cas le plus visible est le **sort de détection**, dont le rayon vaut la Force multipliée par la Magie — et encore par dix avec la portée étendue : plusieurs centaines de mètres, ramenés à la hauteur de la carte.
+Auparavant, le système rabotait tout rayon plus grand que le plus petit côté de la carte. Comme c'est ce cercle qui décide **qui se trouve dans la zone**, une carte trop petite rétrécissait la zone d'effet en silence : un personnage pouvait se retrouver hors de la zone **parce que la carte était petite**, pas parce que la règle le disait. Le cas le plus visible est le **sort de détection**, dont le rayon vaut la Puissance multipliée par la Magie — et encore par dix avec la portée étendue : plusieurs centaines de mètres, ramenés à la hauteur de la carte.
 
 Aucune règle ne demande cette réduction, et le livre dit même l'inverse : une explosion en espace confiné n'est pas rabotée par les murs, elle **rebondit dessus** et frappe plusieurs fois (Livre de base p. 184).
 
@@ -62,7 +62,7 @@ Ce bruit est appliqué aux actions matricielles faites depuis la scène, et se c
 
 ---
 
-## Champ magique (background count)
+## Champ magique
 
 Deux réglages :
 

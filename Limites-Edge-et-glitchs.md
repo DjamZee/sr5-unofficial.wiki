@@ -1,6 +1,6 @@
-# Limites, Edge et glitchs
+# Limites, Chance et complications
 
-Trois mécaniques encadrent chaque jet : la **limite** plafonne la réussite, l'**Edge** la débride, le **glitch** la fait déraper.
+Trois mécaniques encadrent chaque jet : la **limite** plafonne la réussite, la **Chance** la débride, la **complication** la fait déraper.
 
 ---
 
@@ -16,12 +16,12 @@ Le système applique la limite automatiquement, et la carte de chat affiche les 
 |---|---|
 | Tests physiques, mentaux, sociaux | Les limites dérivées du personnage, onglet **Dérivés** |
 | Attaque à distance | La **précision** de l'arme |
-| Sort, invocation, préparation | La **Force** choisie |
+| Sort, invocation, préparation | La **Puissance** choisie |
 | Magie avec réactifs | Le nombre de **réactifs dépensés** |
 | Forme complexe, compilation de sprite | Le **niveau** choisi |
 | Action matricielle | L'**attribut matriciel** concerné |
 
-Quand plusieurs s'appliquent, le système retient celle que la règle impose : les réactifs remplacent la Force, le niveau remplace le reste.
+Quand plusieurs s'appliquent, le système retient celle que la règle impose : les réactifs remplacent la Puissance, le niveau remplace le reste.
 
 ### Les tests sans limite
 
@@ -29,41 +29,41 @@ Certains tests n'en ont pas : résistance aux dégâts, Drain, Dissipation. Le s
 
 ---
 
-## L'Edge
+## La Chance
 
-L'Edge est la ressource qui permet de sortir du cadre. Son moniteur est en bas de la fiche.
+La Chance est la ressource qui permet de sortir du cadre. Son moniteur est en bas de la fiche.
 
 ### Repousser les limites
 
-Le bouton **Repousser les limites** du dialogue de jet dépense un point d'Edge et change deux choses :
+Le bouton **Repousser les limites** du dialogue de jet dépense un point de Chance et change deux choses :
 
 - les dés **explosent** : chaque 6 est relancé, et peut à nouveau faire 6 ;
 - la **limite est ignorée**.
 
-C'est la dépense la plus courante. Le système décrémente l'Edge et le signale sur la carte de chat.
+C'est la dépense la plus courante. Le système décrémente la Chance et le signale sur la carte de chat.
 
-> Le bouton n'apparaît que si le personnage a de l'Edge disponible et que le test l'autorise.
+> Le bouton n'apparaît que si le personnage a de la Chance disponible et que le test l'autorise.
 
 ### Les autres usages
 
-Les usages d'Edge qui ne modifient pas un jet en cours — agir en premier, encaisser, refuser la mort — se gèrent à la main : décochez un point sur le moniteur d'Edge et appliquez la règle.
+Les usages de la Chance qui ne modifient pas un jet en cours — agir en premier, encaisser, refuser la mort — se gèrent à la main : décochez un point sur le moniteur de Chance et appliquez la règle.
 
 ---
 
-## Les glitchs
+## Complications et échecs critiques
 
-Un **1** sur un dé est un glitch potentiel. Le système les compte pour vous.
+Un **1** sur un dé annonce peut-être une complication. Le système les compte pour vous.
 
 | Condition | Résultat |
 |---|---|
-| Plus de la moitié des dés font 1, **et** au moins un succès | **Glitch** — l'action réussit, mais quelque chose tourne mal |
-| Plus de la moitié des dés font 1, **et** aucun succès | **Glitch critique** — échec et conséquence sérieuse |
+| Plus de la moitié des dés font 1, **et** au moins un succès | **Complication** — l'action réussit, mais quelque chose tourne mal |
+| Plus de la moitié des dés font 1, **et** aucun succès | **Échec critique** — échec et conséquence sérieuse |
 
 La carte de chat le signale visuellement, et met en évidence les dés fautifs.
 
-Le système **ne décide pas** de la conséquence : c'est au MJ de l'inventer. Il se contente de dire qu'il y a glitch, et de quel type.
+Le système **ne décide pas** de la conséquence : c'est au MJ de l'inventer. Il se contente de dire qu'il y a complication ou échec critique.
 
-> Attention au piège classique : un glitch se calcule sur la **réserve réellement lancée**. Plus vous ajoutez de dés, plus il faut de 1 pour glitcher ; plus la réserve est faible, plus le risque est grand. C'est la raison pour laquelle les petites réserves sont dangereuses dans Shadowrun.
+> Attention au piège classique : une complication se calcule sur la **réserve réellement lancée**. Plus vous ajoutez de dés, plus il faut de 1 pour une complication ; plus la réserve est faible, plus le risque est grand. C'est la raison pour laquelle les petites réserves sont dangereuses dans Shadowrun.
 
 ---
 
