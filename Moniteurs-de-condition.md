@@ -57,6 +57,13 @@ Un test de **Premiers soins**, dont le dialogue demande deux choses :
 
 La carte de chat propose ensuite un bouton **Soigner N cases** : cliquez, les cases se décochent.
 
+**Armure complète** _(Livre de base, p. 207)_ — soigner quelqu'un à travers une armure intégrale est plus difficile : les effets sont divisés par deux, arrondis au supérieur, avant le plafond fixé par l'indice de Premiers soins. Pour que le système le sache, cochez **Armure complète** dans l'onglet d'édition de l'armure (décochée par défaut). Seule une armure **portée** compte, pas une armure rangée.
+
+- Si vous **ciblez** le blessé avant le jet, la carte affiche directement le bon nombre : « Soigner 2 cases de dommages (armure complète : effets divisés par deux) ».
+- Si vous le **sélectionnez** seulement au moment du clic, la carte garde le nombre plein, mais le soin appliqué est divisé et une notification le dit.
+
+Les cases ajoutées par un échec critique ne sont pas divisées.
+
 Un échec est annoncé comme tel — les premiers soins ne se retentent pas indéfiniment sur la même blessure.
 
 ### La guérison naturelle et la Médecine
