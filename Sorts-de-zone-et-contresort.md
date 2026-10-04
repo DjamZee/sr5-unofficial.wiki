@@ -43,9 +43,11 @@ Un focus de Contresort ajoute sa Puissance aux tests de Contresort et à la rés
 - **Seul le plus puissant compte** : plusieurs focus de Contresort ne s'additionnent pas.
 - **La catégorie est à vérifier à la main.** Le livre réserve le bonus aux sorts de la catégorie du focus, mais la réserve de défense ne connaît pas la catégorie du sort : le focus s'applique toujours. Si la catégorie ne colle pas, le meneur retire le bonus dans la fenêtre de jet (décision du meneur).
 
+Une cible qui **résiste totalement** à un sort n'en subit pas les malus. Si le gabarit est supprimé pendant la résistance, aucun effet n'est posé et un avertissement le dit. Dans la fenêtre de jet, la **limite** d'un sort ou d'un rituel suit la Puissance qu'on y change _(p. 285 et 299)_.
+
 ## Esprits
 
-- Le **veilleur** liste **Manifestation** parmi ses pouvoirs de base _(p. 301)_. Le Mégapack 2.0.14 livre l'objet pouvoir « Manifestation » _(p. 317)_ ; le compendium officiel ne l'a pas. Limite connue : en réglage automatique des pouvoirs de créature, le système ne lit que le compendium officiel. Glissez l'objet du Mégapack sur la fiche du veilleur.
+- Le **veilleur** liste **Manifestation** parmi ses pouvoirs de base _(p. 301)_. Le Mégapack 2.0.14 livre l'objet pouvoir « Manifestation » _(p. 317)_ ; le compendium officiel ne l'a pas. Avec le Mégapack actif, le réglage _Automatique_ des pouvoirs de créature va l'y chercher : voir [Réglages du système](Reglages-du-systeme).
 - **Homoncule** et **esprit de boue** retrouvent leurs pouvoirs (leurs noms étaient mal orthographiés). L'homoncule suit son bloc de la p. 301, Charisme 3.
 
 ## Voir aussi

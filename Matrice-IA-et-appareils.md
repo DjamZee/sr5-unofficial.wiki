@@ -47,7 +47,7 @@ Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** qu
 ## Véhicules et drones asservis
 
 - **Indice d'appareil = indice d'Autopilote**, pour tous les véhicules et pas seulement les drones : « les autopilotes ont un indice indiqué par l'Indice d'appareil » _(SR5 p. 271)_. Une voiture asservie ne se défend donc plus avec un indice fixe de 2.
-- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones connectés.
+- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones **asservis au PAN** (et eux seuls). Les dommages matriciels infligés à une IA s'annoncent par une notification lisible.
 - **Électricité** : un drone court-circuite et encaisse la moitié des dommages physiques en dommages matriciels ; un véhicule, non _(SR5 p. 173)_.
 
 ## Brouillage
@@ -58,7 +58,7 @@ Brouiller des signaux **ajoute** ses succès à l'indice de bruit _(SR5 p. 239)_
 
 ## I Am the Firewall
 
-Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Limite connue : un meneur qui change le tour à la main dans le tracker (clic sur un combattant, tour précédent) ne le retire pas.
+Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Il tombe aussi à tout changement de tour fait à la main par le meneur, retour au tour précédent compris.
 
 ## Voir aussi
 

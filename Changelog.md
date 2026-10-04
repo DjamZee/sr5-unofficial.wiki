@@ -6,6 +6,45 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
+## 13.0.0-djamz.9
+
+_Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Mégapack 2.0.14._
+
+### Ajouts
+
+- **Participants d'un rituel** — Participer / Sceller, test d'équipe, Drain de chacun _(Livre de base, p. 51 et 298-299 ; Grimoire des Ombres, p. 122)_. Voir [Rituels](Rituels).
+- **Premiers soins à travers une armure complète** — case **Armure complète**, effets divisés par deux _(p. 207)_. Voir [Moniteurs de condition](Moniteurs-de-condition).
+- **Plafond de programmes d'une IA** — Profondeur × 2, sans dépasser les emplacements de l'appareil ; aucun hors appareil _(Data Trails, p. 157)_. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils).
+- **Arts martiaux** — huit techniques réduisent le malus de leur attaque ciblée _(Run & Gun, p. 148-151)_. Voir [Arts martiaux](Arts-martiaux).
+- **Manifestation du veilleur** _(p. 301)_, prise dans le Mégapack par le réglage automatique des pouvoirs de créature. Voir [Réglages du système](Reglages-du-systeme).
+- **Sorts indirects de zone** — seuil de 3 et déviation comme une grenade _(p. 285)_. Voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort).
+
+### Modifications
+
+- **La portée se cumule avec l'environnement** _(p. 176)_. Voir [Portées, couvert et environnement](Portees-couvert-environnement).
+- **Dispersion par défaut : petite** (décision du meneur, _p. 182_).
+- **Test étendu** : seule Repousser les limites, au premier jet, ajoutée à la réserve de départ. Voir [Limites, Chance et complications](Limites-Edge-et-glitchs).
+- **Règle des six** : les 1 relancés ne comptent pas pour la complication _(p. 58)_.
+- **IA qui change d'appareil** : ses marks restent sur l'ancien ; elle les retrouve si elle redevient sans appareil.
+- **Véhicules** : Indice d'appareil = indice d'Autopilote _(p. 271)_ ; la défense matricielle propose les véhicules asservis au PAN.
+- **Focus de Contresort** : seul le plus puissant compte ; catégorie vérifiée à la main _(p. 323)_.
+- **Délai d'achat** sur le prix de base. Voir [Boutique et fourgue](Boutique-et-fourgue).
+- **Un gabarit ne compte que sur sa scène** ; pour un acteur lié, la scène est celle du canevas.
+
+### Corrections
+
+- ⚠️ **Brouillage** : les succès s'ajoutent au bruit _(p. 239)_. Un brouillage lancé avant cette alpha est à **relancer**.
+- ⚠️ **Gabarits d'avant cette alpha** : pas de migration ; supprimer et reposer le gabarit, retirer les orphelins d'aperçu à la main.
+- Un appareil ne grille qu'à moniteur plein _(p. 229)_ ; choc d'éjection en RV _(p. 231)_ ; IA dissipée sans choc d'éjection _(Data Trails, p. 161)_.
+- Arcs et armes de jet : action simple, sans recul progressif.
+- Défenses actives, armure renforcée (arrondi au supérieur, _p. 397_), premiers soins (ni appareil ni drone), Seconde chance plafonnée par la limite _(p. 58)_.
+- Portées de vision en mètres, converties dans l'unité de la scène. Voir [Types de vision](Types-de-vision).
+- Résistance à un sort de zone demandée une fois par lancer ; résistance totale sans malus ; limite qui suit la Puissance changée.
+- I Am the Firewall retiré au bon moment, y compris aux changements de tour faits à la main.
+- Une soixantaine de plantages et de cas limites (appareil ou auteur supprimés, jeton non lié, meneur absent) : le détail est dans le rapport PDF de l'alpha.
+
+---
+
 ## 13.0.0-alpha.25
 
 _Version en cours._
