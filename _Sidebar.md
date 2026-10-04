@@ -21,6 +21,7 @@
 **Jets de dés**
 - [Anatomie d'un jet](Anatomie-d-un-jet)
 - [Modificateurs](Modificateurs-de-jet)
+- [Attribut du jet](Attribut-du-jet)
 - [Limites, Chance, complications](Limites-Chance-et-complications)
 - [Messages de chat](Messages-de-chat)
 
