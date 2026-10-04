@@ -6,9 +6,9 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la djamz.9
+## 13.0.0-djamz.10
 
-_Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
+_Alpha de test du fork. Deux réglages de monde neufs, décochés par défaut : système de lutte, Blindage du matériau de l'homoncule. À installer avec le Mégapack 2.0.15._
 
 ### Ajouts
 
