@@ -18,6 +18,14 @@ _Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
 
 ---
 
+## Après la djamz.9
+
+_Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
+
+### Corrections
+
+- **Briser l'arme** — la fenêtre du test de résistance n'affichait aucune arme, et la carte plantait dès que la VD atteignait la Structure. On choisit de nouveau l'arme et son matériau ; une Structure supérieure à la VD clôt le test, l'arme intacte _(Run & Gun, p. 125 ; Livre de base, p. 198)_. Voir [Modificateurs de jet](Modificateurs-de-jet#attaques-ciblées).
+
 ## 13.0.0-djamz.9
 
 _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Mégapack 2.0.14._
