@@ -2,6 +2,8 @@
 
 Les arts martiaux de _Run & Gun_ arrivent avec leurs techniques dans le **Mégapack 2.0.14**. Le système lit leurs effets au moment de l'attaque : une technique connue réduit le malus de l'attaque ciblée qu'elle concerne. _(depuis la djamz.9)_
 
+Depuis la djamz.9, le système gère aussi le **bonus par localisation** (Dim Mak, Choquer, Randori) et l'**évasion** d'une saisie, avec la **Contre-prise**. Les données qui vont avec arrivent dans le **Mégapack 2.0.15**. _(après la djamz.9)_
+
 ## Ce qu'une technique fait
 
 Une attaque ciblée de mêlée (Désarmer, Clouer, Projeter au sol, Feinte…) est ouverte à tous. La technique ne la débloque pas : elle **réduit son malus**, en général de 1 _(Run & Gun, p. 125)_.
@@ -18,19 +20,42 @@ Toutes réduisent de 1 le malus d'une attaque ciblée _(Run & Gun, p. 148-151)_ 
 | Griffes libératrices | Désarmer |
 | Capture précise | Clouer |
 | Jiao Di | Projeter au sol (l'autre bénéfice possible, +1 VD en charge, dépend de l'art) |
-| Choquer | Ébranler |
+| Choquer | Ébranler, **et** localisation œil, oreille, sternum |
+| Dim Mak | Localisation épaule / haut du bras, avant-bras, cuisse, genou, tibia, cheville |
 | Percussion | Arracher des mains |
-| Randori | Coup en traître **ou** Viser un point vital, selon l'art |
+| Randori | Coup en traître, Viser un point vital **ou** localisation œil, selon l'art |
 | Serpent à deux têtes | Feinte, au corps-à-corps uniquement |
 
 Le Mégapack livre ces techniques **déjà épinglées** : elles s'appliquent dès qu'elles sont sur la fiche. Il ajoute aussi deux variantes épinglées de la technique « Attaque ciblée » : _briser l'arme_ et _renversement de situation_.
 
+## Localisation spécifique
+
+Viser un endroit précis remplace le -4 de l'attaque ciblée par le malus de la localisation, de -6 à -10 _(Run & Gun, p. 126-128)_. Dans la fenêtre de jet de l'arme, choisissez **Cible spécifique**, puis l'endroit : la ligne de l'attaque ciblée affiche le malus de la localisation, **réduit du bonus de la technique** qui la couvre.
+
+Exemple : un coup au genou vaut -8 ; avec Dim Mak, -7. Un coup à la main reste à -8, car Dim Mak ne la couvre pas.
+
+Chaque localisation a son propre emplacement de technique. Pour un objet fait maison, ajoutez à la technique un effet de catégorie _Arts martiaux_, cible « Localisation spécifique (genou) [Modificateur] », valeur 1. Les effets de la localisation (sonné, ralenti…) restent à appliquer comme avant.
+
+**Arbitrages de table** (le livre se tait, décision du 04/10/2026) :
+
+- **Dim Mak** veut « un bras ou une jambe » _(p. 149)_ : épaule / haut du bras, avant-bras, cuisse, genou, tibia et cheville. La **main**, le **pied** et la **hanche** n'en font pas partie.
+- **Choquer** _(p. 148)_ réduit le malus d'Ébranler **et** celui des localisations œil, oreille et sternum, les deux à la fois.
+- **Randori** _(p. 151)_ peut aussi viser l'œil. C'est l'art martial qui choisit : le Mégapack livre « Viser un point vital » ; pour l'œil, changez la cible de l'effet en « Localisation spécifique (œil) [Modificateur] ».
+
+## Évasion et Contre-prise
+
+Un personnage saisi ou immobilisé peut tenter de se libérer : **action complexe**, test de **Combat à mains nues + Force [Physique]**, avec un seuil égal aux succès excédentaires de l'adversaire _(Run & Gun, p. 133-135 ; SR5, p. 195)_.
+
+Le test se lance depuis l'icône à côté du titre du bloc **Arts martiaux** (onglet Combat). Tapez le seuil dans la fenêtre de jet. La carte de chat annonce le résultat : « libéré » ou « toujours saisi ou immobilisé ».
+
+Avec la technique **Contre-prise** sur la fiche, une évasion réussie compte comme un **renversement de situation réussi** : les rôles s'inversent, et c'est le personnage qui a la position avantageuse _(Run & Gun, p. 148-149)_. La carte de chat le dit.
+
+Le système ne suit pas encore la lutte elle-même : qui tient qui, la position avantageuse et le seuil restent au meneur.
+
 ## Ce qui reste à la main
 
-- **Dim Mak** et **Choquer** visent un endroit précis du corps. Le système ne gère pas de modificateur par localisation : le joueur annonce la zone, le meneur applique. La description de la technique le rappelle.
 - **Narguer** réduit au choix le malus de Renversement de situation ou le seuil de l'action d'interruption du même nom _(Run & Gun, p. 150)_ : livré non épinglé, le meneur l'épingle selon le choix du joueur.
-- **Choquer** et **Randori** couvrent aussi la localisation spécifique (yeux, oreilles, sternum) : cette part-là reste à la main.
-- La **Contre-prise** (se dégager d'une saisie) n'est pas encore automatisée.
+- La **saisie** et l'**immobilisation** elles-mêmes (statuts, position avantageuse, maintien de la prise) ne sont pas encore automatisées.
 
 ## Voir aussi
 
