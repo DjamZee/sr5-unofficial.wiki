@@ -26,7 +26,7 @@ _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Méga
 - **Test étendu** : seule Repousser les limites, au premier jet, ajoutée à la réserve de départ. Voir [Limites, Chance et complications](Limites-Edge-et-glitchs).
 - **Règle des six** : les 1 relancés ne comptent pas pour la complication _(p. 58)_.
 - **IA qui change d'appareil** : ses marks restent sur l'ancien ; elle les retrouve si elle redevient sans appareil.
-- **Véhicules** : Indice d'appareil = indice d'Autopilote _(p. 271)_ ; la défense matricielle propose les véhicules asservis au PAN.
+- **Véhicules** : Indice d'appareil = indice d'Autopilote _(p. 271)_ ; la défense matricielle propose les véhicules dont le sans-fil est allumé, asservis ou non _(p. 270)_.
 - **Focus de Contresort** : seul le plus puissant compte ; catégorie vérifiée à la main _(p. 323)_.
 - **Délai d'achat** sur le prix de base. Voir [Boutique et fourgue](Boutique-et-fourgue).
 - **Un gabarit ne compte que sur sa scène** ; pour un acteur lié, la scène est celle du canevas.

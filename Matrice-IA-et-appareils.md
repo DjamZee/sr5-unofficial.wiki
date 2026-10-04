@@ -47,7 +47,7 @@ Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** qu
 ## Véhicules et drones asservis
 
 - **Indice d'appareil = indice d'Autopilote**, pour tous les véhicules et pas seulement les drones : « les autopilotes ont un indice indiqué par l'Indice d'appareil » _(SR5 p. 271)_. Une voiture asservie ne se défend donc plus avec un indice fixe de 2.
-- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones **asservis au PAN** (et eux seuls). Les dommages matriciels infligés à une IA s'annoncent par une notification lisible.
+- **Défense matricielle** : la boîte de choix de l'appareil propose aussi les véhicules et drones dont le **sans-fil est allumé** : asservis au PAN, ils se défendent avec le maître ; sinon, avec leur propre indice _(p. 270)_. Un véhicule hors ligne n'est pas proposé (la fiche n'a pas encore de bascule du sans-fil pour un véhicule). Les dommages matriciels infligés à une IA s'annoncent par une notification lisible.
 - **Électricité** : un drone court-circuite et encaisse la moitié des dommages physiques en dommages matriciels ; un véhicule, non _(SR5 p. 173)_.
 
 ## Brouillage
