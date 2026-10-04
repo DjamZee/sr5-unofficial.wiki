@@ -18,6 +18,7 @@
   - [Verrou des contenants](Verrou-des-contenants)
 - [Argent et créditubes](Argent-et-creditubes)
 - [Ajouter un effet](Ajouter-un-effet-via-un-Item)
+  - [Effets circonstanciels](Effets-circonstanciels)
 
 **Jets de dés**
 - [Anatomie d'un jet](Anatomie-d-un-jet)
