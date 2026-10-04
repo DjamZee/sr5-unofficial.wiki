@@ -54,6 +54,7 @@
 **Personnalisation**
 - [Module de contenu](Creer-un-module-de-contenu)
 - [Thèmes](Themes-et-apparence)
+- [Barres, moniteurs, fenêtres](Barres-moniteurs-et-fenetres)
 - [Traductions](Traductions)
 
 **Projet**

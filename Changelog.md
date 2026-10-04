@@ -6,6 +6,16 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
+## Après la djamz.10
+
+_Versé dans l'alpha, pas encore publié._
+
+### Ajouts
+
+- Barres des jetons lisibles (rouge, ambre, bleu, or pâle sur cases grises), fiches redimensionnables qui retiennent leur taille, moniteurs dont les cases s'adaptent à leur nombre. Voir [Barres, moniteurs et fenêtres](Barres-moniteurs-et-fenetres).
+
+---
+
 ## 13.0.0-djamz.10
 
 _Alpha de test du fork. Trois réglages de monde neufs, décochés par défaut : système de lutte, Blindage du matériau de l'homoncule, pose automatique de l'état En course. À installer avec le Mégapack 2.0.15._
