@@ -53,7 +53,7 @@ Les **limites** (physique, mentale, sociale), les attributs dérivés, l'**Essen
 N'a de contenu que pour un personnage Éveillé : type de magicien, **points de pouvoir** d'adepte, **tradition**, informations **astrales**, **réactifs**.
 
 ### Matrice
-Le panneau du personnage connecté : appareil actif, **mode silencieux**, initiative matricielle, **grille**, attributs matriciels, programmes en cours, moniteur matriciel, résistances, **PAN**, marques posées et subies, **score de Surveillance**. Avec le réglage de monde qui l'exige, la case **Relié par IND** décide si basculer le wifi est une action gratuite ou simple.
+Le panneau du personnage connecté : appareil actif, **mode silencieux**, initiative matricielle, **grille**, attributs matriciels, programmes en cours, moniteur matriciel, résistances, **PAN**, marques posées et subies, **score de Surveillance**. Couper le wifi d'un appareil est toujours une action gratuite _(p. 424)_ ; avec le réglage de monde qui l'exige, la case **Relié par IND** décide si l'**allumer** est une action gratuite ou simple _(p. 165 et 167)_.
 
 Depuis la djamz.8 :
 
