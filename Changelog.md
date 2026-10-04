@@ -24,6 +24,16 @@ _Changements versés dans l'alpha depuis la djamz.9, pas encore publiés._
 
 ---
 
+## 13.0.0-djamz.9.1
+
+_Correctif seul ajouté à la djamz.9, pour toute partie depuis la djamz.6. À installer avec le Mégapack 2.0.14._
+
+### Corrections
+
+- **Fiches d'équipement** — depuis la djamz.6, ouvrir un équipement (onglet Objets ou fiche d'un personnage) ne faisait rien : un gabarit de la fiche n'était pas chargé. Elles s'ouvrent de nouveau.
+
+---
+
 ## 13.0.0-djamz.9
 
 _Alpha de test du fork. Aucun réglage de monde neuf. À installer avec le Mégapack 2.0.14._
