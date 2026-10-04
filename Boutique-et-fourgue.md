@@ -37,7 +37,7 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
 - **Échec** : il faut attendre deux fois le délai avant de réessayer.
 
-Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur). _(djamz.9)_
+Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur). _(depuis la djamz.9)_
 
 ### Le surcoût
 

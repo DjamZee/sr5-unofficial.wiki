@@ -80,9 +80,9 @@ Les cases ajoutées par un échec critique ne sont pas divisées.
 
 Un échec est annoncé comme tel — les premiers soins ne se retentent pas indéfiniment sur la même blessure.
 
-**Ce que les premiers soins ne soignent pas** _(djamz.9)_ : un appareil ou un drone (les premiers soins sont des soins médicaux, _p. 150_), et un patient sans moniteur physique ni étourdissant _(p. 207)_. Le test s'arrête avec un avertissement. **Sans meneur connecté**, le soin s'applique une fois et la carte dit ce qu'elle n'a pas pu transmettre.
+**Ce que les premiers soins ne soignent pas** _(depuis la djamz.9)_ : un appareil ou un drone (les premiers soins sont des soins médicaux, _p. 150_), et un patient sans moniteur physique ni étourdissant _(p. 207)_. Le test s'arrête avec un avertissement. **Sans meneur connecté**, le soin s'applique une fois et la carte dit ce qu'elle n'a pas pu transmettre.
 
-**Armure renforcée** : ses succès automatiques (la moitié de l'écart entre l'indice et la PA) sont **arrondis au supérieur** _(p. 397)_, et elle protège quand la VD modifiée est **inférieure ou égale** à son indice. _(djamz.9)_
+**Armure renforcée** : ses succès automatiques (la moitié de l'écart entre l'indice et la PA) sont **arrondis au supérieur** _(p. 397)_, et elle protège quand la VD modifiée est **inférieure ou égale** à son indice. _(depuis la djamz.9)_
 
 ### La guérison naturelle et la Médecine
 

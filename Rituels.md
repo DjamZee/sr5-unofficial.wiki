@@ -2,7 +2,7 @@
 
 Un rituel se réalise seul ou à plusieurs. Le système suit les étapes du livre : un **leader** mène le rituel, les autres magiciens s'y joignent, puis le leader le scelle avec l'aide de tout le groupe _(Livre de base, p. 298-299)_.
 
-> ⚠️ **À partir de la djamz.9.** Avant cette version, le leader réalisait toujours le rituel seul : personne ne pouvait s'y joindre, et seul le leader avait un bouton pour résister au Drain.
+> **Depuis la djamz.9.** Avant cette version, le leader réalisait toujours le rituel seul : personne ne pouvait s'y joindre, et seul le leader avait un bouton pour résister au Drain.
 
 ---
 

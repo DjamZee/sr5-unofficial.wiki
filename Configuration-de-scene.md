@@ -73,7 +73,7 @@ Deux réglages :
 
 Le champ magique s'applique aux sorts, préparations, rituels et pouvoirs lancés sur la scène.
 
-Un **gabarit** qui pose du bruit matriciel ou un champ magique ne compte que sur la scène où il se trouve. Pour un acteur lié, cette scène est celle du canevas affiché ; voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort). Une scène sans champ magique n'ajoute plus de ligne vide au jet. _(djamz.9)_
+Un **gabarit** qui pose du bruit matriciel ou un champ magique ne compte que sur la scène où il se trouve. Pour un acteur lié, cette scène est celle du canevas affiché ; voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort). Une scène sans champ magique n'ajoute plus de ligne vide au jet. _(depuis la djamz.9)_
 
 ---
 

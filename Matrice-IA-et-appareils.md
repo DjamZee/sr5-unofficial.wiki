@@ -1,6 +1,6 @@
 # Matrice : IA, appareils et véhicules
 
-Ce que l'alpha automatise pour les intelligences artificielles, les appareils détruits et les véhicules asservis. Les pages citées sont celles du Livre de base (SR5) et de _Data Trails_ (DT). _(djamz.9)_
+Ce que l'alpha automatise pour les intelligences artificielles, les appareils détruits et les véhicules asservis. Les pages citées sont celles du Livre de base (SR5) et de _Data Trails_ (DT). _(depuis la djamz.9)_
 
 ## Les IA
 

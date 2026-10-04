@@ -44,9 +44,9 @@ C'est la dépense la plus courante. Le système décrémente la Chance et le sig
 
 > Le bouton n'apparaît que si le personnage a de la Chance disponible et que le test l'autorise.
 
-**Pendant un test étendu**, seule Repousser les limites est permise, et seulement au **premier** jet : la Chance s'ajoute à la réserve de départ, donc à tous les jets du test, pour un seul point dépensé. Seconde chance, ou Repousser les limites sur un jet suivant, sont refusées avec un avertissement (décision du meneur ; le livre ne tranche pas). _(djamz.9)_
+**Pendant un test étendu**, seule Repousser les limites est permise, et seulement au **premier** jet : la Chance s'ajoute à la réserve de départ, donc à tous les jets du test, pour un seul point dépensé. Seconde chance, ou Repousser les limites sur un jet suivant, sont refusées avec un avertissement (décision du meneur ; le livre ne tranche pas). _(depuis la djamz.9)_
 
-**Seconde chance** n'a pas d'effet sur les limites _(p. 58)_ : un test déjà à sa limite ne gagne plus de succès en relançant. _(djamz.9)_
+**Seconde chance** n'a pas d'effet sur les limites _(p. 58)_ : un test déjà à sa limite ne gagne plus de succès en relançant. _(depuis la djamz.9)_
 
 ### Les autres usages
 
@@ -69,7 +69,7 @@ La carte de chat le signale visuellement, et met en évidence les dés fautifs.
 
 Le système **ne décide pas** de la conséquence, sauf dans les rares cas où le livre la chiffre (premiers soins et guérison, plus bas) : c'est au MJ de l'inventer. Il se contente de dire qu'il y a complication, et de quel type.
 
-**Règle des six** : seuls les 1 du premier jet comptent pour la complication ; ceux des dés relancés après un 6 ne s'y ajoutent pas (décision du meneur, _p. 58_). _(djamz.9)_
+**Règle des six** : seuls les 1 du premier jet comptent pour la complication ; ceux des dés relancés après un 6 ne s'y ajoutent pas (décision du meneur, _p. 58_). _(depuis la djamz.9)_
 
 > **Depuis la djamz.8.** Jusque-là, l'**échec critique n'était jamais détecté** : plus de la moitié de 1 sans aucun succès s'affichait comme une simple complication. Seul ce cas change ; les succès et les autres jets restent les mêmes.
 

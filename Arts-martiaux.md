@@ -1,6 +1,6 @@
 # Arts martiaux
 
-Les arts martiaux de _Run & Gun_ arrivent avec leurs techniques dans le **Mégapack 2.0.14**. Le système lit leurs effets au moment de l'attaque : une technique connue réduit le malus de l'attaque ciblée qu'elle concerne. _(djamz.9)_
+Les arts martiaux de _Run & Gun_ arrivent avec leurs techniques dans le **Mégapack 2.0.14**. Le système lit leurs effets au moment de l'attaque : une technique connue réduit le malus de l'attaque ciblée qu'elle concerne. _(depuis la djamz.9)_
 
 ## Ce qu'une technique fait
 

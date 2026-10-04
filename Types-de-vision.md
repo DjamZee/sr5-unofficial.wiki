@@ -146,6 +146,6 @@ Chaque vision porte à une certaine distance dans le noir. Ces distances sont de
 | Vision ultrasonique | 50 m | Le livre _(p. 176 et p. 449)_. |
 | Perception astrale | 300 m | Valeur du système, inchangée. |
 
-**Ces portées sont en mètres**, et le jeton les reçoit converties dans l'unité de sa scène : sur une scène en pieds, 50 m d'ultrasons ne deviennent plus 50 pieds. Les jetons posés avant cette correction sont remis à la bonne portée quand le meneur affiche leur scène ; une portée tapée à la main n'est pas touchée. _(djamz.9)_
+**Ces portées sont en mètres**, et le jeton les reçoit converties dans l'unité de sa scène : sur une scène en pieds, 50 m d'ultrasons ne deviennent plus 50 pieds. Les jetons posés avant cette correction sont remis à la bonne portée quand le meneur affiche leur scène ; une portée tapée à la main n'est pas touchée. _(depuis la djamz.9)_
 
 Un senseur à ultrasons ne voit pas à travers le verre _(p. 449)_ ; Foundry ne sait pas faire cette différence, elle reste à votre arbitrage.

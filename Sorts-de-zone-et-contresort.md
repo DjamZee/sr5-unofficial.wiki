@@ -1,6 +1,6 @@
 # Sorts de zone, résistance et contresort
 
-Ce que l'alpha automatise quand un sort couvre une zone, quand une cible lui résiste et quand un focus de Contresort entre en jeu. Pages du Livre de base (SR5). _(djamz.9)_
+Ce que l'alpha automatise quand un sort couvre une zone, quand une cible lui résiste et quand un focus de Contresort entre en jeu. Pages du Livre de base (SR5). _(depuis la djamz.9)_
 
 ## Sorts de zone indirects : seuil et déviation
 
