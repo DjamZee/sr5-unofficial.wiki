@@ -111,6 +111,56 @@ Sur chaque ligne de cyberware ou de bioware, un sélecteur de gamme. Le prix, la
 
 ---
 
+## Les vendeurs du MJ _(après la djamz.10)_
+
+Un vendeur est un **PNJ (Grunt)** qui porte un **Stockage de type « Boutique »**. Ce qui est rangé dans ce stockage est son **stock** : de vrais objets, vendus une fois. Les joueurs n'ouvrent jamais sa fiche : ils vont au comptoir.
+
+### Poser un vendeur (MJ)
+
+1. Créez un Grunt ; son portrait est celui de la boutique.
+2. Onglet Stockages : ajoutez un Stockage, type **Boutique**. Sa fiche (onglet de configuration) montre le bloc **Boutique du vendeur** :
+
+| Champ | Défaut | Rôle |
+|---|---|---|
+| Enseigne | nom du stockage | titre de la fenêtre |
+| Ouverte aux joueurs | non | fermée, seuls les MJ y entrent |
+| Marge (%) | 0 | ajoutée au prix du livre, négative pour un soldeur : le MJ ajuste le prix au marché local _(SR5 p. 419)_ |
+| Caisse | — | un créditube du vendeur ; bouton **Lui donner un créditube**. Sans caisse, rien ne se vend |
+| Le MJ approuve chaque vente | non | chaque achat d'un joueur ouvre chez le MJ un dialogue Accepter / Refuser |
+| Rayons, Légalité | aucun ; légal + R | ce que le réassort prend |
+| Disponibilité max du réassort | 12 | plafond du réassort ; **un objet déposé à la main peut le dépasser** ; 0 = pas de plafond |
+| Articles par rayon, Quantité par pile | 10 ; 5 | taille du réassort |
+| Sur commande | non | voir plus bas |
+| Bannière (3:1), Portrait, Couleur d'accent | vides | l'enseigne de la fenêtre ; la couleur remplace l'accent du thème |
+
+3. **Réassortir** : complète chaque rayon coché jusqu'au nombre d'articles, au hasard parmi les objets des compendiums vendus qui passent sa légalité et sa Disponibilité max ; les piles déjà là reviennent à leur quantité. Jamais de prototype. Pas d'horloge : le MJ réassortit quand il veut.
+4. **Vider le stock** (avec confirmation) supprime les objets de ce stockage seulement. **Ouvrir la boutique** l'ouvre côté MJ.
+5. Un **verrou** sur le stockage protège le stock du [vol à la tire](Vol-a-la-tire) comme tout contenant ; la vente, elle, passe par le MJ.
+
+Un Grunt **non lié** est une boutique par jeton : chaque jeton a son stock et sa caisse.
+
+### Côté joueur
+
+- **Double-clic sur le jeton** d'un vendeur ouvert : la fenêtre de la boutique, sur son stock (jamais sa fiche).
+- Dans la fenêtre, le menu **Où acheter** passe du marché (les rayons du monde) aux boutiques ouvertes.
+- L'enseigne en haut : bannière, portrait, nom, marge. Chaque ligne en stock porte « **N en rayon** » ; son prix est celui du vendeur.
+- **En rayon = déjà trouvé** : pas de test de Disponibilité, délai immédiat _(SR5 p. 420 : le test sert à trouver ; lecture annoncée, et réglage pour le réimposer)_. Un implant en rayon a sa gamme, on n'en choisit pas d'autre.
+- **Payer avec** : ses comptes (une transaction de dépense) ou un **créditube porté** (le liquide passe d'un créditube à l'autre, _SR5 p. 445_).
+
+### Où va l'argent
+
+L'achat est une demande au **MJ connecté**, qui revérifie tout : propriétaire de l'acheteur, règle des acheteurs, boutique ouverte, objet dans ce stock et en quantité, **prix recalculé** (celui qu'envoie le joueur est ignoré), solde. Puis l'objet du vendeur passe à l'acheteur et **le total entre dans la caisse**. Caisse pleine : le reste va sur les comptes du vendeur, et la carte le dit. Deux joueurs qui prennent le dernier exemplaire en même temps : un seul l'obtient.
+
+### Sur commande
+
+Coché, les objets de ses rayons qu'il n'a pas en stock (sous sa Disponibilité max, dans sa légalité) apparaissent « **sur commande** » : c'est **le vendeur** qui les cherche, avec sa propre Négociation et son Charisme _(SR5 p. 420)_, au prix du vendeur. La carte du test d'un vendeur s'encaisse à sa caisse.
+
+### Pas encore
+
+Les modèles de vendeurs (archétypes, talismongers, bannières) et le rachat par le vendeur viennent avec la partie 2. Pas de marchandage à l'achat : le livre n'en donne pas de règle, la marge est le levier du MJ.
+
+---
+
 ## Acheter
 
 1. Ouvrez la boutique et vérifiez l'acheteur.
