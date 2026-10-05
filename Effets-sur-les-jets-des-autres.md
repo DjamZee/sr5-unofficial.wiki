@@ -69,11 +69,69 @@ un personnage subissent −2 dés :
 
 Le hacker qui cible ce personnage et lance une Perception matricielle voit « Rascal (cible : Nom) », −2.
 
+## Invisibilité et Masque : résister avant de percevoir
+
+_Après la djamz.10._ Le livre ne demande pas un test de Perception contre un seuil : **qui veut percevoir
+le sujet doit d'abord résister au sort**. Le lanceur fait un seul jet, et ses succès servent de seuil à
+tous ceux qui résistent ensuite (SR5 p. 294). On résiste par **Logique + Volonté** à une illusion mana et
+par **Intuition + Logique** à une illusion physique ; un drone ou un appareil résiste comme un objet très
+élaboré (15 dés). **Une illusion mana ne trompe ni drone ni caméra** (SR5 p. 292).
+
+1. Sur la fiche du sort (catégorie Illusion), régler **À résister avant de percevoir** : **Invisibilité
+   (tir au jugé)** ou **Masque (déguisement)**. Les variantes de véhicule (Grimoire p. 111) se règlent de même.
+2. Lancer le sort. Sans cible, le sujet est le lanceur ; avec une cible, c'est le jeton ciblé. Cocher
+   **Maintenir** sur la fiche : l'effet ne vaut que tant que le sort est maintenu.
+3. Celui qui attaque (à distance ou en mêlée) le sujet invisible sans l'avoir percé voit d'office la ligne
+   **Tir au jugé, Invisibilité (Nom) −6** (SR5 p. 180), décochable si le MJ juge qu'il le localise
+   autrement (ouïe, odorat). La case manuelle « Tir au jugé » est alors grisée, pour ne pas compter deux fois.
+4. Pour percer l'illusion : sélectionner son jeton et cliquer **Résister à l'illusion** sur la carte du sort.
+   Le MJ reçoit le résultat ; le propriétaire du personnage apprend seulement **percé** ou **pas percé**,
+   jamais le seuil.
+
+Un nouveau lancement remet tout à zéro : ceux qui avaient percé doivent résister de nouveau. Le Masque ne
+change aucun dé : sa carte dit seulement si le déguisement est percé.
+
+Le seuil et la liste de ceux qui ont percé sont tenus **par le MJ actif** dans un registre caché du monde,
+pas sur la fiche ni sur la carte : un joueur ne peut pas les modifier.
+
+## RP-Tac (tacnet) : le réseau tactique
+
+_Après la djamz.10._ Une unité RP-Tac relie une équipe (Run & Gun p. 118-119). Sur l'équipement, régler
+**RP-Tac (tacnet)** : Niveau I, II ou III, et l'**Indice d'appareil** (Renraku Taka 4, Tacticien Novatech 5,
+ComPac-Esprit Général 6). Le réseau ne donne rien tant que l'objet n'est pas **actif avec son sans-fil allumé**.
+
+- **Membres** : au plus Indice × 1,5, drones compris, le porteur compté (7 pour un Indice 5).
+- **Entrer** : le porteur cible les jetons voulus et clique **Ajouter les jetons ciblés** ; le MJ actif
+  reçoit la demande et l'accepte ou la refuse. La croix retire un membre, par la même voie. La liste est
+  tenue par le MJ, dans un registre caché du monde.
+- **Bonus**, ligne cochée d'office « RP-Tac niveau N (nom de l'unité) » :
+
+| Niveau | Perception | Discrétion | Pistage | Mode combat |
+|---|---|---|---|---|
+| I | +1 | — | — | — |
+| II | +2 | +1 | — | +1 |
+| III | +3 | +2 | +2 | +2 |
+
+- **Mode combat** : chaque membre choisit sur la fiche de l'unité une compétence parmi Armes automatiques,
+  Armes contondantes, Armes tranchantes, Combat à mains nues, Fusils, Pistolets ; le bonus ne va qu'aux
+  attaques faites avec celle-là.
+- Le bonus de Perception va aussi aux compétences de connaissance **Tactiques d'escouade** et **Tactiques
+  d'unités mixtes** (Street Lethal p. 176), reconnues à leur nom.
+- Deux réseaux ne se cumulent pas : le meilleur compte.
+
+Non automatisés : coordination d'équipe (Initiative transférée), unité d'amélioration, accès aux véhicules.
+
+## Objets et véhicules ciblés
+
+Un effet « Qui me cible » porté par un objet actif (équipement, armure, modification de véhicule) ou par un
+drone s'applique déjà à qui vise son porteur. Quand on vise un véhicule, ce sont **ses** effets qui
+comptent, pas ceux de ses occupants.
+
 ## Ce qui n'est pas couvert
 
-- Les **seuils** fixés par un sort (Invisibilité, Masque, SR5 p. 294) et le tir au jugé qui en découle.
-- Le **RP-Tac / tacnet** (Rigger 5 p. 118-119) : c'est un réseau de membres, plafonné à Indice × 1,5,
-  pas une zone autour d'un jeton. Il n'est pas couvert par la zone « mes alliés ».
-- Les effets d'un objet ou d'un véhicule ciblé.
+- En matrice, l'appareil précis qui défend n'est choisi qu'**après** le jet de l'attaquant : les effets
+  d'un appareil visé ne peuvent donc pas entrer dans sa fenêtre.
+- Le jeton invisible reste caché pour tous par le statut « invisible » ; celui qui a percé l'illusion n'en
+  voit pas davantage sur la carte, seul son malus disparaît.
 - Les pouvoirs qui sont des actions (Peur, Confusion, Influence) : ce sont des tests opposés, pas des effets passifs.
 - Le brouillage de signal reste géré par son propre mécanisme.
