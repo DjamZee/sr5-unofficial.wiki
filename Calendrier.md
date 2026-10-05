@@ -97,3 +97,5 @@ Par défaut, les échéances restent au meneur. Deux façons de les montrer :
 
 - La descente des drogues sur l'horloge et le bouton « avancer l'horloge » des tests étendus sont écrits mais pas encore versés.
 - La date de livraison d'une commande de la boutique (Livre de base p. 420) n'est pas datée sur l'horloge : c'est un lot à part.
+- Les drogues des compendiums n'ont pas encore la clé qui permet au système de reconnaître la drogue (effet système de catégorie « drogue ») : tant qu'elles ne l'ont pas, leur durée n'est ni tirée ni comptée sur l'horloge. C'est le lot des drogues sans clé, à part.
+- Le multiplicateur de qualité de la descente (drogue de rue, pharmaceutique, sur mesure, Chrome Flesh p. 194) n'est pas appliqué à sa durée : lot à part.
