@@ -19,6 +19,7 @@
 - [Argent et créditubes](Argent-et-creditubes)
 - [Ajouter un effet](Ajouter-un-effet-via-un-Item)
   - [Effets circonstanciels](Effets-circonstanciels)
+  - [Effets sur les jets des autres](Effets-sur-les-jets-des-autres)
 
 **Jets de dés**
 - [Anatomie d'un jet](Anatomie-d-un-jet)

@@ -130,6 +130,16 @@ Voir [Types de vision](Types-de-vision).
 
 ---
 
+## Effets sur les jets des autres (monde)
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Effets portés par la cible ou par une zone** | nom de l'effet et de son porteur | Ce que voit le lanceur d'un effet qu'un autre personnage porte sur ses jets (« qui me cible », zone autour de moi) : le nom, un libellé neutre « Effet extérieur », ou rien (appliqué sans case). Un effet porté par un personnage de joueur est **toujours nommé**, chez le MJ comme ailleurs : « neutre » et « rien » ne masquent que les effets des personnages du MJ. |
+
+Voir [Effets sur les jets des autres](Effets-sur-les-jets-des-autres).
+
+---
+
 ## Portées de vision (monde)
 
 Distance, en mètres, à laquelle chaque vision porte dans le noir complet. Voir [Types de vision](Types-de-vision) pour ce que chacune permet.
