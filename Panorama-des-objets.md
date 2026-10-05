@@ -82,6 +82,18 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 
 > Un objet d'**équipement** peut en plus être marqué **créditube certifié** : il porte alors une somme, qui voyage avec lui d'une fiche à l'autre. Voir [Argent et créditubes](Argent-et-creditubes).
 
+## Les drogues
+
+Une drogue passe par trois états, affichés par une seule pastille sur sa ligne, onglet Équipement, colonne « équipé » _(après la djamz.10)_ :
+
+- **pas prise** (feuille grise) : un clic la prend. La quantité baisse, la durée de l'effet est tirée et le rappel du test d'addiction s'affiche ;
+- **montée** (feuille colorée) : ses effets de montée s'appliquent. Un clic met fin à la montée ;
+- **descente** (virus) : les effets de montée tombent, ceux de descente s'appliquent, la durée de la descente s'affiche et ses dommages étourdissants sont infligés. Un clic termine la descente.
+
+Le livre veut une descente quand l'effet se dissipe _(Chrome Flesh, p. 194)_ : le clic normal passe donc toujours par elle. Pour corriger une erreur, le meneur de jeu remet une drogue à « pas prise » d'un **clic droit** sur la pastille, sans descente ni dommages. Prendre, finir la montée ou la descente ne coûte aucune action.
+
+La durée et les dommages de descente viennent de la fiche de chaque drogue du livre, déjà connue du système pour les drogues des compendiums et du Mégapack _(Livre de base, p. 411-414 ; Chrome Flesh, p. 185-194)_.
+
 ## Les effets
 
 Le type **Effet** sert à porter une modification : un bonus, un malus, un état. C'est le cœur de la personnalisation du système.

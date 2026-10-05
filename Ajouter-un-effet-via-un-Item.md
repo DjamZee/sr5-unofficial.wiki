@@ -57,6 +57,11 @@ Détermine si l'effet s'applique en fonction du Wifi de l'`Item` sur lequel l'ef
 
 En d'autres termes, si la case Wifi est cochée, l'effet ne s'applique _que_ si l'`Item` est en mode Wifi. Sinon, l'effet ne sera pas appliqué.
 
+Une qualité, un pouvoir ou un écho n'a pas de sans-fil : ne cochez pas cette case pour dire « seulement dans telle situation », utilisez la case **Circonstanciel** et son champ **Quand ?**.
+
+### Champ Descente (drogues) _(après la djamz.10)_
+Sur une drogue, la colonne Wifi est remplacée par une case **Descente** (icône virus). Cochée, l'effet ne vaut que pendant la descente ; décochée, il vaut pendant la montée, c'est-à-dire l'effet de la drogue _(Chrome Flesh, p. 194)_. Voir [Panorama des types d'objet](Panorama-des-objets#les-drogues).
+
 ### Champ T (Transfert)
 Détermine si l'effet est transférable à un autre `Acteur` que celui qui possède l'`Item`.
 Nécessaire pour les Sorts et les Formes complexes.
