@@ -39,7 +39,8 @@ En fonction du choix de la `Propriété`, le champ Type peut contenir les choix 
 - _**Valeur**_: le nombre définit dans le champ `V` est ajouté à la valeur actuelle de la `clé` choisie en `Propriété`
 - _**Indice**_:  le champ `V` est automatiquement rempli avec la valeur d'Indice de l'`Item` sur lequel l'effet est appliqué.
 - _**Succès**_: le champ `V` est automatiquement rempli avec la valeur de Succès de l'`Item` sur lequel l'effet est appliqué (pour les sorts, par ex).
-- Valeur (remplace): le nombre définit dans le champ `V` remplace la valeur actuelle de la `clé` choisie en `Propriété`
+- Valeur (remplace): le nombre définit dans le champ `V` remplace la valeur actuelle de la `clé` choisie en `Propriété`. Sur la Limite d'une compétence, il prend la place de la Limite liée (Sociale, Mentale…), et les autres bonus de Limite de la compétence s'y ajoutent ; de deux remplacements, le plus haut compte _(après la djamz.10)_.
+- _**Succès (remplace)**_ et _**Succès excédentaires (remplace)**_ _(après la djamz.10)_ : comme Succès et Succès excédentaires, mais la valeur remplace au lieu de s'ajouter. Avec la case **T**, l'effet transmis à la cible garde ce remplacement (Sens animal, Œil de la meute : la Limite de Perception devient les succès excédentaires).
 - Booléen: le champ `V` proposera un booléen.
 
 ### Champ V
@@ -143,6 +144,8 @@ Si vous créez un effet qui s'applique au _Moniteur étourdissant_ ou au _Monite
 ### Pénalités
 La pénalité _Effet externe_ s'appliquent à tous les jets de dés, sauf ceux de résistances aux dommages et à l'indice d'initiative. Elle permet de simuler certains effets que peuvent subir les `Actors`.
 
+Un effet positif sur la pénalité de blessures (_Dommages_, `system.penalties.condition.actual`) réduit le malus de blessure sans jamais le rendre positif : un personnage indemne reste à 0 _(après la djamz.10 ; Réducteur de trauma, Chrome Flesh p. 123)_.
+
 ### Attributs Matriciels
 Permet de modifier les valeurs d' Attributs Matriciels de l'`Actor`. Les attributs de l'`appareil` équipé sont copiés sur le modèle de données de l'`Actor`. Donc, si vous créez un programme qui augmente de 1 l'Attribut de corruption du deck, c'est ici que vous devez intervenir, pas sur l'`Item` d'appareil.
 
@@ -181,6 +184,7 @@ Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
 Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plupart d'entre eux correspondent à un `Item` précis:
 - _**Câblage de contrôle de véhicule**_: permet de définir que l'`Item` confère un bonus de Câblage de contrôle.
 - _**Concentration**_: permet de simuler le trait Concentration accrue.
+- _**Seuil de tous les tests (+)**_ _(après la djamz.10)_: s'ajoute au seuil de tout test qui en a un, sans effet sur un test sans seuil (Bliss, Orchidée pourpre : +1). La fenêtre de jet et la carte le montrent.
 - _**Smartlink**_: permet de simuler le fonctionnement du smartlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
 - _**Réduction de Dommages**_: réduit les dégats de la valeur choisie s'ils sont supérieur à 1 (=Producteur de plaquettes).
 - _**Armure renforcée**_: permet de simuler les effets du pouvoir du même nom.
