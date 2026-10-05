@@ -215,9 +215,11 @@ Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais 
 
 - **Clients contacts** : sur la fiche de la boutique, le MJ tient la liste des personnages pour qui ce vendeur est un contact, avec leur **Loyauté**. Eux seuls revendent à **5 % × Loyauté** du prix listé, sans test. Un contact que le joueur s'écrirait sur sa propre fiche ne compte pas.
 - Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un, sinon sa **réserve de Négociation**) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur » (arbitrage de DjamZ).
-- **Le prix listé est relu sur la source** de l'objet (le compendium d'où il vient), jamais sur la copie du personnage, qu'il peut modifier. Sans source reconnaissable (objet fait main, renommé…), la carte indique **« prix non vérifié »** et le MJ doit confirmer la vente. L'objet entre en stock au prix de sa source.
-- C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur clique **Accepter l'offre** ou **Refuser**. L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage.
-- **Une seule offre ouverte par objet** : tant qu'elle n'est ni acceptée, ni refusée, ni annulée par le MJ (bouton Refuser de la carte), une nouvelle demande est refusée. On ne relance pas les dés en boucle.
+- **Le prix proposé** vient de la source que l'objet déclare (le compendium d'où il vient), sinon de l'objet du même nom dans les rayons, sinon de la fiche ; la carte dit d'où. Ce n'est **jamais une preuve** : le joueur peut écrire lui-même la source déclarée par sa copie.
+- C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur clique **Accepter l'offre** ou **Refuser**.
+- **Toute revente est confirmée par le MJ**, sans exception. Quand le joueur accepte, une fenêtre s'ouvre chez le MJ : pour chaque objet, son nom, son type, sa catégorie et ses chiffres (VD, PA et mode de tir d'une arme, l'indice sinon), ceux de la source déclarée, le prix proposé et son origine, et un **avertissement** quand le nom, le type, la catégorie ou les chiffres ne correspondent pas. Le MJ **accepte, refuse ou corrige le prix**. Cette fenêtre ne bloque ni les achats ni les autres demandes ; à sa réponse, tout est revérifié avant que l'objet et l'argent bougent.
+- L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage.
+- **Une seule offre ouverte par objet**. Si le **joueur refuse** l'offre, l'objet reste **verrouillé** chez ce vendeur : il ne peut pas redemander seul ; le MJ le déverrouille depuis la carte (**Déverrouiller**). Une offre que le MJ annule ne verrouille rien.
 - Une complication ou un échec critique sur la négociation est annoncé sur la carte ; la suite est au MJ.
 
 ---
