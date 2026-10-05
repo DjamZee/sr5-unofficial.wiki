@@ -35,6 +35,7 @@ Tout ce qui précède, plus un bonus selon le palier dépensé _(p. 181)_ :
 | Radical | **plus de Limite** | −4 en Sorcellerie, −2 en Conjuration (invocation, lien, bannissement) |
 
 - Le bonus de Limite compte **une fois par test**, et s'ajoute aux drachmes (arbitrage de DjamZ). Exemple : 6 drachmes brutes donnent une Limite de 6 + 1 = 7.
+- Le rituel et le lien d'esprit reçoivent aussi ce bonus de Limite, puisque le livre parle de « tous les tests utilisant la Magie ». Les drachmes, elles, ne remplacent pas leur Limite.
 - La somme des bonus (Limite et Drain) ne dépasse jamais la Magie. Avec une Magie de 6, 2 drachmes raffinées donnent +5 à la Limite et seulement −1 au Drain.
 - Le Drain ne descend jamais sous son minimum habituel.
 - **Récolter** propose en plus les **zones surexploitées** : 1 drachme par 4 succès dans votre tradition, 1 par 6 hors de votre tradition.
