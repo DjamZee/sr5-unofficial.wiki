@@ -45,6 +45,7 @@
 - [Types d'esprit](Types-d-esprit-personnalises)
 - [Mentors, métamagies, maîtrises](Mentors-metamagies-et-maitrises)
 - [Monde astral](Monde-astral)
+- [Réactifs](Reactifs)
 - [Rituels](Rituels)
 - [Sorts de zone et contresort](Sorts-de-zone-et-contresort)
 

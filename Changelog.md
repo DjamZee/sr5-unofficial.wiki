@@ -12,6 +12,16 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Réactifs : trois règles au choix du MJ** — réglage de monde **Règles des réactifs**.
+  - **Livre de base** (défaut) : comme avant, l'ancien compteur devient le stock de réactifs bruts.
+  - **Shadow Spells** : stocks brut, raffiné, radical et orichalque, et bouton **Raffiner** (10 → 1, Alchimie + Magie [Astrale] (3)).
+  - **Arcanes Interdites** : chaque palier donne un bonus. Limite +1 en brut, +5 en raffiné, plus de Limite en radical ; Drain −1 à −4 selon le test ; le tout plafonné à la Magie.
+  - Dans les trois règles : bouton **Récolter** (zones surexploitées en Arcanes Interdites) et case « autre tradition » (moitié).
+  - Le lien d'esprit dépense (Puissance × 25) drachmes.
+  - Le stock ne passe plus sous 0.
+  - Arbitrage de DjamZ : le bonus d'Arcanes Interdites compte une fois par test, en plus des drachmes.
+
+  _(Livre de base p. 304, 319-321 ; Shadow Spells p. 18 ; Grimoire des Ombres p. 209-211 ; Arcanes Interdites p. 180-184)_. Voir [Réactifs](Reactifs).
 - **Invisibilité, Masque et RP-Tac** — un sort d'illusion se règle « à résister avant de percevoir » : sa carte offre **Résister à l'illusion** (Logique + Volonté en mana, Intuition + Logique en physique, seuil = succès du lanceur, tenu par le MJ, jamais montré) ; l'attaque contre un sujet invisible non percé reçoit d'office **Tir au jugé −6**, en mêlée comme à distance ; une illusion mana ne trompe ni drone ni appareil ; valable tant que le sort est maintenu. **RP-Tac** sur l'équipement (niveaux I-III) : membres jusqu'à Indice × 1,5, le porteur demande et le MJ valide ; Perception +1/+2/+3, Discrétion +1/+2, Pistage +2, mode combat +1/+2 sur la compétence choisie par chaque membre, bonus de Perception étendu aux Tactiques d'escouade _(Livre de base p. 180, 292-294 ; Run & Gun p. 118-119 ; Street Lethal p. 176 ; Grimoire p. 111)_. Voir [Effets sur les jets des autres](Effets-sur-les-jets-des-autres).
 
 - **Factions et réputation de faction (Cutting Aces)** — fenêtre **Factions** réservée au MJ : factions, membres (jetons sélectionnés), contacts, ennemies ; mouvements de la table p. 157 préremplis et modifiables, **en attente jusqu'à la fin de mission** puis versés d'un clic, −2 proposé chez les ennemies quand on avance une faction ; dépenses p. 160 (Influence d'un contact une fois par mois, nouveau contact créé avec Loyauté 1, Crédibilité +1, Rumeur −1, service) jamais sous zéro ; journal. Dans un test social contre un PNJ membre, l'attitude du PNJ part de Neutre décalée selon la réputation (toujours modifiable). Encart en lecture seule dans l'onglet Social, faction affichée sur la fiche du contact. Corrigé au passage : sans faction, la fenêtre affiche « Neutre » et « Sans valeur », comme le 0 appliqué _(Cutting Aces p. 156-160 ; Livre de base p. 142)_. Voir [Factions](Factions).
