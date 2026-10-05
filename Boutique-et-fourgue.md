@@ -158,9 +158,66 @@ Coché, les objets de ses rayons qu'il n'a pas en stock (sous sa Disponibilité 
 - **Sans « Le MJ approuve chaque vente »**, un objet sur commande payé à la caisse est **livré aussitôt** : le système n'impose pas le test ni n'attend le délai. Pour garder la main, cochez l'approbation, ou demandez le test d'abord.
 - **Un Grunt laissé vide lance 0 dé** : sa réserve est celle de sa fiche (Négociation + Charisme). Donnez-lui ses valeurs, ou imposez une réserve à la main dans la colonne de droite de la boutique.
 
-### Pas encore
+### Modèles de vendeurs _(après la djamz.10)_
 
-Les modèles de vendeurs (archétypes, talismongers, bannières) et le rachat par le vendeur viennent avec la partie 2. Pas de marchandage à l'achat : le livre n'en donne pas de règle, la marge est le levier du MJ.
+Bouton **Nouveau vendeur** (case MJ de la boutique) : choisissez un **modèle**, un nom, **lié** ou non (lié : un seul stock ; non lié : chaque jeton est une boutique), et une **bannière** parmi celles du modèle. Le système crée le Grunt, sa boutique réglée et sa caisse, réassortit, et ouvre la boutique (fermée aux joueurs : cochez « Ouverte aux joueurs »). Tout reste modifiable sur la fiche du stockage.
+
+Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livre n'en donne. Le rayon **Magie** ne contient que les **foci**, seuls objets magiques vendus par les compendiums (réactifs, formules et télesma n'y sont pas des objets).
+
+| Famille | Modèle | Rayons | Légalité | Marge | Dispo max |
+|---|---|---|---|---|---|
+| Armes | Armurier des ombres | Armes, Munitions, Armures | légal + R + P | +20 % | 16 |
+| Armes | Atelier d'armurerie | Armes, Munitions | légal + R | 0 % | 12 |
+| Armes | Vendeur d'armes du marché noir | Armes, Munitions | légal + R + P | +50 % | 20 |
+| Armes | Vendeur d'armes corpo | Armes, Munitions, Armures | légal + R | 0 % | 10 |
+| Armes | Marchand d'armures | Armures | légal + R | 0 % | 12 |
+| Véhicules et drones | Concessionnaire de luxe | Véhicules | légal | +10 % | 12 |
+| Véhicules et drones | Concessionnaire de véhicules ordinaires | Véhicules | légal | 0 % | 8 |
+| Véhicules et drones | Revendeur de véhicules MilSpec | Véhicules, Armes | légal + R + P | +30 % | 20 |
+| Véhicules et drones | Préparateur de bolides | Véhicules | légal + R | +10 % | 12 |
+| Véhicules et drones | Boutique de rigger | Véhicules, Électronique | légal + R | 0 % | 12 |
+| Véhicules et drones | Vendeur de drones | Véhicules | légal + R | 0 % | 12 |
+| Implants et soins | Charcudoc | Cyberware, Bioware, Autres augm. | légal + R + P | +20 % | 12 |
+| Implants et soins | Clinique delta | Cyberware, Bioware, Autres augm. | légal + R | +50 % | 20 |
+| Implants et soins | Hôpital d'urgence | Matériel, Drogues | légal | 0 % | 8 |
+| Implants et soins | Fournisseur de matériel médical | Matériel, Drogues | légal + R | 0 % | 10 |
+| Implants et soins | Receleur de cyberware | Cyberware, Bioware | légal + R + P | -20 % | 16 |
+| Implants et soins | Désosseur | Cyberware, Bioware | légal + R + P | -30 % | 12 |
+| Électronique | Électronique grand public | Électronique | légal | 0 % | 6 |
+| Électronique | Marché noir électronique | Électronique | légal + R + P | +30 % | 16 |
+| Électronique | Boutique pour decker | Électronique | légal + R | +10 % | 14 |
+| Électronique | Matériel d'intrusion | Électronique, Matériel | légal + R + P | +20 % | 16 |
+| Drogues | Dealer de rue | Drogues | légal + R + P | 0 % | 8 |
+| Drogues | Dealer de BTL | Drogues, Électronique | R + P | +20 % | 12 |
+| Drogues | Dealer de drogues | Drogues | légal + R + P | +10 % | 12 |
+| Drogues | Dealer de nightclub | Drogues | légal + R | +30 % | 8 |
+| Magie | Talismonger de ruelle | Magie (foci) | légal + R | +10 % | 12 |
+| Magie | Échoppe de talismonger traditionnelle | Magie (foci) | légal | 0 % | 8 |
+| Magie | Atelier d'enchantement, loge magique | Magie (foci) | légal + R | +20 % | 16 |
+| Magie | Marchand de réactifs et télesma | Magie (foci) | légal | 0 % | 8 |
+| Magie | Boutique de formules et grimoires | Magie (foci) | légal + R | +10 % | 12 |
+| Magie | Boutique aztèque | Magie (foci) | légal + R | +20 % | 12 |
+| Divers | Matériel de survie | Matériel, Armures, Contenants | légal | 0 % | 8 |
+| Divers | Distributeurs automatiques | Matériel, Drogues | légal | 0 % | 1 |
+| Divers | Marchand de sommeil (capsules) | Matériel | légal | 0 % | 4 |
+| Divers | Marchand de sommeil (taudis) | Matériel, Drogues | légal + R | 0 % | 6 |
+| Divers | Comptoir corporatiste haut de gamme | Armes, Armures, Électronique, Matériel | légal + R | +25 % | 14 |
+
+**Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Elles iront dans le Mégapack (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) ; pointez le réglage sur ce dossier. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
+
+### Le contact du vendeur
+
+Sur le bloc Boutique, **Contact** : un contact posé sur le vendeur (glissez un `itemContact` sur sa fiche). Il cherche ce qui est **sur commande** avec sa réserve (sa Connexion, _Run Faster p. 174_) : plus de Grunt à 0 dé. Aucun contact des livres n'est fourni : chaque MJ lie les siens.
+
+### Revendre à un vendeur _(SR5 p. 421)_
+
+Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais l'acheteur est le vendeur. Il ne rachète que **ses rayons** (case **Rachète hors de ses rayons** sur la fiche).
+
+- Si le personnage a **un contact qui représente ce vendeur** (même nom que le vendeur, que la boutique ou que son contact) : reprise à **5 % × Loyauté** du prix listé, sans test.
+- Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur » (arbitrage de DjamZ).
+- C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur clique **Accepter l'offre**. L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage.
+- Une complication ou un échec critique sur la négociation est annoncé sur la carte ; la suite est au MJ.
+- Chaque demande d'offre relance les dés et s'affiche dans le chat : c'est au MJ de refuser qu'on marchande deux fois de suite.
 
 ---
 
