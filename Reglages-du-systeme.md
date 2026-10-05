@@ -42,6 +42,17 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 
 ---
 
+## Calendrier (monde) _(après la djamz.10)_
+
+Voir [Calendrier](Calendrier). Sans effet quand un module de calendrier est actif.
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Calendrier : année de départ** ↻ | 2070 | L'heure zéro du monde tombe le 1er janvier de cette année, à minuit. Le changer décale toutes les dates du monde. |
+| **Calendrier : le combat avance l'heure** | coché | Chaque tour de combat avance l'heure du monde de 3 secondes _(Livre de base p. 51)_. |
+
+---
+
 ## Boutique et revente (monde)
 
 Ces valeurs chiffrent les règles d'achat et de revente du Livre de base. Les défauts sont exactement ceux du livre : ne les touchez que si votre table joue autrement. Voir [Boutique et fourgue](Boutique-et-fourgue) pour l'usage.

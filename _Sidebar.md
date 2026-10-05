@@ -48,6 +48,7 @@
 
 **Outils du MJ**
 - [Vue d'ensemble](Outils-du-MJ)
+- [Calendrier](Calendrier)
 - [Compendiums](Navigateur-de-compendiums)
 - [Boutique et fourgue](Boutique-et-fourgue)
 - [Tables aléatoires](Tables-aleatoires)
