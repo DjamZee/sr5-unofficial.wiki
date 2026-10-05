@@ -79,20 +79,32 @@ par **Intuition + Logique** à une illusion physique ; un drone ou un appareil r
 
 1. Sur la fiche du sort (catégorie Illusion), régler **À résister avant de percevoir** : **Invisibilité
    (tir au jugé)** ou **Masque (déguisement)**. Les variantes de véhicule (Grimoire p. 111) se règlent de même.
-2. Lancer le sort. Sans cible, le sujet est le lanceur ; avec une cible, c'est le jeton ciblé. Cocher
+2. Lancer le sort. Sans cible, le sujet est le lanceur ; avec une cible, c'est le jeton ciblé. **Le MJ
+   confirme chaque lancement** : sa fenêtre affiche le lanceur, le sujet et le seuil, et signale une carte
+   dont le nombre de succès ne correspond pas à ses dés, ou un sujet que l'auteur ne ciblait pas. Cocher
    **Maintenir** sur la fiche : l'effet ne vaut que tant que le sort est maintenu.
 3. Celui qui attaque (à distance ou en mêlée) le sujet invisible sans l'avoir percé voit d'office la ligne
    **Tir au jugé, Invisibilité (Nom) −6** (SR5 p. 180), décochable si le MJ juge qu'il le localise
-   autrement (ouïe, odorat). La case manuelle « Tir au jugé » est alors grisée, pour ne pas compter deux fois.
+   autrement (ouïe, odorat). Tant qu'elle est cochée, la case manuelle « Tir au jugé » est grisée, et
+   inversement : le −6 ne compte jamais deux fois.
 4. Pour percer l'illusion : sélectionner son jeton et cliquer **Résister à l'illusion** sur la carte du sort.
    Le MJ reçoit le résultat ; le propriétaire du personnage apprend seulement **percé** ou **pas percé**,
    jamais le seuil.
 
-Un nouveau lancement remet tout à zéro : ceux qui avaient percé doivent résister de nouveau. Le Masque ne
-change aucun dé : sa carte dit seulement si le déguisement est percé.
+Un nouveau lancement remet tout à zéro, et **décocher Maintenir** aussi : ceux qui avaient percé doivent
+résister de nouveau. Le Masque ne change aucun dé : sa carte dit seulement si le déguisement est percé.
 
-Le seuil et la liste de ceux qui ont percé sont tenus **par le MJ actif** dans un registre caché du monde,
-pas sur la fiche ni sur la carte : un joueur ne peut pas les modifier.
+Le seuil et la liste de ceux qui ont percé sont tenus dans un **registre que seul le MJ écrit, lisible en
+console** ; l'interface ne les montre pas au joueur.
+
+**Ce que le MJ vérifie sur chaque carte**, puisqu'une carte de chat est écrite par son auteur :
+- l'auteur possède le personnage (l'observateur, ou le lanceur et son sort) ;
+- les succès sont recomptés sur les dés de la carte, jamais lus dans le nombre écrit à côté ;
+- une résistance ne lance pas plus de dés que la réserve recalculée par le MJ (+ Chance) ;
+- un lancement ne compte qu'une fois, et ses succès restent sous la Puissance (au plus 2 × Magie).
+Une carte qui échoue est ignorée, et le MJ en est prévenu. **Limite restante** : des dés forgés mais
+vraisemblables (6 succès sur 8 dés, par exemple) passent ces contrôles. C'est pourquoi chaque lancement est
+confirmé par le MJ ; une résistance sous ces bornes reste automatique.
 
 ## RP-Tac (tacnet) : le réseau tactique
 
@@ -103,7 +115,9 @@ ComPac-Esprit Général 6). Le réseau ne donne rien tant que l'objet n'est pas 
 - **Membres** : au plus Indice × 1,5, drones compris, le porteur compté (7 pour un Indice 5).
 - **Entrer** : le porteur cible les jetons voulus et clique **Ajouter les jetons ciblés** ; le MJ actif
   reçoit la demande et l'accepte ou la refuse. La croix retire un membre, par la même voie. La liste est
-  tenue par le MJ, dans un registre caché du monde.
+  tenue dans un registre que seul le MJ écrit, lisible en console.
+- **Indice baissé** : si le nouvel Indice ne laisse plus assez de places, les derniers entrés sortent du
+  réseau et le MJ reçoit un message.
 - **Bonus**, ligne cochée d'office « RP-Tac niveau N (nom de l'unité) » :
 
 | Niveau | Perception | Discrétion | Pistage | Mode combat |
