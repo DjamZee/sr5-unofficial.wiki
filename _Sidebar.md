@@ -43,6 +43,7 @@
 **Magie et Résonance**
 - [Façonnage de sorts](Faconnage-de-sorts)
 - [Types d'esprit](Types-d-esprit-personnalises)
+- [Mentors, métamagies, maîtrises](Mentors-metamagies-et-maitrises)
 - [Rituels](Rituels)
 - [Sorts de zone et contresort](Sorts-de-zone-et-contresort)
 
