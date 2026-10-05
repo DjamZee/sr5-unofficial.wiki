@@ -12,6 +12,16 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Maladies (pathogènes)** _(en relecture, pas encore dans l'alpha)_ — une case **Pathogène** sur l'objet Toxine.
+  - Le MJ infecte, puis l'horloge le prévient à la fin de l'incubation et à chaque intervalle.
+  - La joueuse lance le test de résistance ; le MJ confirme les succès et applique.
+  - La Puissance restante se cumule. Il faut un minimum de tests, et les effets sont appliqués par la fiche.
+  - L'état des maladies vit dans un registre que seul le MJ actif écrit.
+  - Réglage **Maladies : tout montrer aux joueurs**, décoché par défaut.
+  - Immunodéficience : Puissance +2.
+  - Mégapack : Masque rouge, Cypher, Cryptococcus et les trois souches du VVHMH.
+  - Références : _Run Faster p. 111-113, Balles et pansements p. 20-21, Livre de base p. 83, 291, 410_.
+  - Voir [Toxines](Toxines#maladies-pathogènes).
 - **Soins sous le feu ennemi et médikits avancés (Balles et Pansements)** — deux réglages de monde décochés. Les blessures de 5 cases physiques et plus s'aggravent d'une case tous les (Constitution) tours de combat, chaque case appliquée par le MJ ; dans le dialogue des Premiers soins, choix Traitement / Stabilisation (test étendu, seuil des cases) / Diagnostic (seuil choisi par le MJ, bonus au soin suivant) ; patient stabilisé : malus de blessure réduits, traitement à 2 cases par succès ; Drain VO du sort Stabilisation. Médikits avancés : indice en dés, une charge par patient, −3 une fois vide. Corrigé au passage : une carte rafraîchie (nouveau jet, Chance) ne montre plus les boutons du MJ aux joueurs. Arbitrages de DjamZ : seuil compté après résistance, une seule aggravation par patient, la VO l'emporte (stabilisation des deux moniteurs, Drain du sort) _(Balles et Pansements p. 14-19)_. Voir [Moniteurs de condition](Moniteurs-de-condition).
 - **Réactifs : trois règles au choix du MJ** — réglage de monde **Règles des réactifs**.
   - **Livre de base** (défaut) : comme avant, l'ancien compteur devient le stock de réactifs bruts.

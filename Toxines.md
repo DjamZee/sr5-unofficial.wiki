@@ -79,6 +79,46 @@ Quand la Puissance tombe à 0, le jet a lieu quand même, puisque des doses ajou
 
 La division de la durée des drogues et de l'alcool, prévue par la même règle, n'est pas automatisée.
 
+## Maladies (pathogènes)
+
+_Après la djamz.10 (en relecture, pas encore dans l'alpha)._
+
+Une maladie est une toxine qui revient _(Run Faster p. 111-112)_. Sur l'objet Toxine, la case **Pathogène (maladie)** ouvre ses champs :
+
+- **Vitesse** : à la fois l'incubation et l'intervalle entre deux tests (minute, heure, jour, semaine, mois du calendrier).
+- **Tests minimum** : le nombre entre parenthèses du livre. Ces tests sont à faire même quand la Puissance est tombée à 0.
+- **Malus du sujet volontaire** : retiré au premier test seulement (Cypher : 2).
+- **Effets** : Force, Logique et Volonté réduites (Masque rouge), Essence et Magie réduites (Cryptococcus), perte de mémoire (Cypher).
+- **Effet final** : écrit sur la carte du MJ, jamais appliqué (mort, transformation).
+
+Le déroulé, où rien ne bouge sans un clic du MJ :
+
+1. **Exposition.** Le MJ actif clique **Infecter** sur la fiche du pathogène. Il coche les personnages ; s'il a sélectionné ou ciblé des jetons, ils sont déjà cochés. Il choisit le vecteur et le nombre de doses (+1 Puissance par dose en plus, _Livre de base p. 410_). Exposer de nouveau un personnage déjà malade ajoute les doses à son infection.
+2. **Incubation.** Il ne se passe rien pendant un intervalle. La joueuse ne voit rien.
+3. **Échéance.** Quand l'horloge du monde passe l'échéance, le MJ reçoit une carte avec deux boutons :
+   - **Demander le test** : la joueuse reçoit une carte avec le bouton **Lancer la résistance**. Le jet utilise Constitution + Volonté + protections. La Pénétration ne retire que ce que donnent les systèmes de protection.
+   - **Traitement (Guérison de maladies)** : le MJ saisit les succès excédentaires du sort, qui comptent en bonus jusqu'à la fin de la maladie _(Livre de base p. 291)_.
+4. **Application.** Sur la carte du jet, seul le MJ actif voit **Appliquer à la maladie**. Il confirme les succès, puis le registre avance :
+   - la Puissance restante s'ajoute au test suivant ;
+   - la maladie est vaincue quand le minimum de tests est fait et que la Puissance est à 0.
+   Le MJ peut aussi lancer le test lui-même si la joueuse est absente.
+5. **Effets.** Tant que la Puissance restante est au-dessus de 0, la fiche applique :
+   - Désorientation : −2 dés ;
+   - Nausée : malus de blessure doublés ;
+   - les attributs ou l'Essence réduits de cette Puissance.
+   Ces effets disparaissent à la guérison. Cryptococcus soigné rend 1 point d'Essence par 24 heures, sur une carte du MJ.
+
+**Ce que voit la joueuse :** rien pendant l'incubation. Ensuite, le nom de la maladie et ce qu'elle ressent. Le réglage **Maladies : tout montrer aux joueurs** lui montre aussi la Puissance et le nombre de tests.
+
+**Ce qu'elle ne peut pas faire :** l'état des maladies vit dans un registre du monde que seul le MJ actif écrit. Rien n'est stocké sur la fiche ni sur une carte de chat. Une carte fabriquée par une joueuse n'a pas de bouton. Un jet ne s'applique qu'une fois, et seulement s'il répond à la demande en cours.
+
+**Immunodéficience** : +2 à la Puissance de chaque test _(Livre de base p. 83)_, par la propriété spéciale du même nom.
+
+Dans le Mégapack, les objets suivants sont des Toxines avec leur partie maladie, et leur effet final n'est jamais appliqué :
+
+- Masque rouge, Cypher et Cryptococcus metaformans _(Balles et pansements p. 20-21)_ ;
+- les trois souches du VVHMH _(Run Faster p. 112-113)_.
+
 ## Défauts anciens corrigés
 
 - Une pénétration plus forte que la protection se changeait en **bonus** (pénétration −6 contre une protection 2 donnait +2 dés) ; elle annule désormais le bonus, sans plus.
@@ -88,3 +128,5 @@ La division de la durée des drogues et de l'alcool, prévue par la même règle
 ## Limites connues
 
 - Les implants autres que l'antitoxine qui réduisent la Puissance ne sont pas automatisés.
+- Maladies : les dommages (Cypher) et la perte de mémoire sont écrits sur la carte du MJ, qui les applique lui-même. La mort et la transformation ne sont jamais appliquées.
+- Maladies : la joueuse peut modifier sa propre carte de jet. Le MJ voit les succès proposés avant d'appliquer, et c'est lui qui les confirme.
