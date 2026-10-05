@@ -94,6 +94,17 @@ Le livre veut une descente quand l'effet se dissipe _(Chrome Flesh, p. 194)_ : l
 
 La durée et les dommages de descente viennent de la fiche de chaque drogue du livre, déjà connue du système pour les drogues des compendiums et du Mégapack _(Livre de base, p. 411-414 ; Chrome Flesh, p. 185-194)_.
 
+Ce qui s'ajoute _(après la djamz.10)_ :
+
+- **La statistique de drogue** — une drogue des compendiums connaît sa Vitesse, sa Durée et sa descente : elle porte un effet système de catégorie **Drogue**. Sans lui, rien n'est compté ; le meneur reçoit alors un message en privé quand quelqu'un la prend, au lieu de rien.
+- **L'horloge du monde** — quand la durée de l'effet ou de la descente est écoulée, le meneur reçoit une carte avec le bouton qui fait passer la drogue à la suite. Rien ne change sans son clic.
+- **Une drogue sans descente** (psychopuce, médicaments) revient à « non prise » à la fin de son effet.
+- **La gamme** — sur la fiche de la drogue : **Préparée dans les rues**, **Standard** (par défaut), **Pharmaceutique** ou **Sur mesure** _(Chrome Flesh, p. 194)_ :
+  - la durée de la descente est doublée (rue), divisée par deux (pharmaceutique) ou par quatre (sur mesure), le malus de Limite sociale de descente du galak et de l'eX compris ;
+  - pharmaceutique : le seuil d'addiction baisse de 1 ;
+  - jet d'interaction : +1 par drogue de rue du mélange, −1 si toutes sont sur mesure ; un total sous 1 se lit sur la première ligne de la table _(p. 197 ; lecture de la coordination, la table ne prévoit rien sous 1)_.
+  - Une drogue sur mesure prise par quelqu'un d'autre compte comme une drogue de rue : la fiche ne sait pas pour qui elle a été préparée, c'est au meneur de choisir la gamme.
+
 ## Les effets
 
 Le type **Effet** sert à porter une modification : un bonus, un malus, un état. C'est le cœur de la personnalisation du système.
