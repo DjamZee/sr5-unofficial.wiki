@@ -42,6 +42,7 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Modifications
 
+- **Bannières des vendeurs** — le réglage « Boutique : dossier des bannières » laissé vide prend les 147 bannières du Mégapack (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) quand le module est actif ; un dossier réglé par le MJ l'emporte toujours. Voir [Boutique et fourgue](Boutique-et-fourgue).
 - **Tir de couverture** — il exige maintenant ses 20 balles, pour toutes les armes (20 unités pour un lance-flammes) : avec moins, le jet est refusé avec un message et la fenêtre reste ouverte. Les libellés des modes de tir ferment leur parenthèse _(Livre de base p. 179)_.
 
 ### Corrections
