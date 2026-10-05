@@ -119,6 +119,48 @@ Dans le Mégapack, les objets suivants sont des Toxines avec leur partie maladie
 - Masque rouge, Cypher et Cryptococcus metaformans _(Balles et pansements p. 20-21)_ ;
 - les trois souches du VVHMH _(Run Faster p. 112-113)_.
 
+## Masque à gaz et isolation chimique
+
+_Après la djamz.10 (en relecture, pas encore dans l'alpha)._
+
+Le masque à gaz rend **immunisé aux toxines inhalées**. L'isolation chimique rend immunisé aux toxines **de contact et inhalées** _(Livre de base p. 409-410 et 439)_. Ces deux immunités valent aussi contre les **maladies** du même vecteur. Les toxines injectées ou ingérées passent toujours.
+
+- Une toxine contre laquelle le personnage est immunisé ne lance aucun test. Un message dit ce qui l'a protégé.
+- Une toxine à deux vecteurs (gaz lacrymogène : contact et inhalation) contre un simple masque : seul le contact reste, et le choix du vecteur ne s'ouvre plus.
+- Un pathogène : le MJ qui clique **Infecter** voit les personnages immunisés écartés. Ils sont nommés dans le message, sans être infectés.
+- L'immunité vaut **tant que l'objet est actif** : il n'y a ni minuterie pour l'heure d'autonomie, ni suivi des dégâts. Quand la réserve d'air est vide ou l'isolation percée, **le MJ décoche l'objet** (arbitrage de DjamZ).
+- L'isolation chimique est un accessoire : elle doit être **branchée sur une armure** pour compter.
+- Dans les effets d'un objet : **Propriétés spéciales > Immunité aux toxines de contact / inhalées** (valeur 1).
+- Données : masque à gaz, isolation chimique, et les armures qui les intègrent (Mitsuhama EE, Evo Armadillo, combinaisons spatiales, plongée étanche, Arctic Forces, Evo HEL), dans le Mégapack et dans les compendiums. Le pis-aller « +50 dés » a été retiré.
+
+## Radiations
+
+_Après la djamz.10 (en relecture, pas encore dans l'alpha)._
+
+Une zone irradiée fait du mal avec le temps _(Run & Gun p. 164-165)_. Rien ne bouge sans un clic du MJ.
+
+1. **Exposition.** Dans la configuration de la scène, onglet des modificateurs d'environnement, le MJ choisit la **Rigueur des radiations** et clique **Exposer aux radiations**. Il coche les personnages de la scène (s'il a sélectionné des jetons, seuls ceux-là sont cochés).
+2. **L'Antirad** retire un niveau de rigueur par point d'indice _(Chrome Flesh p. 151)_. **La Tolérance aux radiations** en retire un de plus _(Chrome Flesh p. 170)_. Les deux se cumulent. En dessous de Légère, rien ne se passe : la carte le dit.
+3. **L'horloge.** Le MJ reçoit une carte quand un test est dû. Il clique **Demander le test**, puis la joueuse lance **Constitution + Volonté**, plus les dés de protection antiradiations _(Run & Gun p. 100)_ et de Tolérance. L'armure ordinaire ne compte pas.
+4. **Le MJ applique.** La carte de la joueuse ne fait que proposer ses succès. Le MJ recalcule lui-même la réserve, et les succès sont plafonnés à cette réserve. Une carte modifiée est signalée.
+5. **Fin d'exposition** : un bouton sur chaque carte du MJ.
+
+| Rigueur ressentie | Premier test | Puis | Puissance | Effet |
+|---|---|---|---|---|
+| Légère | 20 h | toutes les 12 h | 2, puis +1 | Nausée |
+| Modérée | 18 h | toutes les 6 h | 3, puis +1 | Nausée |
+| Sévère | 1 h | toutes les heures | 1, puis +1 | Dommages étourdissants + Nausée |
+| Extrême | 1 min | toutes les minutes | 1, puis +1 | Dommages étourdissants + Nausée |
+| Mortelle | 2 tours (6 s) | tous les 2 tours | 1, puis +1 | Dommages étourdissants + Nausée |
+
+Chaque succès retire 1 à la Puissance, et ce qui reste fait l'effet. La Nausée est celle des toxines _(Livre de base p. 410)_ : elle double les malus pendant 10 minutes, et la cible est incapable d'agir si la Puissance restante dépasse sa Volonté.
+
+**Arbitrages de DjamZ.** Run & Gun ne chiffre que Légère et Modérée. Sévère, Extrême et Mortelle suivent la fatigue due à l'environnement _(Livre de base p. 174)_ : 1, 2, 3… cases étourdissantes à chaque intervalle, plus la Nausée.
+
+**Non automatisé, rappelé sur la carte du MJ** _(Run & Gun p. 165)_ : après une exposition Sévère ou pire, le personnage irradie lui-même dans un rayon de 10 m. Aucun test de guérison n'est possible dans une zone radioactive. En rigueur Modérée, on tombe inconscient au bout de 72 h et on meurt 72 h plus tard.
+
+La rigueur ressentie est calculée **à l'exposition** : un Antirad pris en cours de route compte après **Fin d'exposition** puis une nouvelle exposition.
+
 ## Défauts anciens corrigés
 
 - Une pénétration plus forte que la protection se changeait en **bonus** (pénétration −6 contre une protection 2 donnait +2 dés) ; elle annule désormais le bonus, sans plus.
