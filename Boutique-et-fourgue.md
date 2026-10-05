@@ -241,7 +241,31 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
 - **Échec** : il faut attendre deux fois le délai avant de réessayer.
 
-Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur). _(depuis la djamz.9)_
+Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur, confirmée par Run Faster p. 216 : « Le temps de livraison est basé sur le prix original de l'objet »). _(depuis la djamz.9)_
+
+| Prix de l'objet | Délai de recherche _(SR5 p. 420)_ |
+|---|---|
+| jusqu'à 100 ¥ | 6 heures |
+| 101 à 1 000 ¥ | 1 jour |
+| 1 001 à 10 000 ¥ | 2 jours |
+| 10 001 à 100 000 ¥ | 1 semaine |
+| plus de 100 000 ¥ | 1 mois |
+
+### La livraison _(après la djamz.10)_
+
+Le délai n'est plus seulement affiché : l'objet **arrive après lui**, sur l'horloge du [Calendrier](Calendrier).
+
+- **À l'encaissement**, la commande est **payée tout de suite** (la transaction apparaît dans les dépenses), mais l'objet n'est pas encore sur la fiche. Il attend dans le bloc **En commande** de l'onglet Équipement, avec sa date d'arrivée. La joueuse et le MJ le voient.
+- **Le délai** est celui du test : 1 jour pour 5 succès nets donne 4,8 heures ; une égalité donne le double. Acheté **sans test** (bouton du panier), l'objet prend le délai de la table, comme pour un succès net.
+- **À l'échéance**, le MJ reçoit la carte chuchotée des **Échéances** avec une ligne « commande arrivée » et le bouton **Livrer**. **Rien n'arrive sans ce clic.** Le bouton « Montrer au joueur » existe comme pour les autres échéances. Dans la fiche, la ligne affiche « Arrivée, attend le MJ ».
+- **Le MJ** peut aussi, dans le bloc En commande : **Livrer maintenant** (📦), avant l'échéance ; **Annuler et rembourser** (🚫) : tout ce qui a été payé revient, express compris. Chez un vendeur, la somme ressort aussi des comptes du vendeur.
+- **La joueuse** n'a que **Demander l'annulation** (🚫) : le MJ voit une fenêtre et accepte ou refuse ; elle reçoit la réponse dans le chat. Elle ne peut ni livrer ni avancer l'échéance.
+- **Ce qui ne passe pas par le délai** : les objets **sans Disponibilité** (« achetés sans soucis », _SR5 p. 419_), le **stock du comptoir** d'un [vendeur du MJ](#les-vendeurs-du-mj-après-la-djamz10) (il est déjà trouvé), le mode **Équiper** et le **mode création**. Les lignes « sur commande » d'un vendeur, elles, attendent.
+- **Livraison immédiate** : le réglage de monde **Livraison des achats** sur « Immédiate » rend la boutique d'avant, où tout arrive à l'encaissement.
+
+#### Livraison express (règle maison)
+
+Le livre ne prévoit pas de payer pour être livré plus vite : sa seule voie est la **surenchère** (des dés en plus au test). L'express est donc une règle maison, **décochée par défaut** (arbitrage de DjamZ). Cochée, la carte du test propose une case **Express** au-dessus du bouton d'encaissement : la joueuse la coche avant d'encaisser, et chaque ligne qui attend coûte **+25 % de son prix de base** pour un délai **divisé par 2**. Le surcoût est payé avec la commande. C'est **plus avantageux que la surenchère du livre, et c'est voulu.** Les deux chiffres sont des [réglages du monde](Reglages-du-systeme#boutique-et-revente-monde).
 
 ### Le surcoût
 
