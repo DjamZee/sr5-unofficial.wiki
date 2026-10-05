@@ -162,7 +162,7 @@ Coché, les objets de ses rayons qu'il n'a pas en stock (sous sa Disponibilité 
 
 Bouton **Nouveau vendeur** (case MJ de la boutique) : choisissez un **modèle**, un nom, **lié** ou non (lié : un seul stock ; non lié : chaque jeton est une boutique), et une **bannière** parmi celles du modèle. Le système crée le Grunt, sa boutique réglée et sa caisse, réassortit, et ouvre la boutique (fermée aux joueurs : cochez « Ouverte aux joueurs »). Tout reste modifiable sur la fiche du stockage.
 
-Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livre n'en donne. Le rayon **Magie** ne contient que les **foci**, seuls objets magiques vendus par les compendiums (réactifs, formules et télesma n'y sont pas des objets).
+Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livre n'en donne. Chaque modèle donne aussi au vendeur une **réserve de Négociation de 8** (Négociation 4 + Charisme 4, un Grunt professionnel), utilisée tant que sa fiche est vide : modifiable sur la fiche de la boutique (0 = la fiche). Le rayon **Magie** ne contient que les **foci**, seuls objets magiques vendus par les compendiums (réactifs, formules et télesma n'y sont pas des objets).
 
 | Famille | Modèle | Rayons | Légalité | Marge | Dispo max |
 |---|---|---|---|---|---|
@@ -213,11 +213,12 @@ Sur le bloc Boutique, **Contact** : un contact posé sur le vendeur (glissez un 
 
 Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais l'acheteur est le vendeur. Il ne rachète que **ses rayons** (case **Rachète hors de ses rayons** sur la fiche).
 
-- Si le personnage a **un contact qui représente ce vendeur** (même nom que le vendeur, que la boutique ou que son contact) : reprise à **5 % × Loyauté** du prix listé, sans test.
-- Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur » (arbitrage de DjamZ).
-- C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur clique **Accepter l'offre**. L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage.
+- **Clients contacts** : sur la fiche de la boutique, le MJ tient la liste des personnages pour qui ce vendeur est un contact, avec leur **Loyauté**. Eux seuls revendent à **5 % × Loyauté** du prix listé, sans test. Un contact que le joueur s'écrirait sur sa propre fiche ne compte pas.
+- Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un, sinon sa **réserve de Négociation**) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur » (arbitrage de DjamZ).
+- **Le prix listé est relu sur la source** de l'objet (le compendium d'où il vient), jamais sur la copie du personnage, qu'il peut modifier. Sans source reconnaissable (objet fait main, renommé…), la carte indique **« prix non vérifié »** et le MJ doit confirmer la vente. L'objet entre en stock au prix de sa source.
+- C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur clique **Accepter l'offre** ou **Refuser**. L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage.
+- **Une seule offre ouverte par objet** : tant qu'elle n'est ni acceptée, ni refusée, ni annulée par le MJ (bouton Refuser de la carte), une nouvelle demande est refusée. On ne relance pas les dés en boucle.
 - Une complication ou un échec critique sur la négociation est annoncé sur la carte ; la suite est au MJ.
-- Chaque demande d'offre relance les dés et s'affiche dans le chat : c'est au MJ de refuser qu'on marchande deux fois de suite.
 
 ---
 
