@@ -40,9 +40,15 @@ Tout ce qui précède, plus un bonus selon le palier dépensé _(p. 181)_ :
 - Le Drain ne descend jamais sous son minimum habituel.
 - **Récolter** propose en plus les **zones surexploitées** : 1 drachme par 4 succès dans votre tradition, 1 par 6 hors de votre tradition.
 - Il n'existe pas d'errata d'Arcanes Interdites.
+- Un jet sans Limite (réactifs radicaux) n'en affiche aucune sur sa carte. La **Seconde chance** y garde tous ses nouveaux succès _(Livre de base p. 58)_.
+
+## Qui peut modifier les stocks
+
+La propriétaire de la fiche peut changer elle-même ses stocks de réactifs, comme ses nuyens. C'est voulu : le système ne vérifie pas les achats.
 
 ## Ce que le système ne fait pas
 
+- Le « −1 à la Résistance d'objet par drachme » des réactifs radicaux _(Arcanes Interdites p. 181)_ n'est pas encore automatisé : le MJ le retire à la main du test d'Enchantement.
 - Il ne compte pas le temps de recharge d'une zone récoltée (2 jours par drachme) ni l'heure d'observation astrale.
 - Il ne gère ni la qualité de récolte d'Arcanes Interdites (contaminé → primordial), ni la fabrication de l'orichalque, ni les loges temporaires.
 - Les réactifs d'un focus se retirent à la main.
