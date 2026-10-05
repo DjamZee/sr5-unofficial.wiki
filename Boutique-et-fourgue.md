@@ -155,6 +155,9 @@ L'achat est une demande au **MJ connecté**, qui revérifie tout : propriétaire
 
 Coché, les objets de ses rayons qu'il n'a pas en stock (sous sa Disponibilité max, dans sa légalité) apparaissent « **sur commande** » : c'est **le vendeur** qui les cherche, avec sa propre Négociation et son Charisme _(SR5 p. 420)_, au prix du vendeur. La carte du test d'un vendeur s'encaisse à sa caisse.
 
+- **Sans « Le MJ approuve chaque vente »**, un objet sur commande payé à la caisse est **livré aussitôt** : le système n'impose pas le test ni n'attend le délai. Pour garder la main, cochez l'approbation, ou demandez le test d'abord.
+- **Un Grunt laissé vide lance 0 dé** : sa réserve est celle de sa fiche (Négociation + Charisme). Donnez-lui ses valeurs, ou imposez une réserve à la main dans la colonne de droite de la boutique.
+
 ### Pas encore
 
 Les modèles de vendeurs (archétypes, talismongers, bannières) et le rachat par le vendeur viennent avec la partie 2. Pas de marchandage à l'achat : le livre n'en donne pas de règle, la marge est le levier du MJ.
