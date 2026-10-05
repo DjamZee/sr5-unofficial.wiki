@@ -75,6 +75,8 @@ Le nanoware **Antitoxine** _(Chrome Flesh, p. 154)_ réduit la Puissance des tox
 
 Quand la Puissance tombe à 0, le jet a lieu quand même, puisque des doses ajoutées dans la fenêtre peuvent la faire remonter. La carte affiche alors **« Neutralisée par l'antitoxine : aucun effet »**, sans dommage ni statut.
 
+**Les drogues aussi.** Quand le personnage prend une drogue, sa durée d'effet est divisée par l'indice de l'antitoxine, arrondi au supérieur ; la durée de la descente ne change pas. Avec deux antitoxines, le plus haut indice compte. Exemple : Zone, Constitution 3, 9 heures, 3 heures avec une antitoxine d'indice 3 _(Chrome Flesh p. 154 : « divisez la durée d'effet par l'indice de l'antitoxine » ; Livre de base p. 50 pour l'arrondi)_.
+
 La division de la durée des drogues et de l'alcool, prévue par la même règle, n'est pas automatisée.
 
 ## Défauts anciens corrigés
