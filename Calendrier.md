@@ -28,8 +28,72 @@ Chaque nouveau tour de combat ajoute **3 secondes** à l'heure du monde _(Livre 
 
 ## Avec un module de calendrier
 
-Si un module de calendrier est actif (Simple Calendar et ses successeurs Reborn et Compatibility Bridge, Seasons & Stars, GG Calendar, Calendaria), le système **s'efface** : il n'impose pas son calendrier, n'affiche pas son horloge et ne touche pas à l'avance du temps en combat. C'est le module qui gère la date, l'affichage et le combat ; le système lit seulement l'heure du monde.
+Si un module de calendrier est actif (Simple Calendar et ses successeurs Reborn et Compatibility Bridge, Seasons & Stars, GG Calendar, Calendaria), le système **s'efface** : il n'impose pas son calendrier, n'affiche pas son horloge et ne touche pas à l'avance du temps en combat. C'est le module qui gère la date, l'affichage et le combat ; le système lit seulement l'heure du monde. Les effets à durée, les échéances et le sevrage décrits plus bas continuent de suivre l'heure du monde.
+
+## Les cartes du meneur
+
+Quand l'horloge dépasse une durée ou une échéance, le meneur reçoit **une carte chuchotée** dans le chat, qui regroupe tout ce qui vient d'arriver à ce mouvement d'horloge. Chaque ligne porte le bouton de l'action à faire. **Rien n'est retiré, lancé ni débité sans son clic.**
+
+- Une ligne traitée est marquée **Fait** ou **Retiré** dans la carte elle-même : le bouton ne revient pas quand on recharge la page.
+- Seule une carte envoyée par un meneur offre des boutons.
+- Si l'on recule l'horloge avant l'échéance, l'alerte se réarme.
+
+## Les effets à durée
+
+Un effet d'objet dont la durée est en **minutes, heures, jours, semaines ou mois** se décompte sur l'horloge _(après la djamz.10)_.
+
+- Il démarre à l'heure du monde où il est **posé sur un personnage**. Un effet rangé dans l'onglet Objets n'est qu'un modèle : il ne démarre jamais tout seul.
+- Un mois est un mois du calendrier. Un mois ajouté au 31 janvier tombe le 28 février, ou le 29 les années bissextiles.
+- À la fin de sa durée, la carte **Effets arrivés à leur terme** le propose au meneur avec **Retirer** (ou **Tout retirer** s'il y en a plusieurs).
+- Les effets qui existaient avant le calendrier partent de l'heure courante au premier chargement par le meneur : ils n'expirent pas tous d'un coup.
+- Un **choc de décrochage** repris pendant qu'il court repart de maintenant, sans jamais raccourcir celui en cours _(Livre de base p. 231)_.
+
+Les effets en tours de combat, en actions ou en passes d'initiative restent décomptés par le combat, comme avant.
+
+## Les échéances
+
+Deux échéances sont datées sur l'horloge. Elles arrivent dans la carte **Échéances** du meneur.
+
+### Le test de sevrage
+
+Une addiction a un niveau (Légère, Modérée, Grave, Dévorante), et chaque niveau ramène un test de sevrage à son rythme _(Livre de base p. 79)_ : **une fois par mois** (Légère), **toutes les deux semaines** (Modérée), **chaque semaine** (Grave), **chaque jour** (Dévorante).
+
+- Le bouton **Lancer le test de sevrage** ouvre le **Test de sevrage**. Il utilise la réserve et le seuil du test d'addiction _(p. 417)_.
+- L'échéance suivante n'est fixée qu'une fois le jet fait : fermer la fenêtre sans lancer ne change rien.
+- **Réussite** : pas de manque jusqu'au prochain test.
+- **Échec** : la carte annonce le **manque**, −2 dés (Légère), −4 (Modérée ou Grave) ou −6 (Dévorante), aux tests basés sur les attributs physiques (addiction physiologique) ou mentaux (psychologique), jusqu'au prochain fix _(p. 79)_. Le meneur applique ce malus ; il n'est pas posé automatiquement.
+- Un échec au sevrage **n'aggrave jamais** l'addiction : seul le test d'addiction l'aggrave _(p. 416)_.
+
+Le livre demande d'appliquer au test de sevrage « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer. C'est un réglage de monde (arbitrage de DjamZ) :
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Sevrage : modificateur du test selon le niveau** | Aucun (le livre ne le chiffre pas) | **Malus du manque** applique au test lui-même −2 / −4 / −4 / −6 selon le niveau (les valeurs de la p. 79). |
+
+### Le loyer
+
+Un style de vie **loué** (non acheté) décompte ses **mois payés d'avance** sur l'horloge _(Livre de base p. 377)_.
+
+- Le champ des mois payés baisse tout seul de mois en mois.
+- À la fin des mois payés, la carte propose **Débiter un mois**. Le clic crée une transaction de perte au prix du style de vie, datée du jour du monde, et repousse l'échéance d'un mois.
+- Si le meneur change à la main le nombre de mois payés, ils repartent de la date du jour.
+- Un style de vie acheté n'est pas décompté.
+
+### Montrer les échéances aux joueurs
+
+Par défaut, les échéances restent au meneur. Deux façons de les montrer :
+
+- le bouton **Montrer au joueur**, sur une ligne de la carte : le joueur propriétaire du personnage reçoit cette échéance en texte, sans bouton ;
+- le réglage **Calendrier : montrer les échéances aux joueurs** (décoché par défaut) : coché, chaque joueur reçoit les échéances de ses personnages.
+
+## Réglages de monde ajoutés
+
+| Réglage | Défaut | Rôle |
+|---|---|---|
+| **Calendrier : montrer les échéances aux joueurs** | décoché | Envoie aussi au joueur, sans les boutons, les échéances de son personnage. |
+| **Sevrage : modificateur du test selon le niveau** | Aucun | Voir plus haut. |
 
 ## Ce qui n'est pas encore fait
 
-Les effets qui durent des minutes ou des heures, la descente des drogues, les tests de sevrage et les mois de loyer décomptés sur l'horloge arrivent dans les lots suivants.
+- La descente des drogues sur l'horloge et le bouton « avancer l'horloge » des tests étendus sont écrits mais pas encore versés.
+- La date de livraison d'une commande de la boutique (Livre de base p. 420) n'est pas datée sur l'horloge : c'est un lot à part.

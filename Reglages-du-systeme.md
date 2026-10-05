@@ -44,12 +44,14 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 
 ## Calendrier (monde) _(après la djamz.10)_
 
-Voir [Calendrier](Calendrier). Sans effet quand un module de calendrier est actif.
+Voir [Calendrier](Calendrier). L'année et le combat sont sans effet quand un module de calendrier est actif ; les échéances suivent toujours l'heure du monde.
 
 | Réglage | Défaut | Rôle |
 |---|---|---|
 | **Calendrier : année de départ** ↻ | 2070 | L'heure zéro du monde tombe le 1er janvier de cette année, à minuit. Le changer décale toutes les dates du monde. |
 | **Calendrier : le combat avance l'heure** | coché | Chaque tour de combat avance l'heure du monde de 3 secondes _(Livre de base p. 51)_. |
+| **Calendrier : montrer les échéances aux joueurs** | décoché | Coché, le joueur reçoit aussi, sans les boutons du meneur, les échéances de son personnage (sevrage, loyer). Décoché, le meneur peut en montrer une à la fois depuis sa carte. |
+| **Sevrage : modificateur du test selon le niveau** | Aucun (le livre ne le chiffre pas) | Le livre demande « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer _(Livre de base p. 417)_. **Malus du manque** : −2 Légère, −4 Modérée ou Grave, −6 Dévorante, valeurs de la p. 79 (arbitrage de DjamZ). |
 
 ---
 
