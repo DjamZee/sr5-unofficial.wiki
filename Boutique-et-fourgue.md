@@ -203,7 +203,7 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 | Divers | Marchand de sommeil (taudis) | Matériel, Drogues | légal + R | 0 % | 6 |
 | Divers | Comptoir corporatiste haut de gamme | Armes, Armures, Électronique, Matériel | légal + R | +25 % | 14 |
 
-**Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Elles iront dans le Mégapack (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) ; pointez le réglage sur ce dossier. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
+**Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Le Mégapack en fournit 147 (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) : _(après la djamz.10)_ réglage vide et Mégapack actif, la boutique les prend d'office ; réglez un autre dossier pour utiliser les vôtres. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
 
 ### Le contact du vendeur
 
