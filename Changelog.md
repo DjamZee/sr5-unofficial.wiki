@@ -35,6 +35,15 @@ _Versé dans l'alpha, pas encore publié._
 - **Mêlée hors d'allonge** — le refus « La cible est trop éloignée » est un avertissement visible, et plus une information fugace qu'on prenait pour une panne _(Livre de base p. 187)_.
 - **Vitesse des esprits** — le sprint d'un esprit donne +2 m par succès, comme pour tout le monde, et non plus +5 ; sa nage suit la règle générale (+1 m par succès) _(Aetherologie p. 35)_.
 - **Addiction aux focus** — l'indice est la Puissance totale des focus actifs, seuil 2, et l'entrée se lit enfin (la deuxième activation d'un focus plantait). **Attention** : une addiction aux focus enregistrée avant cette version n'est pas migrée ; elle reste invisible dans la liste jusqu'à la prochaine activation d'un focus, qui la répare. Pour repartir de zéro : la corbeille de la liste des addictions _(Livre de base p. 416)_.
+- **Augmentation d'attribut (pouvoir d'adepte)** — elle n'agit que sur les réserves de dés : la Limite physique, le moniteur physique et l'Initiative restent ceux de l'attribut naturel, même quand le plafond de +4 coupe le gain. La défense, elle, profite du gain _(Livre de base p. 312)_.
+- **Sorts résistés par un seul attribut** — la fenêtre de résistance accepte un second attribut vide : Diminution des réflexes se résiste avec la seule Réaction _(Grimoire des Ombres p. 109)_.
+- **Objets du compendium sr5-compendiums (64 objets)** — corrigés au livre, dans une version locale du module que DjamZ installera lui-même : jusque-là, le module en place garde les anciens effets.
+  - Félin : +2 en Discrétion, et non en Instruction _(Livre de base p. 76)_. Esprits mentors Aigle (+2 Perception) et Loup [Magicien] (+2 aux sorts de Combat) _(p. 324-325)_.
+  - Balestra : −1 dé aux défenses, le signe était inversé ; Attaque à outrance : +2 à toutes les compétences d'attaque, une seule fois _(Run & Gun p. 134)_.
+  - Filet, Filet mana, Liens, Liens mana, Diminution des réflexes : ces sorts **se résistent désormais** (Force + Constitution pour la Manipulation physique, Réaction pour Diminution des réflexes), et la cible perd un point par succès **excédentaire**. Auparavant, l'effet n'atteignait pas la cible et s'appliquait au lanceur qui maintenait le sort _(Livre de base p. 295 ; Grimoire des Ombres p. 109, 116)_.
+  - Rumeur : +1 pour chaque défaut de la liste (Asocial, Écorché, Hostilité des esprits, Incompétent, Malchanceux, Paralysie en combat, Poseurs, SINner criminel, Gremlins, Illettré, Immunodéficience) ; les Addictions attendent une décision _(Livre de base p. 374)_.
+  - Et aussi : Cereprax (+3 Logique), K-10, Mescaline rouge, Ossature renforcée (Titane), Solide comme un roc 4 (3 cases au plus par moniteur), Aveugle (−4 dés de Perception), Armure mystique (protège en combat astral), Psychose du surhomme _(Chrome Flesh p. 60, 186-188 ; Livre de base p. 312, 458 ; Run Faster p. 120, 123)_.
+  - **Attention** : un objet déjà posé sur un personnage **garde ses anciens effets** tant qu'on ne le repose pas depuis le compendium (supprimer l'objet de la fiche, puis le reglisser).
 
 ---
 
