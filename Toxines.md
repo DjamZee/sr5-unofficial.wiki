@@ -153,7 +153,9 @@ Une zone irradiée fait du mal avec le temps _(Run & Gun p. 164-165)_. Rien ne b
 | Extrême | 1 min | toutes les minutes | 1, puis +1 | Dommages étourdissants + Nausée |
 | Mortelle | 2 tours (6 s) | tous les 2 tours | 1, puis +1 | Dommages étourdissants + Nausée |
 
-Chaque succès retire 1 à la Puissance, et ce qui reste fait l'effet. La Nausée est celle des toxines _(Livre de base p. 410)_ : elle double les malus pendant 10 minutes, et la cible est incapable d'agir si la Puissance restante dépasse sa Volonté.
+Chaque succès retire 1 à la Puissance, et ce qui reste fait l'effet. La Nausée est celle des toxines _(Livre de base p. 410)_ : elle double les malus, et la cible est incapable d'agir si la Puissance restante dépasse sa Volonté. Elle ne dure pas 10 minutes comme celle d'une toxine : elle tient **jusqu'au test suivant** (qui la remplace) ou **jusqu'à la fin d'exposition** _(Run & Gun p. 164-165)_. Seul le MJ actif peut demander un test ou terminer une exposition.
+
+L'Evo Armadillo est dite « protégée contre les radiations » _(Run & Gun p. 96)_, mais sa fiche ne donne pas d'indice _(p. 97)_ : aucun dé n'est ajouté, et une note dans l'objet le rappelle au MJ.
 
 **Arbitrages de DjamZ.** Run & Gun ne chiffre que Légère et Modérée. Sévère, Extrême et Mortelle suivent la fatigue due à l'environnement _(Livre de base p. 174)_ : 1, 2, 3… cases étourdissantes à chaque intervalle, plus la Nausée.
 
