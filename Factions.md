@@ -73,7 +73,7 @@ Quand un personnage fait un test d'Étiquette, d'Escroquerie, d'Intimidation, de
 | −20 à −24 | −3 crans |
 | −25 et moins | −4 crans |
 
-Le modificateur porte la mention « réputation de faction Halloweeners : 14 ». **La liste reste modifiable** : le livre laisse au MJ toute discrétion, et un membre bien disposé peut toujours mentir ou trahir.
+Le modificateur porte la mention « Attitude du PNJ (réputation de faction) », sans le nom de la faction ni le score : la carte de chat est lue par toute la table. **La liste reste modifiable** : le livre laisse au MJ toute discrétion, et un membre bien disposé peut toujours mentir ou trahir.
 
 Le livre écrit « 20 à 25 » et « 25 et plus » ; 25 compte comme +4.
 
@@ -83,4 +83,10 @@ Sans cible, ou contre un PNJ sans faction, l'attitude reste « Neutre » (0), et
 
 ## Côté joueuse
 
-L'onglet Social montre l'encart **Réputation de faction** : chaque faction avec laquelle le personnage a traité, son score, les points en attente, et le décalage d'attitude. Il est en lecture seule. La joueuse ne voit pas à quelle faction appartiennent les PNJ.
+L'onglet Social montre l'encart **Réputation de faction** : chaque faction avec laquelle le personnage a traité, son score, les points en attente, et le décalage d'attitude. Il est en lecture seule.
+
+L'interface ne montre jamais à une joueuse à quelle faction appartiennent les PNJ. Mais le registre est un réglage de monde que Foundry envoie à chaque client : un joueur averti peut le lire dans la console de son navigateur. Il ne peut pas l'écrire.
+
+## Plusieurs MJ
+
+Seul le **MJ actif** écrit le registre. Un autre MJ (ou un MJ assistant) ouvre la fenêtre en lecture : ses boutons et ses champs sont désactivés, et toute action est refusée avant d'avoir le moindre effet.
