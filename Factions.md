@@ -1,0 +1,86 @@
+# Factions et réputation de faction
+
+_(Après la djamz.10.)_ La règle de **réputation de faction** de _Cutting Aces_ (p. 156-160) : chaque personnage a une réputation auprès de chaque faction avec laquelle il a traité (gang, corporation, quartier, syndicat du crime, cercle social…). Cette réputation rend les membres de la faction plus ou moins bien disposés, et le personnage peut en dépenser une partie pour obtenir des avantages.
+
+Tout se tient dans un **registre du MJ** : seul le MJ actif l'écrit, les joueuses le lisent sans pouvoir le changer.
+
+---
+
+## La fenêtre Factions (MJ)
+
+On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par l'icône de groupe de l'encart « Réputation de faction » de la fiche d'un personnage (onglet Social, visible du MJ seul).
+
+- **Créer une faction** : un nom et un type (table des factions types, p. 156).
+- **Crayon** : renommer, changer le type, écrire une note, et cocher les **factions ennemies** (l'inimitié vaut dans les deux sens).
+- **Membres** : sélectionnez les jetons des PNJ sur la scène, puis **Ajouter les jetons sélectionnés**. Un PNJ n'a qu'une faction principale (p. 156) : l'ajouter ailleurs le retire de la précédente.
+- **Contacts** : choisissez un contact d'un personnage dans la liste, puis **Ajouter le contact**. La joueuse voit la faction sur la fiche du contact, mais ne peut pas la changer.
+
+### Mouvements de réputation (p. 157)
+
+Choisissez la faction, cochez un ou plusieurs personnages, puis un motif. Les points se remplissent avec la valeur du livre et restent modifiables.
+
+| Motif | Points |
+|---|---|
+| Négociation respectée | +1 |
+| Négociation non respectée | −2 |
+| Arnaque non détectée | +1 |
+| Arnaque courte détectée | −3 |
+| Arnaque longue détectée | −5, et −1 par semaine en plus (saisir la durée en jours) |
+| Intimidation d'un membre | −1 |
+| Blesser un membre | −2 |
+| Tuer un membre (fait connu) | −10 |
+| Avancer les objectifs | +2 |
+| Compromettre les objectifs | −2 |
+
+- **En attente** (coché par défaut) : le livre applique ces mouvements **en fin de mission, avec le Karma**. Le bouton **Fin de mission : appliquer les mouvements en attente** les verse tous d'un coup.
+- **Avancer les objectifs : −2 chez ses ennemies** (coché par défaut) : le même geste inscrit « Compromettre les objectifs » chez chaque faction ennemie. Décochez si ce n'est pas le cas.
+- Rien n'est automatique : ni une négociation, ni une blessure ne déplacent la réputation d'elles-mêmes. C'est au MJ de juger si le fait est connu (« les morts ne parlent pas »).
+
+### Dépenses (p. 159-160)
+
+Une dépense ne peut jamais faire passer le score sous zéro : le bouton refuse, avec un message.
+
+| Dépense | Coût | Ce que fait le système |
+|---|---|---|
+| Influence d'un contact +1 | 10 | Le contact doit appartenir au personnage et à la faction. Une fois par mois de jeu et par contact : au-delà, un avertissement demande confirmation (selon la date du [calendrier](Calendrier)). |
+| Nouveau contact | 20 | Crée le contact sur la fiche, avec Loyauté 1 et l'Influence choisie par le MJ, rattaché à la faction. |
+| Crédibilité +1 | 10 | Ajoute un gain de Crédibilité sur la fiche. |
+| Rumeur −1 | 20 | Ajoute une perte de Rumeur sur la fiche. |
+| Demander un service | 2 | Débite seulement. |
+| Service accordé | 3 | Débite seulement. |
+
+> La table VF des dépenses écrit « Cote de Rue » et « Notoriété » ; le texte parle de « Crédibilité » et de « Rumeur ». Ce sont les mêmes scores : le système emploie les noms de la fiche.
+
+### Journal
+
+Tout mouvement et toute dépense s'inscrivent au journal, du plus récent au plus ancien ; la croix efface une ligne (le score se recalcule). Le score d'un personnage est la somme de ses lignes appliquées.
+
+---
+
+## Effet sur les jets sociaux (p. 160)
+
+Quand un personnage fait un test d'Étiquette, d'Escroquerie, d'Intimidation, de Leadership, de Négociation, d'Imposture ou de Représentation **en ciblant un PNJ membre d'une faction**, la fenêtre du jet règle d'avance l'**attitude du PNJ** (Livre de base p. 142) à partir de « Neutre », décalée selon sa réputation :
+
+| Réputation | Attitude |
+|---|---|
+| 25 et plus | +4 crans |
+| 20 à 24 | +3 crans |
+| 15 à 19 | +2 crans |
+| 10 à 14 | +1 cran |
+| −9 à 9 | aucun effet |
+| −10 à −14 | −1 cran |
+| −15 à −19 | −2 crans |
+| −20 à −24 | −3 crans |
+| −25 et moins | −4 crans |
+
+Le modificateur porte la mention « réputation de faction Halloweeners : 14 ». **La liste reste modifiable** : le livre laisse au MJ toute discrétion, et un membre bien disposé peut toujours mentir ou trahir.
+
+Le livre écrit « 20 à 25 » et « 25 et plus » ; 25 compte comme +4.
+
+Sans cible, ou contre un PNJ sans faction, l'attitude reste « Neutre » (0), et le résultat désiré « Sans valeur » (0), comme le modificateur réellement appliqué.
+
+---
+
+## Côté joueuse
+
+L'onglet Social montre l'encart **Réputation de faction** : chaque faction avec laquelle le personnage a traité, son score, les points en attente, et le décalage d'attitude. Il est en lecture seule. La joueuse ne voit pas à quelle faction appartiennent les PNJ.

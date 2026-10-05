@@ -53,6 +53,7 @@
 - [Calendrier](Calendrier)
 - [Compendiums](Navigateur-de-compendiums)
 - [Boutique et fourgue](Boutique-et-fourgue)
+- [Factions](Factions)
 - [Tables aléatoires](Tables-aleatoires)
 - [Scènes](Configuration-de-scene)
 - [Types de vision](Types-de-vision)
