@@ -115,7 +115,7 @@ confirme une fois par gabarit. Un écart avec la fiche s'affiche. Sort d'un PNJ,
 même joueuse : rien ne change.
 
 Sur un **gabarit posé par une joueuse**, la lumière, la visibilité, le bruit et le champ magique écrits
-dessus sont ignorés : seuls comptent ceux que donne l'objet qui l'a posé. Pour une zone d'ambiance (brouillard,
+dessus sont ignorés : seuls comptent ceux que donne la grenade ou le lanceur qui l'a posé (une grenade fumigène). Un sort de zone qui change la lumière ou la visibilité donne la sienne par son propre effet, une seule fois. Pour une zone d'ambiance (brouillard,
 spam, fond magique), **le MJ pose le gabarit lui-même**. Avec plusieurs MJ, c'est le MJ actif qui confirme.
 
 ## RP-Tac (tacnet) : le réseau tactique
