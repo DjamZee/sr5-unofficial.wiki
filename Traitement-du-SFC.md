@@ -28,6 +28,8 @@ Il suit l'horloge du monde. **Une heure après l'injection**, puis toutes les he
 
 Les heures se jouent **une par une** : avancer l'horloge de 8 heures d'un coup ou heure par heure donne le même résultat. Une fiche ouverte se redessine quand l'horloge avance.
 
+**Exemple mesuré en jeu** (06/10) : un personnage à VN 1 reçoit des Overwriters d'Indice 10, puis un NanoScrub d'Indice 2. À +1 h, le VN tombe à 0 et l'infection est supprimée ; les Overwriters passent à 9. À +2 h, la seconde heure de NanoScrub leur prend encore 1 point (8), puis le NanoScrub est épuisé. Comptés depuis la guérison, ils sont à 3 au bout de 5 jours, et ont disparu au bout de 8. Un saut de 3 heures puis un saut de plusieurs jours donnent exactement les mêmes valeurs.
+
 **Les implants nanocybernétiques ne sont pas touchés**, nanoruches comprises. Ce sont des implants de cyberware, construits chacun autour de sa nanoruche _(Chrome Flesh p. 150, 155)_, et les traitements ne peuvent pas détruire une nanoruche _(Dark Terrors p. 87)_. C'est notre lecture de « tout autre nanoware ».
 
 Au départ, le système lance autant de dés que l'Indice pour les effets secondaires. Les dés, les succès et le résultat s'affichent sur la carte :

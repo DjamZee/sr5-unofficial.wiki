@@ -156,6 +156,7 @@ Le bouton **Déviation** de la carte d'attaque déplace le gabarit **du tir en c
 - **La distance** : 1D6 mètres pour une grenade standard, 2D6 pour une grenade aérodynamique, **3D6 pour une grenade tirée au lance-grenades**, moins les succès du lanceur _(p. 183)_.
 - **La direction** se tire au **2D6** sur le diagramme du livre, orienté selon la **ligne de tir** (du tireur vers le point visé) : un 7 part au-delà de la cible, un 2 ou un 12 revient vers le tireur, les autres résultats s'écartent de part et d'autre.
 - Le lance-grenades a son bouton Déviation, et pas de bouton « Se défendre » : on ne se défend pas d'un souffle, on l'encaisse.
+- **Sur la grille**, la distance de déviation se compte avec la règle de mesure de la scène. Sur une scène à 1,5 m par case, en diagonales « équidistantes », une diagonale compte pour une case entière. Mesuré en jeu le 06/10 : une grenade standard à 0 succès, lancée à 10 m, sur 10 essais. La règle de Foundry retrouvait chaque fois la distance tirée (de 1 à 6 m), et la direction suivait le diagramme. Par exemple, 5 m en diagonale arrière font 5 m à la règle, mais 7 m à vol d'oiseau.
 - Seul **celui qui a posé le gabarit**, ou le meneur, peut le dévier ou le retirer : les autres sont prévenus et le bouton reste sur la carte.
 - Si le gabarit a été retiré, l'encaissement du souffle est refusé avec un avertissement : sans gabarit, il n'y a plus de point d'où mesurer la distance. Replacez-le, ou réglez les dommages à la main.
 
