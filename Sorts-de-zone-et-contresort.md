@@ -49,7 +49,7 @@ Une cible qui **résiste totalement** à un sort de zone n'en subit pas l'effet.
 
 _Pas encore dans l'alpha, en relecture._
 
-**Dissipation partielle** _(p. 298)_ : chaque succès excédentaire retire un succès au sort ; à 0, il prend fin. Seuls les effets **qui viennent des succès** baissent d'autant (multiplicateur compris). Un effet à **valeur fixe** ou tiré de l'**indice** garde sa valeur jusqu'à la fin du sort. Un **malus** (Diminution d'attribut) remonte vers 0, sans le dépasser.
+**Dissipation partielle** _(p. 298)_ : chaque succès excédentaire retire un succès au sort ; à 0, il prend fin. Seuls les effets **qui viennent des succès** baissent d'autant (multiplicateur compris). Un effet à **valeur fixe** ou tiré de l'**indice** garde sa valeur jusqu'à la fin du sort. Un **malus** (Diminution d'attribut) remonte vers 0, sans le dépasser. La valeur est recalculée à partir des succès restants, multiplicateur compris : à ×0,5, 4 succès donnent 2, puis 1 après un succès excédentaire. Quand une joueuse dissipe un effet posé sur un personnage du MJ, le MJ ne laisse pas l'effet baisser plus que ne le permettent les succès qu'il a lui-même recomptés.
 
 **Sort d'une fiche de joueur appliqué à un personnage qui ne lui appartient pas** : la fiche définit les effets (valeur, multiplicateur, cible) et dit si le sort est résisté. Avant d'appliquer, le MJ voit :
 
@@ -58,6 +58,9 @@ _Pas encore dans l'alpha, en relecture._
 - la référence du sort : le compendium d'où il a été tiré, sinon un sort du même type et du même nom dans les compendiums, puis dans le monde ; et chaque écart avec elle. Si la référence demande une résistance, la fenêtre le dit : annulez, et faites résister la cible.
 
 Rien n'est remplacé d'office. Un sort maison n'a pas de référence : la fenêtre le signale, le MJ décide. Le MJ qui applique ses propres sorts, ou une joueuse qui s'applique un sort à elle-même, ne voit rien de plus.
+
+- **Sort de zone** : une seule fenêtre pour tout le gabarit, qui contient aussi le recomptage des succès. Les jetons qui entrent pendant qu'elle est ouverte attendent la réponse ; un refus vaut pour tout le gabarit.
+- **Forme complexe** : elle n'a pas de case « résisté » ; la fenêtre ne l'annonce jamais « sans test de résistance ».
 
 > **Bouton consommé au refus** : quand le MJ annule, le bouton « Appliquer l'effet » disparaît quand même de la carte. Pour faire résister la cible, il lance la résistance à la main.
 
