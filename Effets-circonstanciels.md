@@ -48,9 +48,30 @@ La case n'est offerte que pour les cibles qu'une fenêtre de jet lit : compéten
 Limite), Limites, défense standard, résistances, attributs dérivés, déplacements, port de charge,
 actions matricielles et de résonance, résistances matricielles, et la catégorie « Jets ».
 
-Ailleurs (Initiative et ses dés, attributs, moniteurs, armure,
-multiplicateurs de déplacement, indice de compétence…), aucun jet ne la verrait : la case n'est pas
-proposée, et un objet qui l'aurait déjà cochée affiche un **avertissement rouge** sur sa fiche.
+Ailleurs (Initiative et ses dés, attributs, moniteurs, armure, indice de compétence…), aucun jet
+ne la verrait : la case n'est pas proposée, et un objet qui l'aurait déjà cochée affiche un
+**avertissement rouge** sur sa fiche. Les vitesses de déplacement font exception : voir juste en dessous.
+
+## Sur le déplacement
+
+_Après la djamz.10 (en relecture, pas encore dans l'alpha)._
+
+Un effet Circonstanciel peut viser une **vitesse de déplacement** : la base, le bonus de sprint, le
+maximum ou le **multiplicateur** d'un mode (marche, course, nage…). Aucun jet ne le lit. Il devient
+une **case du bloc Déplacement** de la fiche du personnage, nommée par le champ « Quand ? » et
+l'objet : « Course à quatre pattes, mains libres (Course Férale) ».
+
+- La case est **décochée par défaut**. Cochée par la propriétaire (ou le MJ), ses effets comptent
+  dans les vitesses affichées ; décochée, ils ne comptent pas.
+- Elle **reste cochée** jusqu'à ce qu'on la décoche : elle n'est liée ni au tour de combat ni à
+  l'état « En course ».
+- Les effets d'un même objet qui ont le même « Quand ? » partagent **une seule case**. La Course
+  Férale, qui touche la marche et la course, n'en montre qu'une.
+- L'objet doit être actif, comme pour tout effet.
+- Les tests de déplacement (Sprint, Natation…) restent dans la fenêtre de jet, comme avant.
+
+Exemple : Course Férale (Dark Terrors p. 180), Agilité 5. Case décochée : marche 10 m, course 20 m.
+Cochée : marche 15 m, course 25 m.
 
 **Esquive, Blocage et Parade** sont exclues pour l'instant : en défense opposée, le système les
 additionne sans voir les effets circonstanciels. Leur prise en compte viendra dans un lot à part.

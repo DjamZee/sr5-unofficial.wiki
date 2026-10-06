@@ -16,10 +16,27 @@ Rien ne bouge sans un clic du MJ :
 
 Ce que le système ne fait pas :
 
-- **Le Drain d'Essence lui-même** (le test pour voler l'Essence) et la **contagion du VVHMH** (test opposé Magie + Charisme contre Constitution + Volonté quand la victime tombe à 0, _Livre de base p. 401_) restent à la main.
+- **Le Drain d'Essence lui-même** (le test pour voler l'Essence) reste à la main. La contagion du VVHMH a sa section, plus bas.
 - **Le plafond d'Essence** (deux fois l'Essence naturelle, Expansion d'Essence de _Dark Terrors p. 169_) n'est pas contrôlé.
 
 **Sécurité.** Le décompte vit dans un registre du monde écrit par le MJ actif seul. Les cartes ne portent que le nom de la créature, jamais un nombre. Si plusieurs MJ sont connectés, seul le MJ actif peut cliquer **Appliquer** ou **+1 semaine** ; les autres reçoivent un message qui le leur dit. Pour un pouvoir, le système lit sur la carte de la joueuse l'identité du pouvoir et rien d'autre : le type d'action vient de l'objet, et l'autrice de la carte doit posséder le personnage.
+
+## Infection : la contagion du VVHMH
+
+_Après la djamz.10 (en relecture, pas encore dans l'alpha)._
+
+Quand une créature dotée du pouvoir **Infection** vide l'Essence de sa victime avec son **Drain d'Essence**, elle tente de lui transmettre le virus. C'est un **test opposé** : Magie + Charisme de la créature contre Constitution + Volonté de la victime. **En cas d'égalité, la victime résiste.** Si la créature l'emporte, la victime tombe dans le coma et **s'éveille 24 heures plus tard**, devenue un Infecté à **1 point d'Essence** _(Livre de base p. 401 ; égalité : p. 174)_.
+
+Tout passe par le MJ :
+
+1. **La proposition.** Quand l'Essence d'un personnage tombe à 0 et qu'une créature qui draine l'Essence se trouve dans la scène, le MJ reçoit une carte « tenter l'Infection ? », une seule fois. Sur la fiche de la victime, sous l'Essence, le MJ a aussi un lien **Tenter l'infection** (visible seulement à 0 d'Essence).
+2. **Le test.** Une fenêtre propose la créature (celle de la scène, ou celle que le MJ a sélectionnée) et montre les deux réserves. Le MJ peut ajouter un modificateur de chaque côté. Il clique **Lancer les deux tests** : les deux jets partent ensemble, et une carte chuchotée au MJ donne les dés, les succès et le résultat. Les attributs sont relus sur les fiches au moment du jet.
+3. **Le coma.** La fiche de la victime affiche, pour le MJ seul, « Coma de l'Infection : réveil le … ». La date suit l'horloge du monde ([Calendrier](Calendrier)).
+4. **Le réveil.** Quand le MJ avance l'heure au-delà des 24 heures, il reçoit la carte « X s'éveille du coma » avec un bouton **Essence à 1**. Le reste de la transformation (le type d'Infecté dépend du métatype d'origine) se fait à la main.
+
+Le système ne pose pas d'état « inconscient » pendant le coma : la carte le dit, et le MJ décide.
+
+**Sécurité.** Les réserves sont calculées et les dés lancés par le MJ actif, jamais lus sur une carte. Le coma vit dans un registre du monde que le MJ actif est seul à écrire. Une carte postée par une joueuse n'affiche aucun bouton chez le MJ. Les boutons ne portent que le nom de la victime : le bouton **Essence à 1** ne fait rien si le registre ne dit pas qu'elle s'est réveillée.
 
 ## Données : pouvoirs avancés et traits
 
@@ -27,7 +44,7 @@ _Après la djamz.10 (en relecture, pas encore dans l'alpha ni dans le Mégapack 
 
 - **Drain d'Essence** porte désormais l'effet **Propriétés spéciales > Drain d'essence** dans le Mégapack (objet et créatures ou archétypes qui le portent) et dans les compendiums, et il y est **actif d'office** (l'effet n'agit que sur un pouvoir actif). Glissé sur une fiche, il fait apparaître **Suivre la faim** au MJ. Un Drain d'Essence ajouté avant cette version, ou décoché à la main, doit être recoché **Actif**.
 - **Pouvoirs avancés d'infectés** _(Dark Terrors p. 178-184)_ : déjà dans le Mégapack (Créature > Pouvoirs de créatures > Pouvoirs avancés d'infectés). Le type, l'action, la portée et la durée manquaient sur cinq d'entre eux ; ils sont remplis. Ajoutés aux compendiums, sauf Armure mystique, Imitation, Reflet du désir, Salive corrosive et Silence, qui y sont déjà sous leur forme de base.
-- Ce qui s'applique tout seul : **Réflexes évolués** (+1 dé d'initiative), **Armure mystique** (son indice en dés contre les dommages astraux), **Jambes digitigrades** (course), **Venin mortel aggravé** et **Sécrétion (anticoagulant)**. Les autres pouvoirs sont du texte : le MJ les applique. **Course férale** en fait partie : son +1 au déplacement ne vaut qu'en course à quatre pattes, mains libres _(Dark Terrors p. 180)_, et le système ne sait pas quand l'infecté court ainsi.
+- Ce qui s'applique tout seul : **Réflexes évolués** (+1 dé d'initiative), **Armure mystique** (son indice en dés contre les dommages astraux), **Jambes digitigrades** (course), **Venin mortel aggravé** et **Sécrétion (anticoagulant)**. Les autres pouvoirs sont du texte : le MJ les applique. **Course férale** est à part : son +1 ne vaut qu'en course à quatre pattes, mains libres _(Dark Terrors p. 180)_. Elle porte désormais deux effets circonstanciels de déplacement, +1 au multiplicateur de marche et +1 à celui de course (×2 → ×3, ×4 → ×5, arbitrage de DjamZ). Ils comptent quand la joueuse coche la case « Course à quatre pattes, mains libres » dans le bloc Déplacement de sa fiche ; voir [Effets circonstanciels](Effets-circonstanciels#sur-le-déplacement). _(Après la djamz.10, en relecture, pas encore dans l'alpha ni dans le Mégapack publié.)_
 - **Traits d'infectés** _(p. 185-186)_ : Avaleur d'âmes, Avantages chimériques, Harmonisation métavirale (5 Karma, corrigé), Suffit d'y croire. Ils sont dans le Mégapack et dans les compendiums, sans effet automatique.
 
 Réglage : **Perte d'Essence : durée du mois lunaire (jours)**, 29,5 par défaut (le livre dit « mois lunaire » sans chiffre). Voir [Réglages du système](Reglages-du-systeme).
