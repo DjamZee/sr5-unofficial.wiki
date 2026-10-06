@@ -113,7 +113,9 @@ pas encore dans l'alpha)_ : ce que la carte donne est lu dans ses données, que
 son auteur peut écrire, et la carte n'affiche que le nombre d'objets. Sur une
 carte qu'aucun MJ n'a écrite, **Donner** et **Verser** affichent donc d'abord
 au MJ la somme et chaque objet (nom, quantité, origine) ; s'il refuse, rien
-n'est remis et le bouton reste à cliquer. Les tirages du MJ partent comme avant.
+n'est remis et le bouton reste à cliquer. Si la carte est modifiée pendant que
+le MJ la lit, rien n'est remis non plus, et un avertissement le dit : on ne
+remet que ce qui a été montré. Les tirages du MJ partent comme avant.
 
 ### Le matériel
 
