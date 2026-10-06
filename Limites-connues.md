@@ -20,9 +20,13 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Défenses actives des suppléments.** Les défenses actives ajoutées par les suppléments n'ont ni limite ni contrôle de coût en actions. *À faire :* compter vous-même l'action et la limite.
 - **Aztechnology Defender.** Ses particularités ne sont pas automatisées. *À faire :* les appliquer à la main d'après sa description.
 - **Déviation en diagonale** *(choix, arbitrage de DjamZ du 06/10)*. Une grenade qui dévie compte les diagonales comme Foundry les mesure. *À faire :* rien, c'est voulu.
+- **Shuriken du Mégapack : portée courte à 0.** _(Après la djamz.10.)_ Le livre donne 0 à FOR mètres en portée courte _(SR5 p. 186)_ ; l'objet du Mégapack commence la portée moyenne dès le premier mètre (−1). *À faire :* compter la portée courte à la main jusqu'à FOR mètres.
+- **Effet d'un gabarit compté deux fois, rarement.** _(Après la djamz.10.)_ Si le gabarit est modifié (rayon, réglages) au moment même où un jeton se déplace dedans, l'effet peut être posé deux fois sur ce jeton (deux lignes du même gabarit sur sa fiche, malus doublé). Il disparaît en entier quand le jeton sort de la zone. *À faire :* supprimer la ligne en double sur la fiche, ou sortir puis rentrer le jeton.
 
 ## Magie
 
+- **Environnement et sorts de combat indirects.** _(Après la djamz.10, question posée à DjamZ.)_ Ni le lancement ni la défense d'un sort indirect (Boule de feu, Éclair…) ne lisent la visibilité ou la lumière, alors qu'une attaque à distance les lit. *À faire :* ajouter le modificateur à la main dans la fenêtre de jet si vous jugez qu'il s'applique.
+- **Archétype « Inferno » : sorts de zone en ligne de vue.** _(Après la djamz.10.)_ Dans le compendium des archétypes, sa Fireball et sa Stunball sont réglées en portée « ligne de vue » : lancées depuis lui, elles n'ont ni gabarit, ni seuil, ni déviation. *À faire :* remplacer ces sorts par la Boule de feu et la Boule étourdissante du compendium des sorts.
 - **Focus de contresort et de protection d'autrui** *(choix, arbitrage de DjamZ)*. Seul le plus puissant compte, et il est toujours appliqué. *À faire :* le retirer à la main si sa catégorie ne convient pas (voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort)).
 - **Résistances dont le lanceur a été supprimé.** Si l'acteur qui maintient un effet est supprimé, les résistances liées s'arrêtent sans prévenir. *À faire :* retirer ou relancer l'effet à la main.
 - **Armure de mana gris contre les sorts bénéfiques.** Le système ne fait pas de jet de résistance à un sort bénéfique, donc l'armure ne joue pas dans ce cas. *À faire :* appliquer son indice à la main si le sort doit être résisté.
