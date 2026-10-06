@@ -130,7 +130,7 @@ Les qualités des compendiums doivent porter leur effet (champ « Effets systèm
 
 **Pas encore automatisés, en attente d'arbitrage** : l'Adapsine (Chrome Flesh p. 165), Prototype de transhumain (p. 57), la faille d'Essence (p. 74) et les lots d'augmentations (p. 96). Le MJ les applique à la main.
 
-_Relu par Apolline le 06/10 sur 9ebd2cb8c (pas encore dans l'alpha) : verdict défavorable en l'état, reprise attendue. Mesuré en jeu, vente au comptoir comprise : cyberware doublé, bioware refusé, refus à 0 d'Essence pour le joueur ou la joueuse, confirmation pour le MJ ; la duplication et l'import d'un personnage ne perdent rien. À corriger avant l'entrée dans l'alpha : un bioware pris dans un contenant par un personnage qui a Système sensible disparaît au lieu de rester dans le contenant. À savoir : le MJ ne peut pas non plus poser de bioware sur ce personnage, même volontairement._
+_Relu par Apolline le 06/10 en deux tours (pas encore dans l'alpha). Premier tour (9ebd2cb8c) : défavorable, un bioware pris dans un contenant disparaissait (corrigé au second). Second tour (ade896857) : défavorable en l'état, reprise attendue. À corriger avant l'entrée dans l'alpha : chez un vendeur, un bioware du comptoir acheté pour un personnage qui a Système sensible quitte le comptoir et se paie avant que le refus ne tombe, si bien que rien n'arrive sur la fiche. Mesuré et bon : la duplication et l'import d'un personnage ne perdent rien._
 
 ---
 
