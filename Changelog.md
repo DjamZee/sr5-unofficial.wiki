@@ -130,6 +130,11 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **CI et Flux / Creux de mana** _(en relecture, pas encore dans l'alpha ; Honorine, fix/securite-ci-mana)_.
+  - **Dommages des CI Blaster, Tueuse, Noire et Furie** : la VD matricielle part de l'Attaque de la CI, plus 1 par succès excédentaire et 2 par mark _(Livre de base p. 250)_. L'Attaque était perdue : une CI d'Attaque 6 qui gagnait de 4 succès proposait 4 cases, elle en propose 10 (mesuré en jeu).
+  - **Sécurité, défense contre une CI** : corrigé. La défense lit l'attaque de la CI sur la carte du MJ (ou d'un propriétaire de la CI, dont les succès sont recomptés et confirmés par le MJ) ; une autre carte est refusée.
+  - **Sécurité, Flux et Creux de mana** : corrigé. Le MJ applique le rituel depuis la carte de résistance du MJ ou du propriétaire du leader, et confirme le rituel, sa Puissance, la scène et la durée avant que rien ne soit écrit. Le livre ne borne pas la Puissance d'un rituel _(p. 298)_ : la confirmation du MJ est le seul garde-fou sur sa valeur.
+
 - **Un seul focus par test** _(en relecture, pas encore dans l'alpha ; Marius, fix/un-seul-focus)_ — deux focus actifs qui ajoutent leur Puissance au même test ne se cumulent plus : seul le plus puissant compte _(Livre de base p. 321)_. Deux focus de Lancement de sorts (Combat) de Puissance 3 et 2 donnent +3, et non plus +5 ; deux focus de catégories différentes gardent chacun leur bonus sur leur catégorie. Même règle pour deux focus de pouvoir (seul le plus fort monte la Magie), pour un focus sur toute la compétence face à un focus sur une catégorie, et pour les anciens focus sans catégorie qui portent leur bonus en effet personnalisé. Un focus de pouvoir, lui, se cumule avec un focus de sort, par la Magie seulement _(p. 322 ; arbitrage de DjamZ)_ : mesuré en jeu, Magie 6 + focus de pouvoir 2, Lancement de sorts 5 et focus de Combat 3 donnent 16 dés au lancement du sort.
 
 - **Séance F : défense, relais au MJ, drogues** _(en relecture, pas encore dans l'alpha ; Yann, fix/seance-f-lot-2 ; arbitrages de DjamZ du 06/10)_.
