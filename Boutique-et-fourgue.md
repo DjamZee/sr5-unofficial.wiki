@@ -285,6 +285,8 @@ Un achat crée **deux documents** : l'objet, et une **transaction** de type dép
 
 Les objets qui portent une quantité (munitions, drogues, équipement, armes) sont achetés **en pile**, pas un par un.
 
+> **Limite acceptée** _(décision de DjamZ, après la djamz.10)_ : une joueuse peut toujours ajouter elle-même une transaction de gain, ou un objet, sur la fiche de son propre personnage. C'est le principe de Foundry : la propriétaire d'une fiche peut tout y écrire. Le système empêche seulement qu'**on** la crédite à sa place à partir de ce qu'elle a écrit : remboursements, reventes et versements passent par le MJ et sont plafonnés. La fiche garde l'historique : une ligne ajoutée à la main s'y voit.
+
 ---
 
 ## Revendre (fourguer)
