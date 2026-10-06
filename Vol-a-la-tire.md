@@ -42,6 +42,8 @@ Sur la carte du voleur, le MJ (et lui seul) voit le bouton **Perception de la ci
 
 La Perception + Intuition [Mentale] de la cible se lance alors, avec la **dissimulation de l'objet** en ligne de modificateur. Cette carte aussi part en privé au MJ.
 
+La fenêtre montre aussi **Succès du voleur (annoncés : X, au plus Y)** _(après la djamz.10)_. X est ce que dit la carte du voleur. Y est le plafond que le système recalcule sur sa fiche : sa réserve d'Escamotage plus sa Chance _(Livre de base p. 56)_. Le champ part du plus petit des deux, et le MJ le confirme ou le corrige : c'est ce chiffre-là qui compte. En dépôt, la quantité affichée est celle qui sera vraiment déplacée, bornée à la pile du voleur.
+
 Une carte de voleur ne reçoit **qu'une seule** Perception : son bouton disparaît dès le jet, et un second clic est refusé. Les succès du voleur sont figés sur la carte du MJ à ce moment-là ; retoucher ensuite la carte du voleur ne change plus rien.
 
 ## Ce qui peut être volé
@@ -90,6 +92,8 @@ Toutes les écritures (les jets de la cible, le transfert, les avertissements) s
 
 ## Limites connues
 
-- **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol.
+- **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol. Elle ne peut plus annoncer plus de succès que la réserve d'Escamotage et la Chance de la fiche, et une carte au nom d'un voleur que son autrice ne joue pas est refusée.
+- **Une retouche sous le plafond ne se voit pas** _(limite acceptée : le MJ confirme)_. Une joueuse qui fait passer ses succès de 4 à 7, avec un plafond de 9, n'est pas détectée. Le texte de la carte garde le jet d'origine : le MJ peut le comparer au chiffre annoncé avant de confirmer.
+- **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, qu'elle peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. Le MJ voit la carte : c'est à lui de juger.
 
 Voir aussi : [Token HUD et statuts](Token-HUD-et-statuts), [Stockage et rangement](Stockage-et-rangement), [Limites, Chance, complications](Limites-Chance-et-complications).
