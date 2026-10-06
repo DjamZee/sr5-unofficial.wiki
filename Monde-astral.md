@@ -79,6 +79,7 @@ Deux toxines s'ajoutent au bouton **Toxines du livre** : **Blight** (injection, 
 - Un profane n'est pas touché.
 - Avec du DMSO, l'Éveillé résiste avec sa Résistance au Drain : c'est rappelé sur la carte, le MJ l'applique.
 - Sous l'effet, **aucune magie, sous quelque forme que ce soit** _(Better Than Bad p. 141)_ : le système refuse, avec le même message, le lancement de sorts, l'ouverture d'un rituel et la participation à celui d'un autre (son aide n'est pas comptée), l'invocation, le lien et le bannissement d'esprits, le contresort (plus de dés de défense contre les sorts), l'alchimie (création d'une préparation), l'artifice et le désenchantement. Les **pouvoirs d'adepte sont désactivés** : leur jet est refusé, ils ne s'allument plus, et leurs effets ne comptent plus tant que dure le blight. **Déclencher une préparation déjà faite reste permis** : elle agit par son propre Potentiel. _(Après la djamz.11, en relecture.)_
+- L'**astral** est coupé aussi : perception et projection astrales, Observation astrale, Combat astral. Un être de nature duale ou un esprit garde son astral, avec −4 dés. Quand le blight frappe, le MJ actif **met fin aux sorts maintenus** et **désactive les focus actifs** ; tant que dure l'effet, ils ne se rallument pas. À la fin de l'effet, rien ne revient seul : le joueur ou la joueuse réactive ses focus. _(Après la djamz.11, en relecture.)_
 
 ---
 
