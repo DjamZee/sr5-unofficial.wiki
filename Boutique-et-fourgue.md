@@ -211,6 +211,10 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 
 Sur le bloc Boutique, **Contact** : un contact posé sur le vendeur (glissez un `itemContact` sur sa fiche). Il cherche ce qui est **sur commande** avec sa réserve (sa Connexion, _Run Faster p. 174_) : plus de Grunt à 0 dé. Aucun contact des livres n'est fourni : chaque MJ lie les siens.
 
+_(Après la djamz.10, en relecture.)_ **Glisser un contact sur la fenêtre de la boutique** d'un vendeur en fait son chercheur : le contact (d'un compendium, d'une fiche ou de la barre latérale) est copié sur le vendeur et remplace l'ancien. Posé sur la **fiche** du vendeur, un contact ne prend la place que si elle est vide. Seul le MJ peut le faire : un contact créé ou glissé par le joueur ou la joueuse ne change jamais le chercheur, même sur un vendeur qu'il ou elle possède.
+
+_(Après la djamz.10, en relecture ; pas encore dans le Mégapack publié.)_ **Vendeurs prêts** : le Mégapack range 24 vendeurs dans **PNJ > Vendeurs**, chacun avec sa boutique réglée depuis un modèle, sa caisse, sa bannière et son contact chercheur. 13 archétypes de _Run Faster_ et _Hard Targets_ (vendeur d'armes, armurier, doc des rues, marchand de talismans, préparateur en pharmacie, prêteuse sur gages…), et 11 fournisseurs nommés de _Cutting Aces_ (Constantinople : Gerv Deveri, Honest Ernst, Dr Ciftci…) et de _Hard Targets_ (Caraïbes : Mama Pauvre, Lucky Gonzalo, Gingersnap…). Le livre ne donne ni rayons ni marge : le modèle de chacun est un choix, réglable sur la boutique. Le stock se remplit au premier **Réassortir**.
+
 ### Revendre à un vendeur _(SR5 p. 421)_
 
 Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais l'acheteur est le vendeur. Il ne rachète que **ses rayons** (case **Rachète hors de ses rayons** sur la fiche).

@@ -123,6 +123,8 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **La Négociation des contacts et des PNJ importés** _(en relecture, pas encore dans l'alpha ni dans le Mégapack et les compendiums publiés ; Clara, fix/negociation-cle)_. Les 49 contacts de Run Faster des compendiums et 421 documents du Mégapack gardaient la compétence sous un ancien nom, perdu au chargement : le Vendeur d'armes posé comme chercheur d'une boutique lançait 3 dés au lieu de 9, l'archétype Face importé 6 dés au lieu de 12. Le système la retrouve désormais à chaque chargement, et les données sont corrigées. Un acteur importé **avant** ce correctif garde 0 : réimportez-le depuis le compendium.
+
 - **Limites, Peau en granit, densité osseuse, flash-back, Mâchoire de Cristal** _(en relecture, pas encore dans l'alpha ni dans le Mégapack et les compendiums publiés ; Kai, fix/defauts-mesures-e)_.
   - **Deux bonus de Limite du même type** (deux bonus d'une armure, deux implants) s'additionnent dans la fenêtre de jet comme sur la fiche : Armure SWAT avec le sans-fil, Limite d'Intimidation 9 dans les deux.
   - **Peau en granit** : contre le feu, l'électricité et les autres dommages élémentaires, ses 4 points ne donnent plus de dés, seulement les succès automatiques, comme contre une attaque physique _(Run Faster p. 80)_.
