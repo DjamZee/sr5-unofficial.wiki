@@ -94,7 +94,7 @@ La protection de l'écho contre les complications : + (Grade de submersion ÷ 3)
 
 _(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
 
-Deux souches de SFC existent, et le livre laisse le MJ choisir _(Dark Terrors p. 91)_ : celle de **Lockdown** (Boston, _Lockdown p. 206_) et la souche **d'origine**, décrite par _Dark Terrors p. 88_. Le choix se fait **sur l'appareil « Défracté »** de la Monade, onglet de configuration, ligne **Souche du SFC**. Par défaut : **Lockdown**, c'est-à-dire le comportement qu'avait déjà le système. Arbitrage de DjamZ du 06/10 : deux Monades de souches différentes peuvent se croiser dans une même partie.
+Deux souches de SFC existent, et le livre laisse le MJ choisir _(Dark Terrors p. 91)_ : celle de **Lockdown** (Boston, _Lockdown p. 206_) et la souche **d'origine**, décrite par _Dark Terrors p. 88_. Le MJ fait ce choix (lui seul) **sur l'appareil « Défracté »** de la Monade, onglet de configuration, ligne **Souche du SFC**. Par défaut : **Lockdown**, c'est-à-dire le comportement qu'avait déjà le système. Arbitrage de DjamZ du 06/10 : deux Monades de souches différentes peuvent se croiser dans une même partie.
 
 **Souche Lockdown** (inchangée) : chaque attribut matriciel vaut l'attribut mental + le VN, et les dommages matriciels deviennent des dommages étourdissants, comme pour un technomancien.
 
@@ -130,8 +130,9 @@ Les deux tests de réparation _(Dark Terrors p. 88)_ :
 
 ### Sécurité
 
-- Le bouton **Au Cœur** n'apparaît que chez le **MJ actif**, et seulement sur une carte écrite par un MJ ou par quelqu'un qui possède la Monade. Le nombre proposé vient de la carte : il ne dépasse jamais les dommages de l'attaque, et le MJ le confirme.
-- Les cartes de dissipation et de destruction ne sont crues que si un MJ les a écrites, et leurs boutons ne servent qu'au MJ actif. Le surplus n'est repris que s'il vient du bouton Au Cœur du MJ. Si le Cœur a été rempli par un joueur ou une joueuse, ou à la main, la carte le dit et le MJ saisit le surplus. Les réserves sont lues sur la fiche au moment du jet.
+- Le bouton **Au Cœur** n'apparaît que chez le **MJ actif**, et seulement sur une carte écrite par un MJ ou par quelqu'un qui possède la Monade. Les dommages affichés sur la carte peuvent être forgés avec elle : ils ne servent donc que de suggestion. La borne qui compte, le MJ la calcule sur la **fiche de l'attaquant** : son Attaque plus sa plus grosse réserve d'action matricielle (ou d'attaque, pour une CI), c'est-à-dire le plus de dommages que son attaque puisse faire, hors Chance _(SR5 p. 228)_. Le bouton ne propose pas plus, la fenêtre refuse davantage, et sans attaquant trouvé, rien ne part au Cœur. Quand la carte vient d'un joueur ou d'une joueuse, la fenêtre le signale aussi.
+- **La souche est le choix du MJ.** Un joueur ou une joueuse ne peut pas la changer, même sur sa propre Monade : la liste est grisée pour lui ou pour elle, la modification est refusée, et si elle passe malgré tout (par la console), le MJ actif la remet aussitôt. Sans cela, la propriétaire, hôte de la Monade et donc son adversaire, pourrait basculer en Lockdown pour effacer le Cœur et ses malus.
+- Les cartes de dissipation et de destruction ne sont crues que si un MJ les a écrites, et leurs boutons ne servent qu'au MJ actif. Le surplus n'est repris que s'il vient du bouton Au Cœur du MJ. Si le Cœur a été rempli par un joueur ou une joueuse, ou à la main, la carte le dit et le MJ saisit le surplus. Les réserves sont lues sur la fiche au moment du jet, avec le Firewall de l'essaim compté comme le VN. Une carte posée pour une Monade de souche d'origine se résout même si la souche a changé depuis.
 
 ## Ce que le système ne fait pas
 
