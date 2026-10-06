@@ -114,6 +114,10 @@ succès écrits sur la fiche du sort : il les recompte sur la carte du lancement
 confirme une fois par gabarit. Un écart avec la fiche s'affiche. Sort d'un PNJ, ou cible qui appartient à la
 même joueuse : rien ne change.
 
+Sur un **gabarit posé par une joueuse**, la lumière, la visibilité, le bruit et le champ magique écrits
+dessus sont ignorés : seuls comptent ceux que donne l'objet qui l'a posé. Pour une zone d'ambiance (brouillard,
+spam, fond magique), **le MJ pose le gabarit lui-même**. Avec plusieurs MJ, c'est le MJ actif qui confirme.
+
 ## RP-Tac (tacnet) : le réseau tactique
 
 _Après la djamz.10._ Une unité RP-Tac relie une équipe (Run & Gun p. 118-119). Sur l'équipement, régler
