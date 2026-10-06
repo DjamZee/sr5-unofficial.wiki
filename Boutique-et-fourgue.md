@@ -215,6 +215,8 @@ Sur le bloc Boutique, **Contact** : un contact posé sur le vendeur (glissez un 
 
 Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais l'acheteur est le vendeur. Il ne rachète que **ses rayons** (case **Rachète hors de ses rayons** sur la fiche).
 
+Un **créditube encore chargé** n'est pas racheté : videz-le d'abord, ses nuyens disparaîtraient sinon au comptoir _(après la djamz.10)_. Pour la même raison, un créditube vendu ou mis en rayon arrive toujours vide.
+
 - **Clients contacts** : sur la fiche de la boutique, le MJ tient la liste des personnages pour qui ce vendeur est un contact, avec leur **Loyauté**. Eux seuls revendent à **5 % × Loyauté** du prix listé, sans test. Un contact que le joueur ou la joueuse s'écrirait sur sa propre fiche ne compte pas.
 - Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un, sinon sa **réserve de Négociation**) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur » (arbitrage de DjamZ).
 - **Le prix proposé** vient de la source que l'objet déclare (le compendium d'où il vient), sinon de l'objet du même nom dans les rayons, sinon de la fiche ; la carte dit d'où. Ce n'est **jamais une preuve** : la personne qui joue peut écrire elle-même la source déclarée par sa copie.
