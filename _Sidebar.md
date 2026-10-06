@@ -35,6 +35,7 @@
 - [Arts martiaux](Arts-martiaux)
 - [Lutte](Lutte)
 - [Toxines](Toxines)
+- [Infectés](Infectes)
 - [Vol à la tire](Vol-a-la-tire)
 
 **Matrice**
