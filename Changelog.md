@@ -211,14 +211,20 @@ _Versé dans l'alpha, pas encore publié._
   - **Radiations, refus d'un second MJ** — un MJ qui n'est pas le MJ actif lit « Seul le MJ actif tient le registre des radiations » (le message parlait des maladies).
   - **Archétypes du compendium (Tala, Marcus)** _(données des compendiums, pas encore dans le module de compendiums installé)_ — leurs sorts Heal, Armor et Increase Reflexes n'avaient aucun effet : la carte de Heal n'offrait pas « Appliquer l'effet ». Ils ont maintenant les effets de Soins, Armure et Augmentation de réflexes.
 
+- **Défauts de combat mesurés en jeu** _(pas encore dans l'alpha, en relecture)_ :
+  - **Fragmentation tirée au lance-grenades** — la carte annonce maintenant 18P, comme la grenade lancée à la main : les mini-grenades ont les mêmes effets que les grenades normales _(Livre de base p. 437)_. Flashbang (10E), hautement explosive (16P), fumigène et gaz ne changent pas.
+  - **Fumée, lumière et autres zones posées par un gabarit** — l'effet se décide sur la case d'arrivée du jeton, dès son déplacement : on subit la fumée en y entrant, et on la quitte en en sortant.
+  - **Personnage lié avec deux jetons sur la scène** — il garde l'effet d'une zone (fumée, lumière, sort de zone) tant qu'un de ses jetons y reste, et le perd quand le dernier en sort. Un PNJ non lié reste compté jeton par jeton.
+  - **Accessoire d'arme retiré** (corbeille de la ligne) — il redevient montable sur n'importe quelle arme. Un accessoire déjà bloqué par l'ancien défaut se débloque tout seul : il réapparaît dans la liste « Ajouter ». Et modifier un champ de la fiche d'arme (l'emplacement d'un accessoire intégré, par exemple) ne fait plus tomber un accessoire monté, ni ne fait perdre leur prix et leurs effets aux accessoires intégrés.
+
 ### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
 
 _Séance de mesures en jeu « combat et environnement » (Klaus). Rien n'est encore corrigé : ces lignes disent ce que le joueur ou la joueuse et le MJ rencontreront._
 
-- **Fragmentation tirée au lance-grenades** — la carte annonce des dommages étourdissants (« 18E »). Le livre donne 18P, et les mini-grenades ont les mêmes effets que les grenades normales _(Livre de base p. 437)_. En attendant, le MJ fait encaisser en physique. La grenade lancée à la main, les missiles et les roquettes sont justes.
-- **Fumée, lumière et autres zones posées par un gabarit** — l'effet se décide sur la position du jeton au début de son déplacement, pas à son arrivée : un jeton qui entre dans la fumée ne la subit qu'à son déplacement suivant, et celui qui en sort la garde jusque-là. Le bruit d'un brouilleur, lui, suit bien la position d'arrivée.
-- **Un personnage lié qui a deux jetons sur la même scène** perd l'effet d'une zone dès qu'un des deux en sort, même si l'autre y est encore.
-- **Accessoire d'arme retiré de l'arme** (corbeille de la ligne) — il ne peut plus être remonté sur aucune arme. Supprimer l'objet et le recréer.
+- **Fragmentation tirée au lance-grenades** — la carte annonce des dommages étourdissants (« 18E »). Le livre donne 18P, et les mini-grenades ont les mêmes effets que les grenades normales _(Livre de base p. 437)_. En attendant, le MJ fait encaisser en physique. La grenade lancée à la main, les missiles et les roquettes sont justes. _(**corrigé, en relecture** : voir « Défauts de combat mesurés en jeu » plus haut)_
+- **Fumée, lumière et autres zones posées par un gabarit** — l'effet se décide sur la position du jeton au début de son déplacement, pas à son arrivée : un jeton qui entre dans la fumée ne la subit qu'à son déplacement suivant, et celui qui en sort la garde jusque-là. Le bruit d'un brouilleur, lui, suit bien la position d'arrivée. _(**corrigé, en relecture** : voir « Défauts de combat mesurés en jeu » plus haut)_
+- **Un personnage lié qui a deux jetons sur la même scène** perd l'effet d'une zone dès qu'un des deux en sort, même si l'autre y est encore. _(**corrigé, en relecture** : voir « Défauts de combat mesurés en jeu » plus haut)_
+- **Accessoire d'arme retiré de l'arme** (corbeille de la ligne) — il ne peut plus être remonté sur aucune arme. Supprimer l'objet et le recréer. _(**corrigé, en relecture** : voir « Défauts de combat mesurés en jeu » plus haut)_
 - **Carte d'attaque d'une grenade** — la ligne « Souffle » s'affiche sans valeur, et pas du tout pour un lance-grenades ou un lance-missiles. Le rayon et la baisse par mètre sont pourtant bien comptés. _(**corrigé, en relecture** : voir « Petits défauts mesurés en jeu » plus haut)_
 - **Régénération d'un esprit** — le test de Régénération lancé sur un esprit s'arrête sur une erreur et ne soigne rien : le système cherche un moniteur de surplus que les esprits n'ont pas. Sur un personnage ou un sbire, il fonctionne. En attendant, le MJ retire les cases à la main. _(relevé par Bernd le 06/10 ; **corrigé, en relecture** : voir « Esprits : Régénération » plus haut)_
 
