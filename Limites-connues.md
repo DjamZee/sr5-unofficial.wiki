@@ -58,6 +58,11 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Qualités d'addiction.** Elles ne sont pas fournies *(choix)*. *À faire :* les créer si vous en avez besoin.
 - **Toxines du Mégapack.** Le dossier Toxines du Mégapack contient des objets de type Drogue. *À faire :* pour un empoisonnement, passer par la page [Toxines](Toxines).
 - **Yamaha Pulsar.** Le compendium porte la version 7P au lieu de 7E(e). *À faire :* corriger l'objet après l'avoir pris.
+- **Deux bonus de Limite du même genre d'objet** _(après la djamz.10, mesuré le 06/10)_. Quand deux bonus d'objets de même type touchent la Limite d'une compétence (par exemple l'Armure SWAT : +2 à l'Intimidation, +1 avec le sans-fil), la fiche affiche le bon total (9), mais la fenêtre de jet n'en garde qu'un (7). *À faire :* corriger la Limite dans la fenêtre de jet avant de lancer.
+- **Peau en granit contre le feu, l'électricité, le froid…** _(après la djamz.10, mesuré le 06/10)_. Contre une attaque physique, la peau ne donne que ses succès automatiques, comme le veut Run Faster (p. 80). Contre des dommages élémentaires, ses 4 points d'armure s'ajoutent encore en dés. *À faire :* retirer 4 dés dans la fenêtre de résistance.
+- **Augmentation de densité osseuse face aux dommages élémentaires et aux chutes** _(après la djamz.10, mesuré le 06/10)_. Son indice s'ajoute contre une attaque physique, mais pas contre le feu, l'électricité ou une chute, alors que le livre l'accorde contre tous les dommages sauf drogues, toxines et maladies (p. 462). *À faire :* ajouter l'indice à la main dans ces jets.
+- **Système flash-back et Analyseur audio posés seuls** _(après la djamz.10, mesuré le 06/10)_. Les deux sont livrés comme des accessoires : sans implant hôte (des oreilles cybernétiques, par exemple), ils restent inactifs et leur effet ne s'applique pas. Le Système flash-back, lui, est un implant autonome dans le livre (Chrome Flesh, p. 157). *À faire :* décocher « accessoire » sur l'objet posé, ou le brancher dans un hôte.
+- **Mâchoire de Cristal sans arme** _(après la djamz.10, mesuré le 06/10)_. Le trait baisse bien l'Essence et les moniteurs, mais n'apporte pas l'attaque (FOR + 2)P, PA −4, Allonge −1 (Arcanes interdites, p. 128). *À faire :* créer une arme naturelle à ces valeurs pour le joueur ou la joueuse.
 
 ## Véhicules
 
