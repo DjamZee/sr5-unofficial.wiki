@@ -34,6 +34,7 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
   - La Surveillance monte de l'indice, une fois par jet.
   - La case **Action légale**, décochée par défaut, annule cette hausse : émuler pour une action légale ne fait pas monter la Surveillance _(DT p. 157)_.
 - **Pas d'action de Profondeur** : « Redéfinir la propriété » n'apparaît pas, car il faut être chargée sur l'appareil visé _(DT p. 159)_.
+- **Pas d'Effacer une signature matricielle** : ce test demande la Résonance _(SR5 p. 240)_. La ligne n'apparaît pas pour une IA ni pour un décker, sur un appareil ou non, et Émuler ne la rend pas possible (arbitrage de DjamZ). _(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
 
 ### Appareil grillé : l'IA est dissipée
 
