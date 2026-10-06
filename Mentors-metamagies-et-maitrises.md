@@ -57,7 +57,7 @@ game.sr5.revertMentorConversion()
 
 Cette commande rend à la qualité son nom et ses effets, et supprime les objets que la conversion avait créés.
 
-Les deux commandes existent toutes faites dans le Mégapack : compendium **SR5 - Macros**, dossier **Outils du MJ**, macros **Convertir les esprits mentors** et **Annuler la conversion**. Glissez-les dans votre barre de macros : plus besoin de taper la commande dans la console. Elles sont réservées au MJ : le compendium n'est pas visible du joueur ou de la joueuse, et la commande refuse de toute façon un autre utilisateur. _(Après la djamz.11, en relecture.)_
+Les deux commandes existent toutes faites dans le Mégapack : compendium **SR5 - Macros**, dossier **Outils du MJ**, macros **Convertir les esprits mentors** et **Annuler la conversion**. Glissez-les dans votre barre de macros : plus besoin de taper la commande dans la console. Elles sont réservées au MJ : le compendium n'est pas visible du joueur ou de la joueuse, et la commande refuse de toute façon un autre utilisateur. _(Depuis la djamz.12.)_
 
 ### Masque du mentor (Arcanes Interdites p. 176)
 

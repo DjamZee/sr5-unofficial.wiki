@@ -128,7 +128,7 @@ Les deux qualités se cumulent : un cyberware de 2 en alphaware coûte 2,8 à un
 
 Les qualités des compendiums doivent porter leur effet (champ « Effets système », catégorie « Cas particulier ») : c'est le cas une fois les compendiums et le Mégapack mis à jour. Une qualité posée avant cette mise à jour se remplace par la nouvelle, ou se règle à la main dans ses effets.
 
-#### Adapsine, Prototype de transhumain, faille d'Essence, lots _(après la djamz.11)_
+#### Adapsine, Prototype de transhumain, faille d'Essence, lots _(depuis la djamz.12)_
 
 Arbitrages de DjamZ en séance G (06/10).
 
