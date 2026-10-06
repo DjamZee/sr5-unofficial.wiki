@@ -84,6 +84,8 @@ Dans tous les cas, **une personne qui joue ne voit que les acteurs dont elle est
 
 Case **Équiper** de la caisse : la liste des destinataires devient **tous les acteurs du monde**. La pose est **gratuite et sans transaction**, sans test ; prototypes et toutes les gammes sont permis. Un message, visible du MJ seul, garde la trace de la pose.
 
+_(Après la djamz.10, mesuré le 06/10.)_ **Un jeton non lié n'est pas dans la liste** : choisir son acteur pose l'objet sur l'acteur de base, et il apparaît alors sur **tous** les jetons de cet acteur. Pour équiper un seul jeton, glissez l'objet sur la fiche ouverte depuis ce jeton.
+
 ## Les gammes d'implants (SR5 p. 454)
 
 Sur chaque ligne de cyberware ou de bioware, un sélecteur de gamme. Le prix, la Disponibilité (avec sa lettre **R** ou **P**) et l'Essence affichés suivent la gamme choisie, et l'implant posé la porte : sa fiche calcule le reste.
@@ -133,7 +135,7 @@ Un vendeur est un **PNJ (Grunt)** qui porte un **Stockage de type « Boutique »
 | Sur commande | non | voir plus bas |
 | Bannière (3:1), Portrait, Couleur d'accent | vides | l'enseigne de la fenêtre ; la couleur remplace l'accent du thème |
 
-3. **Réassortir** : complète chaque rayon coché jusqu'au nombre d'articles, au hasard parmi les objets des compendiums vendus qui passent sa légalité et sa Disponibilité max ; les piles déjà là reviennent à leur quantité. Jamais de prototype. Pas d'horloge : le MJ réassortit quand il veut.
+3. **Réassortir** : complète chaque rayon coché jusqu'au nombre d'articles, au hasard parmi les objets des compendiums vendus qui passent sa légalité et sa Disponibilité max ; les piles déjà là reviennent à leur quantité. Jamais de prototype. Pas d'horloge : le MJ réassortit quand il veut. _(Après la djamz.10, défaut connu, mesuré le 06/10.)_ Juste après le chargement de la page, la première lecture des rayons prend du temps et **Réassortir ne montre rien** pendant ce temps : ne recliquez pas et ne videz pas le stock entre-temps, le premier réassort aboutirait en retard et doublerait le stock (20 articles pour 10 par rayon).
 4. **Vider le stock** (avec confirmation) supprime les objets de ce stockage seulement. **Ouvrir la boutique** l'ouvre côté MJ.
 5. Un **verrou** sur le stockage protège le stock du [vol à la tire](Vol-a-la-tire) comme tout contenant ; la vente, elle, passe par le MJ.
 
