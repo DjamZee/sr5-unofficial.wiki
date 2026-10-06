@@ -130,6 +130,8 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Un seul focus par test** _(en relecture, pas encore dans l'alpha ; Marius, fix/un-seul-focus)_ — deux focus actifs qui ajoutent leur Puissance au même test ne se cumulent plus : seul le plus puissant compte _(Livre de base p. 321)_. Deux focus de Lancement de sorts (Combat) de Puissance 3 et 2 donnent +3, et non plus +5 ; deux focus de catégories différentes gardent chacun leur bonus sur leur catégorie. Même règle pour deux focus de pouvoir (seul le plus fort monte la Magie), pour un focus sur toute la compétence face à un focus sur une catégorie, et pour les anciens focus sans catégorie qui portent leur bonus en effet personnalisé. Un focus de pouvoir, lui, se cumule avec un focus de sort, par la Magie seulement _(p. 322 ; arbitrage de DjamZ)_ : mesuré en jeu, Magie 6 + focus de pouvoir 2, Lancement de sorts 5 et focus de Combat 3 donnent 16 dés au lancement du sort.
+
 - **Séance F : défense, relais au MJ, drogues** _(en relecture, pas encore dans l'alpha ; Yann, fix/seance-f-lot-2 ; arbitrages de DjamZ du 06/10)_.
   - **Une seule défense par cible et par attaque** : « Se défendre » reste sur la carte pour les autres cibles, mais une cible déjà défendue ne relance plus ; le meneur actif tient le registre, est averti en privé d'une seconde défense, et peut rouvrir une défense. Voir [Messages de chat](Messages-de-chat#pour-la-cible).
   - **Demande perdue avec le MJ qui part** : le joueur ou la joueuse dont la demande (dommages sur un personnage du MJ, soins…) attendait un MJ qui se déconnecte est prévenu et clique de nouveau ; rien n'est rejoué. Voir [Limites connues](Limites-connues#multi-mj-et-scènes).
