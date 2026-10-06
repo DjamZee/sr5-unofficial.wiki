@@ -60,6 +60,8 @@ _Pas encore dans l'alpha, en relecture._
 Rien n'est remplacé d'office. Un sort maison n'a pas de référence : la fenêtre le signale, le MJ décide. Le MJ qui applique ses propres sorts, ou une joueuse qui s'applique un sort à elle-même, ne voit rien de plus.
 
 - **Sort de zone** : une seule fenêtre pour tout le gabarit, qui contient aussi le recomptage des succès. Les jetons qui entrent pendant qu'elle est ouverte attendent la réponse ; un refus vaut pour tout le gabarit.
+- **Fiche modifiée après la réponse** : la réponse du MJ ne vaut que pour la définition qu'il a vue. Si la fiche change ensuite (un multiplicateur relevé, une valeur, une cible, la résistance), la fenêtre revient avec les nouveaux chiffres, sur une carte comme sur un gabarit.
+- **Soins par une joueuse sur un patient qui n'est pas à elle** : la définition s'affiche dans la fenêtre du recomptage des succès, une seule fois. Un refus rend la carte, qui garde son bouton.
 - **Forme complexe** : elle n'a pas de case « résisté » ; la fenêtre ne l'annonce jamais « sans test de résistance ».
 
 > **Bouton consommé au refus** : quand le MJ annule, le bouton « Appliquer l'effet » disparaît quand même de la carte. Pour faire résister la cible, il lance la résistance à la main.
