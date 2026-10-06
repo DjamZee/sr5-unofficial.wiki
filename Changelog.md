@@ -12,6 +12,10 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Boutique : un contact glissé sur un vendeur cherche pour lui** _(en relecture, pas encore dans l'alpha ; Clara, feat/boutique-contact-glisse)_ — déposé par le MJ sur la fenêtre de la boutique, il est copié sur le vendeur et remplace le chercheur ; posé sur sa fiche, il ne prend qu'une place vide. Voir [Boutique et fourgue](Boutique-et-fourgue#le-contact-du-vendeur).
+
+- **Mégapack : 24 vendeurs prêts** _(en relecture, pas encore dans le Mégapack publié ; Clara, feat/vendeurs-prets)_ — dossier PNJ > Vendeurs : 13 archétypes de Run Faster et Hard Targets, 11 fournisseurs nommés de Cutting Aces et Hard Targets, chacun avec sa boutique, sa caisse et son contact chercheur. Voir [Boutique et fourgue](Boutique-et-fourgue#le-contact-du-vendeur).
+
 - **Toxines dans le compendium [fr] Drogues** _(en relecture, prévu après la djamz.11 ; pas encore dans le module de compendiums installé)_ — un dossier « Toxines » de 27 objets Toxine : livre de base, Balles et Pansements, Better Than Bad, Âmes Volées, Hard Targets (dont 7 toxines d'assassin nouvelles, p. 192-194) et Howling Shadows. Voir [Toxines](Toxines).
 
 - **Mégapack : toxines et Épines** _(en relecture, prévu après la djamz.11 ; pas encore dans le Mégapack publié)_ — Narcoject (et non Narcojet), extrait concentré de nénuphars de Caldwell à 12R et 1 000 ¥ _(Âmes Volées p. 193)_, durée minimale d'une heure pour les deux extraits ; avec du DMSO, le Blight prive un esprit de son Immunité aux armes normales _(Better Than Bad p. 141)_. Le sort Épines renvoie à la bonne page _(Arcanes Interdites p. 47)_. Le trait Épines donne +1 VD à mains nues, automatiquement, et non plus +2 _(Run Faster p. 83)_. Son −1 dé à tous les tests physiques n'est pas automatisé : le MJ l'applique à la main, comme le dit la fiche du trait. Les anciens malus sur les groupes de compétences sont retirés : ils baissaient seulement l'indice d'un groupe acheté, jamais un dé (choix de DjamZ).
