@@ -108,6 +108,12 @@ Une carte qui échoue est ignorée, et le MJ en est prévenu. **Limite restante*
 vraisemblables (6 succès sur 8 dés, par exemple) passent ces contrôles. C'est pourquoi chaque lancement est
 confirmé par le MJ ; une résistance sous ces bornes reste automatique.
 
+_Après la djamz.10._ **Sort de zone posé par son gabarit.** Quand un gabarit applique un sort dont l'effet vaut
+ses succès (Lumière, Ténèbres…) à une cible que la joueuse du lanceur ne possède pas, le MJ ne lit pas les
+succès écrits sur la fiche du sort : il les recompte sur la carte du lancement, avec les mêmes bornes, et
+confirme une fois par gabarit. Un écart avec la fiche s'affiche. Sort d'un PNJ, ou cible qui appartient à la
+même joueuse : rien ne change.
+
 ## RP-Tac (tacnet) : le réseau tactique
 
 _Après la djamz.10._ Une unité RP-Tac relie une équipe (Run & Gun p. 118-119). Sur l'équipement, régler
