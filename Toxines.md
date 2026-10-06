@@ -143,6 +143,8 @@ Le déroulé, où rien ne bouge sans un clic du MJ :
 
 **Ce qui lui est impossible :** l'état des maladies vit dans un registre du monde que seul le MJ actif écrit. Rien n'est stocké sur la fiche ni sur une carte de chat. Une carte fabriquée par un joueur ou une joueuse n'a pas de bouton. Un jet ne s'applique qu'une fois, et seulement s'il répond à la demande en cours.
 
+**Avec deux MJ** _(après la djamz.10, en relecture, pas encore dans l'alpha)_ : seul le MJ actif peut cliquer **Demander le test**, **Traitement (Guérison de maladies)** ou **Rendre 1 point d'Essence** sur la carte des échéances. Un autre MJ reçoit l'avertissement « Seul le MJ actif tient le registre des maladies », et rien n'est posté. Avant, sa demande partait quand même : le joueur ou la joueuse lançait, puis lisait « Ce test a déjà été appliqué ».
+
 **Immunodéficience** : +2 à la Puissance de chaque test _(Livre de base p. 83)_, par la propriété spéciale du même nom.
 
 Dans le Mégapack, les objets suivants sont des Toxines avec leur partie maladie, et leur effet final n'est jamais appliqué :

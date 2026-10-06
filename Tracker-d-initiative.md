@@ -48,6 +48,8 @@ Quelques coûts à connaître :
 
 **Une action qu'on n'a plus.** Par défaut, elle passe quand même : c'est au meneur de faire respecter le décompte. Le réglage de monde **Bloquer une action qu'on n'a plus** la refuse avec un avertissement, sans rien dépenser. Voir [Réglages du système](Reglages-du-systeme).
 
+**PNJ à jetons non liés : jouez depuis le jeton.** La fiche ouverte depuis la liste des acteurs est celle de l'acteur de base, qui n'est aucun de ses jetons : ses jets ne décomptent plus d'actions et ne touchent plus à l'initiative. Avant, ils prenaient celles du premier jeton du combat. Ouvrez la fiche par un double clic sur le jeton. _(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
+
 **Remettre ses actions à neuf** : dans le menu du clic droit sur un combattant, le meneur peut lui rendre toutes ses actions (gratuite, simples, complexe), comme au début d'une passe. Seul le meneur peut le faire.
 
 > **Depuis la djamz.8.** Avant cela, une action simple et une action complexe se décomptaient séparément, basculer le wifi coûtait une action simple, et les compteurs pouvaient passer sous zéro sans que personne ne puisse les remettre à neuf.
