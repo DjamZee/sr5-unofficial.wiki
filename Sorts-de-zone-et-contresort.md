@@ -45,6 +45,22 @@ Un focus de Contresort ajoute sa Puissance aux tests de Contresort et à la rés
 
 Une cible qui **résiste totalement** à un sort de zone n'en subit pas l'effet. Si le gabarit est supprimé pendant la résistance, « Appliquer l'effet » est refusé avec un avertissement, et le lancer suivant redemande bien la résistance. Dans la fenêtre de jet, la **limite** d'un sort ou d'un rituel suit la Puissance qu'on y change _(p. 285 et 299)_.
 
+## Dissipation et effets d'une fiche de joueur
+
+_Pas encore dans l'alpha, en relecture._
+
+**Dissipation partielle** _(p. 298)_ : chaque succès excédentaire retire un succès au sort ; à 0, il prend fin. Seuls les effets **qui viennent des succès** baissent d'autant (multiplicateur compris). Un effet à **valeur fixe** ou tiré de l'**indice** garde sa valeur jusqu'à la fin du sort. Un **malus** (Diminution d'attribut) remonte vers 0, sans le dépasser.
+
+**Sort d'une fiche de joueur appliqué à un personnage qui ne lui appartient pas** : la fiche définit les effets (valeur, multiplicateur, cible) et dit si le sort est résisté. Avant d'appliquer, le MJ voit :
+
+- chaque effet et la valeur qu'il donnera ;
+- « sans test de résistance » quand la fiche dit que le sort n'est pas résisté ;
+- la référence du sort : le compendium d'où il a été tiré, sinon un sort du même type et du même nom dans les compendiums, puis dans le monde ; et chaque écart avec elle. Si la référence demande une résistance, la fenêtre le dit : annulez, et faites résister la cible.
+
+Rien n'est remplacé d'office. Un sort maison n'a pas de référence : la fenêtre le signale, le MJ décide. Le MJ qui applique ses propres sorts, ou une joueuse qui s'applique un sort à elle-même, ne voit rien de plus.
+
+> **Bouton consommé au refus** : quand le MJ annule, le bouton « Appliquer l'effet » disparaît quand même de la carte. Pour faire résister la cible, il lance la résistance à la main.
+
 ## Esprits
 
 - Le **veilleur** liste **Manifestation** parmi ses pouvoirs de base _(p. 301)_. Le Mégapack 2.0.14 livre l'objet pouvoir « Manifestation » _(p. 317)_ ; le compendium officiel ne l'a pas. Avec le Mégapack actif, le réglage _Automatique_ des pouvoirs de créature va l'y chercher : voir [Réglages du système](Reglages-du-systeme).
