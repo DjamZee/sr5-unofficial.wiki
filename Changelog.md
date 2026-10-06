@@ -268,6 +268,13 @@ _Versé dans l'alpha, pas encore publié._
   - **Migration des modificateurs** — elle attend aussi un combat dont les initiatives sont tirées sans qu'il ait commencé ; et un monde déjà propre ne voit plus « Migration en cours » sans bilan.
   - **Archétypes Tala et Marcus** _(données des compendiums, pas encore dans le module de compendiums installé)_ — leur sort Armure se défend en Force + Constitution, comme le sort du compendium des sorts.
   - **Mégapack : Ares PED Mk III en double** _(pas encore dans le Mégapack publié)_ — il n'en reste qu'un, « Ares PED mark III », dans Matos > Armures (le nom que porte l'archétype Pilote des Rues). Sa description dit la protection, son effet dit l'étanchéité, la réserve d'oxygène et la balise GPS.
+- **Drones, véhicules et vision partagée** _(en relecture, pas encore dans l'alpha ; Oskar, fix/lot-l7)_ :
+  - **Moniteur matriciel d'un véhicule ou d'un drone** — 8 + la moitié de son Autopilote (son indice d'appareil), arrondi au supérieur, et non plus 8 cases fixes : un Roadmaster (Autopilote 3) en a 10 _(Livre de base p. 229)_.
+  - **Vision partagée** — deux joueuses ou joueurs qui cliquent « Arrêter » sur le même appareil à la même seconde sont maintenant retirés tous les deux ; avant, l'un des deux restait.
+  - **Drone au sans-fil coupé et attaque lancée sans cible** — une attaque matricielle lancée sans cible désignée se défend ensuite depuis sa carte : le drone dont le sans-fil est coupé ne peut plus s'en défendre ni en encaisser les dommages, il n'est pas atteint _(p. 424 ; la connexion directe, p. 234, se joue en le rallumant)_.
+  - **Personnage dupliqué** — une copie d'un personnage porte les mêmes objets que l'original : l'état sans-fil de ses véhicules, le service d'esprit dépensé par une assistance et le droit de le dépenser sont maintenant lus sur son propre drone ou son propre esprit, et non sur celui de l'original.
+  - **Contrôleur d'un drone** — le joueur ou la joueuse ne se voit plus proposer que ses propres personnages ; le MJ voit toujours tous les personnages et les sbires à jeton lié.
+  - **Ancien bruit négatif des gabarits** — un gabarit de Spam ou de Statique posé avant la djamz.10 donnait encore des dés en plus aux appareils qui y étaient restés : le bruit est remis au bon signe au chargement du monde, sans reposer le gabarit _(p. 232 ; arbitrage de DjamZ, migration)_.
 
 ### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
 
@@ -284,7 +291,7 @@ _Séance de mesures en jeu « IA, appareils, sprites et agents » (Nils, alpha 5
 
 - **Premiers soins sur une IA** — ils retirent des cases du cœur, qui est un dommage matriciel _(Data Trails ; Livre de base p. 208)_. Le MJ répond « Non » à la demande. Voir [Limites connues](Limites-connues#soins-et-augmentations).
 - **IA hors de tout appareil** — on peut la verrouiller, alors qu'elle y est insensible _(Data Trails p. 157)_. Ne pas cliquer « Verrouiller la connexion », ou retirer l'effet.
-- **Véhicules et drones** — moniteur matriciel de 8 cases au lieu de 8 + la moitié de l'indice d'appareil _(Livre de base p. 229)_.
+- **Véhicules et drones** — moniteur matriciel de 8 cases au lieu de 8 + la moitié de l'indice d'appareil _(Livre de base p. 229)_. _(**corrigé, en relecture** : voir « Drones, véhicules et vision partagée » plus haut)_
 - **Inscrire ou décompiler un sprite** — la limite prise est la Résonance, pas le Niveau du sprite ni la limite Sociale _(Livre de base p. 252)_. Corriger la limite dans la fenêtre de jet.
 
 ---

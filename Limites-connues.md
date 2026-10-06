@@ -70,7 +70,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 ## Véhicules
 
 - **AGP.** La vitesse n'est pas calculée. *À faire :* l'indiquer à la main.
-- **Moniteur matriciel des véhicules et des drones trop court** _(après la djamz.10, mesuré le 06/10)_. Il vaut toujours 8 cases, alors que le livre donne 8 + la moitié de l'indice d'appareil (p. 229) : 10 pour un Autopilote 3. *À faire :* compter vous-même les cases manquantes avant de déclarer le véhicule ou le drone brické.
+- **Moniteur matriciel des véhicules et des drones trop court** _(après la djamz.10, mesuré le 06/10)_. Il vaut toujours 8 cases, alors que le livre donne 8 + la moitié de l'indice d'appareil (p. 229) : 10 pour un Autopilote 3. *À faire :* compter vous-même les cases manquantes avant de déclarer le véhicule ou le drone brické. _(**Corrigé, en relecture**, pas encore dans l'alpha : voir le [Changelog](Changelog).)_
 
 ## Boutique
 
