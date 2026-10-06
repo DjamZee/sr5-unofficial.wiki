@@ -42,29 +42,52 @@ Le lien **Ne plus suivre** efface le suivi du personnage.
 
 ## La Désactivation (écho Défragmentation)
 
-_(lot (a), en relecture ; pas encore dans l'alpha)_
+_(dans l'alpha ; le lancement par le joueur ou la joueuse est en relecture)_
 
-Un technomancien qui porte l'écho **Défragmentation** peut « démonter » une IA ou une Monade : l'expulser de son hôte ou de son appareil d'origine _(Dark Terrors p. 89-90)_.
+Un technomancien qui porte l'écho **Défragmentation** peut « démonter » une IA ou une Monade : l'expulser de son hôte ou de son appareil d'origine _(Dark Terrors p. 89-90)_. L'écho est reconnu à son nom (« Défragmentation », « Defragmentation »), comme Aegis ; il est dans le pack Échos des compendiums.
 
-**La Concentration d'Entité Matricielle (CEM)** d'une Monade se saisit sur sa fiche, sous le Volume de nanites, quand le VN est l'attribut spécial actif. C'est le MJ qui la fixe _(Lockdown p. 203)_. Une Monade sans CEM ne peut pas être désactivée : le système le dit.
+**La Concentration d'Entité Matricielle (CEM)** d'une Monade se saisit sur sa fiche, sous le Volume de nanites, quand le VN est l'attribut spécial actif. C'est le MJ qui la fixe _(Lockdown p. 203)_. Sur un jeton non lié, c'est la CEM du jeton qui compte. Une Monade sans CEM ne peut pas être désactivée : le système le dit.
 
-Le MJ lance l'action depuis la fiche de la cible : bloc Essence, lien **Désactivation (écho Défragmentation)**. Le lien apparaît sur toute fiche dont l'attribut spécial actif est la Profondeur (IA) ou le Volume de nanites (Monade). Dans la fenêtre, il choisit :
+### Le test
 
-- **le technomancien** : seuls les personnages du monde qui portent l'écho sont proposés. L'écho est reconnu à son nom (« Défragmentation », « Defragmentation »), comme Aegis ;
-- **le test** : Charisme + Volonté, ou, si le technomancien a la compétence Décompilation, Décompilation + Résonance + Volonté. « Le meilleur disponible » prend la plus grosse des deux réserves ;
-- **un modificateur de réserve** pour la situation (le système compte déjà les malus de blessures du technomancien).
+- **Charisme + Volonté**, ou, si le technomancien a la compétence Décompilation, **Décompilation + Résonance + Volonté**. « Le meilleur disponible » prend la plus grosse des deux réserves.
+- Limite **[Sociale]** pour les deux tests. Le livre ne donne pas de limite, mais il parle du « test habituel » de Décompilation, et Décompiler un sprite est [Sociale] _(SR5 p. 252)_. Arbitrage de DjamZ du 06/10.
+- Le système compte les malus de blessures du technomancien ; un **modificateur de réserve** couvre la situation.
+- La cible résiste avec **Profondeur × 2** (IA) ou **CEM × 2** (Monade). Si les succès excédentaires atteignent la Profondeur ou la CEM, la cible est expulsée et s'échappe dans la Matrice. Une IA qui résidait dans son appareil d'origine le perd aussi comme résidence principale.
+- Le livre exige une connexion matricielle avec la cible, ou un appareil qu'elle peut habiter : c'est au MJ d'en juger.
 
-Le livre exige une connexion matricielle avec la cible, ou un appareil qu'elle peut habiter : c'est au MJ d'en juger, la fenêtre le rappelle.
+### Le joueur ou la joueuse lance, le MJ confirme
 
-Le système lance le test **[Sociale]**. Le livre ne donne pas de limite, mais il parle du « test habituel » de Décompilation, et Décompiler un sprite est [Sociale] _(SR5 p. 252)_. Appliquer la même limite au test Charisme + Volonté est notre lecture. **Les deux sont à confirmer par DjamZ.** La cible résiste avec **Profondeur × 2** (IA) ou **CEM × 2** (Monade). Si les succès excédentaires atteignent la Profondeur ou la CEM, la cible est expulsée et s'échappe dans la Matrice. Une IA qui résidait dans son appareil d'origine le perd aussi comme résidence principale. La carte, chuchotée au MJ, donne les dés et le résultat, et signale une complication ou un échec critique sur l'un des deux jets (leurs effets restent au MJ). **Le système ne modifie pas la fiche** : la suite de l'expulsion se joue à la main.
+Arbitrage de DjamZ du 06/10 : c'est le joueur ou la joueuse du technomancien qui lance le test, avec sa Chance.
 
-**Technodrain** : 2 par succès de la cible (pas seulement les excédentaires), au moins 2. Le bouton **Résister au Technodrain** de la carte ouvre le test de Technodrain habituel du technomancien, avec sa carte et son bouton de dommages. La ligne de la carte passe à « Fait » une fois le test lancé ; si le MJ ferme la fenêtre sans lancer, le bouton reste. Le Technodrain est **physique quand la Profondeur ou la CEM dépasse la Résonance** du technomancien, sinon étourdissant. Le livre ne le dit pas : c'est notre lecture, par analogie avec Décompiler un sprite (physique quand le Niveau du sprite dépasse la Résonance, _SR5 p. 254_). **À confirmer par DjamZ.**
+1. Ciblez le jeton de l'IA ou de la Monade, puis, sur la fiche du technomancien (bloc Essence), cliquez **Désactiver la cible (écho Défragmentation)**.
+2. Choisissez le test et le modificateur. La case **Repousser les limites** dépense 1 point de Chance : l'indice de Chance s'ajoute à la réserve, les 6 sont relancés et la limite disparaît _(SR5 p. 58)_.
+3. Le jet part sur une carte visible du joueur ou de la joueuse et du MJ, **en attente du MJ**.
+4. Le MJ clique **Recompter et confirmer**. Le système recalcule la réserve depuis la fiche (avec l'indice de Chance si la limite a été repoussée) et propose les succès retenus : jamais plus que ceux annoncés, ni plus que la limite, ni, avec la Chance, plus que la réserve plus l'indice de Chance. Le MJ peut changer le modificateur retenu ou retenir moins de succès.
+5. Le système lance alors la résistance de la cible et publie le résultat sur une carte chuchotée au MJ. La demande passe à « Fait ».
 
-**Pas encore automatisé** : la protection de l'écho contre les complications (+ Grade de submersion ÷ 3 au nombre de 1 nécessaires, sur 1 + Grade de submersion PAN, _p. 89_). Elle toucherait au calcul de complication de tous les jets ; elle attend l'avis de DjamZ. Le MJ l'applique à la main.
+Pour un **technomancien du MJ**, le lien **Désactivation (écho Défragmentation)** de la fiche de la cible (bloc Essence, visible du MJ seul) lance tout d'un coup : le système jette les dés du technomancien et de la cible.
 
-**Sécurité** : tout est lancé par le client du MJ actif, sur des réserves qu'il recalcule lui-même depuis les fiches au moment du jet (l'écho, la CEM ou la Profondeur, les attributs). Conséquence : le joueur ou la joueuse du technomancien ne peut pas dépenser de Chance sur le test. C'est un choix de sécurité, **à confirmer par DjamZ** ; en attendant, le MJ peut traduire une dépense de Chance par le modificateur de réserve. Le bouton de la carte n'existe que sur une carte écrite par un MJ, et seulement pour un MJ : une carte forgée par un joueur ou une joueuse arrive sans bouton. Depuis sa console, une personne qui joue ne peut ni lancer la Désactivation ni voir le lien (vérifié en jeu). **Limite acceptée**, comme pour toute carte chuchotée de Foundry : le contenu de la carte du MJ parvient à chaque client sans s'afficher, et peut donc se lire en console.
+La carte de résultat signale une complication ou un échec critique sur chacun des jets (leurs effets restent au MJ). **Le système ne modifie pas la fiche** : la suite de l'expulsion se joue à la main.
 
-**Données** : l'écho **Défragmentation** rejoint le pack Échos des compendiums.
+### Technodrain
+
+2 par succès de la cible (pas seulement les excédentaires), au moins 2. Le bouton **Résister au Technodrain** de la carte de résultat ouvre le test de Technodrain habituel du technomancien, avec sa carte et son bouton de dommages. La ligne passe à « Fait » une fois le test lancé ; si le MJ ferme la fenêtre sans lancer, le bouton reste.
+
+Le Technodrain est **physique quand la Profondeur ou la CEM dépasse la Résonance** du technomancien, sinon étourdissant. Le livre ne le dit pas : c'est une analogie avec Décompiler un sprite (physique quand le Niveau du sprite dépasse la Résonance, _SR5 p. 254_), gardée par DjamZ le 06/10.
+
+### Laissé au MJ
+
+La protection de l'écho contre les complications : + (Grade de submersion ÷ 3) au nombre de 1 nécessaires pour une complication, sur 1 + Grade de submersion PAN marqués ou portant une forme complexe maintenue, à 100 m ou moins à l'activation _(p. 89)_. Elle toucherait au calcul de complication de tous les jets : DjamZ a décidé le 06/10 de la laisser au MJ, qui l'applique à la main.
+
+### Sécurité
+
+- Ce que le MJ applique ne vient jamais de la carte du joueur ou de la joueuse au-delà de la borne qu'il recalcule lui-même. Une carte qui annonce 99 succès n'en fait retenir que ce que la réserve permet.
+- L'auteur ou l'autrice de la demande doit posséder le technomancien : une demande au nom du personnage d'un autre est refusée.
+- Une demande ne se confirme qu'une fois : la carte de résultat du MJ garde l'id de la demande, et une carte de joueur ou de joueuse ne compte pas. Remettre le bouton dans une demande déjà confirmée n'y change rien.
+- Le bouton **Résister au Technodrain** n'existe que sur une carte écrite par un MJ, et seulement pour un MJ. Une carte de Technodrain forgée au nom d'un joueur ou d'une joueuse ne retire pas le bouton du MJ.
+- Tout cela a été essayé en console joueur le 06/10.
+- **Limite acceptée**, comme pour toute carte chuchotée de Foundry : le contenu de la carte du MJ parvient à chaque client sans s'afficher, et peut donc se lire en console.
 
 ## Ce que le système ne fait pas
 
