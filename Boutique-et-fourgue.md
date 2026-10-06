@@ -227,7 +227,7 @@ Un **créditube encore chargé** n'est pas racheté : videz-le d'abord, ses nuye
 - C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur ou la joueuse clique **Accepter l'offre** ou **Refuser**.
 - **Toute revente est confirmée par le MJ**, sans exception. Quand le joueur ou la joueuse accepte, une fenêtre s'ouvre chez le MJ : pour chaque objet, son nom, son type, sa catégorie et ses chiffres (VD, PA et mode de tir d'une arme, l'indice sinon), ceux de la source déclarée, le prix proposé et son origine, et un **avertissement** quand le nom, le type, la catégorie ou les chiffres ne correspondent pas. Le MJ **accepte, refuse ou corrige le prix**. Cette fenêtre ne bloque ni les achats ni les autres demandes ; à sa réponse, tout est revérifié avant que l'objet et l'argent bougent.
 - L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage. _(Après la djamz.10.)_ Sur le comptoir, l'objet ne garde comme source que celle que le MJ a vue **sans avertissement** ; sinon il n'en a plus. Une source écrite à la main sur la copie ne trompe donc ni le réassort ni la liste des objets à commander.
-- **Une seule offre ouverte par objet**. Si le **joueur ou la joueuse refuse** l'offre, l'objet reste **verrouillé** chez ce vendeur : il ne peut pas redemander seul ; le MJ le déverrouille depuis la carte (**Déverrouiller**). Une offre que le MJ annule ne verrouille rien. _(Après la djamz.10.)_ Le verrou suit aussi l'objet **par son type et son nom** : une copie faite sur la fiche, qui reçoit un nouvel identifiant, reste verrouillée et ne relance pas les dés.
+- **Une seule offre ouverte par objet**. Si le **joueur ou la joueuse refuse** l'offre, l'objet reste **verrouillé** chez ce vendeur : il ne peut pas redemander seul ; le MJ le déverrouille depuis la carte (**Déverrouiller**). Une offre que le MJ annule ne verrouille rien. _(Après la djamz.10.)_ Le verrou porte aussi sur la source de référence du prix, celle que lit le MJ : une autre copie du même objet chez ce vendeur reste verrouillée.
 - Une complication ou un échec critique sur la négociation est annoncé sur la carte ; la suite est au MJ.
 
 ---
@@ -311,7 +311,7 @@ Les objets qui portent une quantité (munitions, drogues, équipement, armes) so
 >
 > Conséquence relevée par Zélia : une personne qui joue peut inventer une dépense sur sa fiche, puis, dans les deux minutes, une commande du même montant. Le MJ actif l'inscrit alors au registre, et l'annulation la rembourse « depuis le registre ». Elle ne gagne rien : elle récupère seulement ce qu'elle s'est retiré. Mais la ligne de remboursement porte le nom du MJ. C'est la même limite de l'auto-crédit, déjà acceptée, et pas une faille nouvelle.
 >
-> _(Après la djamz.10.)_ Autre variante : faire inscrire la commande, **supprimer ensuite la dépense** de la fiche, puis demander l'annulation. Elle est fermée : à l'annulation d'une commande de la boutique sans vendeur, le remboursement ne dépasse jamais ce qui reste de la dépense liée. Si la dépense a disparu, il n'y a rien à rembourser, et la fenêtre du MJ le signale.
+> _(Après la djamz.10.)_ La dépense d'un achat est un objet de la fiche : sa propriétaire peut la modifier. À l'annulation, la fenêtre du MJ indique si la dépense liée existe encore, et le remboursement ne dépasse pas ce qu'il en reste. C'est une **limite connue**, de la même famille que celle ci-dessus : le MJ garde l'œil sur l'historique des transactions.
 
 ---
 
