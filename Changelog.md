@@ -301,6 +301,7 @@ _Versé dans l'alpha, pas encore publié._
   - **Défense matricielle d'un appareil asservi** : le titre de la carte nomme l'appareil, comme pour un appareil seul.
   - **Test d'un équipement** (bouton de jet d'un objet de l'onglet Équipement) : un modificateur venu d'un effet n'est plus compté deux fois dans la réserve.
   - **Dommages matriciels sur un deck ou un agent** : plus d'erreur dans la console à chaque mise à jour sans données de système, et le meneur ne resynchronise plus les agents à chaque changement d'un objet du personnage.
+- **Initiative d'un PNJ à jetons non liés : elle ne monte plus toute seule** _(en attente de relecture, pas encore dans l'alpha ; Sven, fix/initiative-jeton-non-lie)_ — en combat, chaque mise à jour de l'acteur de base d'un PNJ à jetons non liés blessés ajoutait 1 point d'initiative au premier de ses jetons (40 → 41 → 42 → 43), parce que le système comparait l'acteur de base, indemne, au jeton blessé. Désormais chaque combattant est comparé à son propre acteur : une mise à jour de l'acteur de base ne bouge que ce qui a réellement changé pour chaque jeton, une nouvelle blessure ne touche que le jeton blessé, et un acteur lié garde le même comportement _(SR5 p. 162 et 171)_. Mesuré en jeu sur deux jetons non liés du même acteur, blessés différemment, et un acteur lié. Voir [Tracker d'initiative](Tracker-d-initiative#ce-qui-coûte-de-linitiative).
 
 ### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
 

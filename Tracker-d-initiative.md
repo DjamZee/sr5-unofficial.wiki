@@ -70,6 +70,8 @@ Une action d'interruption sert à agir **hors de son tour**, pour couper la man�
 
 Le cas des −10 est celui des hackers : une **mark Watchdog** permet de lancer **Détraquer** ou **Popup** en pleine action d'un adversaire, ce qui coûte 10 points d'initiative au lieu des 5 habituels _(Kill Code, p. 45)_. Voir plus bas.
 
+**Les blessures baissent l'initiative, une fois par blessure.** Dès qu'un personnage est blessé, son modificateur de blessure s'applique à son score d'initiative _(p. 162 et 171)_ ; le tracker l'enlève aussitôt, et le rend quand la blessure guérit. Pour un PNJ à jetons non liés, chaque jeton a ses propres blessures : modifier l'acteur de base ne touche à l'initiative d'aucun jeton, sauf si ce changement modifie réellement l'initiative du jeton (une Réaction augmentée, par exemple, est reportée à la mise à jour suivante de l'acteur qui touche ses moniteurs). _(Après la djamz.10, en attente de relecture, pas encore dans l'alpha. Avant, chaque mise à jour de l'acteur de base ajoutait 1 point au premier jeton blessé.)_
+
 ---
 
 ## Chance et initiative
