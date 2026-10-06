@@ -47,6 +47,10 @@ C'est le cœur du système : une attaque pose sur la carte le bouton de **défen
 
 Selon le cas, la carte propose de résister à une attaque de contact ou à distance, au combat astral, à un sort, à une forme complexe, à une attaque matricielle ou de CI, à une percussion, à un toxique, à une décompilation, à une bannissement — ou d'encaisser le **Drain** ou la **Fatigue**.
 
+**Un personnage à plusieurs propriétaires** _(après la djamz.10, en relecture)_ : quand deux joueurs ou joueuses qui partagent un personnage cliquent en même temps sur **Encaisser**, le meneur actif garde le bouton pour le premier clic. L'autre est prévenu qu'il est déjà pris, et une seule carte d'encaissement sort. Si la première personne ferme la fenêtre sans lancer, le bouton se libère au bout d'une minute. Sans meneur connecté, le bouton marche comme avant.
+
+**Une arme sans type de dommages** _(après la djamz.10, en relecture)_ : si une arme a été saisie sans « Physique » ni « Étourdissant », la fenêtre de l'attaque demande le type de dommages. La carte n'affiche donc plus « VD : 4undefined », et les dommages vont bien dans un moniteur _(SR5 p. 171)_.
+
 D'autres boutons **appliquent** un résultat : poser un effet sur la cible ou sur un objet, appliquer les dégâts, déclencher l'effet d'une attaque ciblée (peur, sonné, chancelant, nauséeux, renversé), ou lancer le jet social qui découle d'une intimidation, d'un baratin, d'une négociation.
 
 ### Pour le MJ

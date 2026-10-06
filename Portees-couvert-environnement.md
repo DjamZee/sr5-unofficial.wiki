@@ -161,6 +161,9 @@ Le bouton **Déviation** de la carte d'attaque déplace le gabarit **du tir en c
 - **Sur la grille**, la distance de déviation se compte avec la règle de mesure de la scène. Sur une scène à 1,5 m par case, en diagonales « équidistantes », une diagonale compte pour une case entière. Mesuré en jeu le 06/10 : une grenade standard à 0 succès, lancée à 10 m, sur 10 essais. La règle de Foundry retrouvait chaque fois la distance tirée (de 1 à 6 m), et la direction suivait le diagramme. Par exemple, 5 m en diagonale arrière font 5 m à la règle, mais 7 m à vol d'oiseau.
 - Seul **celui qui a posé le gabarit**, ou le meneur, peut le dévier ou le retirer : les autres sont prévenus et le bouton reste sur la carte.
 - Si le gabarit a été retiré, l'encaissement du souffle est refusé avec un avertissement : sans gabarit, il n'y a plus de point d'où mesurer la distance. Replacez-le, ou réglez les dommages à la main.
+- **Une carte d'attaque plus ancienne que le suivi des gabarits** (tirée avant la djamz.8) ne sait pas quel cercle est le sien. Elle ne déplace donc plus le gabarit le plus récent de la même grenade : elle prévient, et ne lance aucun dé. Faites la déviation à la main. _(Après la djamz.10, en relecture.)_
+- **À 0 succès**, la grenade dévie de toute la distance tirée _(p. 183)_. Un sort indirect de zone à 0 succès, lui, échoue et ne part pas : c'est un arbitrage de DjamZ du 04/10.
+- **Une cible hors du souffle** (les dommages tombent à 0 avec la distance, _p. 184_) n'a rien à encaisser : le bouton prévient « cible trop éloignée » et n'ouvre pas de fenêtre.
 
 > **Depuis la djamz.8.** Avant cela, la direction se tirait au 1D8 sur une rose des vents fixe, le lance-grenades déviait de 1D6, et après deux lancers c'était le premier cercle qui déviait.
 
