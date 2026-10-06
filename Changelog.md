@@ -6,9 +6,13 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la djamz.10
+## Après la djamz.11
 
 _Versé dans l'alpha, pas encore publié._
+
+---
+
+## 13.0.0-djamz.11
 
 ### Ajouts
 
