@@ -19,7 +19,7 @@ Sur la fiche d'un personnage qui a un Volume de nanites, le MJ voit sous l'Essen
 - **En combat** : le jet part quand le MJ passe au tour suivant, pour chaque personnage traité présent dans la rencontre. Lancer le combat ne compte pas comme une fin de tour.
 - **Hors combat** (en clinique, sans rencontre) : le lien **Résoudre (hors combat)** enchaîne les tours d'un coup jusqu'au bout, avec une seule carte qui les récapitule. C'est l'arbitrage de DjamZ. Dans un combat lancé, le lien disparaît : les tours y suivent la rencontre.
 - **Un tour se joue une fois** : revenir d'un tour en arrière puis repasser au suivant ne relance pas les Overwriters. Les cartes portent le numéro du tour qui vient de finir.
-- **VN à 0** : l'infection est éliminée. Les Overwriters restants perdent 1 point d'Indice par jour de l'horloge du monde ([Calendrier](Calendrier)). Ils n'agissent plus : si le VN remonte ensuite, il faut une nouvelle administration (le livre ne dit rien de ce cas).
+- **VN à 0** : l'infection est éliminée. Les Overwriters restants perdent 1 point d'Indice par jour de l'horloge du monde ([Calendrier](Calendrier)). C'est vrai quelle que soit la cause du VN à 0 : les Overwriters eux-mêmes, un NanoScrub donné en même temps (le décompte part de l'heure où le VN est tombé), ou le MJ qui met le VN à 0 à la main (le décompte part du passage suivant de l'horloge). Un NanoScrub encore actif leur retire en plus 1 point par heure. Ils n'agissent plus, et le lien « Résoudre » disparaît : si le VN remonte ensuite, il faut une nouvelle administration (le livre ne dit rien de ce cas).
 - **Indice à 0** : les Overwriters sont épuisés, le traitement échoue.
 
 ## Le NanoScrub
