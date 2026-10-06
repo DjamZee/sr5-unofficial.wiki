@@ -12,6 +12,12 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Fournitures médicales improvisées** _(en relecture, pas encore dans l'alpha)_ — avec le réglage des médikits avancés de Balles et Pansements, « Improvisées » vaut −3, moins les succès d'un jet de Premiers soins + Intuition (3 au plus), à saisir dans la fenêtre des soins _(Balles et Pansements p. 18)_. Sans le réglage : −1, comme dans le livre de base _(p. 208)_. Les soins prennent alors une fois et demie plus de temps : c'est au MJ de le compter.
+
+- **Réactif radical contre la Résistance d'objet** _(en relecture, pas encore dans l'alpha)_ — avec les règles d'Arcanes Interdites, chaque drachme radicale dépensée pour un sort retire 1 dé au test de Résistance d'objet du MJ. Le total des bonus ne dépasse jamais la Magie du lanceur, réduction de Drain comprise _(Arcanes Interdites p. 181)_. Voir [Réactifs](Reactifs).
+
+- **Écho Aegis** _(en relecture, pas encore dans l'alpha)_ — quatre cases de bouclier absorbent les dommages matriciels du technomancien avant son moniteur. Le bouclier revient entier 24 h de jeu après le premier dommage, jamais case par case _(Kill Code p. 112 ; le point de départ des 24 h est un arbitrage de DjamZ)_. C'est le MJ actif qui tient le bouclier : une notification indique ce qui est absorbé et ce qui reste. L'écho est reconnu à son nom, « Aegis ».
+
 - **Boutique, nouvel essai après un échec** _(en relecture, pas encore dans l'alpha)_ — bouton « Nouvel essai » sur la ligne en échec : le MJ vérifie le double du délai et relance le test _(Livre de base p. 420)_. Voir [Boutique](Boutique-et-fourgue).
 
 - **Drogue sur mesure « Préparée pour »** _(en relecture, pas encore dans l'alpha)_ — quelqu'un d'autre la prend comme une drogue de rue _(Chrome Flesh p. 194)_. Voir [Panorama des objets](Panorama-des-objets).
