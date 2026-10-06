@@ -117,12 +117,14 @@ L'Essence affichée sur chaque ligne, et celle du panier, est **celle que le cor
 
 | Qualité | Effet | Source |
 |---|---|---|
-| **Système sensible** | Coût en Essence du **cyberware doublé** (nanocybernétique comprise). Le **bioware est rejeté** : la caisse le refuse, et on ne peut pas non plus le glisser sur la fiche (message). | SR5 p. 89 |
+| **Système sensible** | Coût en Essence du **cyberware doublé** (nanocybernétique comprise). Le **bioware est rejeté** : pour le joueur ou la joueuse, la caisse, le comptoir d'un vendeur, le pillage d'un contenant, le vol à la tire et la pose sur la fiche le refusent avant que rien ne bouge (l'objet reste où il était, avec un message). Le **MJ** reçoit une confirmation et peut le poser. | SR5 p. 89 |
 | **Biocompatibilité (cyberware)** ou **(bioware)** | Coût en Essence du type choisi **−10 %**, après la gamme, **arrondi au dixième inférieur** (un implant alphaware de 0,8 coûte 0,7). | Chrome Flesh p. 56 |
 
 Les deux qualités se cumulent : un cyberware de 2 en alphaware coûte 2,8 à un corps qui a les deux (3,2 × 0,9 = 2,88, arrondi à 2,8). Sans ces qualités, rien ne change (deux décimales, comme avant).
 
 **À 0 d'Essence, c'est la mort** (SR5 p. 54). La caisse refuse au joueur ou à la joueuse un achat qui ferait tomber l'Essence à 0 ou moins, en disant à combien elle tomberait. Le MJ reçoit une **confirmation** et peut passer outre.
+
+**Une commande différée** livrée après que l'acheteur a pris Système sensible : le MJ décide à la livraison. S'il refuse, la commande reste sur la fiche, déjà payée ; il l'annule pour rembourser.
 
 Les qualités des compendiums doivent porter leur effet (champ « Effets système », catégorie « Cas particulier ») : c'est le cas une fois les compendiums et le Mégapack mis à jour. Une qualité posée avant cette mise à jour se remplace par la nouvelle, ou se règle à la main dans ses effets.
 
