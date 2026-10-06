@@ -37,6 +37,20 @@ Les drogues et médicaments du même dossier (DMSO, Laël, Slab, solution saline
 
 Éprouvé en jeu (relecture d'Églantine, alpha 8543c343, Mégapack ea54a83f) : Narcojet sur un pistolet à fléchettes, de l'attaque jusqu'aux dommages appliqués ; chloroforme arrêté par un masque à gaz ; Neuro-Stun VIII qui passe par le contact malgré le masque ; poudre zubembie (contact) qui paralyse ; toxine de drake dont la Puissance suit la Magie du porteur. **Le bouton « Appliquer l'effet de la toxine » applique tout au clic** : le tour indiqué est un rappel pour le MJ, qui clique quand ce tour arrive. Pour « Résister à la toxine », sélectionner le jeton de la **cible** : le test part du jeton sélectionné.
 
+## Les toxines du compendium « [fr] Drogues »
+
+_Après la djamz.10 (en relecture, pas encore dans le module de compendiums installé)._
+
+Le compendium **[fr] Drogues** du module de compendiums gagne un dossier **Toxines** : 27 objets **Toxine**, pour tous les MJ et pas seulement ceux du Mégapack. Ce sont les 20 toxines du Mégapack ci-dessus, plus 7 toxines d'assassin de Hard Targets qui n'existaient nulle part :
+
+- Hard Targets p. 192-194 : aconit, atropine, tétrodotoxine, venin d'aspic canis, venin d'Ekyelbenie, venin de naga, venin de novascorpion.
+
+Chaque valeur a été relue au livre. Trois écarts avec le Mégapack sont corrigés dans le compendium : le nom **Narcoject** (orthographe du livre de base, p. 411), l'**extrait concentré de nénuphars de Caldwell** à 12R et 1 000 ¥ (et non 10R et 600 ¥ : Âmes Volées p. 193), et la durée minimale d'une heure de l'extrait de Caldwell.
+
+Les vitesses longues sont comptées en tours de combat de 3 secondes : venin d'aspic canis 20 tours (1 minute), venin de novascorpion 1 200 tours (1 heure). La tétrodotoxine agit en 1 tour par injection, en 10 minutes si on l'avale (écrit dans l'effet spécial). Le **venin de naga** a une Puissance égale à la Magie du naga qui l'a produit : elle vaut 0 dans le compendium, **à saisir avant usage**, comme son prix (Puissance × 100 ¥).
+
+Éprouvé en jeu (alpha c800ce88, objets importés du compendium) : Narcoject sur un pistolet à fléchettes (15E, résistance Constitution + Volonté, dommages appliqués) ; venin d'Ekyelbenie par contact, que le masque à gaz n'arrête pas (8P, effet spécial affiché sur la carte) ; chloroforme arrêté par le masque à gaz (« Immunisé (Masque à gaz) : aucun effet »), et résisté normalement sans masque. La grenade à gaz n'a pas été éprouvée.
+
 ## Le bouton « Toxines du livre »
 
 En haut de l'onglet Objets, le MJ dispose d'un bouton **Toxines du livre**. Il crée, dans un dossier **Toxines**, les 23 toxines du livre de base et des créatures, prêtes à être copiées ou modifiées. Un nouveau clic ne crée que celles qui manquent, jamais de doublon.
