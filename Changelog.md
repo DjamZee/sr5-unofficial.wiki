@@ -130,6 +130,12 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Séance F : défense, relais au MJ, drogues** _(en relecture, pas encore dans l'alpha ; Yann, fix/seance-f-lot-2 ; arbitrages de DjamZ du 06/10)_.
+  - **Une seule défense par cible et par attaque** : « Se défendre » reste sur la carte pour les autres cibles, mais une cible déjà défendue ne relance plus ; le meneur actif tient le registre, est averti en privé d'une seconde défense, et peut rouvrir une défense. Voir [Messages de chat](Messages-de-chat#pour-la-cible).
+  - **Demande perdue avec le MJ qui part** : le joueur ou la joueuse dont la demande (dommages sur un personnage du MJ, soins…) attendait un MJ qui se déconnecte est prévenu et clique de nouveau ; rien n'est rejoué. Voir [Limites connues](Limites-connues#multi-mj-et-scènes).
+  - **Interaction de drogues de 7 à 9** : une drogue sans descente garde son effet jusqu'à sa fin normale ; seules les drogues qui ont une descente y passent _(Chrome Flesh p. 197)_. Voir [Panorama des objets](Panorama-des-objets).
+  - **Personnage lié sur plusieurs scènes** : bruit et champ magique lus sur la scène que regarde le MJ, écrit dans [Limites connues](Limites-connues#multi-mj-et-scènes) (pas de changement de code).
+
 - **Combat : armes, déviation, Encaisser** _(en relecture, pas encore dans l'alpha ; Felix, fix/lot-l2)_.
   - Une arme saisie sans type de dommages fait demander le type dans la fenêtre de l'attaque : fini « Encaisser VD : 4undefined » et les dommages qu'aucun moniteur ne prenait _(SR5 p. 171)_. Voir [Messages de chat](Messages-de-chat).
   - Une carte de grenade plus ancienne que le suivi des gabarits ne déplace plus le gabarit d'un lancer plus récent : elle prévient et ne lance aucun dé _(p. 183)_. Voir [Portées, couvert, environnement](Portees-couvert-environnement#la-déviation).
