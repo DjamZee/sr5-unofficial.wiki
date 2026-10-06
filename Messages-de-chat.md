@@ -49,6 +49,8 @@ Selon le cas, la carte propose de résister à une attaque de contact ou à dist
 
 **Un personnage à plusieurs propriétaires** _(après la djamz.10, en relecture)_ : quand deux joueurs ou joueuses qui partagent un personnage cliquent en même temps sur **Encaisser**, le meneur actif garde le bouton pour le premier clic. L'autre est prévenu qu'il est déjà pris, et une seule carte d'encaissement sort. Si la première personne ferme la fenêtre sans lancer, le bouton se libère au bout d'une minute. Sans meneur connecté, le bouton marche comme avant.
 
+**Une seule défense par cible et par attaque** _(après la djamz.10, en relecture ; arbitrage de DjamZ du 06/10)_ : le bouton **Se défendre** reste sur la carte pour chaque cible de l'attaque, mais une cible qui s'est déjà défendue ne peut plus relancer sa défense contre la même attaque ; le joueur ou la joueuse en est prévenu par un message. Le meneur actif tient le registre des défenses et est averti, en privé, si une seconde défense apparaît quand même. Le MJ peut **rouvrir** une défense : en cliquant lui-même sur **Se défendre** pour cette cible, il se voit proposer de la relancer.
+
 **Une arme sans type de dommages** _(après la djamz.10, en relecture)_ : si une arme a été saisie sans « Physique » ni « Étourdissant », la fenêtre de l'attaque demande le type de dommages. La carte n'affiche donc plus « VD : 4undefined », et les dommages vont bien dans un moniteur _(SR5 p. 171)_.
 
 D'autres boutons **appliquent** un résultat : poser un effet sur la cible ou sur un objet, appliquer les dégâts, déclencher l'effet d'une attaque ciblée (peur, sonné, chancelant, nauséeux, renversé), ou lancer le jet social qui découle d'une intimidation, d'un baratin, d'une négociation.
@@ -75,6 +77,7 @@ Un générateur qui enchaîne plusieurs sous-tables — un contact, un bâtiment
 
 - Les boutons sont **réservés** : celui d'une défense n'est cliquable que par le propriétaire de la cible, celui du jet par son auteur. Le MJ peut tout.
 - Un bouton déjà utilisé ne se rejoue pas : l'enchaînement reste lisible.
+- Une demande qui passe par le meneur (des dommages sur un personnage qui n'est pas le sien, des soins…) et que le meneur n'a pas traitée avant de se déconnecter est perdue : le joueur ou la joueuse en est prévenu et clique de nouveau _(après la djamz.10, en relecture)_.
 - Le **mode de jet** de Foundry (public, privé, aveugle) est respecté.
 
 ---
