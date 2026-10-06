@@ -107,9 +107,9 @@ Ce qui s'ajoute _(après la djamz.10)_ :
 
 **Limites connues** _(après la djamz.10, mesurées le 06/10)_ :
 
-- **Préparée pour** : prise depuis la fiche, la drogue garde encore la descente « sur mesure » (divisée par quatre) ; le doublement « de rue » ne se fait pas encore. Seul le jet d'interaction en tient compte.
-- **Descente sans durée** : le Cram, le Hurlg et les autres drogues dont la descente n'est qu'un lot de dommages restent affichés « en descente » après ces dommages, et comptent dans chaque jet d'interaction suivant. Le meneur ou la meneuse les remet à « pas prise » d'un clic droit sur la pastille.
-- **Interaction de 11 à 13** : le total s'affiche, mais les descentes ne passent pas en dommages physiques _(Chrome Flesh, p. 197)_ : à appliquer à la main.
+- ~~**Préparée pour** : prise depuis la fiche, la drogue garde la descente « sur mesure »~~ _(**corrigé, en relecture**, Jonas, fix/toxines-drogues-mesures-d)_ : prise par quelqu'un d'autre que la personne désignée, la drogue compte comme une drogue de rue, descente doublée (Novacoke : 10 heures au lieu de 5).
+- ~~**Descente sans durée**~~ _(**corrigé, en relecture**)_ : le Cram, le Hurlg et les 14 autres drogues dont la descente n'est qu'un lot de dommages _(Livre de base p. 412 ; Chrome Flesh p. 187)_ reviennent à « pas prise » dès que ces dommages sont infligés, et ne comptent plus dans les jets d'interaction suivants. Le livre ne leur donne aucune durée : la descente, ce sont ces dommages. Une drogue restée bloquée « en descente » avant ce correctif fait arriver aussitôt la carte de fin de descente au MJ, et ne compte plus dans un mélange.
+- ~~**Interaction de 11 à 13**~~ _(**corrigé, en relecture**)_ : les drogues du mélange dont la descente reste à venir, celle qu'on prend comprise, sont marquées ; leur descente infligera des dommages **physiques** au lieu d'étourdissants _(Chrome Flesh, p. 197)_. La notification le dit.
 - **eX et galak** : la Limite sociale −2 disparaît à la fin de la descente, même si la carte annonce une durée plus longue (Constitution heures) ; le meneur ou la meneuse la prolonge à la main.
 
 ## Les effets

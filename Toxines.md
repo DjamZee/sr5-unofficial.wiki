@@ -80,6 +80,8 @@ Rien ne change dans le déroulé : attaque, défense, **Résister à la toxine**
 - Le test de résistance est **Constitution + Volonté + indice de la protection** ; chaque succès retire 1 point de Puissance _(p. 410)_.
 - Le bouton d'effet rappelle la Puissance restante, le tour où l'effet tombe, et l'effet spécial en texte.
 
+**Quand le MJ applique la carte d'un joueur ou d'une joueuse** _(après la djamz.10, en relecture, pas encore dans l'alpha ; Jonas)_ : le MJ ne reprend rien de ce que la carte écrit. Une fenêtre lui montre la toxine **relue sur l'arme** qui a tiré (nom, Puissance avec les doses, le tir ciblé et l'antitoxine de la cible), les succès **recomptés sur les dés** dans la réserve qu'il recalcule (plus la Chance), les dommages qui en sortent et les effets de la toxine ; il confirme ou non. Si la carte annonçait un autre nombre de succès, la fenêtre le dit. Une carte ne sert qu'une fois, sa copie exacte non plus. Une carte dont l'auteur ne possède pas le personnage qu'elle empoisonne n'a pas de bouton chez le MJ ; si l'arme est introuvable ou les dés illisibles, le MJ est averti et applique à la main.
+
 ### Doses reçues en même temps
 
 La fenêtre de résistance a un champ **Doses reçues en même temps** : chaque dose au-delà de la première ajoute **+1 Puissance** _(p. 410)_. Le titre de la fenêtre et de la carte suit la Puissance (« Encaisser Seven-7 [12P] »).
@@ -139,6 +141,8 @@ Le déroulé, où rien ne bouge sans un clic du MJ :
    - les attributs ou l'Essence réduits de cette Puissance.
    Ces effets disparaissent à la guérison. Cryptococcus soigné rend 1 point d'Essence par 24 heures, sur une carte du MJ.
 
+   **Nouvelle exposition pendant cette récupération** _(après la djamz.10, en relecture)_ : le livre n'en dit rien _(Balles et pansements p. 21)_. Le bouton **Infecter** ne l'applique pas ; un avertissement du MJ nomme le personnage, et le MJ décide (il peut l'infecter de nouveau une fois la récupération finie). Avant, la dose s'ajoutait sans effet et l'exposition se perdait sans un mot.
+
 **Ce que voit le joueur ou la joueuse :** rien pendant l'incubation. Ensuite, le nom de la maladie et ce que ressent son personnage. Le réglage **Maladies : tout montrer aux joueurs** lui montre aussi la Puissance et le nombre de tests.
 
 **Ce qui lui est impossible :** l'état des maladies vit dans un registre du monde que seul le MJ actif écrit. Rien n'est stocké sur la fiche ni sur une carte de chat. Une carte fabriquée par un joueur ou une joueuse n'a pas de bouton. Un jet ne s'applique qu'une fois, et seulement s'il répond à la demande en cours.
@@ -174,7 +178,7 @@ Une zone irradiée fait du mal avec le temps _(Run & Gun p. 164-165)_. Rien ne b
 
 1. **Exposition.** Dans la configuration de la scène, onglet des modificateurs d'environnement, le MJ choisit la **Rigueur des radiations** et clique **Exposer aux radiations**. Il coche les personnages de la scène (s'il a sélectionné des jetons, seuls ceux-là sont cochés).
 2. **L'Antirad** retire un niveau de rigueur par point d'indice _(Chrome Flesh p. 151)_. **La Tolérance aux radiations** en retire un de plus _(Chrome Flesh p. 170)_. Les deux se cumulent. En dessous de Légère, rien ne se passe : la carte le dit.
-3. **L'horloge.** Le MJ reçoit une carte quand un test est dû. Il clique **Demander le test**, puis le joueur ou la joueuse lance **Constitution + Volonté**, plus les dés de protection antiradiations _(Run & Gun p. 100)_ et de Tolérance. L'armure ordinaire ne compte pas.
+3. **L'horloge.** Le MJ reçoit une carte quand un test est dû. Il clique **Demander le test**, puis le joueur ou la joueuse lance **Constitution + Volonté**, plus les dés de protection antiradiations _(Run & Gun p. 100)_ et de Tolérance. L'armure ordinaire ne compte pas, ni l'armure implantée (blindage dermique) ou naturelle _(corrigé après la djamz.10, en relecture : le blindage dermique ajoutait ses dés)_.
 4. **Le MJ applique.** La carte du joueur ou de la joueuse ne fait que proposer ses succès. Le MJ recalcule lui-même la réserve, et les succès sont plafonnés à cette réserve. Une carte modifiée est signalée. _(À partir de la djamz.11)_ Avec **Repousser les limites**, comme pour les maladies : réserve + Chance de la fiche, alerte au-delà, sans plafond. Un double clic n'ouvre qu'une fenêtre.
 5. **Fin d'exposition** : un bouton sur chaque carte du MJ.
 

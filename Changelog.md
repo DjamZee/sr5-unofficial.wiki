@@ -128,6 +128,16 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Toxines, drogues, radiations, maladies (mesures de Liesel)** _(en relecture, pas encore dans l'alpha ; Jonas, fix/toxines-drogues-mesures-d)_.
+  - **Sécurité : effet de toxine appliqué par le MJ** — une carte écrite par un joueur ou une joueuse pouvait viser un autre personnage et y faire poser, par le clic du MJ, n'importe quels dommages et effets (99P, Nausée, Incapable d'agir), sous un bouton qui affichait autre chose. Le MJ relit désormais la toxine sur l'arme, recompte les succès dans la réserve qu'il recalcule et confirme dans une fenêtre ; une carte ne sert qu'une fois ; une carte dont l'auteur ne possède pas le personnage visé n'a pas de bouton. Voir [Toxines](Toxines#ce-que-voit-la-cible).
+  - **Descente sans durée** (Cram, Hurlg et 14 autres) : finie dès ses dommages, elle ne reste plus « en descente » pour toujours ni ne compte dans les jets d'interaction suivants _(Livre de base p. 412 ; Chrome Flesh p. 187 et 196)_.
+  - **Interaction de 11 à 13** : les descentes à venir du mélange infligent des dommages physiques _(Chrome Flesh p. 197)_. La liste des drogues de la notification a une espace après chaque virgule.
+  - **Drogue sur mesure « Préparée pour »** : prise par quelqu'un d'autre, sa descente est enfin celle d'une drogue de rue _(Chrome Flesh p. 194)_.
+  - **Radiations** : le blindage dermique (et toute armure implantée ou naturelle) ne donne plus de dés ; seule la protection antiradiations compte.
+  - **Maladies** : une nouvelle exposition pendant la récupération de Cryptococcus n'est plus perdue sans un mot : le MJ est averti et décide _(Balles et pansements p. 21, muet)_.
+
+  _Mesuré en jeu le 06/10 (instance 5, MJ et « Joueuse Clo ») : carte forgée en console joueuse vers le personnage du MJ (99P, Nausée, Paralysie, bouton « 13E ») : sans bouton chez le MJ, et refusée même avec un bouton remis à la main ; l'ancien chemin, rejoué sur la même carte, posait Nausée, Incapable d'agir et Mort. Carte forgée sur son propre personnage (16 six, 99P) : fenêtre « Puissance relue 15, 9 succès, 6E, effets — », 6E posés seuls. Vraie carte (2 succès) : 13E ; sa copie exacte : « déjà appliqué ». Novacoke préparée pour un autre : descente 10 h. Interaction forcée à 12 : Cram et Novacoke marqués ; fin du Cram : 6P, puis « pas prise ». Non mesurés en jeu (tests unitaires seulement) : le blindage dermique (absent des compendiums de l'instance), la réexposition de Cryptococcus, la carte de fin d'une drogue bloquée avant le correctif._
+
 - **La Négociation des contacts et des PNJ importés** _(en relecture, pas encore dans l'alpha ni dans le Mégapack et les compendiums publiés ; Clara, fix/negociation-cle)_. Les 49 contacts de Run Faster des compendiums et 421 documents du Mégapack gardaient la compétence sous un ancien nom, perdu au chargement : le Vendeur d'armes posé comme chercheur d'une boutique lançait 3 dés au lieu de 9, l'archétype Face importé 6 dés au lieu de 12. Le système la retrouve désormais à chaque chargement, et les données sont corrigées. Un acteur importé **avant** ce correctif garde 0 : réimportez-le depuis le compendium.
 
 - **Limites, Peau en granit, densité osseuse, flash-back, Mâchoire de Cristal** _(en relecture, pas encore dans l'alpha ni dans le Mégapack et les compendiums publiés ; Kai, fix/defauts-mesures-e)_.
