@@ -42,6 +42,8 @@ Quelques coûts à connaître :
 - **Basculer le wifi** d'un appareil est une **action gratuite** _(p. 165)_. Avec le réglage de monde qui exige une IND, il ne l'est que si la case **Relié par IND** du personnage est cochée, une action simple sinon _(p. 167)_.
 - **Redémarrer** son appareil depuis le bouton de la fiche coûte une action complexe. Un redémarrage imposé par une CI n'en coûte aucune.
 - **Résister** à un test opposé n'est pas une action et ne dépense rien.
+- **Courir** coûte une action gratuite par passe où l'on court _(p. 164)_ : voir [Course](Course#laction-gratuite--courir-). _À partir de la djamz.12 (en relecture)._
+- **Hors combat, rien n'est décompté.** Activer ou désactiver un focus, charger un programme, basculer un wifi (fiche ou drone), échanger deux attributs matriciels ou redémarrer son appareil ne touche plus aux compteurs hors combat : ils ne descendent plus à −1, −2 avant le combat. _À partir de la djamz.12 (en relecture)._
 - **Un test de compétence hors de sa phase** (une Perception demandée par le meneur pendant le tour d'un autre) est une réaction : il ne coûte aucune action, n'avertit pas et n'est jamais bloqué. Dans sa propre phase, il reste une action complexe _(p. 164)_.
 
 **Hors de sa phase, ou à 0 et moins.** Une action simple ou complexe se joue dans sa propre phase _(p. 164)_, et un score d'initiative de 0 ou moins ne laisse qu'une action gratuite _(p. 162)_. Le système l'avertit par une notification, y compris pour le meneur qui joue un PNJ, mais l'action passe. Avec le réglage **Bloquer une action qu'on n'a plus** coché, une action simple ou complexe à 0 ou moins est refusée ; hors de sa phase, il n'y a qu'un avertissement.
@@ -64,7 +66,7 @@ Certains choix ne coûtent pas une action mais des **points d'initiative**, et l
 | Défense active | selon la défense choisie |
 | Action d'interruption | selon l'action — le plus souvent −5, mais −10 pour certaines |
 
-**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10.
+**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. « Dépasser » veut dire strictement plus : la défense totale seule demande 11 ou plus (à 10 pile, elle est refusée), et avec une esquive, un blocage ou une parade, 16 ou plus _(p. 170 ; p. 192, Blackfeather passe de 11 à 1)_. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10.
 
 Une action d'interruption sert à agir **hors de son tour**, pour couper la manœuvre de quelqu'un d'autre. Le système refuse le choix quand le score d'initiative ne suffit pas à en payer le prix, et il dit lequel des deux chiffres manque. Deux interruptions jouées d'un même geste se paient chacune : leurs coûts s'additionnent _(p. 170)_.
 

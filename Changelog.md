@@ -129,6 +129,11 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Combat : actions gratuites et course** _(en relecture, pas encore dans l'alpha ; Leon, fix/lot-l1-b)_.
+  - **Courir coûte une action gratuite par passe** _(Livre de base p. 164)_, décomptée au premier déplacement fait en course dans la passe. Voir [Course](Course#laction-gratuite--courir-).
+  - **Hors combat, les interrupteurs de la fiche ne décomptent plus d'action** (focus, programme, wifi de la fiche et du drone, échange d'attributs matriciels, redémarrage) : la gratuite ne descend plus à −2 avant le combat. Voir [Initiative](Tracker-d-initiative).
+  - **Fatigue du sprint** : 1E, 2E, 3E… pour des sprints consécutifs, résistés par Constitution + Volonté sans armure, jet lancé par le meneur _(p. 174 ; la course longue reste au meneur, arbitrage de DjamZ)_. Voir [Course](Course#la-fatigue-du-sprint).
+
 - **Libellés et traductions** _(en relecture, pas encore dans l'alpha ; Lea, fix/lot-l11)_.
   - **Fenêtre de partage de vision** : « Chaque joueur ou joueuse coché voit… », et le bouton « Annuler » est traduit même sans module de traduction du cœur de Foundry.
   - **Fenêtre des dommages envoyés pour le personnage d'autrui** : le texte ne suppose plus que l'envoi vient d'une joueuse ; boutons « Oui / Non » traduits.
