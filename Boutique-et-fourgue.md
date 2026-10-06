@@ -128,7 +128,28 @@ Les deux qualités se cumulent : un cyberware de 2 en alphaware coûte 2,8 à un
 
 Les qualités des compendiums doivent porter leur effet (champ « Effets système », catégorie « Cas particulier ») : c'est le cas une fois les compendiums et le Mégapack mis à jour. Une qualité posée avant cette mise à jour se remplace par la nouvelle, ou se règle à la main dans ses effets.
 
-**Pas encore automatisés, en attente d'arbitrage** : l'Adapsine (Chrome Flesh p. 165), Prototype de transhumain (p. 57), la faille d'Essence (p. 74) et les lots d'augmentations (p. 96). Le MJ les applique à la main.
+#### Adapsine, Prototype de transhumain, faille d'Essence, lots _(après la djamz.11)_
+
+Arbitrages de DjamZ en séance G (06/10).
+
+| Règle | Ce que fait le système | Source |
+|---|---|---|
+| **Adapsine** | Chaque cyberware porte une case **« Posé sous Adapsine »**. Elle se coche d'office à la pose (boutique comprise) si le personnage prend **déjà** l'Adapsine ; ensuite, seul le MJ la change. La réduction s'ajoute à celle de la gamme : un alphaware coûte **−30 %** (0,7 au lieu de 0,8). Le bioware n'est pas concerné, ni un cyberware posé avant le traitement. | Chrome Flesh p. 165 |
+| **Adapsine + Biocompatibilité** | (gamme − 10 %) × 0,9, avec **un seul arrondi au dixième inférieur**, à la fin : un cyberware de 2 en alphaware sous les deux coûte 2 × 0,7 × 0,9 = 1,26, soit **1,2**. Sans ces qualités, deux décimales comme avant. | Chrome Flesh p. 56 et 165 |
+| **Datajack et Biocompatibilité** | 0,1 × 0,9 = 0,09, arrondi au dixième inférieur : **0**. C'est la lettre du livre. | Chrome Flesh p. 56 |
+| **Prototype de transhumain** | La qualité porte un compteur **« Essence de bioware offerte »** (1 point, réglable par le MJ seul). Le bioware posé pendant le **mode création** de la boutique puise dedans et ne coûte pas d'Essence, ni de Magie ou de Résonance. Hors création, le compteur est figé et le reliquat est perdu. La fiche de la qualité affiche ce qui a été dépensé et ce qui reste. | Chrome Flesh p. 57-58 |
+| **Faille d'Essence** _(règle optionnelle, réglage de monde, décochée)_ | Un implant retiré **hors du mode création** laisse une faille : l'Essence ne revient pas. Les implants posés ensuite comblent d'abord la faille, puis coûtent de l'Essence. La faille apparaît dans l'onglet des augmentations ; le MJ peut la refermer d'un clic (gomme). **C'est le MJ connecté qui tient la faille** : sans MJ en ligne, un retrait n'en laisse pas. Un implant rendu moins coûteux sur place (une qualité, une gamme modifiée) n'ouvre pas de faille. | Chrome Flesh p. 74 |
+| **Lots d'augmentations** _(règle optionnelle, réglage de monde, décochée)_ | Une case **« Lot d'augmentations »**, que le MJ seul coche, multiplie par 0,9 l'Essence d'un implant qui fait partie d'un lot complet. Prix et Disponibilité inchangés. | Chrome Flesh p. 96 |
+
+La caisse tient compte de l'Adapsine, du bioware offert en création et de la faille avant de refuser un achat qui ferait tomber l'Essence à 0.
+
+Ces cases et compteurs sont **au MJ** : le joueur ou la joueuse ne peut pas les modifier depuis sa fiche, et ce qui est posé se calcule sur le corps du personnage au moment de la pose.
+
+**Données** : l'Adapsine et le Prototype de transhumain doivent porter leur effet (champ « Effets système », catégorie « Cas particulier » : « Adapsine… » ou « Prototype de transhumain… »). Tant que les compendiums et le Mégapack ne sont pas mis à jour, le MJ ajoute l'effet à la main sur l'objet du personnage.
+
+**Limites connues** : un implant transféré d'un personnage à un autre par le joueur ou la joueuse perd la case « Lot » et recalcule « Posé sous Adapsine » sur son nouveau corps ; le MJ rectifie si besoin. L'Essence affichée par la fenêtre de la boutique ne déduit pas le bioware offert par le Prototype (la caisse, elle, le déduit).
+
+_Mesuré en jeu le 06/10 sur l'alpha (fix/essence-g16-g20, instance de test) : Réflexes câblés (1) alphaware posé sous Adapsine 1,4, puis 1,2 avec Biocompatibilité, Datajack 0 ; bioware acheté en création 0,55 offert sur 1, figé hors création ; faille de 1,2 laissée par un retrait côté joueuse, comblée par l'implant suivant, refermée par le MJ ; lot 1,6 → 1,4. Les tentatives de la joueuse de cocher ces cases sont refusées._
 
 _Relu par Apolline le 06/10 en trois tours (pas encore dans l'alpha). Premier tour (9ebd2cb8c) : un bioware pris dans un contenant disparaissait. Second tour (ade896857) : chez un vendeur, un bioware du comptoir se payait avant d'être refusé. Les deux sont corrigés. Troisième tour (745502006) : favorable sur le comptoir, mesuré en jeu. Le joueur ou la joueuse est refusé avant tout débit, avec un message, et le comptoir reste intact. Le MJ reçoit la question avant le paiement : « Non » ne change rien, « Oui » vend une seule fois. Mesuré et bon aussi : la duplication et l'import d'un personnage ne perdent rien._
 
