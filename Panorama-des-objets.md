@@ -103,7 +103,7 @@ Ce qui s'ajoute _(après la djamz.10)_ :
   - la durée de la descente est doublée (rue), divisée par deux (pharmaceutique) ou par quatre (sur mesure), le malus de Limite sociale de descente du galak et de l'eX compris ;
   - pharmaceutique : le seuil d'addiction baisse de 1 ;
   - jet d'interaction : +1 par drogue de rue du mélange, −1 si toutes sont sur mesure ; un total sous 1 se lit sur la première ligne de la table _(p. 197 ; lecture de la coordination, la table ne prévoit rien sous 1)_.
-  - Une drogue sur mesure prise par quelqu'un d'autre compte comme une drogue de rue : la fiche ne sait pas pour qui elle a été préparée, c'est au meneur de choisir la gamme.
+  - Une drogue sur mesure prise par quelqu'un d'autre compte comme une drogue de rue. Le champ **Préparée pour** (affiché quand la gamme est « Sur mesure ») désigne la personne : si quelqu'un d'autre la consomme, sa descente est doublée au lieu d'être divisée par quatre, et elle compte comme drogue de rue dans le jet d'interaction (+1). Laissé sur « Quiconque », elle reste sur mesure pour tous (comme avant). _(après la djamz.10)_
 
 ## Les effets
 

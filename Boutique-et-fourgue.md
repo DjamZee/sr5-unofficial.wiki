@@ -239,7 +239,8 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 
 - **Réussite** : les succès nets divisent le délai de la table de recherche.
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
-- **Échec** : il faut attendre deux fois le délai avant de réessayer.
+- **Échec** : il faut attendre deux fois le délai avant de réessayer. La ligne en échec porte un bouton **Nouvel essai** _(après la djamz.10)_ : l'acheteur peut changer le supplément proposé, puis le MJ vérifie que le double du délai est écoulé sur l'horloge du monde (compté depuis l'apparition de la carte) et relance lui-même le test, avec le même chercheur (le contact ou le vendeur de la carte). Un échec ne sert qu'une fois ; le nouvel échec ouvre une nouvelle attente. Une réserve imposée à la main n'est pas reprise : le MJ recalcule. La boutique n'interdit pas pour autant un nouveau test direct : le MJ reste juge.
+- **Échec critique** : aucune chance de trouver l'objet, pas de nouvel essai.
 
 Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur, confirmée par Run Faster p. 216 : « Le temps de livraison est basé sur le prix original de l'objet »). _(depuis la djamz.9)_
 
