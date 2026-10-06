@@ -246,6 +246,15 @@ _Versé dans l'alpha, pas encore publié._
   - **Personnage lié avec deux jetons sur la scène** — il garde l'effet d'une zone (fumée, lumière, sort de zone) tant qu'un de ses jetons y reste, et le perd quand le dernier en sort. Un PNJ non lié reste compté jeton par jeton.
   - **Accessoire d'arme retiré** (corbeille de la ligne) — il redevient montable sur n'importe quelle arme. Un accessoire déjà bloqué par l'ancien défaut se débloque tout seul : il réapparaît dans la liste « Ajouter ». Et modifier un champ de la fiche d'arme (l'emplacement d'un accessoire intégré, par exemple) ne fait plus tomber un accessoire monté, ni ne fait perdre leur prix et leurs effets aux accessoires intégrés.
 
+- **Petits restes relevés par les relectures** _(pas encore dans l'alpha, en relecture)_ :
+  - **Score de Surveillance** — le joueur ou la joueuse ne le baisse plus sur sa propre fiche, hors redémarrage du deck ; le meneur est prévenu de chaque baisse qu'un joueur ou une joueuse écrit. Voir [Limites connues](Limites-connues#sécurité-et-confiance).
+  - **Tracker d'initiative** — le personnage dont le tour s'achève est bien marqué « a joué », même quand le meneur avance lui-même le tour, et une action retardée est bien consommée.
+  - **Maladies et radiations** — deux cartes de la même demande de test, confirmées en même temps par le meneur, n'appliquent plus le test deux fois.
+  - **Registre des cartes consommées** — au chargement du monde, le meneur actif retire les cartes qui ne sont plus dans le journal du chat. Le registre grossissait sans fin (environ 1,6 Mo après 50 séances) et se réécrivait en entier à chaque carte utilisée. Une carte encore présente dans le chat reste protégée.
+  - **Scène copiée avec ses jetons** — les vérifications du meneur (carte de jet, maglock, dommages matriciels, marks, Score de Surveillance, effacement de mark) visent maintenant la même copie de PNJ que l'action, et plus celle de la scène affichée.
+  - **Migration des modificateurs** — elle attend aussi un combat dont les initiatives sont tirées sans qu'il ait commencé ; et un monde déjà propre ne voit plus « Migration en cours » sans bilan.
+  - **Archétypes Tala et Marcus** _(données des compendiums, pas encore dans le module de compendiums installé)_ — leur sort Armure se défend en Force + Constitution, comme le sort du compendium des sorts.
+
 ### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
 
 _Séance de mesures en jeu « combat et environnement » (Klaus). Rien n'est encore corrigé : ces lignes disent ce que le joueur ou la joueuse et le MJ rencontreront._
