@@ -108,6 +108,13 @@ La carte d'un tirage porte, sous les résultats, une ligne par chose à remettre
 le **matériel** et l'**argent**. Chacune a son bouton, et chacune se dépense
 séparément — donner le matériel laisse l'argent à verser.
 
+**Carte tirée par un joueur ou une joueuse** _(après la djamz.10, en relecture,
+pas encore dans l'alpha)_ : ce que la carte donne est lu dans ses données, que
+son auteur peut écrire, et la carte n'affiche que le nombre d'objets. Sur une
+carte qu'aucun MJ n'a écrite, **Donner** et **Verser** affichent donc d'abord
+au MJ la somme et chaque objet (nom, quantité, origine) ; s'il refuse, rien
+n'est remis et le bouton reste à cliquer. Les tirages du MJ partent comme avant.
+
 ### Le matériel
 
 Le bouton **Donner** copie sur le personnage sélectionné tout ce que le tirage
