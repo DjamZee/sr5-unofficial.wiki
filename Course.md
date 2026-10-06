@@ -79,7 +79,7 @@ _À partir de la djamz.12 (en relecture)._
 
 « Pour chaque phase d'action ou tour de combat consécutif pendant lequel un personnage utilise une action sprinter, il subit des dommages cumulatifs de 1E » : 1E, puis 2E, puis 3E… tant qu'il ne ralentit pas. Ils se résistent avec **Constitution + Volonté, sans armure** _(Livre de base, p. 174)_.
 
-- Chaque **test de Sprint** lancé pendant un combat commencé compte. Un sprint dans une passe plus tardive du même tour, ou dans le tour suivant, prolonge la série ; un tour entier sans sprint la remet à 1E. Un second test de Sprint dans la même phase ne compte pas deux fois.
+- Chaque **test de Sprint** lancé pendant un combat commencé compte. « Consécutif » se lit **strictement** (arbitrage de DjamZ, 06/10) : la série ne continue que si le personnage sprinte à **sa phase d'action suivante**, c'est-à-dire la passe suivante du même tour, ou la première passe du tour suivant quand il n'avait plus de phase dans ce tour. **Une seule de ses phases sans sprint, et il a ralenti** : le sprint suivant repart à 1E. Un second test de Sprint dans la même phase ne compte pas deux fois. _(Après la djamz.10.)_
 - C'est le **meneur** qui voit s'ouvrir la fenêtre « Test de résistance : Fatigue (N) » et la lance ; la carte propose ensuite d'appliquer les dommages étourdissants restants. L'armure, durcie comprise, ne compte jamais.
 - La **course longue** sans sprint (sans dommages pendant (Constitution + Course) × 10 minutes, puis toutes les 3 minutes) **reste au meneur** : elle se compte en minutes, pas en tours (arbitrage de DjamZ, 06/10).
 
