@@ -38,7 +38,23 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
 
 Une IA partage le moniteur matriciel de son appareil. Quand il est plein, l'appareil grille et l'IA est **dissipée** : elle reçoit le statut Mort, sans carte de choc d'éjection _(DT p. 161)_. Le dommage peut venir d'un joueur : le meneur connecté applique le statut.
 
-Restent à faire à la main : la résistance au surplus, la perte d'Essence et de Profondeur _(DT p. 161)_.
+Le cœur plein dissipe aussi l'IA, sur un appareil ou hors appareil.
+
+### Résoudre une dissipation
+
+_Après la djamz.10._ Dès qu'une IA reçoit le statut Mort, le meneur reçoit une carte (visible de lui seul), **« Dissipation de … »** _(DT p. 161)_. Rien n'est appliqué d'office : le meneur clique **Résoudre la dissipation**, vérifie le surplus, puis lance.
+
+- **Le surplus** : les cases de dommages au-delà du moniteur. La carte le propose d'après l'attaque, mais **le meneur le vérifie** : c'est lui qui le confirme dans la fenêtre.
+- **La réserve**, lue sur la fiche au moment du jet :
+  - IA hors appareil : **Volonté + Profondeur** ;
+  - IA sur un appareil qui n'est pas brické : **Volonté + Firewall + Profondeur** ;
+  - appareil brické : **Volonté + Profondeur**, et l'**indice d'appareil** s'ajoute à l'Essence à résister. Le livre dit que l'IA doit « également » résister à cette perte ; le système l'ajoute au surplus (lecture à confirmer par DjamZ).
+- Une case « dés en plus ou en moins » sert pour HELLO WORLD ! (+1 dé par niveau, _DT p. 153_) ou toute autre aide.
+- **Ce qui est appliqué** : 1 point d'Essence toujours perdu, plus 1 par point non résisté (l'Essence ne descend pas sous 0) ; 1 point de Profondeur perdu (jamais sous 1). La carte de résultat va au meneur et au joueur ou à la joueuse qui possède l'IA.
+- **Ce qui reste au meneur**, comme la carte le rappelle : retirer un programme avancé choisi au hasard (jamais réappris), donner un trait de Fragmentation si de l'Essence a été perdue (une fois par événement). À 0 d'Essence, l'IA est détruite.
+- **Griller la Chance pour fuir** : avant de résoudre, l'IA peut griller 1 point de Chance pour sauter sur une grille et échapper à la dissipation (elle perd quand même un programme avancé). Dans ce cas, le meneur ne résout pas la carte.
+
+Seul le meneur actif peut résoudre la carte, et une fois seulement : le bouton disparaît ensuite.
 
 ## Appareils
 
