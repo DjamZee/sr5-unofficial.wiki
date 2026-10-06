@@ -78,7 +78,7 @@ Ce sont des **données du Mégapack** (traits, dossier « Cristaux de Sang »). 
 - **Moniteurs** : −1 case au moniteur physique et au moniteur étourdissant **par cristal implanté**, 0 pour les maîtrises. Le livre ne chiffre pas ce que coûtent les implantations suivantes : arbitrage de DjamZ (2026-10-06).
 - **Vision Cristalline** : 15 Karma (la fiche disait 0). Elle n'offre plus de rang d'Observation astrale : elle donne seulement le droit d'en acquérir.
 - **Pas automatisé** :
-  - les armes des cristaux (mâchoire, lame, griffes, aiguilles) ;
+  - les armes des cristaux (lame, griffes, aiguilles) ; la mâchoire a son arme dans le Mégapack, à poser avec le trait _(en relecture, pas encore publiée)_ ;
   - le non-cumul de l'initiative de la Colonne vertébrale avec les autres bonus d'initiative ;
   - la perte des visions spéciales quand les deux yeux sont remplacés ;
   - le Drain +2 pendant la repousse d'un membre ;
