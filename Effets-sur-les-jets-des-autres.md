@@ -58,6 +58,8 @@ Réglage de monde **Effets portés par la cible ou par une zone** :
 réglage : « Neutre » et « Rien » ne masquent que les effets des personnages du MJ. Un joueur ne peut donc
 pas glisser un malus invisible dans les jets du MJ.
 
+Exception voulue : un effet qu'une joueuse **transmet à un PNJ** (un sort, par exemple), une fois que le MJ l'a confirmé, est porté par ce PNJ. Il suit donc le réglage comme les autres effets du MJ, et peut être masqué.
+
 ## Exemple : Rascal (à saisir par le MJ)
 
 « Rascal » n'est dans aucun livre : c'est un exemple de règle de table. Pour que les hackers qui visent
