@@ -90,10 +90,14 @@ Toutes les écritures (les jets de la cible, le transfert, les avertissements) s
 - les deux jetons sont toujours à portée ;
 - aucune des deux cartes n'a déjà servi.
 
+Une carte de voleur ne sert qu'une fois, et c'est le MJ qui le sait : le système cherche sa propre carte de Perception (ou son avis « pris la main dans le sac ») qui y répond. Le joueur ou la joueuse peut retoucher sa carte, effacer ses marques « déjà traitée » : le MJ refuse quand même d'y répondre une seconde fois _(après la djamz.10)_.
+
+Quand le réglage « le voleur choisit l'objet » est actif, l'objet nommé par la carte ne s'impose au MJ que si c'est un petit objet que le voleur pouvait choisir. Un objet plus grand (une carte retouchée) laisse le choix au MJ _(après la djamz.10)_.
+
 ## Limites connues
 
 - **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol. Elle ne peut plus annoncer plus de succès que la réserve d'Escamotage et la Chance de la fiche, et une carte au nom d'un voleur que son autrice ne joue pas est refusée.
 - **Une retouche sous le plafond ne se voit pas** _(limite acceptée : le MJ confirme)_. Un joueur ou une joueuse qui fait passer ses succès de 4 à 7, avec un plafond de 9, n'est pas détectée. Le texte de la carte garde le jet d'origine : le MJ peut le comparer au chiffre annoncé avant de confirmer.
-- **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, qu'elle peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. Le MJ voit la carte : c'est à lui de juger.
+- **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, que le joueur ou la joueuse peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. **Décision de DjamZ (06/10) : on s'en tient là, rien ne change au jeu** ; le MJ juge sur les dés affichés sur la carte.
 
 Voir aussi : [Token HUD et statuts](Token-HUD-et-statuts), [Stockage et rangement](Stockage-et-rangement), [Limites, Chance, complications](Limites-Chance-et-complications).

@@ -28,6 +28,10 @@ Tant qu'il est fermé, les autres joueurs et joueuses voient la fiche du contena
 
 Le système tient leurs droits au niveau **Limité** tant que c'est fermé. Les droits que le MJ leur accorde (y compris pendant le verrou) sont gardés de côté et appliqués à l'ouverture : donner **Propriétaire** aux joueurs et joueuses leur permet de piller une fois le contenant ouvert.
 
+Sur un contenant verrouillé, la fenêtre **Droits** de Foundry affiche les droits que le MJ veut donner, avec un rappel en tête : au-dessus de Limité, ils ne s'appliqueront qu'à l'ouverture. Un droit accordé là ne s'applique pas, même un instant, et un **Limité** que le MJ y choisit est bien le sien : il reste à l'ouverture _(après la djamz.10)_.
+
+Crocheter sans MJ connecté : un message dit qu'aucun MJ n'est là pour lancer le test, et rien ne change.
+
 ## Crocheter
 
 Bouton **Crocheter** (le personnage doit se tenir à côté, son jeton sélectionné). Le MJ lance le test, la carte part dans le chat.
@@ -73,9 +77,6 @@ Un objet rangé dans un contenant verrouillé ne peut pas être volé à la tire
 ## Limites connues
 
 - **Lecture par la console** : une personne qui tape des commandes dans la console de son navigateur peut lire le contenu d'un contenant verrouillé, car Foundry envoie toutes les données à tous les joueurs et joueuses. Les écritures (ouvrir, prendre, changer ses droits) sont bien refusées. Décision de DjamZ : on s'en tient là.
-- **Droit accordé pendant le verrou** : quand le MJ accorde un droit à un joueur ou une joueuse pendant le verrou, il existe une fenêtre de quelques millisecondes pendant laquelle ce droit s'applique, avant que le système le ramène à Limité.
-- **MJ qui met lui-même quelqu'un à Limité** pendant le verrou : le système ne le distingue pas de son propre blocage ; à l'ouverture, cette personne retrouve le droit qu'elle avait avant.
-- **Crocheter sans MJ connecté** : le crochetage passe par le MJ ; sans MJ, rien ne se passe et aucun avis ne s'affiche.
 - **Autocrocheteur qui remplace Serrurerie** : la réserve (indice + Agilité) ne tient pas compte des malus de blessure.
 
 Voir aussi [Stockage](Stockage-et-rangement).
