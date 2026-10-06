@@ -111,6 +111,23 @@ Sur chaque ligne de cyberware ou de bioware, un sélecteur de gamme. Le prix, la
 - **−1 Magie par implant GreyWare** est appliqué **automatiquement**, en plus de la perte due à l'Essence (ligne « GreyWare (BTB p. 142) » dans le détail de la Magie). Retirer l'implant rend le point. Cela vaut aussi pour un implant passé en GreyWare à la main sur la fiche.
 - **Le maximum de Magie n'est pas suivi par le système** : ce −1-là est à **reporter à la main**.
 
+### L'Essence de l'acheteur _(après la djamz.10)_
+
+L'Essence affichée sur chaque ligne, et celle du panier, est **celle que le corps de l'acheteur paiera** : la fiche et la boutique font le même calcul. Changer d'acheteur change les chiffres.
+
+| Qualité | Effet | Source |
+|---|---|---|
+| **Système sensible** | Coût en Essence du **cyberware doublé** (nanocybernétique comprise). Le **bioware est rejeté** : la caisse le refuse, et on ne peut pas non plus le glisser sur la fiche (message). | SR5 p. 89 |
+| **Biocompatibilité (cyberware)** ou **(bioware)** | Coût en Essence du type choisi **−10 %**, après la gamme, **arrondi au dixième inférieur** (un implant alphaware de 0,8 coûte 0,7). | Chrome Flesh p. 56 |
+
+Les deux qualités se cumulent : un cyberware de 2 en alphaware coûte 2,8 à un corps qui a les deux (3,2 × 0,9 = 2,88, arrondi à 2,8). Sans ces qualités, rien ne change (deux décimales, comme avant).
+
+**À 0 d'Essence, c'est la mort** (SR5 p. 54). La caisse refuse au joueur ou à la joueuse un achat qui ferait tomber l'Essence à 0 ou moins, en disant à combien elle tomberait. Le MJ reçoit une **confirmation** et peut passer outre.
+
+Les qualités des compendiums doivent porter leur effet (champ « Effets système », catégorie « Cas particulier ») : c'est le cas une fois les compendiums et le Mégapack mis à jour. Une qualité posée avant cette mise à jour se remplace par la nouvelle, ou se règle à la main dans ses effets.
+
+**Pas encore automatisés, en attente d'arbitrage** : l'Adapsine (Chrome Flesh p. 165), Prototype de transhumain (p. 57), la faille d'Essence (p. 74) et les lots d'augmentations (p. 96). Le MJ les applique à la main.
+
 ---
 
 ## Les vendeurs du MJ _(après la djamz.10)_
