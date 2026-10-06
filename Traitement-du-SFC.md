@@ -89,11 +89,54 @@ La protection de l'écho contre les complications : + (Grade de submersion ÷ 3)
 - Tout cela a été essayé en console joueur le 06/10.
 - **Limite acceptée**, comme pour toute carte chuchotée de Foundry : le contenu de la carte du MJ parvient à chaque client sans s'afficher, et peut donc se lire en console.
 
+## Le combat matriciel des Monades
+
+_(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
+
+Deux souches de SFC existent, et le livre laisse le MJ choisir _(Dark Terrors p. 91)_ : celle de **Lockdown** (Boston, _Lockdown p. 206_) et la souche **d'origine**, décrite par _Dark Terrors p. 88_. Le choix se fait **sur l'appareil « Défracté »** de la Monade, onglet de configuration, ligne **Souche du SFC**. Par défaut : **Lockdown**, c'est-à-dire le comportement qu'avait déjà le système. Arbitrage de DjamZ du 06/10 : deux Monades de souches différentes peuvent se croiser dans une même partie.
+
+**Souche Lockdown** (inchangée) : chaque attribut matriciel vaut l'attribut mental + le VN, et les dommages matriciels deviennent des dommages étourdissants, comme pour un technomancien.
+
+**Souche d'origine** : la Monade est traitée comme une IA sur un appareil local, son **essaim de nanites** _(Dark Terrors p. 88)_.
+
+- **Appareil** : Indice d'appareil = VN. Le livre lui donne les quatre attributs matriciels sans en dire la valeur : **chacun vaut le VN** (arbitrage de DjamZ du 06/10). Aucun emplacement de programme.
+- **Toujours en hot sim** (+2 aux actions matricielles), quel que soit le mode choisi sur la fiche.
+- **Initiative matricielle** = VN + Intuition + 4D6.
+- **Deux moniteurs**, affichés dans l'onglet Matrice :
+  - l'**essaim** : 8 + VN ÷ 2 ;
+  - le **Cœur** (son « code source ») : 8 + CEM ÷ 2, en plus des moniteurs physique et étourdissant de l'hôte.
+
+  Les deux sont arrondis au supérieur, comme pour une IA _(Data Trails p. 161)_.
+- **Résistance** aux dommages matriciels : **Volonté + Firewall**, pour les deux moniteurs.
+- **Où vont les dommages** : comme pour une IA, les dommages matriciels vont à l'**essaim**. Sur la carte de dommages, le MJ actif voit en plus un bouton **Au Cœur (N)**. Il confirme le nombre de cases, qui vont alors au Cœur au lieu de l'essaim. Arbitrage de DjamZ du 06/10.
+- Les dommages au Cœur donnent des **malus de blessure**, comme les dommages physiques et étourdissants (même palier, même réduction de cases). Arbitrage de DjamZ du 06/10.
+
+**Les deux souches** ajoutent leur **VN** à leur résistance contre **Formater un appareil**. Le livre le donne pour la souche d'origine, et l'encart p. 91 recommande de le garder pour Lockdown ; DjamZ l'a accepté le 06/10. Quand un formatage réussit, la carte de défense dit combien d'**actions complexes** il faut à la Monade pour réparer son secteur d'amorçage (autant que de succès nets du hacker). Elle rappelle aussi qu'un redémarrage avant cette réparation la détruit comme un surplus au Cœur. Ce dernier point reste au MJ.
+
+### Quand un moniteur se remplit
+
+Le MJ actif reçoit une carte chuchotée avec un bouton **Résoudre** :
+
+- **Cœur à 0** : la Monade est **dissipée**. Le MJ confirme le surplus de dommages et le système lance **Volonté + Firewall + CEM**, comme une IA avec sa Profondeur (arbitrage de DjamZ du 06/10). Le VN baisse de **1 + le surplus non résisté**. À VN 0, la Monade est détruite ; sinon sa personnalité **dort (10 − VN) heures**, au moins 1. Les personas connectées à l'essaim sont éjectées et subissent un choc d'éjection : la carte le rappelle, le MJ l'applique.
+- **Essaim à 0** (briqué) : la Monade est **détruite**. Après confirmation du MJ, chaque attribut mental de l'hôte (Logique, Intuition, Charisme, Volonté) perd **VN ÷ 4**, arrondi à l'inférieur, sans descendre sous 1, et le VN tombe à 0. Le système ne tient pas de maximum d'attribut propre à chaque personnage : le MJ note à la main la baisse des maximums. L'appareil « Défracté » reste sur la fiche.
+
+### Laissé au MJ
+
+Les deux tests de réparation _(Dark Terrors p. 88)_ :
+
+- le **Cœur** : test étendu Logiciels + CEM [VN], 1 jour, une case par succès ;
+- l'**essaim** : Matériel électronique, VN en bonus d'outils, et le VN perd 1 par case réparée.
+
+### Sécurité
+
+- Le bouton **Au Cœur** n'apparaît que chez le **MJ actif**, et seulement sur une carte écrite par un MJ ou par quelqu'un qui possède la Monade. Le nombre proposé vient de la carte : il ne dépasse jamais les dommages de l'attaque, et le MJ le confirme.
+- Les cartes de dissipation et de destruction ne sont crues que si un MJ les a écrites, et leurs boutons ne servent qu'au MJ actif. Le surplus n'est repris que s'il vient du bouton Au Cœur du MJ. Si le Cœur a été rempli par un joueur ou une joueuse, ou à la main, la carte le dit et le MJ saisit le surplus. Les réserves sont lues sur la fiche au moment du jet.
+
 ## Ce que le système ne fait pas
 
 - **La riposte de la Monade** : quand le traitement agit, elle tente de prendre le contrôle par un test de Contrôle _(Lockdown p. 203)_ et peut menacer de tuer son hôte (« Si je meurs, il meurt aussi » : 1 case de dommages physiques en excès par action complexe). Le MJ les joue à la main.
 - **Les nanoruches** infectées ne sont pas touchées par ces traitements. Le système les laisse intactes, mais il ne simule pas leur reconstitution du VN avec le temps _(Lockdown p. 204)_ : le MJ remonte le VN à la main.
-- **L'approche « logicielle »** (pirater l'esprit d'une Monade, _Dark Terrors p. 88_), le **test hebdomadaire de Résistance** et les **tests de Contrôle**, au minimum quotidiens _(Âmes Volées p. 199-200)_, viendront dans des lots suivants.
+- **L'approche « logicielle »** au-delà du combat matriciel décrit plus haut (lire les pensées, prendre les sens ou le contrôle moteur d'un défracté de Lockdown, _Lockdown p. 206_), le **test hebdomadaire de Résistance** et les **tests de Contrôle**, au minimum quotidiens _(Âmes Volées p. 199-200)_, viendront dans des lots suivants.
 - **Les survivants** (Page blanche, Amnésie, Flash-backs…) _(Dark Terrors p. 90-91)_ : défauts à poser à la main.
 
 ## Sécurité
