@@ -14,6 +14,12 @@ _Versé dans l'alpha, pas encore publié._
 
 - **Outils de contribution : délais des tests** _(en relecture, pas encore dans l'alpha ; Aristide, fix/outillage-tests)_ — rien ne change en jeu. Le délai des préparations de test revient à sa valeur d'avant : la vraie cause des tests de la boutique qui expiraient est corrigée, et six passes complètes sont vertes sans le délai de 180 s. Le test qui relit tous les modules du système reçoit son propre délai : il dépassait parfois 5 s sur une machine chargée. Voir [Contribuer](Contribuer#contribuer-au-code).
 
+### Corrections
+
+- **Véhicules et drones : la propulsion secondaire s'active enfin** _(en relecture, pas encore dans l'alpha ; Ambroise, fix/drones-tir-djamz12)_ — la case « propulsion secondaire activée » de la fiche se décochait d'elle-même à chaque calcul. Cochée, le véhicule prend désormais la Maniabilité, la Vitesse et l'Accélération du mode secondaire _(Rigger 5 p. 158)_, et Percuter lit la bonne locomotion (un rotor compte comme un aéronef à rotors, plus comme un véhicule terrestre). Désactiver la modification éteint le mode.
+- **Changer de mode de tir ou de dispersion avec un smartgun filaire : action gratuite** _(en relecture, pas encore dans l'alpha ; Ambroise)_ — le joueur ou la joueuse dont le personnage a un smartlink change le mode de tir ou la dispersion d'une arme équipée d'un smartgun en action gratuite, que l'arme soit reliée sans fil ou par câble _(Livre de base p. 165)_. Le sans-fil n'est plus exigé.
+- **Initiative : un attribut changé en combat compte tout de suite** _(en relecture, pas encore dans l'alpha ; Ambroise)_ — monter la Réaction ou l'Intuition d'un combattant sur sa fiche ajuste son score d'initiative aussitôt, au lieu d'attendre sa blessure suivante. Voir [Tracker d'initiative](Tracker-d-initiative).
+
 ---
 
 ## 13.0.0-djamz.11
