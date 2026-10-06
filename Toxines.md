@@ -26,7 +26,7 @@ _Après la djamz.10 (en relecture, pas encore dans le Mégapack publié)._
 
 Jusqu'ici, les toxines du Mégapack (dossier « Drogues, Médocs & Toxines > Toxines ») étaient rangées comme des **drogues** : on ne pouvait ni les déposer sur une arme ni lancer leur test de résistance. Elles sont maintenant des objets **Toxine**, avec vecteurs, rapidité, Puissance, pénétration, effets et type de dommages repris du livre :
 
-- Livre de base p. 411-412 : Gamma-scopolamine, gaz poivre, gaz lacrymogène, gaz vomitif, Narcojet, Neuro-Stun VIII, IX et X, Seven-7 ;
+- Livre de base p. 411-412 : Gamma-scopolamine, gaz poivre, gaz lacrymogène, gaz vomitif, Narcoject, Neuro-Stun VIII, IX et X, Seven-7 ;
 - Balles & Pansements p. 20 : Dread, Picrotoxine, Rétro, Rocuronium ;
 - Âmes Volées p. 191 : chloroforme, hydrate de chloral, extrait de nénuphars de Caldwell (normal et concentré) ;
 - Better Than Bad p. 141 : Blight ; Howling Shadows p. 187 : toxine du dard caudal du drake (Puissance = Magie) ; Hard Targets p. 133 : poudre zubembie.
@@ -45,7 +45,7 @@ Le compendium **[fr] Drogues** du module de compendiums gagne un dossier **Toxin
 
 - Hard Targets p. 192-194 : aconit, atropine, tétrodotoxine, venin d'aspic canis, venin d'Ekyelbenie, venin de naga, venin de novascorpion.
 
-Chaque valeur a été relue au livre. Trois écarts avec le Mégapack sont corrigés dans le compendium : le nom **Narcoject** (orthographe du livre de base, p. 411), l'**extrait concentré de nénuphars de Caldwell** à 12R et 1 000 ¥ (et non 10R et 600 ¥ : Âmes Volées p. 193), et la durée minimale d'une heure de l'extrait de Caldwell.
+Chaque valeur a été relue au livre. Trois écarts avec le Mégapack sont corrigés, dans le compendium comme dans le Mégapack (en relecture) : le nom **Narcoject** (orthographe du livre de base, p. 411), l'**extrait concentré de nénuphars de Caldwell** à 12R et 1 000 ¥ (et non 10R et 600 ¥ : Âmes Volées p. 193), et la durée minimale d'une heure de l'extrait de Caldwell.
 
 Les vitesses longues sont comptées en tours de combat de 3 secondes : venin d'aspic canis 20 tours (1 minute), venin de novascorpion 1 200 tours (1 heure). La tétrodotoxine agit en 1 tour par injection, en 10 minutes si on l'avale (écrit dans l'effet spécial). Le **venin de naga** a une Puissance égale à la Magie du naga qui l'a produit : elle vaut 0 dans le compendium, **à saisir avant usage**, comme son prix (Puissance × 100 ¥).
 
