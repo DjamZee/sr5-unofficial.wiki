@@ -12,6 +12,8 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Mégapack, toxines** _(en relecture, pas encore dans le Mégapack publié)_ — les toxines du dossier Toxines, celle du drake et la poudre zubembie (20 objets) deviennent des objets Toxine : elles se déposent sur une arme, ouvrent le test de résistance et respectent le masque à gaz. Gamma-scopolamine corrigée en Injection _(Livre de base p. 411)_. Voir [Toxines](Toxines#les-toxines-du-mégapack).
+
 - **Esprits : laisse, élémentaires, esprits sauvages, réputation, cristaux de sang** _(en relecture, pas encore dans l'alpha)_.
   - Index spirituel et Réputation astrale : malus aux tests d'Invocation, de Lien et de Bannissement, que le MJ peut décocher. Indice et Réputation sauvages. Le MJ seul les voit et les écrit.
   - Trait Élémentaire (attributs mentaux − Puissance ÷ 2, un service de plus) et élémentaliste hermétique.

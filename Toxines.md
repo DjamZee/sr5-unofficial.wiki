@@ -20,6 +20,21 @@ Un nouveau type d'objet, **Toxine**, se crée comme tout objet (onglet Objets, C
 
 Une toxine se range dans l'inventaire comme l'équipement, se stocke dans un contenant et se vend en boutique (rayon « Drogues et toxines »).
 
+## Les toxines du Mégapack
+
+_Après la djamz.10 (en relecture, pas encore dans le Mégapack publié)._
+
+Jusqu'ici, les toxines du Mégapack (dossier « Drogues, Médocs & Toxines > Toxines ») étaient rangées comme des **drogues** : on ne pouvait ni les déposer sur une arme ni lancer leur test de résistance. Elles sont maintenant des objets **Toxine**, avec vecteurs, rapidité, Puissance, pénétration, effets et type de dommages repris du livre :
+
+- Livre de base p. 411-412 : Gamma-scopolamine, gaz poivre, gaz lacrymogène, gaz vomitif, Narcojet, Neuro-Stun VIII, IX et X, Seven-7 ;
+- Balles & Pansements p. 20 : Dread, Picrotoxine, Rétro, Rocuronium ;
+- Âmes Volées p. 191 : chloroforme, hydrate de chloral, extrait de nénuphars de Caldwell (normal et concentré) ;
+- Better Than Bad p. 141 : Blight ; Howling Shadows p. 187 : toxine du dard caudal du drake (Puissance = Magie) ; Hard Targets p. 133 : poudre zubembie.
+
+Ce que le livre dit et que le système n'applique pas (Puissance selon le vecteur pour l'extrait de Caldwell, Puissance 15 pour l'hydrate de chloral mêlé à l'alcool, panique du Dread, durée du chloroforme) est écrit dans le champ **Effet spécial**, affiché sur la carte. Le Dread porte « Pénétration : 1 » dans le livre ; le champ n'accepte que 0 ou moins, il reste à 0.
+
+Les drogues et médicaments du même dossier (DMSO, Laël, Slab, solution saline, nutriments liquides) restent des drogues.
+
 ## Le bouton « Toxines du livre »
 
 En haut de l'onglet Objets, le MJ dispose d'un bouton **Toxines du livre**. Il crée, dans un dossier **Toxines**, les 23 toxines du livre de base et des créatures, prêtes à être copiées ou modifiées. Un nouveau clic ne crée que celles qui manquent, jamais de doublon.
