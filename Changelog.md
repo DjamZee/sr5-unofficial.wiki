@@ -97,6 +97,8 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Sorts maintenus : dissipation et fin du sort** _(en relecture, pas encore dans l'alpha)_ — un sort (ou forme complexe, pouvoir, pouvoir d'adepte) qui avait posé un effet sur une cible plantait à la dissipation, partielle ou totale, et à la fin volontaire du sort : l'effet restait sur la cible. Corrigé. Les sorts enregistrés avant ce correctif ont perdu le lien vers leurs effets : si un effet reste sur une cible après la fin d'un tel sort, le MJ le retire à la main (une seule fois, le lien se refait au prochain lancement).
+
 - **Données : Soins, Peau en granit** _(en relecture, pas encore dans les compendiums ni dans le Mégapack publiés)_.
   - **Soins** est un sort de **Mana**, et non plus Physique _(Livre de base p. 291)_. Corrigé dans le compendium et dans les 22 personnages du Mégapack qui le connaissent.
   - **Peau en granit** (Mégapack) : Armure +4, qui fonctionne comme une Armure renforcée. Au test de résistance aux dommages, ces 4 points ne donnent plus de dés : il ne reste que les **2 succès automatiques** _(Run Faster p. 80)_. Avant, on avait les 4 dés en plus des 2 succès.
