@@ -108,6 +108,14 @@ La carte d'un tirage porte, sous les résultats, une ligne par chose à remettre
 le **matériel** et l'**argent**. Chacune a son bouton, et chacune se dépense
 séparément — donner le matériel laisse l'argent à verser.
 
+**Carte tirée par un joueur ou une joueuse** _(depuis la djamz.11)_ : ce que la carte donne est lu dans ses données, que
+son auteur ou son autrice peut écrire, et la carte n'affiche que le nombre d'objets. Sur une
+carte qu'aucun MJ n'a écrite, **Donner** et **Verser** affichent donc d'abord
+au MJ la somme et chaque objet (nom, quantité, origine) ; s'il refuse, rien
+n'est remis et le bouton reste à cliquer. Si la carte est modifiée pendant que
+le MJ la lit, rien n'est remis non plus, et un avertissement le dit : on ne
+remet que ce qui a été montré. Les tirages du MJ partent comme avant.
+
 ### Le matériel
 
 Le bouton **Donner** copie sur le personnage sélectionné tout ce que le tirage
@@ -133,7 +141,7 @@ Ce qu'il faut savoir avant de cliquer :
 
 - **Sélectionnez les jetons** de ceux qui touchent, puis cliquez. Un seul
   personnage sélectionné reçoit tout.
-- **Le bouton est au MJ.** Vos joueurs voient le montant sur la carte, mais pas
+- **Le bouton est au MJ.** Vos joueurs et joueuses voient le montant sur la carte, mais pas
   le bouton : distribuer le butin vous revient.
 - **Seuls les personnages joueurs peuvent recevoir.** Un figurant n'a pas de
   bourse : le sélectionner donne un avertissement, et rien n'est versé.

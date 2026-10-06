@@ -76,6 +76,8 @@ La carte de chat propose ensuite un bouton **Soigner N cases** : cliquez, les ca
 - Si vous **ciblez** le blessé avant le jet, la carte affiche directement le bon nombre : « Soigner 2 cases de dommages (armure complète : effets divisés par deux) ».
 - Si vous le **sélectionnez** seulement au moment du clic, la carte garde le nombre plein, mais le soin appliqué est divisé et une notification le dit.
 
+Dans les compendiums français et le Mégapack _(une fois leur mise à jour installée)_, la case est déjà cochée sur l'armure corporelle intégrale _(Livre de base, p. 439)_ et sur les armures de même sorte : armures militaires renforcées, armures de sécurité, SWAT, anti-émeutes, scaphandres, combinaisons de plongée, de froid et de pompier, tenue désert, combinaison Mitsuhama EE _(Run & Gun, p. 84-98)_, combinaison caméléon _(Livre de base, p. 439)_ ; dans le Mégapack, aussi la Bug Stomper et le BASES _(Street Lethal)_, la Catsuit _(Cutting Aces)_, le PED Mk III _(Gun Heaven 3)_, les vêtements pneumatiques antichocs _(Balles et Pansements)_ et les exemplaires déjà portés par ses personnages. Les casques ne sont pas cochés. Liste arrêtée par DjamZ. Une armure posée sur une fiche avant la mise à jour garde sa case décochée : cochez-la à la main.
+
 Les cases ajoutées par un échec critique ne sont pas divisées.
 
 Un échec est annoncé comme tel — les premiers soins ne se retentent pas indéfiniment sur la même blessure.
@@ -93,6 +95,27 @@ La compétence **Médecine** utilise le même dialogue de conditions. La guéris
 Une carte de guérison physique tirée **pendant** l'étourdissement reste valable une fois l'étourdissant guéri : son bouton fonctionne de nouveau. Le meneur peut toujours demander de relancer.
 
 > **Depuis la djamz.8.** Avant cela, la guérison physique ne tenait aucun compte de l'étourdissant.
+
+### Soins sous le feu ennemi (Balles et Pansements) _(depuis la djamz.11)_
+
+Deux règles optionnelles de _Balles et Pansements_, chacune un réglage de monde **décoché par défaut** : décochées, rien de ce qui suit n'existe et le livre de base s'applique.
+
+**Soins sous le feu ennemi** _(Balles et Pansements p. 14-16)_ :
+
+- **Les blessures graves s'aggravent.** Une attaque qui inflige **5 cases physiques ou plus** (après la résistance) fait saigner le personnage : sa blessure s'aggrave d'**une case tous les (Constitution) tours de combat**, jusqu'à sa stabilisation, et continue dans le surplus jusqu'à la mort. Une seule aggravation par patient, même avec plusieurs blessures. Le meneur reçoit une carte chuchotée « saigne : +1 case » et **applique lui-même chaque case** ; rien ne bouge sans son clic. Hors combat, rien d'automatique : le meneur arbitre.
+- **Le dialogue des Premiers soins** demande le **Soin** : *Traitement*, *Stabilisation* ou *Diagnostic*. Celui de la Médecine propose le diagnostic. Ciblez le patient.
+- **Stabilisation** : Premiers soins + Logique [Mentale], test étendu (le dialogue le coche, un jet par tour de combat). Seuil : les cases physiques et le surplus du patient qui saigne ; pour un patient qui ne saigne pas, **un seul test** au seuil de la somme des deux moniteurs (la VO l'emporte sur la VF, qui demande un test par moniteur). Réussi, le meneur clique **Stabiliser** : l'aggravation s'arrête, aucune case n'est soignée, et chaque succès en trop baisse les malus de blessure de 1 pendant (Premiers soins du médecin) heures de jeu. Le médecin peut continuer le test pour les baisser davantage.
+- **Diagnostic** : la carte donne les succès, le meneur choisit le seuil (table p. 15, proposée selon les cases du patient). Le bonus (+2, +1 sur complication, −2 sur échec critique) va au **prochain** test de stabilisation ou de traitement de ce patient, quand on choisit le Soin dans le dialogue.
+- **Traitement** : comme au livre de base, mais un patient **déjà stabilisé** guérit **2 cases par succès net**, plafonné au plus haut entre Premiers soins et l'indice du médikit. Un traitement réussi hors du surplus stabilise aussi le patient qui saigne (bouton du meneur).
+- **Sort Stabilisation** : son Drain vaut (cases d'aggravation + surplus) / 2, arrondi au supérieur, minimum 2 (règle de la VO, absente de la VF). Les cases subies pendant le maintien ne s'y ajoutent pas d'elles-mêmes. Réussi sur un patient ciblé qui saigne ou est dans le surplus, avec une Puissance au moins égale à ses cases d'aggravation et de surplus _(p. 15)_, sa carte offre au meneur **Stabiliser**.
+- **Sort Soins** : réussi sur un patient qui saigne, hors du surplus, il le stabilise d'office _(p. 16)_ : même bouton du meneur. Le meneur revérifie la condition au clic (Puissance plafonnée au double de la Magie du lanceur).
+- **Ce que le meneur applique, il le recompte** : la réduction des malus vient des succès de la carte bornés par les dés lancés, et du seuil du patient au moment du clic ; le bouton et la confirmation affichent le même chiffre. Une fois appliqué, le bouton devient « … : fait ».
+
+**Médikits avancés** _(Balles et Pansements p. 16-19)_ : l'indice du médikit est un bonus de dés (et toujours de Limite) ; ses **fournitures** sont ses charges, une de moins par patient soigné ou stabilisé ; vide, il garde son bonus mais le −3 « sans fournitures » revient. Le meneur corrige les charges sur l'objet.
+
+Les compteurs (saignement, stabilisation, diagnostic) vivent dans un registre que **seul le meneur actif** écrit ; un joueur ou une joueuse qui clique un bouton du meneur reçoit un avertissement et rien ne change.
+
+Non automatisé : drogues et équipement des p. 19-23 (Cryo, HémoSynth, HoméoStatiX…), traits Guérisseur doué et Torturé, pose du médikit en test, matériel improvisé, amélioration de médikit, contrôle à distance.
 
 ---
 

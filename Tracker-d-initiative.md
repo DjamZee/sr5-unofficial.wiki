@@ -42,11 +42,15 @@ Quelques coûts à connaître :
 - **Basculer le wifi** d'un appareil est une **action gratuite** _(p. 165)_. Avec le réglage de monde qui exige une IND, il ne l'est que si la case **Relié par IND** du personnage est cochée, une action simple sinon _(p. 167)_.
 - **Redémarrer** son appareil depuis le bouton de la fiche coûte une action complexe. Un redémarrage imposé par une CI n'en coûte aucune.
 - **Résister** à un test opposé n'est pas une action et ne dépense rien.
+- **Courir** coûte une action gratuite par passe où l'on court _(p. 164)_ : voir [Course](Course#laction-gratuite--courir-). _Depuis la djamz.11._
+- **Hors combat, rien n'est décompté.** Activer ou désactiver un focus, charger un programme, basculer un wifi (fiche ou drone), échanger deux attributs matriciels ou redémarrer son appareil ne touche plus aux compteurs hors combat : ils ne descendent plus à −1, −2 avant le combat. _Depuis la djamz.11._
 - **Un test de compétence hors de sa phase** (une Perception demandée par le meneur pendant le tour d'un autre) est une réaction : il ne coûte aucune action, n'avertit pas et n'est jamais bloqué. Dans sa propre phase, il reste une action complexe _(p. 164)_.
 
 **Hors de sa phase, ou à 0 et moins.** Une action simple ou complexe se joue dans sa propre phase _(p. 164)_, et un score d'initiative de 0 ou moins ne laisse qu'une action gratuite _(p. 162)_. Le système l'avertit par une notification, y compris pour le meneur qui joue un PNJ, mais l'action passe. Avec le réglage **Bloquer une action qu'on n'a plus** coché, une action simple ou complexe à 0 ou moins est refusée ; hors de sa phase, il n'y a qu'un avertissement.
 
 **Une action qu'on n'a plus.** Par défaut, elle passe quand même : c'est au meneur de faire respecter le décompte. Le réglage de monde **Bloquer une action qu'on n'a plus** la refuse avec un avertissement, sans rien dépenser. Voir [Réglages du système](Reglages-du-systeme).
+
+**PNJ à jetons non liés : jouez depuis le jeton.** La fiche ouverte depuis la liste des acteurs est celle de l'acteur de base, qui n'est aucun de ses jetons : ses jets ne décomptent plus d'actions et ne touchent plus à l'initiative. Avant, ils prenaient celles du premier jeton du combat. Ouvrez la fiche par un double clic sur le jeton. _(Depuis la djamz.11.)_
 
 **Remettre ses actions à neuf** : dans le menu du clic droit sur un combattant, le meneur peut lui rendre toutes ses actions (gratuite, simples, complexe), comme au début d'une passe. Seul le meneur peut le faire.
 
@@ -62,11 +66,15 @@ Certains choix ne coûtent pas une action mais des **points d'initiative**, et l
 | Défense active | selon la défense choisie |
 | Action d'interruption | selon l'action — le plus souvent −5, mais −10 pour certaines |
 
-**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10.
+**Défense totale et défense active se paient ensemble** : l'initiative doit dépasser leur coût **cumulé** _(p. 170)_. Un personnage à 12 ne peut plus prendre la défense totale puis une parade. « Dépasser » veut dire strictement plus : la défense totale seule demande 11 ou plus (à 10 pile, elle est refusée), et avec une esquive, un blocage ou une parade, 16 ou plus _(p. 170 ; p. 192, Blackfeather passe de 11 à 1)_. Cocher **Défense totale** dans le dialogue de défense applique bien l'effet et ses −10.
 
 Une action d'interruption sert à agir **hors de son tour**, pour couper la manœuvre de quelqu'un d'autre. Le système refuse le choix quand le score d'initiative ne suffit pas à en payer le prix, et il dit lequel des deux chiffres manque. Deux interruptions jouées d'un même geste se paient chacune : leurs coûts s'additionnent _(p. 170)_.
 
 Le cas des −10 est celui des hackers : une **mark Watchdog** permet de lancer **Détraquer** ou **Popup** en pleine action d'un adversaire, ce qui coûte 10 points d'initiative au lieu des 5 habituels _(Kill Code, p. 45)_. Voir plus bas.
+
+**Les blessures baissent l'initiative, une fois par blessure.** Dès qu'un personnage est blessé, son modificateur de blessure s'applique à son score d'initiative _(p. 162 et 171)_ ; le tracker l'enlève aussitôt, et le rend quand la blessure guérit. Pour un PNJ à jetons non liés, chaque jeton a ses propres blessures : modifier l'acteur de base ne touche à l'initiative d'aucun jeton, sauf si ce changement modifie réellement l'initiative du jeton (une Réaction augmentée, par exemple, est reportée à la mise à jour suivante de l'acteur qui touche ses moniteurs). Quand deux MJ sont connectés, seul le MJ actif retire ou rend ce malus, pour qu'il ne compte pas deux fois. _(Depuis la djamz.11. À la djamz.10, chaque mise à jour de l'acteur de base ajoutait 1 point au premier jeton blessé.)_
+
+**Les autres malus d'un jeton non lié restent sur ce jeton.** Défense totale ou active, tir ciblé, peur, électricité, anticoagulant, acide ou CI Shocker : le malus est retiré au jeton concerné, et à lui seul. _(Depuis la djamz.11.)_
 
 ---
 

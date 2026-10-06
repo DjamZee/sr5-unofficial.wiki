@@ -37,7 +37,9 @@ Quelques repères utiles avant de se lancer :
 
 - `modules/` — le code du système ; `templates/` — les fiches et dialogues ; `lang/` — les textes ; `scripts/` — les outils de vérification ;
 - les blocs de la fiche sont déclarés dans un **registre** unique, et leur disposition par défaut dans un fichier séparé : ajouter un bloc, c'est les toucher tous les deux ;
-- les valeurs chiffrées d'une règle sont des **réglages de monde** quand une table peut vouloir les changer, pas des constantes.
+- les valeurs chiffrées d'une règle sont des **réglages de monde** quand une table peut vouloir les changer, pas des constantes ;
+- les tests vivent dans `tests/`, le seul dossier que lit vitest : un fichier `*.test.js` posé ailleurs fait échouer la suite. `npm run check` passe les six contrôles et, quand l'un échoue, affiche sa sortie puis son code de sortie ;
+- une page citée en commentaire est la **page imprimée** du livre ; la vérifier avant de l'écrire.
 
 ## Contribuer au wiki
 

@@ -29,7 +29,7 @@ Le nombre de succès, et le cas échéant la mention **(Complication)** ou **(É
 
 ## Les boutons
 
-### Pour le propriétaire du jet
+### Pour le ou la propriétaire du jet
 
 | Bouton | Effet |
 |---|---|
@@ -46,6 +46,12 @@ Les deux boutons de Chance n'apparaissent que si le personnage en a encore.
 C'est le cœur du système : une attaque pose sur la carte le bouton de **défense** de la cible, la défense pose le bouton de **résistance aux dégâts**, et ainsi de suite jusqu'au bout de l'échange.
 
 Selon le cas, la carte propose de résister à une attaque de contact ou à distance, au combat astral, à un sort, à une forme complexe, à une attaque matricielle ou de CI, à une percussion, à un toxique, à une décompilation, à une bannissement — ou d'encaisser le **Drain** ou la **Fatigue**.
+
+**Un personnage à plusieurs propriétaires** _(depuis la djamz.11)_ : quand deux joueurs ou joueuses qui partagent un personnage cliquent en même temps sur **Encaisser**, le meneur actif garde le bouton pour le premier clic. L'autre est prévenu qu'il est déjà pris, et une seule carte d'encaissement sort. Si la première personne ferme la fenêtre sans lancer, le bouton se libère au bout d'une minute. Le meneur, lui, n'est jamais bloqué. Le bouton « Encaisser » d'une grenade n'est pas concerné : chaque personne prise dans le souffle encaisse avec son propre personnage. Sans meneur connecté, le bouton marche comme avant.
+
+**Une seule défense par cible et par attaque** _(depuis la djamz.11 ; arbitrage de DjamZ du 06/10)_ : le bouton **Se défendre** reste sur la carte pour chaque cible de l'attaque, mais une cible qui s'est déjà défendue ne peut plus relancer sa défense contre la même attaque ; le joueur ou la joueuse en est prévenu par un message. Le meneur actif tient le registre des défenses et est averti, en privé, si une seconde défense apparaît quand même. Le MJ actif peut **rouvrir** une défense : en cliquant lui-même sur **Se défendre** pour cette cible, il se voit proposer de la relancer (un autre MJ connecté est renvoyé vers le MJ actif).
+
+**Une arme sans type de dommages** _(depuis la djamz.11)_ : si une arme a été saisie sans « Physique » ni « Étourdissant », la fenêtre de l'attaque demande le type de dommages. La carte n'affiche donc plus « VD : 4undefined », et les dommages vont bien dans un moniteur _(SR5 p. 171)_.
 
 D'autres boutons **appliquent** un résultat : poser un effet sur la cible ou sur un objet, appliquer les dégâts, déclencher l'effet d'une attaque ciblée (peur, sonné, chancelant, nauséeux, renversé), ou lancer le jet social qui découle d'une intimidation, d'un baratin, d'une négociation.
 
@@ -69,8 +75,9 @@ Un générateur qui enchaîne plusieurs sous-tables — un contact, un bâtiment
 
 ## Bon à savoir
 
-- Les boutons sont **réservés** : celui d'une défense n'est cliquable que par le propriétaire de la cible, celui du jet par son auteur. Le MJ peut tout.
+- Les boutons sont **réservés** : celui d'une défense n'est cliquable que par le ou la propriétaire de la cible, celui du jet par son auteur ou son autrice. Le MJ peut tout.
 - Un bouton déjà utilisé ne se rejoue pas : l'enchaînement reste lisible.
+- Une demande qui passe par le meneur (des dommages sur un personnage qui n'est pas le sien, des soins…) et que le meneur n'a pas traitée avant de se déconnecter est perdue : le joueur ou la joueuse en est prévenu et clique de nouveau _(depuis la djamz.11)_.
 - Le **mode de jet** de Foundry (public, privé, aveugle) est respecté.
 
 ---

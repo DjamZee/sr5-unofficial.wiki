@@ -14,7 +14,7 @@ Les versions `13.0.0-alpha.x` sont les jalons de ce portage.
 - système d'**effets** permettant de modifier acteurs et objets depuis n'importe quel Item ;
 - séquence de **combat** automatisée : tracker d'initiative avec passes et rounds, portée, mode de tir, dispersion, recul cumulé, défense cumulée, défenses actives, attaques ciblées ;
 - **magie** : lancer un sort, invoquer, créer une préparation, dépenser des réactifs, gérer le Drain et les effets ;
-- **Matrice** : marques, dégâts matriciels, biofeedback, dumpshock, compilation de sprites, formes complexes, score de Surveillance ;
+- **Matrice** : marques, dégâts matriciels, biofeedback, choc d'éjection, compilation de sprites, formes complexes, score de Surveillance ;
 - **rigging** : drones et véhicules, modifications, autosofts ;
 - **compagnons** : invoquer un esprit, compiler un sprite, lancer un drone, s'en servir comme acteur puis le ranger ;
 - **aide contextuelle** détaillant chaque calcul ;

@@ -16,7 +16,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 | Vous êtes… | Commencez par |
 |---|---|
 | Nouveau sur le système | [Installation et mise à jour](Installation-et-mise-a-jour) puis [Premiers pas MJ](Premiers-pas-MJ) |
-| Joueur | [Fiche de personnage](Fiche-de-personnage) et [Anatomie d'un jet](Anatomie-d-un-jet) |
+| Joueur ou joueuse | [Fiche de personnage](Fiche-de-personnage) et [Anatomie d'un jet](Anatomie-d-un-jet) |
 | Meneur de jeu | [Outils du MJ](Outils-du-MJ) et [Tracker d'initiative](Tracker-d-initiative) |
 | Créateur de contenu | [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) |
 
@@ -29,6 +29,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 - [Réglages du système](Reglages-du-systeme)
 - [Premiers pas MJ](Premiers-pas-MJ)
 - [FAQ et problèmes courants](FAQ)
+- [Limites connues](Limites-connues) — ce que le système ne fait pas (encore), et comment le MJ s'en charge à la main
 
 ### 2. Les acteurs
 - [Fiche de personnage](Fiche-de-personnage) — le PJ et ses onglets

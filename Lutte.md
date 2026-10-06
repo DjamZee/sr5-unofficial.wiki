@@ -20,7 +20,7 @@ Chaque lutteur porte un statut lié à l'autre :
 | Maîtrise _(Livre de base, p. 195)_ | Maîtrise un adversaire | Immobilisé |
 | Saisie _(Run & Gun, p. 133)_ | Saisit un adversaire | Saisi |
 
-La **prise** vaut les succès excédentaires du test qui l'a posée : c'est le seuil de l'Évasion. Une **carte de chat** l'annonce à chaque changement ; ses boutons ne sont visibles que du meneur et du propriétaire de celui qui tient. Un bouton d'une carte ancienne est refusé avec un message si la prise a changé entre-temps.
+La **prise** vaut les succès excédentaires du test qui l'a posée : c'est le seuil de l'Évasion. Une **carte de chat** l'annonce à chaque changement ; ses boutons ne sont visibles que du meneur et du ou de la propriétaire de celui qui tient. Un bouton d'une carte ancienne est refusé avec un message si la prise a changé entre-temps.
 
 La prise se défait toute seule quand l'un des deux est inconscient ou mort, à la fin du combat, ou quand le jeton disparaît (pour un personnage lié présent sur plusieurs scènes, quand son dernier jeton disparaît).
 
@@ -55,7 +55,7 @@ Le test d'Évasion du bloc Arts martiaux (**Combat à mains nues + Force [Physiq
 ## Le renversement de situation et la Contre-prise
 
 - **Renversement de situation** : le personnage tenu, s'il a la technique, se voit proposer le renversement contre celui qui le tient, en mêlée. Celui qui tient se défend avec la position avantageuse (+2). En cas de réussite, la carte de défense propose **Renverser la situation** : les rôles s'échangent dans une prise du même type _(Run & Gun, p. 126)_. Le renversement n'inflige pas de dommages.
-- **Contre-prise** : après une évasion réussie avec la technique, la carte propose **les deux choix**, « se libérer » ou « renverser la situation » _(Run & Gun, p. 148-149 : l'évasion « peut » compter comme un renversement)_. Le joueur ou le meneur choisit.
+- **Contre-prise** : après une évasion réussie avec la technique, la carte propose **les deux choix**, « se libérer » ou « renverser la situation » _(Run & Gun, p. 148-149 : l'évasion « peut » compter comme un renversement)_. Le joueur ou la joueuse, ou le meneur, choisit.
 
 **Ces deux techniques demandent le Mégapack.** Le compendium officiel du système n'en a pas d'automatisée : ce sont les objets **« Attaque ciblée (renversement de situation) »** et **« Contre-prise »** du Mégapack (dossier Personnages > Arts martiaux) qui les activent.
 

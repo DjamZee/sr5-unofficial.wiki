@@ -10,16 +10,21 @@
 - [Fiche de personnage](Fiche-de-personnage)
 - [Grunt](Grunt)
 - [Condition et guérison](Moniteurs-de-condition)
+- [Plafond des augmentations](Plafond-des-augmentations-et-rechargement)
 
 **Objets**
 - [Panorama des objets](Panorama-des-objets)
 - [Stockage](Stockage-et-rangement)
+  - [Verrou des contenants](Verrou-des-contenants)
 - [Argent et créditubes](Argent-et-creditubes)
 - [Ajouter un effet](Ajouter-un-effet-via-un-Item)
+  - [Effets circonstanciels](Effets-circonstanciels)
+  - [Effets sur les jets des autres](Effets-sur-les-jets-des-autres)
 
 **Jets de dés**
 - [Anatomie d'un jet](Anatomie-d-un-jet)
 - [Modificateurs](Modificateurs-de-jet)
+- [Attribut du jet](Attribut-du-jet)
 - [Limites, Chance, complications](Limites-Chance-et-complications)
 - [Messages de chat](Messages-de-chat)
 
@@ -29,6 +34,10 @@
 - [Portées et couvert](Portees-couvert-environnement)
 - [Arts martiaux](Arts-martiaux)
 - [Lutte](Lutte)
+- [Toxines](Toxines)
+- [Infectés](Infectes)
+- [Traitement du SFC](Traitement-du-SFC)
+- [Vol à la tire](Vol-a-la-tire)
 
 **Matrice**
 - [IA, appareils et véhicules](Matrice-IA-et-appareils)
@@ -36,13 +45,19 @@
 **Magie et Résonance**
 - [Façonnage de sorts](Faconnage-de-sorts)
 - [Types d'esprit](Types-d-esprit-personnalises)
+- [Mentors, métamagies, maîtrises](Mentors-metamagies-et-maitrises)
+- [Esprits : laisse et réputation](Esprits-laisse-et-reputation)
+- [Monde astral](Monde-astral)
+- [Réactifs](Reactifs)
 - [Rituels](Rituels)
 - [Sorts de zone et contresort](Sorts-de-zone-et-contresort)
 
 **Outils du MJ**
 - [Vue d'ensemble](Outils-du-MJ)
+- [Calendrier](Calendrier)
 - [Compendiums](Navigateur-de-compendiums)
 - [Boutique et fourgue](Boutique-et-fourgue)
+- [Factions](Factions)
 - [Tables aléatoires](Tables-aleatoires)
 - [Scènes](Configuration-de-scene)
 - [Types de vision](Types-de-vision)
@@ -54,6 +69,7 @@
 **Personnalisation**
 - [Module de contenu](Creer-un-module-de-contenu)
 - [Thèmes](Themes-et-apparence)
+- [Barres, moniteurs, fenêtres](Barres-moniteurs-et-fenetres)
 - [Traductions](Traductions)
 
 **Projet**

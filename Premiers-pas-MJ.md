@@ -20,7 +20,7 @@ Ouvrez le [navigateur de compendiums](Navigateur-de-compendiums) pour vérifier 
 
 ## 3. Créer les personnages
 
-Un acteur de type **Personnage** par joueur, assigné à son utilisateur (clic droit sur l'acteur → **Configurer l'accès**, puis dans la configuration de l'utilisateur, lui donner ce personnage).
+Un acteur de type **Personnage** par joueur ou joueuse, assigné à son utilisateur (clic droit sur l'acteur → **Configurer l'accès**, puis dans la configuration de l'utilisateur, lui donner ce personnage).
 
 Pendant la création, activez le **mode création** du navigateur de compendiums : l'équipement est ajouté sans être débité, puisqu'il est déjà payé par le budget de départ. **Pensez à le rebasculer une fois la création finie.**
 

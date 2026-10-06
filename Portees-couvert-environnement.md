@@ -80,7 +80,7 @@ Un troll ajoute son allonge naturelle de +1 à celle de son arme _(p. 187)_ : av
 
 **La portée de mêlée suit donc l'échelle de la carte.** Sur une scène à 1,5 m par case, un couteau porte à 1,5 m ; sur une carte de ville à 20 m par case, il porterait à 20 m. Si vos scènes ont de grandes cases, la mêlée devient généreuse — c'est le prix d'une règle qui marche sur toutes les échelles.
 
-Au-delà, le message **« La cible est trop éloignée »** s'affiche et le jet ne part pas.
+Au-delà, un **avertissement** orange **« La cible est trop éloignée »** s'affiche et le jet ne part pas. _(Depuis la djamz.11 : c'était une simple information, fugace, qu'on prenait pour une panne du bouton.)_
 
 ---
 
@@ -143,6 +143,8 @@ Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celle
 
 **Sorts de zone indirects** — ils se lancent avec un seuil de 3 et dévient comme une grenade quand le seuil est manqué : voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort). _(depuis la djamz.9)_
 
+**Sorts de combat indirects et environnement** — ni leur lancement ni la défense contre eux ne subissent les modificateurs d'environnement (visibilité, lumière, vent) : seule compte la ligne de tir dégagée. Le livre est muet ; c'est la décision de DjamZ (06/10), et le comportement de l'alpha.
+
 **Le rayon du gabarit est celui du livre**, exprimé en mètres : le rayon de souffle de la grenade, ou la Puissance du sort pour un sort de zone _(p. 282)_. Il est dessiné à la bonne taille quelle que soit l'unité de votre scène.
 
 **Et une grenade qui rate son point de chute dévie du nombre de mètres que la table de déviation donne** _(p. 183)_ — pas d'autant de cases. Sur une grille à 1,5 m, une déviation de 3 mètres déplace le gabarit de deux cases.
@@ -156,8 +158,12 @@ Le bouton **Déviation** de la carte d'attaque déplace le gabarit **du tir en c
 - **La distance** : 1D6 mètres pour une grenade standard, 2D6 pour une grenade aérodynamique, **3D6 pour une grenade tirée au lance-grenades**, moins les succès du lanceur _(p. 183)_.
 - **La direction** se tire au **2D6** sur le diagramme du livre, orienté selon la **ligne de tir** (du tireur vers le point visé) : un 7 part au-delà de la cible, un 2 ou un 12 revient vers le tireur, les autres résultats s'écartent de part et d'autre.
 - Le lance-grenades a son bouton Déviation, et pas de bouton « Se défendre » : on ne se défend pas d'un souffle, on l'encaisse.
+- **Sur la grille**, la distance de déviation se compte avec la règle de mesure de la scène. Sur une scène à 1,5 m par case, en diagonales « équidistantes », une diagonale compte pour une case entière. Vérifié en jeu : la règle de Foundry retrouve la distance tirée, et la direction suit le diagramme. Par exemple, 5 m en diagonale arrière font 5 m à la règle, mais 7 m à vol d'oiseau.
 - Seul **celui qui a posé le gabarit**, ou le meneur, peut le dévier ou le retirer : les autres sont prévenus et le bouton reste sur la carte.
 - Si le gabarit a été retiré, l'encaissement du souffle est refusé avec un avertissement : sans gabarit, il n'y a plus de point d'où mesurer la distance. Replacez-le, ou réglez les dommages à la main.
+- **Une carte d'attaque plus ancienne que le suivi des gabarits** (tirée avant la djamz.8) ne sait pas quel cercle est le sien. Elle ne déplace donc plus le gabarit le plus récent de la même grenade : elle prévient, et ne lance aucun dé. Faites la déviation à la main. _(Depuis la djamz.11.)_
+- **À 0 succès**, la grenade dévie de toute la distance tirée _(p. 183)_. Un sort indirect de zone à 0 succès, lui, échoue et ne part pas : c'est un arbitrage de DjamZ du 04/10.
+- **Une cible hors du souffle** (les dommages tombent à 0 avec la distance, _p. 184_) n'a rien à encaisser : le bouton prévient « cible trop éloignée » et n'ouvre pas de fenêtre.
 
 > **Depuis la djamz.8.** Avant cela, la direction se tirait au 1D8 sur une rose des vents fixe, le lance-grenades déviait de 1D6, et après deux lancers c'était le premier cercle qui déviait.
 

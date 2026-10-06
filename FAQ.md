@@ -25,7 +25,7 @@ Non. La branche actuelle exige **Foundry v13**. Mettez d'abord Foundry à jour �
 Trois causes, dans l'ordre de fréquence :
 
 1. le **module de contenu** n'est pas installé, ou pas activé dans ce monde ;
-2. les compendiums sont **verrouillés** pour votre rôle : un joueur ne voit que ce que le MJ a débloqué ;
+2. les compendiums sont **verrouillés** pour votre rôle : un joueur ou une joueuse ne voit que ce que le MJ a débloqué ;
 3. vous filtrez sur un type qui n'existe pas dans vos paquets — décochez les filtres.
 
 ---

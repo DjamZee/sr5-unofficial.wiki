@@ -82,6 +82,37 @@ Créez un objet depuis la barre latérale **Objets**, depuis le **+** d'un bloc 
 
 > Un objet d'**équipement** peut en plus être marqué **créditube certifié** : il porte alors une somme, qui voyage avec lui d'une fiche à l'autre. Voir [Argent et créditubes](Argent-et-creditubes).
 
+## Les drogues
+
+Une drogue passe par trois états, affichés par une seule pastille sur sa ligne, onglet Équipement, colonne « équipé » _(depuis la djamz.11)_ :
+
+- **pas prise** (feuille grise) : un clic la prend. La quantité baisse, la durée de l'effet est tirée et le rappel du test d'addiction s'affiche ;
+- **montée** (feuille colorée) : ses effets de montée s'appliquent. Un clic met fin à la montée ;
+- **descente** (virus) : les effets de montée tombent, ceux de descente s'appliquent, la durée de la descente s'affiche et ses dommages étourdissants sont infligés. Un clic termine la descente.
+
+Le livre veut une descente quand l'effet se dissipe _(Chrome Flesh, p. 194)_ : le clic normal passe donc toujours par elle. Pour corriger une erreur, le meneur de jeu remet une drogue à « pas prise » d'un **clic droit** sur la pastille, sans descente ni dommages. Prendre, finir la montée ou la descente ne coûte aucune action.
+
+La durée et les dommages de descente viennent de la fiche de chaque drogue du livre, déjà connue du système pour les drogues des compendiums et du Mégapack _(Livre de base, p. 411-414 ; Chrome Flesh, p. 185-194)_.
+
+Ce qui s'ajoute _(depuis la djamz.11)_ :
+
+- **La statistique de drogue** — une drogue des compendiums connaît sa Vitesse, sa Durée et sa descente : elle porte un effet système de catégorie **Drogue**. Sans lui, rien n'est compté ; le meneur reçoit alors un message en privé quand quelqu'un la prend, au lieu de rien.
+- **L'interaction de 7 à 9** — « les descentes se déclenchent immédiatement » _(Chrome Flesh, p. 197)_ : seules les drogues du mélange qui ont une descente y passent ; une drogue sans descente (Nightwatch, par exemple) garde son effet jusqu'à sa fin normale (arbitrage de DjamZ du 06/10).
+- **L'horloge du monde** — quand la durée de l'effet ou de la descente est écoulée, le meneur reçoit une carte avec le bouton qui fait passer la drogue à la suite. Rien ne change sans son clic.
+- **Une drogue sans descente** (psychopuce, médicaments) revient à « non prise » à la fin de son effet.
+- **La gamme** — sur la fiche de la drogue : **Préparée dans les rues**, **Standard** (par défaut), **Pharmaceutique** ou **Sur mesure** _(Chrome Flesh, p. 194)_ :
+  - la durée de la descente est doublée (rue), divisée par deux (pharmaceutique) ou par quatre (sur mesure), le malus de Limite sociale de descente du galak et de l'eX compris ;
+  - pharmaceutique : le seuil d'addiction baisse de 1 ;
+  - jet d'interaction : +1 par drogue de rue du mélange, −1 si toutes sont sur mesure ; un total sous 1 se lit sur la première ligne de la table _(p. 197 ; lecture de la coordination, la table ne prévoit rien sous 1)_.
+  - Une drogue sur mesure prise par quelqu'un d'autre compte comme une drogue de rue. Le champ **Préparée pour** (affiché quand la gamme est « Sur mesure ») désigne la personne : si quelqu'un d'autre la consomme, sa descente est doublée au lieu d'être divisée par quatre, et elle compte comme drogue de rue dans le jet d'interaction (+1). Laissé sur « Quiconque », elle reste sur mesure pour tous (comme avant). _(depuis la djamz.11)_
+
+**Limites connues** _(depuis la djamz.11, vérifiées en jeu)_ :
+
+- ~~**Préparée pour** : prise depuis la fiche, la drogue garde la descente « sur mesure »~~ _(**corrigé dans la djamz.11**)_ : prise par quelqu'un d'autre que la personne désignée, la drogue compte comme une drogue de rue, descente doublée (Novacoke : 10 heures au lieu de 5).
+- ~~**Descente sans durée**~~ _(**corrigé dans la djamz.11**)_ : le Cram, le Hurlg et les 14 autres drogues dont la descente n'est qu'un lot de dommages _(Livre de base p. 412 ; Chrome Flesh p. 187)_ reviennent à « pas prise » dès que ces dommages sont infligés, et ne comptent plus dans les jets d'interaction suivants. Le livre ne leur donne aucune durée : la descente, ce sont ces dommages. Une drogue restée bloquée « en descente » avant ce correctif fait arriver aussitôt la carte de fin de descente au MJ, et ne compte plus dans un mélange.
+- ~~**Interaction de 11 à 13**~~ _(**corrigé dans la djamz.11**)_ : les drogues du mélange dont la descente reste à venir, celle qu'on prend comprise, sont marquées ; leur descente infligera des dommages **physiques** au lieu d'étourdissants _(Chrome Flesh, p. 197)_. La notification le dit.
+- **eX et galak** : la Limite sociale −2 disparaît à la fin de la descente, même si la carte annonce une durée plus longue (Constitution heures) ; le meneur ou la meneuse la prolonge à la main.
+
 ## Les effets
 
 Le type **Effet** sert à porter une modification : un bonus, un malus, un état. C'est le cœur de la personnalisation du système.

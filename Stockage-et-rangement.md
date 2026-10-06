@@ -90,7 +90,7 @@ L'icône en haut à droite bascule entre :
 - **cases à icônes** — un inventaire de jeu vidéo, compact, avec la quantité en pastille ;
 - **liste détaillée** — une ligne par objet, avec son type et sa quantité.
 
-Le choix est **le vôtre** : il est mémorisé par joueur et ne change rien pour les autres.
+Le choix est **le vôtre** : il est mémorisé par joueur ou joueuse et ne change rien pour les autres.
 
 ---
 
@@ -104,7 +104,7 @@ L'icône de reprise, au même endroit, le ramasse : le stockage et ce qu'il **co
 
 Les objets ressortent tels qu'ils ont été rangés : une armure portée, rangée dans le sac, ressort **portée**.
 
-> **Depuis la djamz.8.** Avant cela, un sac fouillé puis ramassé rendait à son propriétaire ce qu'un autre venait d'y prendre — l'objet existait alors deux fois, et un créditube certifié doublait son argent. Et une armure portée, rangée dans un sac **posé** au sol, ressortait retirée.
+> **Depuis la djamz.8.** Avant cela, un sac fouillé puis ramassé rendait à son ou sa propriétaire ce qu'un autre venait d'y prendre — l'objet existait alors deux fois, et un créditube certifié doublait son argent. Et une armure portée, rangée dans un sac **posé** au sol, ressortait retirée.
 >
 > **Un sac posé avant la mise à jour** garde ce défaut pour l'armure qu'il contient déjà : elle ressortira retirée. Rééquipez-la à la main sur la fiche ; les sacs posés ensuite n'ont plus ce souci.
 

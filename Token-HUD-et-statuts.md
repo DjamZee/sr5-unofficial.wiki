@@ -8,7 +8,7 @@ Le HUD du token — la couronne d'icônes qui apparaît au clic droit sur un tok
 |---|---|
 | **Configurer** | Ouvre la configuration du token |
 | **Cibler** | Prend ce token pour cible. C'est ce ciblage que les jets d'attaque utilisent |
-| **Visibilité** | Masque ou révèle le token aux joueurs |
+| **Visibilité** | Masque ou révèle le token aux joueurs et joueuses |
 | **Effets de statut** | Ouvre la palette des états |
 | **Combat** | Ajoute ou retire le token du combat en cours |
 | **Ouvrir le stockage** | Sur un sac posé au sol uniquement, sous le token : ouvre sa fiche **sans changer la sélection**, pour que celui qui fouille reste celui qui prend. Voir [Stockage et rangement](Stockage-et-rangement#fouiller) |

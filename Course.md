@@ -20,7 +20,7 @@ Pendant un **combat commencé**, déplacer un jeton en **Course** ou en **Sprint
 
 L'état tombe tout seul **au début du tour de combat suivant** (bouton « Tour suivant ») et **à la fin de la rencontre**. Le meneur peut aussi le poser ou le retirer à la main dans les statuts du jeton (par exemple pour un personnage qui court hors de la carte).
 
-Le test de Sprint lui-même reste le bouton habituel de la fiche (onglet des déplacements) : choisir Sprint dans le HUD ne le lance pas.
+Le test de Sprint lui-même reste le bouton habituel de la fiche (onglet des déplacements) : choisir Sprint dans le HUD ne le lance pas. C'est ce test qui compte pour la fatigue du sprint (plus bas).
 
 ## La règle de mesure colorée
 
@@ -65,9 +65,27 @@ Le livre laisse trois points ouverts ; voici comment le système les tranche :
 2. **Pas de −2 sur les tests de résistance** : ce ne sont pas des actions.
 3. **La pose d'après la distance** est un réglage, décoché par défaut ; le choix Course dans le HUD suffit.
 
+## L'action gratuite « Courir »
+
+_Depuis la djamz.11._
+
+« Les personnages qui courent doivent utiliser une action gratuite par passe d'initiative pendant laquelle ils courent » _(Livre de base, p. 164)_. Le système la décompte au **premier déplacement fait en course dans une passe**, une seule fois par passe, avec la source **Courir** dans la notification. Un jeton qui reste immobile ne la paie pas ; s'il bouge de nouveau en course dans la passe suivante, elle est de nouveau due.
+
+Si le personnage n'a plus d'action gratuite et que le réglage **Bloquer une action qu'on n'a plus** est coché, un avertissement le dit et rien n'est dépensé ; le déplacement n'est pas annulé, c'est au meneur de trancher. Réglage décoché, le compteur descend comme pour toute autre action.
+
+## La fatigue du sprint
+
+_Depuis la djamz.11._
+
+« Pour chaque phase d'action ou tour de combat consécutif pendant lequel un personnage utilise une action sprinter, il subit des dommages cumulatifs de 1E » : 1E, puis 2E, puis 3E… tant qu'il ne ralentit pas. Ils se résistent avec **Constitution + Volonté, sans armure** _(Livre de base, p. 174)_.
+
+- Chaque **test de Sprint** lancé pendant un combat commencé compte. « Consécutif » se lit **strictement** (arbitrage de DjamZ, 06/10) : la série ne continue que si le personnage sprinte à **sa phase d'action suivante**, c'est-à-dire la passe suivante du même tour, ou la première passe du tour suivant quand il n'avait plus de phase dans ce tour. **Une seule de ses phases sans sprint, et il a ralenti** : le sprint suivant repart à 1E. Un second test de Sprint dans la même phase ne compte pas deux fois. _(Depuis la djamz.11.)_
+- C'est le **meneur** qui voit s'ouvrir la fenêtre « Test de résistance : Fatigue (N) » et la lance ; la carte propose ensuite d'appliquer les dommages étourdissants restants. L'armure, durcie comprise, ne compte jamais.
+- La **course longue** sans sprint (sans dommages pendant (Constitution + Course) × 10 minutes, puis toutes les 3 minutes) **reste au meneur** : elle se compte en minutes, pas en tours (arbitrage de DjamZ, 06/10).
+
 ## Hors périmètre
 
-- L'action gratuite « Courir » n'est pas décomptée dans le suivi des actions.
-- La fatigue due à la course (_Livre de base, p. 174_) reste au meneur.
+- La fatigue de la course longue (voir ci-dessus).
+- Le déplacement d'un personnage qui n'a plus d'action gratuite n'est pas bloqué : seul l'avertissement le signale.
 
 Voir aussi : [Token HUD et statuts](Token-HUD-et-statuts), [Modificateurs de jet](Modificateurs-de-jet), [Initiative](Tracker-d-initiative).

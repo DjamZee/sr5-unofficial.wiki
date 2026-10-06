@@ -36,7 +36,7 @@ Un jeton reçoit la vision que le personnage a **allumée** sur sa fiche. S'il n
 
 > **Depuis la djamz.8.** Avant cela, un nain toutes visions éteintes gardait une **image thermographique** sans que le modificateur de lumière suive : l'image et les dés se contredisaient, et l'épingle « Vision naturelle » ne servait à rien.
 
-Le métatype ne pose donc plus la vision tout seul : il **donne** la vision, et le joueur l'allume quand il en a besoin.
+Le métatype ne pose donc plus la vision tout seul : il **donne** la vision, et le joueur ou la joueuse l'allume au besoin.
 
 | Métatype | Vision dont il dispose |
 |---|---|
@@ -86,7 +86,7 @@ La fiche le dit en clair sous la liste des visions : soit « Vision assurée par
 
 ## Changer de vision en jeu
 
-Sur la fiche, onglet **Qualités**, le bloc **Vision** liste les visions dont dispose le personnage. Cliquer sur l'épingle de l'une d'elles l'allume et éteint les autres : **le jeton suit immédiatement**, et le joueur voit la scène autrement.
+Sur la fiche, onglet **Qualités**, le bloc **Vision** liste les visions dont dispose le personnage. Cliquer sur l'épingle de l'une d'elles l'allume et éteint les autres : **le jeton suit immédiatement**, et le joueur ou la joueuse voit la scène autrement.
 
 La première ligne, **Vision naturelle**, est toujours là : elle éteint tout et rend la vue ordinaire. Personne n'a envie de jouer une scène entière en ultrasons.
 

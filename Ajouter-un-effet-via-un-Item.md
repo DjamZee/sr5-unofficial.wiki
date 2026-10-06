@@ -15,6 +15,10 @@ Cet onglet est divisé en 3 sections :
 - les _**Effets sur l'objet**_: c'est à dire les effets qui vont modifier le modèle de données de l'`Item`, et non de l'`Actor`, sur lequel est ajouté l'effet.
 - les _**Effets sur le système**_: des effets particuliers, pour les cas particuliers...
 
+**Qui peut écrire les effets** _(depuis la djamz.11)_ : par défaut, le ou la propriétaire de l'objet, comme avant. Le réglage de monde **Effets des objets écrits par le MJ seul** (voir [Réglages du système](Reglages-du-systeme)) les réserve au MJ : le joueur ou la joueuse voit les trois sections, mais ses champs sont grisés, les boutons d'ajout, de copie et de suppression disparaissent, et une modification des effets est refusée avec un avertissement (le reste de l'objet s'enregistre normalement).
+
+**Une catégorie ou une propriété absente des listes** _(depuis la djamz.11)_ — écrite par un module de contenu plus récent, ou à la main — s'affiche telle quelle, suivie de « (hors liste) », et n'est plus effacée quand on enregistre la fiche.
+
 # Effets sur le propriétaire
 Pour ajouter un effet sur le propriétaire de l'objet, cliquez sur l'icone `+` en bout de ligne.
 Vous pouvez ajouter plusieurs effets sur le même objet, ils s'appliqueront tous.
@@ -39,7 +43,8 @@ En fonction du choix de la `Propriété`, le champ Type peut contenir les choix 
 - _**Valeur**_: le nombre définit dans le champ `V` est ajouté à la valeur actuelle de la `clé` choisie en `Propriété`
 - _**Indice**_:  le champ `V` est automatiquement rempli avec la valeur d'Indice de l'`Item` sur lequel l'effet est appliqué.
 - _**Succès**_: le champ `V` est automatiquement rempli avec la valeur de Succès de l'`Item` sur lequel l'effet est appliqué (pour les sorts, par ex).
-- Valeur (remplace): le nombre définit dans le champ `V` remplace la valeur actuelle de la `clé` choisie en `Propriété`
+- Valeur (remplace): le nombre définit dans le champ `V` remplace la valeur actuelle de la `clé` choisie en `Propriété`. Sur la Limite d'une compétence, il prend la place de la Limite liée (Sociale, Mentale…), et les autres bonus de Limite de la compétence s'y ajoutent ; de deux remplacements, le plus haut compte _(depuis la djamz.11)_.
+- _**Succès (remplace)**_ et _**Succès excédentaires (remplace)**_ _(depuis la djamz.11)_ : comme Succès et Succès excédentaires, mais la valeur remplace au lieu de s'ajouter. Avec la case **T**, l'effet transmis à la cible garde ce remplacement (Sens animal, Œil de la meute : la Limite de Perception devient les succès excédentaires).
 - Booléen: le champ `V` proposera un booléen.
 
 ### Champ V
@@ -56,6 +61,11 @@ Il s'agit d'un Multiplicateur appliqué à la valeur de `V`. Par défaut, si la 
 Détermine si l'effet s'applique en fonction du Wifi de l'`Item` sur lequel l'effet est placé.
 
 En d'autres termes, si la case Wifi est cochée, l'effet ne s'applique _que_ si l'`Item` est en mode Wifi. Sinon, l'effet ne sera pas appliqué.
+
+Une qualité, un pouvoir ou un écho n'a pas de sans-fil : ne cochez pas cette case pour dire « seulement dans telle situation », utilisez la case **Circonstanciel** et son champ **Quand ?**.
+
+### Champ Descente (drogues) _(depuis la djamz.11)_
+Sur une drogue, la colonne Wifi est remplacée par une case **Descente** (icône virus). Cochée, l'effet ne vaut que pendant la descente ; décochée, il vaut pendant la montée, c'est-à-dire l'effet de la drogue _(Chrome Flesh, p. 194)_. Voir [Panorama des types d'objet](Panorama-des-objets#les-drogues).
 
 ### Champ T (Transfert)
 Détermine si l'effet est transférable à un autre `Acteur` que celui qui possède l'`Item`.
@@ -129,7 +139,7 @@ Permet de modifier les moniteurs de condition de l'`Actor`. Pour chaque type de 
 - _**Case ignorée**_: la valeur entrée est le nombre de cases ignorées avant de calculer les pénalités de dommages. 
 - _**Seuil de Pénalité**_: par défaut, un `Actor` subit une pénalité toutes les 3 cases de dommages. En modifiant ce paramètre de +1, l'`Actor` subit une pénalité toutes les 4 cases de dommages. En mettant un -1, l'`Actor` subit une pénalité toutes les 2 cases de dommages.
 - _**Soins**_: soigne un nombre de case égale à la valeur.
-- _**Dommages non résistés**_: inflige un nombre de case égale à la valeur, sans jet d'encaissement.
+- _**Dommages non résistés**_: inflige un nombre de case égale à la valeur, sans jet d'encaissement. Le surplus déborde comme pour un encaissement normal (Étourdissant → Physique, puis surplus et mort). Appliqués par le MJ pour un joueur ou une joueuse, ces dommages lui sont soumis pour confirmation _(depuis la djamz.11)_.
 - _**Dommages temporaires**_: inflige un nombre de case de dommage temporaire égale à la valeur. C'est à dire que quand l'effet se dissipe, les cases sont annulées.
 
 Attention: certains types d'acteur n'ont qu'un moniteur de condition au lieu de 2 (étourdissant et physique). Ce moniteur est appelé _Moniteur_.
@@ -137,6 +147,8 @@ Si vous créez un effet qui s'applique au _Moniteur étourdissant_ ou au _Monite
 
 ### Pénalités
 La pénalité _Effet externe_ s'appliquent à tous les jets de dés, sauf ceux de résistances aux dommages et à l'indice d'initiative. Elle permet de simuler certains effets que peuvent subir les `Actors`.
+
+Un effet positif sur la pénalité de blessures (_Dommages_, `system.penalties.condition.actual`) réduit le malus de blessure sans jamais le rendre positif : un personnage indemne reste à 0 _(depuis la djamz.11 ; Réducteur de trauma, Chrome Flesh p. 123)_.
 
 ### Attributs Matriciels
 Permet de modifier les valeurs d' Attributs Matriciels de l'`Actor`. Les attributs de l'`appareil` équipé sont copiés sur le modèle de données de l'`Actor`. Donc, si vous créez un programme qui augmente de 1 l'Attribut de corruption du deck, c'est ici que vous devez intervenir, pas sur l'`Item` d'appareil.
@@ -160,6 +172,7 @@ TODO: a déplacer dans _Effets sur le système_
 Permet de modifier les différentes actions liées à la magie.
 - **_Dommages astraux_** correspond à la valeur de dommages qu'inflige le personnage.
 - **_Points de pouvoir [Maximum]_** permet d'éditer les Points de pouvoir maximum des adeptes.
+- **_Mana gris_** _(depuis la djamz.11)_ donne l'indice de mana gris d'une armure ou d'un tatouage _(Better Than Bad p. 140-141)_ ; seul le plus haut compte. Les objets de mana gris du compendium et du Mégapack visent déjà cette propriété.
 - Les autres sont des réserves de dés.
 
 ### Test de Pilotage
@@ -176,6 +189,7 @@ Permet de modifier la Réserve de dés du test de Pilotage, ou sa Limite.
 Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plupart d'entre eux correspondent à un `Item` précis:
 - _**Câblage de contrôle de véhicule**_: permet de définir que l'`Item` confère un bonus de Câblage de contrôle.
 - _**Concentration**_: permet de simuler le trait Concentration accrue.
+- _**Seuil de tous les tests (+)**_ _(depuis la djamz.11)_: s'ajoute au seuil de tout test qui en a un, sans effet sur un test sans seuil (Bliss, Orchidée pourpre : +1). La fenêtre de jet et la carte le montrent.
 - _**Smartlink**_: permet de simuler le fonctionnement du smartlink. Une valeur à 1 pour un smartlink externe, une valeur à 2 pour un smartlink payé en Essence.
 - _**Réduction de Dommages**_: réduit les dégats de la valeur choisie s'ils sont supérieur à 1 (=Producteur de plaquettes).
 - _**Armure renforcée**_: permet de simuler les effets du pouvoir du même nom.
@@ -185,6 +199,15 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 ### Armes
 - _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
 - _**Valeur de dommages**_: permet d'ajouter un bonus ou un malus à la VD de toutes les armes que possède l'`Acteur` liées à la compétence sélectionnée.
+
+### Attaques ciblées _(depuis la djamz.11)_
+N'importe quel objet (arme, implant, qualité, équipement…) peut réduire le malus d'une attaque ciblée. Choisissez l'attaque ciblée en `Propriété`, le type _Valeur_, et en `V` de combien le malus baisse : avec +1, une Prouesse passe de −4 à −3. Le malus s'arrête à 0 : un bonus ne donne jamais de dés en plus.
+
+Sont proposées les attaques ciblées que la fenêtre de jet connaît en dehors des arts martiaux : Attaque violente, Partager les dommages et Prouesse _(Livre de base p. 196-197)_, les attaques ciblées liées aux munitions (tir en ricochet, coup de semonce, doubler la mise, éblouissement…, _Run & Gun p. 129-132_) et les points d'un véhicule (bloc moteur, réservoir, essieu, antenne, poignée de porte, moteur de vitre, _Run & Gun p. 128-129_). Les autres attaques ciblées (arracher des mains, briser l'arme, coup en traître, désarmer, enchevêtrer, feinte, projeter au sol, clouer, renversement de situation, ébranler, point vital, contre-lutte) et les points du corps d'une cible spécifique passent par la catégorie **Arts martiaux**, utilisable elle aussi sur n'importe quel objet (voir [Arts martiaux](Arts-martiaux)) : on ne les retrouve pas ici, pour ne pas compter deux fois le même bonus.
+
+Quand on change la catégorie d'un effet, la propriété choisie dans l'ancienne catégorie est vidée : il faut en choisir une nouvelle.
+
+L'effet s'applique tout seul, comme celui d'une technique : posé sur une technique d'arts martiaux qui est une action, il n'attend pas qu'on l'active.
 
 ### Personnalisé
 Permet de rentrer manuellement le chemin de la `clé` a modifier.

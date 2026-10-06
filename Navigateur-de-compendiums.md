@@ -16,7 +16,7 @@ Trois moyens, qui se combinent :
 
 Le nombre d'entrées de chaque sous-type est affiché : c'est une façon rapide de voir ce que contiennent vos modules.
 
-> Le navigateur ne lit que les compendiums **débloqués pour votre rôle**. Un joueur ne voit pas ce que le MJ garde pour lui.
+> Le navigateur ne lit que les compendiums **débloqués pour votre rôle**. Un joueur ou une joueuse ne voit pas ce que le MJ garde pour lui.
 
 ## Poser le résultat sur une fiche
 
@@ -33,9 +33,9 @@ Tout le détail est sur la page [Boutique et fourgue](Boutique-et-fourgue).
 Un interrupteur **mode création** ajoute l'équipement **sans le débiter** ni faire de test. C'est le mode à utiliser :
 
 - pendant la création d'un personnage, où l'équipement est déjà payé par le budget de départ ;
-- pour corriger une fiche — remplacer un objet qu'un joueur a déjà payé.
+- pour corriger une fiche — remplacer un objet qu'un joueur ou une joueuse a déjà payé.
 
-Le réglage est mémorisé pour vous, séparément de celui des autres joueurs. **Pensez à le rebasculer en fin de création**, sinon les achats en jeu resteront gratuits.
+Le réglage est mémorisé pour vous, séparément de celui des autres joueurs et joueuses. **Pensez à le rebasculer en fin de création**, sinon les achats en jeu resteront gratuits.
 
 ## Voir aussi
 

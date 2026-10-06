@@ -18,6 +18,23 @@ Une carte de sort qui n'a posé aucun gabarit n'emprunte plus celui d'un autre l
 
 Le rayon d'une préparation de zone est son **Potentiel**, en mètres, et une préparation de détection porte à Puissance × Puissance (× 10 en portée étendue) — quel que soit le porteur, même un profane _(p. 309)_.
 
+## Préparations : perte de Potentiel
+
+_(Depuis la djamz.11.)_ Une préparation garde tout son Potentiel pendant **(Potentiel × 2) heures de jeu**, puis perd 1 point, et 1 de plus à chaque heure qui passe _(p. 309)_. Le système le baisse quand le MJ avance l'heure du monde (seul le MJ connecté l'écrit) ; à 0, la préparation a perdu sa magie : elle ne se déclenche plus, et le MJ reçoit un message.
+
+| Réglage du MJ, sur la fiche de la préparation | Quand le changer |
+|---|---|
+| **Potentiel plein** : × 2 (livre), × 3 ou × 4 | × 3 : maîtrise Préparations durables, ou tradition Godi / maîtres des runes _(Arcanes interdites p. 39, 71)_. × 4 : praticien alchimiste islamique _(p. 39)_, ou Sacrifice de la magie du sang au prix de Potentiel points _(p. 127)_. Seule la plus longue durée compte. |
+| **Perte de Potentiel** : 1 par heure (livre) ou 1 par jour | Métamagie **Fixation**, avec le Karma dépensé à la création _(p. 329)_. |
+
+Ce qui accélère la perte reste au MJ, qui baisse le Potentiel à la main ; le système ne le fait jamais remonter au-dessus de ce qui est inscrit :
+
+- **fovéa** : −1 par demi-heure au lieu de chaque heure _(Grimoire des Ombres p. 34)_ ;
+- **cercle de dispersion** : chaque succès excédentaire avance la perte de 10 minutes _(p. 123)_ ;
+- **alchera par substitution** : Potentiel à 0 tout de suite _(p. 28)_.
+
+Le govi et les composés magiques de l'alchimie avancée (perte par semaine ou par jour, _Grimoire des Ombres p. 214, 217-218_) n'ont pas d'objet dans le système : leur Potentiel se suit à la main. Les préparations faites avant cette version n'ont pas d'heure de création et ne baissent pas.
+
 ## Gabarits et scènes
 
 - Un gabarit ne compte que sur **sa** scène : fumée, bruit matriciel et champ magique d'un gabarit ne suivent plus un acteur lié sur les autres scènes.
@@ -44,6 +61,27 @@ Un focus de Contresort ajoute sa Puissance aux tests de Contresort et à la rés
 - **La catégorie est à vérifier à la main.** Le livre réserve le bonus aux sorts de la catégorie du focus, mais la réserve de défense ne connaît pas la catégorie du sort : le focus s'applique toujours. Si la catégorie ne colle pas, le meneur retire le bonus dans la fenêtre de jet (décision du meneur).
 
 Une cible qui **résiste totalement** à un sort de zone n'en subit pas l'effet. Si le gabarit est supprimé pendant la résistance, « Appliquer l'effet » est refusé avec un avertissement, et le lancer suivant redemande bien la résistance. Dans la fenêtre de jet, la **limite** d'un sort ou d'un rituel suit la Puissance qu'on y change _(p. 285 et 299)_.
+
+## Dissipation et effets d'une fiche de joueur
+
+_Depuis la djamz.11._
+
+**Dissipation partielle** _(p. 298)_ : chaque succès excédentaire retire un succès au sort ; à 0, il prend fin. Seuls les effets **qui viennent des succès** baissent d'autant (multiplicateur compris). Un effet à **valeur fixe** ou tiré de l'**indice** garde sa valeur jusqu'à la fin du sort. Un **malus** (Diminution d'attribut) remonte vers 0, sans le dépasser. La valeur est recalculée à partir des succès restants, multiplicateur compris : à ×0,5, 4 succès donnent 2, puis 1 après un succès excédentaire. Quand un joueur ou une joueuse dissipe un effet posé sur un personnage du MJ, le MJ ne laisse pas l'effet baisser plus que ne le permettent les succès qu'il a lui-même recomptés.
+
+**Sort d'une fiche de joueur appliqué à un personnage qui ne lui appartient pas** : la fiche définit les effets (valeur, multiplicateur, cible) et dit si le sort est résisté. Avant d'appliquer, le MJ voit :
+
+- chaque effet et la valeur qu'il donnera ;
+- « sans test de résistance » quand la fiche dit que le sort n'est pas résisté ;
+- la référence du sort : le compendium d'où il a été tiré, sinon un sort du même type et du même nom dans les compendiums, puis dans le monde ; et chaque écart avec elle. Si la référence demande une résistance, la fenêtre le dit : annulez, et faites résister la cible.
+
+Rien n'est remplacé d'office. Un sort maison n'a pas de référence : la fenêtre le signale, le MJ décide. Le MJ qui applique ses propres sorts, ou un joueur ou une joueuse qui s'applique un sort à soi-même, ne voit rien de plus.
+
+- **Sort de zone** : une seule fenêtre pour tout le gabarit, qui contient aussi le recomptage des succès. Les jetons qui entrent pendant qu'elle est ouverte attendent la réponse ; un refus vaut pour tout le gabarit.
+- **Fiche modifiée après la réponse** : la réponse du MJ ne vaut que pour la définition qu'il a vue. Si la fiche change ensuite (un multiplicateur relevé, une valeur, une cible, la résistance), la fenêtre revient avec les nouveaux chiffres, sur une carte comme sur un gabarit.
+- **Soins par un joueur ou une joueuse sur un patient qui n'est pas à lui ou à elle** : la définition s'affiche dans la fenêtre du recomptage des succès, une seule fois. Un refus rend la carte, qui garde son bouton.
+- **Forme complexe** : elle n'a pas de case « résisté » ; la fenêtre ne l'annonce jamais « sans test de résistance ».
+
+> **Bouton consommé au refus** : quand le MJ annule, le bouton « Appliquer l'effet » disparaît quand même de la carte. Pour faire résister la cible, il lance la résistance à la main.
 
 ## Esprits
 

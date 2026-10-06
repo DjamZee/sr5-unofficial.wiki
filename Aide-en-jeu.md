@@ -8,7 +8,7 @@ C'est le moyen le plus rapide de découvrir une fiche sans lire le wiki : promen
 
 **Réglages → Configurer les réglages → Shadowrun 5 → Activer la fenêtre d'aide**.
 
-C'est un réglage **personnel** : chacun décide pour soi, et le désactiver ne prive personne d'autre. Joueurs débutants : laissez-la. Table rodée : coupez-la, la fiche respire mieux.
+C'est un réglage **personnel** : chacun décide pour soi, et le désactiver ne prive personne d'autre. Joueurs et joueuses débutants : laissez-la. Table rodée : coupez-la, la fiche respire mieux.
 
 Le changement recharge la page.
 
