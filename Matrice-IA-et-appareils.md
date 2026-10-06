@@ -61,7 +61,7 @@ _Mesuré en relecture le 06/10._ IA d'un joueur ou d'une joueuse brickée depuis
 ## Appareils
 
 - **Un appareil ne grille que quand son moniteur matriciel est plein** _(SR5 p. 229)_. Jusqu'ici, la première case suffisait.
-- **Choc d'éjection** : un hacker en RV dont le deck grille est éjecté et reçoit sa carte de choc d'éjection _(SR5 p. 229 et 231)_.
+- **Choc d'éjection** : un hacker en RV dont le deck grille est éjecté et reçoit sa carte de choc d'éjection _(SR5 p. 229 et 231)_. _(Après la djamz.10, en relecture.)_ Il en va de même pour toute sortie de RV sans repasser d'abord en RA : voir [Fiche de personnage](Fiche-de-personnage).
 - **Appareil supprimé entre l'attaque et le clic** : la défense, la résistance ou les dommages ne partent pas, avec un avertissement. Les dommages ne retombent plus sur un autre appareil.
 - **Bandeau « Deck non configuré »** _(SR5 p. 229)_ : dans l'onglet Matrice, un bandeau rouge s'affiche au-dessus de la collection d'attributs tant qu'une valeur du cyberdeck actif n'est pas posée sur Attaque, Corruption, Traitement de données ou Firewall. Un attribut non assigné vaut 0, et la Limite qui en dépend aussi. Glissez les valeurs sur les attributs : le bandeau disparaît quand les quatre sont posées. Il ne configure rien lui-même. Le glisser fonctionne aussi sans scène affichée, de même que l'échange de deux attributs déjà posés.
 
