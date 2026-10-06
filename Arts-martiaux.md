@@ -56,7 +56,7 @@ Sans option, le système ne suit pas la lutte elle-même : qui tient qui, la pos
 
 ## Ce qui reste à la main
 
-- **Narguer** réduit au choix le malus de Renversement de situation ou le seuil de l'action d'interruption du même nom _(Run & Gun, p. 150)_ : livré non épinglé, le meneur l'épingle selon le choix du joueur ou de la joueuse. _(Après la djamz.10, en relecture.)_ La réduction du malus d'attaque ciblée s'applique d'office (elle ne joue que si cette attaque est choisie) ; celle du seuil de l'action d'interruption reste au meneur.
+- **Narguer** réduit au choix le malus de Renversement de situation ou le seuil de l'action d'interruption du même nom _(Run & Gun, p. 150)_, au choix du joueur ou de la joueuse. La réduction du malus d'attaque ciblée s'applique d'office, épinglée ou non (elle ne joue que si cette attaque est choisie) ; celle du seuil de l'action d'interruption reste au meneur. _(Avant ce changement, encore en relecture et pas dans l'alpha, il fallait épingler la technique.)_
 - La **saisie** et l'**immobilisation** elles-mêmes (statuts, position avantageuse, prise) ne sont automatisées qu'avec le réglage de lutte : voir [Lutte](Lutte).
 
 ## Voir aussi
