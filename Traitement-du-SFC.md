@@ -82,7 +82,7 @@ La protection de l'écho contre les complications : + (Grade de submersion ÷ 3)
 
 ### Sécurité
 
-- Ce que le MJ applique ne vient jamais de la carte du joueur ou de la joueuse au-delà de la borne qu'il recalcule lui-même. Ni le modificateur ni la Chance de la carte ne sont crus : le modificateur est celui du MJ, et la Chance n'est comptée que si elle reste sur la fiche au moment de la confirmation. Une carte forgée qui annonce 50 succès, un modificateur de +40 et la Chance repoussée, sans Chance restante, n'en fait retenir que 7 (limite [Sociale]) (mesuré le 06/10).
+- Le MJ recompte et borne la demande : il recalcule la réserve depuis la fiche, retient son propre modificateur, et ne garde jamais plus de succès que cette réserve ne le permet. La Chance n'est dépensée qu'à la confirmation, et seulement s'il en reste au technomancien.
 - Une demande en cours de confirmation est verrouillée : une seconde fenêtre ouverte sur la même demande, avant que la première ait publié son résultat, est refusée.
 - L'auteur ou l'autrice de la demande doit posséder le technomancien : une demande au nom du personnage d'un autre est refusée.
 - Une demande ne se confirme qu'une fois : la carte de résultat du MJ garde l'id de la demande, et une carte de joueur ou de joueuse ne compte pas. Remettre le bouton dans une demande déjà confirmée n'y change rien.
