@@ -120,11 +120,9 @@ Quand le système fabrique un acteur — un esprit invoqué, un sprite compilé 
 | **Compendium des pouvoirs de sprites** | Pouvoirs de base et optionnels des sprites |
 | **Compendium des armes de base** | Attaques naturelles, mains nues, armes données d'office |
 
-La valeur par défaut, **Automatique**, utilise les paquets du module officiel de compendiums, dans la langue du monde. Choisissez un autre compendium dans la liste si vous utilisez un module de contenu maison.
+La valeur par défaut, **Automatique**, lit **d'abord le Mégapack**, puis, en secours, les paquets du module officiel de compendiums dans la langue du monde, pour ce qui manque au Mégapack. Le Mégapack seul suffit : le module officiel n'est plus nécessaire. Un pouvoir n'est donné qu'une fois, même si les compendiums le contiennent en double. Un compendium choisi à la main reste le seul lu. Choisissez-en un autre si vous utilisez un module de contenu maison. _(Après la djamz.11, en relecture ; avant : le module officiel d'abord, le Mégapack en secours pour les seuls pouvoirs de créatures, depuis la djamz.9.)_
 
-**Avec le Mégapack actif**, _Automatique_ va chercher dans le Mégapack les pouvoirs de créature absents du compendium officiel : c'est ainsi que le veilleur reçoit **Manifestation** _(SR5 p. 301)_, que le compendium officiel n'a pas. Le compendium officiel garde la priorité, et un compendium choisi à la main reste le seul lu. _(depuis la djamz.9)_
-
-> ⚠️ **Si ce module officiel n'est pas installé, _Automatique_ ne trouve rien** — et le silence est total : vos esprits et vos sprites arrivent sans aucun pouvoir et sans leur attaque naturelle, sans le moindre message à l'écran. Le symptôme se confond avec un esprit mal configuré. Si vos invocations arrivent vides, venez d'abord ici et pointez ces trois réglages sur le compendium qui contient réellement vos pouvoirs — celui de votre module de contenu, par exemple.
+> ⚠️ **Si ni le Mégapack ni le module officiel ne sont actifs, _Automatique_ ne trouve rien.** Le MJ est alors averti une fois, par un message qui reste à l'écran. Si vos invocations arrivent vides, venez d'abord ici et pointez ces trois réglages sur le compendium qui contient réellement vos pouvoirs : celui de votre module de contenu, par exemple.
 
 > Le système reconnaît ces objets à leurs **effets système** (`baseOwnItem`, `spiritPower`…), **pas à leur nom**. Un compendium maison doit donc reproduire ces effets, pas seulement les intitulés. Voir [Créer un module de contenu](Creer-un-module-de-contenu).
 >
