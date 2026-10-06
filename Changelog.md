@@ -129,6 +129,11 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Combat : armes, déviation, Encaisser** _(en relecture, pas encore dans l'alpha ; Felix, fix/lot-l2)_.
+  - Une arme saisie sans type de dommages fait demander le type dans la fenêtre de l'attaque : fini « Encaisser VD : 4undefined » et les dommages qu'aucun moniteur ne prenait _(SR5 p. 171)_. Voir [Messages de chat](Messages-de-chat).
+  - Une carte de grenade plus ancienne que le suivi des gabarits ne déplace plus le gabarit d'un lancer plus récent : elle prévient et ne lance aucun dé _(p. 183)_. Voir [Portées, couvert, environnement](Portees-couvert-environnement#la-déviation).
+  - Deux joueurs ou joueuses qui partagent un personnage et cliquent ensemble sur « Encaisser » n'obtiennent plus deux cartes : le meneur actif garde le bouton pour le premier clic. Voir [Messages de chat](Messages-de-chat).
+
 - **Combat : actions gratuites et course** _(en relecture, pas encore dans l'alpha ; Leon, fix/lot-l1-b)_.
   - **Courir coûte une action gratuite par passe** _(Livre de base p. 164)_, décomptée au premier déplacement fait en course dans la passe. Voir [Course](Course#laction-gratuite--courir-).
   - **Hors combat, les interrupteurs de la fiche ne décomptent plus d'action** (focus, programme, wifi de la fiche et du drone, échange d'attributs matriciels, redémarrage) : la gratuite ne descend plus à −2 avant le combat. Voir [Initiative](Tracker-d-initiative).
