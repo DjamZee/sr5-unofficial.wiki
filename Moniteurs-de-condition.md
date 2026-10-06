@@ -96,7 +96,7 @@ Une carte de guérison physique tirée **pendant** l'étourdissement reste valab
 
 > **Depuis la djamz.8.** Avant cela, la guérison physique ne tenait aucun compte de l'étourdissant.
 
-### Soins sous le feu ennemi (Balles et Pansements) _(après la djamz.10)_
+### Soins sous le feu ennemi (Balles et Pansements) _(depuis la djamz.11)_
 
 Deux règles optionnelles de _Balles et Pansements_, chacune un réglage de monde **décoché par défaut** : décochées, rien de ce qui suit n'existe et le livre de base s'applique.
 

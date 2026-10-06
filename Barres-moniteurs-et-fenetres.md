@@ -1,6 +1,6 @@
 # Barres, moniteurs et fenêtres
 
-Trois améliorations d'affichage : des barres de jeton qu'on lit d'un coup d'œil, des fiches qu'on peut agrandir et qui retiennent leur taille, des moniteurs de condition qui s'adaptent à leur nombre de cases. _(après la djamz.10)_
+Trois améliorations d'affichage : des barres de jeton qu'on lit d'un coup d'œil, des fiches qu'on peut agrandir et qui retiennent leur taille, des moniteurs de condition qui s'adaptent à leur nombre de cases. _(depuis la djamz.11)_
 
 Ce sont des choix d'interface : aucune règle de jeu n'est touchée.
 

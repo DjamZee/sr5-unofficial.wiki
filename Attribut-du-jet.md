@@ -1,6 +1,6 @@
 # Attribut du jet
 
-Une compétence ne se joue pas toujours avec son attribut associé : Gymnastique + Force pour l'escalade, Informatique + Intuition pour une perception matricielle… La fenêtre de jet permet de choisir l'attribut au moment du jet. _(après la djamz.10)_
+Une compétence ne se joue pas toujours avec son attribut associé : Gymnastique + Force pour l'escalade, Informatique + Intuition pour une perception matricielle… La fenêtre de jet permet de choisir l'attribut au moment du jet. _(depuis la djamz.11)_
 
 Règles appliquées : _Livre de base, p. 130_ (une compétence n'est pas toujours utilisée avec son attribut associé), _p. 137-138 et 143_ (exemples du livre : escalade, apnée, Perception + Charisme) ; _Grimoire des Ombres, p. 30 et 87_ (champ magique).
 

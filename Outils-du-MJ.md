@@ -34,7 +34,7 @@ Glissez une arme, un sort ou une compétence dans la barre de **macros** : le sy
 
 Voir [Macros](Macros).
 
-## Accompagner les joueurs
+## Accompagner les joueurs et joueuses
 
 L'[**aide en jeu**](Aide-en-jeu) explique chaque champ au survol. Laissez-la active pour une table qui découvre le système.
 

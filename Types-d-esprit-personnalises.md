@@ -54,7 +54,7 @@ Ces cases sont **facultatives**. Laissées vides, elles gardent ce que dit le ty
 | **Bonus d'initiative astrale** | S'ajoute au score. Les esprits d'ombre en ont un. |
 | **Moniteurs de condition** | _Physique et étourdissant_ pour une créature ordinaire, _un seul moniteur_ pour les créatures qui n'encaissent pas les deux séparément, comme le gardien et l'homoncule. |
 
-_(Après la djamz.10.)_ **L'initiative physique d'un esprit se calcule depuis ses attributs** (Réaction + Intuition), pour tous les types. Pour les esprits du Feu et de l'Homme, le livre imprime une valeur plus basse d'un point que celle de leurs propres attributs : à Puissance 4, le système donne 12 (Feu) et 11 (Homme), le livre 11 et 10 _(Livre de base p. 306-307)_. DjamZ a choisi de garder le calcul ; un MJ qui préfère la valeur imprimée la corrige à la main. L'homoncule, lui, est toujours en initiative physique, (Puissance + 1) + 1D6 _(p. 301)_.
+_(Depuis la djamz.11.)_ **L'initiative physique d'un esprit se calcule depuis ses attributs** (Réaction + Intuition), pour tous les types. Pour les esprits du Feu et de l'Homme, le livre imprime une valeur plus basse d'un point que celle de leurs propres attributs : à Puissance 4, le système donne 12 (Feu) et 11 (Homme), le livre 11 et 10 _(Livre de base p. 306-307)_. DjamZ a choisi de garder le calcul ; un MJ qui préfère la valeur imprimée la corrige à la main. L'homoncule, lui, est toujours en initiative physique, (Puissance + 1) + 1D6 _(p. 301)_.
 
 ### Pouvoirs
 

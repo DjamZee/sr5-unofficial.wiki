@@ -1,6 +1,6 @@
 # Esprits : laisse, élémentaires, esprits sauvages et réputation
 
-_Après la djamz.10, en relecture, pas encore dans l'alpha._
+_Depuis la djamz.11._
 
 Ce que le système applique des règles d'Arcanes Interdites (p. 169-176) et du Grimoire des Ombres (p. 207) sur le lien entre un magicien et ses esprits.
 
@@ -35,7 +35,7 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
   - Une invocation ou un lien qui donne au moins 1 service en donne 1 de plus.
   - Un élémentaire ne teste jamais la laisse.
 - La case **Élémentaliste hermétique** se trouve dans le bloc de réputation (MJ seul). Cochée, ses esprits de l'air, de la terre, du feu et de l'eau ont le trait Élémentaire, qu'ils soient invoqués ou présents sur la fiche. **Le +6 de Réputation astrale n'est pas mis tout seul** : saisissez-le dans l'ajustement.
-- **Limite** : une personne qui joue et crée elle-même un objet esprit « élémentaire » par la console n'en tire rien, puisque le trait se recalcule depuis le registre. En revanche, les services d'un objet esprit restent modifiables par sa propriétaire, comme avant.
+- **Limite** : une personne qui joue et crée elle-même un objet esprit « élémentaire » par la console n'en tire rien, puisque le trait se recalcule depuis le registre. En revanche, les services d'un objet esprit restent modifiables par son ou sa propriétaire, comme avant.
 
 ## Chance des esprits, esprit libre (SR5 p. 306-307)
 
@@ -87,7 +87,7 @@ Ce sont des **données du Mégapack** (traits, dossier « Cristaux de Sang »). 
 - **Moniteurs** : −1 case au moniteur physique et au moniteur étourdissant **par cristal implanté**, 0 pour les maîtrises. Le livre ne chiffre pas ce que coûtent les implantations suivantes : arbitrage de DjamZ (2026-10-06).
 - **Vision Cristalline** : 15 Karma (la fiche disait 0). Elle n'offre plus de rang d'Observation astrale : elle donne seulement le droit d'en acquérir.
 - **Pas automatisé** :
-  - les armes des cristaux (lame, griffes, aiguilles) ; la mâchoire a son arme dans le Mégapack, à poser avec le trait _(en relecture, pas encore publiée)_ ;
+  - les armes des cristaux (lame, griffes, aiguilles) ; la mâchoire a son arme dans le Mégapack, à poser avec le trait ;
   - le non-cumul de l'initiative de la Colonne vertébrale avec les autres bonus d'initiative ;
   - la perte des visions spéciales quand les deux yeux sont remplacés ;
   - le Drain +2 pendant la repousse d'un membre ;

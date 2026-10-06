@@ -71,7 +71,7 @@ Deux réglages :
 - l'**indice** du champ magique, de −24 à +24 ; en dessous de 0 (reflux), c'est un malus pour tout le monde ;
 - son **alignement** — un champ positif aligné sur une tradition l'aide au lieu de la gêner.
 
-Le menu **Phénomène astral** remplit les deux d'un clic (Brume, Fovéa, Vide…), et les rituels Flux mana et Creux mana s'y listent. Voir [Monde astral](Monde-astral). _(après la djamz.10)_
+Le menu **Phénomène astral** remplit les deux d'un clic (Brume, Fovéa, Vide…), et les rituels Flux mana et Creux mana s'y listent. Voir [Monde astral](Monde-astral). _(depuis la djamz.11)_
 
 Le champ magique s'applique aux sorts, préparations, rituels et pouvoirs lancés sur la scène.
 

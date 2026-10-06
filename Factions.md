@@ -1,6 +1,6 @@
 # Factions et réputation de faction
 
-_(Après la djamz.10.)_ La règle de **réputation de faction** de _Cutting Aces_ (p. 156-160) : chaque personnage a une réputation auprès de chaque faction avec laquelle il a traité (gang, corporation, quartier, syndicat du crime, cercle social…). Cette réputation rend les membres de la faction plus ou moins bien disposés, et le personnage peut en dépenser une partie pour obtenir des avantages.
+_(Depuis la djamz.11.)_ La règle de **réputation de faction** de _Cutting Aces_ (p. 156-160) : chaque personnage a une réputation auprès de chaque faction avec laquelle il a traité (gang, corporation, quartier, syndicat du crime, cercle social…). Cette réputation rend les membres de la faction plus ou moins bien disposés, et le personnage peut en dépenser une partie pour obtenir des avantages.
 
 Tout se tient dans un **registre du MJ** : seul le MJ actif l'écrit, les joueurs et joueuses le lisent sans pouvoir le changer.
 

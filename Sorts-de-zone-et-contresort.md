@@ -20,7 +20,7 @@ Le rayon d'une préparation de zone est son **Potentiel**, en mètres, et une pr
 
 ## Préparations : perte de Potentiel
 
-_(Après la djamz.10, en relecture.)_ Une préparation garde tout son Potentiel pendant **(Potentiel × 2) heures de jeu**, puis perd 1 point, et 1 de plus à chaque heure qui passe _(p. 309)_. Le système le baisse quand le MJ avance l'heure du monde (seul le MJ connecté l'écrit) ; à 0, la préparation a perdu sa magie : elle ne se déclenche plus, et le MJ reçoit un message.
+_(Depuis la djamz.11.)_ Une préparation garde tout son Potentiel pendant **(Potentiel × 2) heures de jeu**, puis perd 1 point, et 1 de plus à chaque heure qui passe _(p. 309)_. Le système le baisse quand le MJ avance l'heure du monde (seul le MJ connecté l'écrit) ; à 0, la préparation a perdu sa magie : elle ne se déclenche plus, et le MJ reçoit un message.
 
 | Réglage du MJ, sur la fiche de la préparation | Quand le changer |
 |---|---|
@@ -64,9 +64,9 @@ Une cible qui **résiste totalement** à un sort de zone n'en subit pas l'effet.
 
 ## Dissipation et effets d'une fiche de joueur
 
-_Pas encore dans l'alpha, en relecture._
+_Depuis la djamz.11._
 
-**Dissipation partielle** _(p. 298)_ : chaque succès excédentaire retire un succès au sort ; à 0, il prend fin. Seuls les effets **qui viennent des succès** baissent d'autant (multiplicateur compris). Un effet à **valeur fixe** ou tiré de l'**indice** garde sa valeur jusqu'à la fin du sort. Un **malus** (Diminution d'attribut) remonte vers 0, sans le dépasser. La valeur est recalculée à partir des succès restants, multiplicateur compris : à ×0,5, 4 succès donnent 2, puis 1 après un succès excédentaire. Quand une joueuse dissipe un effet posé sur un personnage du MJ, le MJ ne laisse pas l'effet baisser plus que ne le permettent les succès qu'il a lui-même recomptés.
+**Dissipation partielle** _(p. 298)_ : chaque succès excédentaire retire un succès au sort ; à 0, il prend fin. Seuls les effets **qui viennent des succès** baissent d'autant (multiplicateur compris). Un effet à **valeur fixe** ou tiré de l'**indice** garde sa valeur jusqu'à la fin du sort. Un **malus** (Diminution d'attribut) remonte vers 0, sans le dépasser. La valeur est recalculée à partir des succès restants, multiplicateur compris : à ×0,5, 4 succès donnent 2, puis 1 après un succès excédentaire. Quand un joueur ou une joueuse dissipe un effet posé sur un personnage du MJ, le MJ ne laisse pas l'effet baisser plus que ne le permettent les succès qu'il a lui-même recomptés.
 
 **Sort d'une fiche de joueur appliqué à un personnage qui ne lui appartient pas** : la fiche définit les effets (valeur, multiplicateur, cible) et dit si le sort est résisté. Avant d'appliquer, le MJ voit :
 
@@ -74,11 +74,11 @@ _Pas encore dans l'alpha, en relecture._
 - « sans test de résistance » quand la fiche dit que le sort n'est pas résisté ;
 - la référence du sort : le compendium d'où il a été tiré, sinon un sort du même type et du même nom dans les compendiums, puis dans le monde ; et chaque écart avec elle. Si la référence demande une résistance, la fenêtre le dit : annulez, et faites résister la cible.
 
-Rien n'est remplacé d'office. Un sort maison n'a pas de référence : la fenêtre le signale, le MJ décide. Le MJ qui applique ses propres sorts, ou une joueuse qui s'applique un sort à elle-même, ne voit rien de plus.
+Rien n'est remplacé d'office. Un sort maison n'a pas de référence : la fenêtre le signale, le MJ décide. Le MJ qui applique ses propres sorts, ou un joueur ou une joueuse qui s'applique un sort à soi-même, ne voit rien de plus.
 
 - **Sort de zone** : une seule fenêtre pour tout le gabarit, qui contient aussi le recomptage des succès. Les jetons qui entrent pendant qu'elle est ouverte attendent la réponse ; un refus vaut pour tout le gabarit.
 - **Fiche modifiée après la réponse** : la réponse du MJ ne vaut que pour la définition qu'il a vue. Si la fiche change ensuite (un multiplicateur relevé, une valeur, une cible, la résistance), la fenêtre revient avec les nouveaux chiffres, sur une carte comme sur un gabarit.
-- **Soins par une joueuse sur un patient qui n'est pas à elle** : la définition s'affiche dans la fenêtre du recomptage des succès, une seule fois. Un refus rend la carte, qui garde son bouton.
+- **Soins par un joueur ou une joueuse sur un patient qui n'est pas à lui ou à elle** : la définition s'affiche dans la fenêtre du recomptage des succès, une seule fois. Un refus rend la carte, qui garde son bouton.
 - **Forme complexe** : elle n'a pas de case « résisté » ; la fenêtre ne l'annonce jamais « sans test de résistance ».
 
 > **Bouton consommé au refus** : quand le MJ annule, le bouton « Appliquer l'effet » disparaît quand même de la carte. Pour faire résister la cible, il lance la résistance à la main.

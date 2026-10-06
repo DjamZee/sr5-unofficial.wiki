@@ -45,7 +45,7 @@ Les Limites et tout ce qui dépend de l'attribut utilisent la valeur retenue.
 
 ### Limite connue
 
-Le pouvoir d'adepte **Attribut physique amélioré** _(p. 312, effet de rang)_ n'est pas borné au maximum augmenté avec le choix « Aucun plafond ». Les autres choix le plafonnent comme une augmentation ordinaire. _Corrigé, en relecture (fix/lot-l3, pas encore dans l'alpha) : il sera borné comme Augmentation d'attribut, quel que soit le choix (p. 312 : « jusqu'à son maximum augmenté »)._
+Le pouvoir d'adepte **Attribut physique amélioré** _(p. 312, effet de rang)_ n'est pas borné au maximum augmenté avec le choix « Aucun plafond ». Les autres choix le plafonnent comme une augmentation ordinaire. _Corrigé dans la djamz.11 : il sera borné comme Augmentation d'attribut, quel que soit le choix (p. 312 : « jusqu'à son maximum augmenté »)._
 
 ---
 

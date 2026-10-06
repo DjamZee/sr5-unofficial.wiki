@@ -1,6 +1,6 @@
 # Traitement du SFC
 
-_Après la djamz.10 (en relecture, pas encore dans l'alpha ni dans le Mégapack publié)._
+_Depuis la djamz.11._
 
 Le SFC (syndrome de fragmentation cognitive, CFD en VO) se soigne en deux temps : d'abord **démonter** la personnalité du SFC, puis **restaurer** celle de l'hôte _(Dark Terrors p. 86)_. Le système automatise le démontage « matériel » : les deux traitements qui détruisent les nanites, le **NanoScrub** et les **nanites Overwriters** _(Dark Terrors p. 87)_. Tout passe par le Volume de nanites (VN) de la fiche.
 
@@ -28,7 +28,7 @@ Il suit l'horloge du monde. **Une heure après l'injection**, puis toutes les he
 
 Les heures se jouent **une par une** : avancer l'horloge de 8 heures d'un coup ou heure par heure donne le même résultat. Une fiche ouverte se redessine quand l'horloge avance.
 
-**Exemple mesuré en jeu** (06/10) : un personnage à VN 1 reçoit des Overwriters d'Indice 10, puis un NanoScrub d'Indice 2. À +1 h, le VN tombe à 0 et l'infection est supprimée ; les Overwriters passent à 9. À +2 h, la seconde heure de NanoScrub leur prend encore 1 point (8), puis le NanoScrub est épuisé. Comptés depuis la guérison, ils sont à 3 au bout de 5 jours, et ont disparu au bout de 8. Un saut de 3 heures puis un saut de plusieurs jours donnent exactement les mêmes valeurs.
+**Exemple vérifié en jeu** : un personnage à VN 1 reçoit des Overwriters d'Indice 10, puis un NanoScrub d'Indice 2. À +1 h, le VN tombe à 0 et l'infection est supprimée ; les Overwriters passent à 9. À +2 h, la seconde heure de NanoScrub leur prend encore 1 point (8), puis le NanoScrub est épuisé. Comptés depuis la guérison, ils sont à 3 au bout de 5 jours, et ont disparu au bout de 8. Un saut de 3 heures puis un saut de plusieurs jours donnent exactement les mêmes valeurs.
 
 **Les implants nanocybernétiques ne sont pas touchés**, nanoruches comprises. Ce sont des implants de cyberware, construits chacun autour de sa nanoruche _(Chrome Flesh p. 150, 155)_, et les traitements ne peuvent pas détruire une nanoruche _(Dark Terrors p. 87)_. C'est notre lecture de « tout autre nanoware ».
 
@@ -42,7 +42,7 @@ Le lien **Ne plus suivre** efface le suivi du personnage.
 
 ## La Désactivation (écho Défragmentation)
 
-_(dans l'alpha ; le lancement par le joueur ou la joueuse est en relecture)_
+_Depuis la djamz.11._
 
 Un technomancien qui porte l'écho **Défragmentation** peut « démonter » une IA ou une Monade : l'expulser de son hôte ou de son appareil d'origine _(Dark Terrors p. 89-90)_. L'écho est reconnu à son nom (« Défragmentation », « Defragmentation »), comme Aegis ; il est dans le pack Échos des compendiums.
 
@@ -92,7 +92,7 @@ La protection de l'écho contre les complications : + (Grade de submersion ÷ 3)
 
 ## Le combat matriciel des Monades
 
-_(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
+_(Depuis la djamz.11.)_
 
 Deux souches de SFC existent, et le livre laisse le MJ choisir _(Dark Terrors p. 91)_ : celle de **Lockdown** (Boston, _Lockdown p. 206_) et la souche **d'origine**, décrite par _Dark Terrors p. 88_. Le MJ fait ce choix (lui seul) **sur l'appareil « Défracté »** de la Monade, onglet de configuration, ligne **Souche du SFC**. Par défaut : **Lockdown**, c'est-à-dire le comportement qu'avait déjà le système. Arbitrage de DjamZ du 06/10 : deux Monades de souches différentes peuvent se croiser dans une même partie.
 
@@ -101,7 +101,7 @@ Deux souches de SFC existent, et le livre laisse le MJ choisir _(Dark Terrors p.
 **Souche d'origine** : la Monade est traitée comme une IA sur un appareil local, son **essaim de nanites** _(Dark Terrors p. 88)_.
 
 - **Appareil** : Indice d'appareil = VN. Le livre lui donne les quatre attributs matriciels sans en dire la valeur : **chacun vaut le VN** (arbitrage de DjamZ du 06/10). Aucun emplacement de programme.
-- **Toujours en hot sim** (+2 aux actions matricielles), quel que soit le mode choisi sur la fiche.
+- **Toujours en RV hot sim** (+2 aux actions matricielles), quel que soit le mode choisi sur la fiche.
 - **Initiative matricielle** = VN + Intuition + 4D6.
 - **Deux moniteurs**, affichés dans l'onglet Matrice :
   - l'**essaim** : 8 + VN ÷ 2 ;
@@ -131,7 +131,7 @@ Les deux tests de réparation _(Dark Terrors p. 88)_ :
 ### Sécurité
 
 - Le bouton **Au Cœur** n'apparaît que chez le **MJ actif**, et seulement sur une carte écrite par un MJ ou par quelqu'un qui possède la Monade. Les dommages affichés sur la carte peuvent être forgés avec elle : ils ne servent donc que de suggestion. La borne qui compte, le MJ la calcule sur la **fiche de l'attaquant** : son Attaque, plus sa plus grosse réserve d'action matricielle (ou d'attaque, pour une CI), plus 2 par mark, trois marks au plus. C'est le plus de dommages que son attaque puisse faire, hors Chance _(SR5 p. 228, 242)_. Le bouton ne propose pas plus, la fenêtre refuse davantage, et sans attaquant trouvé, rien ne part au Cœur. Quand la carte vient d'un joueur ou d'une joueuse, la fenêtre le signale aussi.
-- **La souche est le choix du MJ.** Un joueur ou une joueuse ne peut pas la changer, même sur sa propre Monade : la liste est grisée pour lui ou pour elle, la modification est refusée, et si elle passe malgré tout (par la console), le MJ actif la remet aussitôt. Sans cela, la propriétaire, hôte de la Monade et donc son adversaire, pourrait basculer en Lockdown pour effacer le Cœur et ses malus.
+- **La souche est le choix du MJ.** Un joueur ou une joueuse ne peut pas la changer, même sur sa propre Monade : la liste est grisée pour lui ou pour elle, la modification est refusée, et si elle passe malgré tout (par la console), le MJ actif la remet aussitôt. Sans cela, le ou la propriétaire, hôte de la Monade et donc son adversaire, pourrait basculer en Lockdown pour effacer le Cœur et ses malus.
 - Les cartes de dissipation et de destruction ne sont crues que si un MJ les a écrites, et leurs boutons ne servent qu'au MJ actif. Le surplus n'est repris que s'il vient du bouton Au Cœur du MJ. Si le Cœur a été rempli par un joueur ou une joueuse, ou à la main, la carte le dit et le MJ saisit le surplus. Les réserves sont lues sur la fiche au moment du jet, avec le Firewall de l'essaim compté comme le VN. Une carte posée pour une Monade de souche d'origine se résout même si la souche a changé depuis.
 
 ## Ce que le système ne fait pas

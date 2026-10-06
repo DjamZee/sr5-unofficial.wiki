@@ -21,7 +21,7 @@ Le leader doit avoir des réactifs, comme avant.
 
 ### 2. Les participants se joignent
 
-Chaque joueuse qui veut aider clique sur **Participer**. C'est le personnage sélectionné sur la carte qui participe, ou à défaut le personnage attribué à la joueuse.
+Chaque joueur ou joueuse qui veut aider clique sur **Participer**. C'est le personnage sélectionné sur la carte qui participe, ou à défaut le personnage attribué au joueur ou à la joueuse.
 
 Son jet d'aide se lance aussitôt : **Magie rituelle + Magie [Puissance]**. Une carte dans le chat annonce sa participation et ses succès.
 
@@ -45,7 +45,7 @@ La suite ne change pas : la résistance du rituel (Puissance × 2), puis le Drai
 
 ### 4. Chacun résiste au Drain
 
-Avec des participants, la carte de résistance du rituel porte **un bouton « Résister au drain » par personne**, leader compris _(p. 299)_. Chaque joueuse ne voit que les boutons de ses propres personnages, et le MJ les voit tous. Une fois le jet fait, le bouton disparaît, et ceux des autres restent.
+Avec des participants, la carte de résistance du rituel porte **un bouton « Résister au drain » par personne**, leader compris _(p. 299)_. Chaque joueur ou joueuse ne voit que les boutons de ses propres personnages, et le MJ les voit tous. Une fois le jet fait, le bouton disparaît, et ceux des autres restent.
 
 Le Drain est le même pour tous : le double des succès de la résistance (2 au minimum), réduit par les réactifs supplémentaires du leader. Il est **physique** si les succès du leader dépassent sa Magie, **étourdissant** sinon.
 
@@ -62,6 +62,6 @@ Le Drain est le même pour tous : le double des succès de la résistance (2 au 
 
 ## Ce que le système ne fait pas
 
-- Une participante ne peut pas dépenser de **Chance** sur son jet d'aide.
+- Un participant ou une participante ne peut pas dépenser de **Chance** sur son jet d'aide.
 - La **complication du leader**, qui peut l'obliger à sceller seul ou alourdir le Drain _(p. 299)_, reste à l'appréciation du MJ.
 - L'**échec d'un rituel** en cours de route (un participant quitte la fondation, le leader est neutralisé) n'est pas détecté : le MJ le gère _(p. 299)_.

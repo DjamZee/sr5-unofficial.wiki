@@ -73,7 +73,7 @@ Le hacker qui cible ce personnage et lance une Perception matricielle voit « Ra
 
 ## Invisibilité et Masque : résister avant de percevoir
 
-_Après la djamz.10._ Le livre ne demande pas un test de Perception contre un seuil : **qui veut percevoir
+_Depuis la djamz.11._ Le livre ne demande pas un test de Perception contre un seuil : **qui veut percevoir
 le sujet doit d'abord résister au sort**. Le lanceur fait un seul jet, et ses succès servent de seuil à
 tous ceux qui résistent ensuite (SR5 p. 294). On résiste par **Logique + Volonté** à une illusion mana et
 par **Intuition + Logique** à une illusion physique ; un drone ou un appareil résiste comme un objet très
@@ -83,14 +83,14 @@ par **Intuition + Logique** à une illusion physique ; un drone ou un appareil r
    (tir au jugé)** ou **Masque (déguisement)**. Les variantes de véhicule (Grimoire p. 111) se règlent de même.
 2. Lancer le sort. Sans cible, le sujet est le lanceur ; avec une cible, c'est le jeton ciblé. **Le MJ
    confirme chaque lancement** : sa fenêtre affiche le lanceur, le sujet et le seuil, et signale une carte
-   dont le nombre de succès ne correspond pas à ses dés, ou un sujet que l'auteur ne ciblait pas. Cocher
+   dont le nombre de succès ne correspond pas à ses dés, ou un sujet que l'auteur ou l'autrice ne ciblait pas. Cocher
    **Maintenir** sur la fiche : l'effet ne vaut que tant que le sort est maintenu.
 3. Celui qui attaque (à distance ou en mêlée) le sujet invisible sans l'avoir percé voit d'office la ligne
    **Tir au jugé, Invisibilité (Nom) −6** (SR5 p. 180), décochable si le MJ juge qu'il le localise
    autrement (ouïe, odorat). Tant qu'elle est cochée, la case manuelle « Tir au jugé » est grisée, et
    inversement : le −6 ne compte jamais deux fois.
 4. Pour percer l'illusion : sélectionner son jeton et cliquer **Résister à l'illusion** sur la carte du sort.
-   Le MJ reçoit le résultat ; le propriétaire du personnage apprend seulement **percé** ou **pas percé**,
+   Le MJ reçoit le résultat ; le ou la propriétaire du personnage apprend seulement **percé** ou **pas percé**,
    jamais le seuil.
 
 Un nouveau lancement remet tout à zéro, et **décocher Maintenir** aussi : ceux qui avaient percé doivent
@@ -99,8 +99,8 @@ résister de nouveau. Le Masque ne change aucun dé : sa carte dit seulement si 
 Le seuil et la liste de ceux qui ont percé sont tenus dans un **registre que seul le MJ écrit, lisible en
 console** ; l'interface ne les montre pas aux joueurs et joueuses.
 
-**Ce que le MJ vérifie sur chaque carte**, puisqu'une carte de chat est écrite par son auteur :
-- l'auteur possède le personnage (l'observateur, ou le lanceur et son sort) ;
+**Ce que le MJ vérifie sur chaque carte**, puisqu'une carte de chat est écrite par son auteur ou son autrice :
+- l'auteur ou l'autrice possède le personnage (l'observateur, ou le lanceur et son sort) ;
 - les succès sont recomptés sur les dés de la carte, jamais lus dans le nombre écrit à côté ;
 - une résistance ne lance pas plus de dés que la réserve recalculée par le MJ (+ Chance) ;
 - un lancement ne compte qu'une fois, et ses succès restent sous la Puissance (au plus 2 × Magie).
@@ -108,7 +108,7 @@ Une carte qui échoue est ignorée, et le MJ en est prévenu. **Limite restante*
 vraisemblables (6 succès sur 8 dés, par exemple) passent ces contrôles. C'est pourquoi chaque lancement est
 confirmé par le MJ ; une résistance sous ces bornes reste automatique.
 
-_Après la djamz.10._ **Sort de zone posé par son gabarit.** Quand un gabarit applique un sort dont l'effet vaut
+_Depuis la djamz.11._ **Sort de zone posé par son gabarit.** Quand un gabarit applique un sort dont l'effet vaut
 ses succès (Lumière, Ténèbres…) à une cible que le joueur ou la joueuse du lanceur ne possède pas, le MJ ne lit pas les
 succès écrits sur la fiche du sort : il les recompte sur la carte du lancement, avec les mêmes bornes, et
 confirme une fois par gabarit. Un écart avec la fiche s'affiche. Sort d'un PNJ, ou cible qui appartient à la
@@ -120,7 +120,7 @@ spam, fond magique), **le MJ pose le gabarit lui-même**. Avec plusieurs MJ, c'e
 
 ## RP-Tac (tacnet) : le réseau tactique
 
-_Après la djamz.10._ Une unité RP-Tac relie une équipe (Run & Gun p. 118-119). Sur l'équipement, régler
+_Depuis la djamz.11._ Une unité RP-Tac relie une équipe (Run & Gun p. 118-119). Sur l'équipement, régler
 **RP-Tac (tacnet)** : Niveau I, II ou III, et l'**Indice d'appareil** (Renraku Taka 4, Tacticien Novatech 5,
 ComPac-Esprit Général 6). Le réseau ne donne rien tant que l'objet n'est pas **actif avec son sans-fil allumé**.
 

@@ -1,6 +1,6 @@
 # Verrou des contenants
 
-Un stockage (coffre, planque, paquetage, cache, garage) peut porter une serrure mécanique ou un maglock. Le propriétaire l'ouvre avec sa clé, les autres le crochètent, le piratent ou le forcent. _(après la djamz.10)_
+Un stockage (coffre, planque, paquetage, cache, garage) peut porter une serrure mécanique ou un maglock. Le ou la propriétaire l'ouvre avec sa clé, les autres le crochètent, le piratent ou le forcent. _(depuis la djamz.11)_
 
 Règles appliquées : _Livre de base, p. 365-366_ (serrures, maglocks, anti-effraction), _p. 239-240_ (Contrôler un appareil), _p. 198_ (détruire une barrière), _p. 449-450_ (prix, kit, autocrocheteur), _p. 50_ (test étendu). Aucun livre ne donne de règle de « coffre sécurisé » : un contenant porte simplement une serrure ou un maglock. Aucun erratum ne touche ces pages.
 
@@ -28,7 +28,7 @@ Tant qu'il est fermé, les autres joueurs et joueuses voient la fiche du contena
 
 Le système tient leurs droits au niveau **Limité** tant que c'est fermé. Les droits que le MJ leur accorde (y compris pendant le verrou) sont gardés de côté et appliqués à l'ouverture : donner **Propriétaire** aux joueurs et joueuses leur permet de piller une fois le contenant ouvert.
 
-Sur un contenant verrouillé, la fenêtre **Droits** de Foundry affiche les droits que le MJ veut donner, avec un rappel en tête : au-dessus de Limité, ils ne s'appliqueront qu'à l'ouverture. Un droit accordé là ne s'applique pas, même un instant, et un **Limité** que le MJ y choisit est bien le sien : il reste à l'ouverture _(après la djamz.10)_.
+Sur un contenant verrouillé, la fenêtre **Droits** de Foundry affiche les droits que le MJ veut donner, avec un rappel en tête : au-dessus de Limité, ils ne s'appliqueront qu'à l'ouverture. Un droit accordé là ne s'applique pas, même un instant, et un **Limité** que le MJ y choisit est bien le sien : il reste à l'ouverture _(depuis la djamz.11)_.
 
 Crocheter sans MJ connecté : un message dit qu'aucun MJ n'est là pour lancer le test, et rien ne change.
 

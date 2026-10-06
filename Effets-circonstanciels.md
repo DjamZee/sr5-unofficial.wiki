@@ -25,7 +25,7 @@ et la carte de chat liste l'effet coché.
 
 Les **malus** circonstanciels (Solus de nuit) s'affichent **en rouge**, pour que le MJ les voie.
 
-Exemple _(après la djamz.10 : Mégapack et compendium « [fr] Cyberware », relu, pas encore versé)_ :
+Exemple _(depuis la djamz.11 : Mégapack et compendium « [fr] Cyberware », relu, pas encore versé)_ :
 l'**Analyseur audio** existe désormais sous deux formes _(Chrome Flesh p. 76)_ : l'accessoire
 d'oreilles cybernétiques (capacité [1], inactif sans oreilles) et l'**implant autonome**
 (0,1 d'Essence, sans capacité, Dispo 4, 1 000 ¥, indice 4). Sur un jet de Représentation, sa case
@@ -60,7 +60,7 @@ ne la verrait : la case n'est pas proposée, et un objet qui l'aurait déjà coc
 
 ## Sur le déplacement
 
-_Après la djamz.10 (en relecture, pas encore dans l'alpha)._
+_Depuis la djamz.11._
 
 Un effet Circonstanciel peut viser une **vitesse de déplacement** : la base, le bonus de sprint, le
 maximum ou le **multiplicateur** d'un mode (marche, course, nage…). Aucun jet ne le lit. Il devient

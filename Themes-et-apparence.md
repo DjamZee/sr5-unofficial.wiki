@@ -7,7 +7,7 @@
 - **Thème Shadowrun 5** — l'habillage par défaut ;
 - **Thème Shadowrun 6** — un habillage alternatif, plus proche de la charte de la sixième édition.
 
-C'est un réglage **personnel** : il ne change que votre affichage, pas celui des autres joueurs, et pas les règles appliquées. Le changement recharge la page.
+C'est un réglage **personnel** : il ne change que votre affichage, pas celui des autres joueurs et joueuses, et pas les règles appliquées. Le changement recharge la page.
 
 ## Personnaliser sa fiche
 

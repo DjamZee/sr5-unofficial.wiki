@@ -1,10 +1,10 @@
 # Boutique et fourgue
 
-Acheter et revendre du matériel, avec les règles du Livre de base (p. 420-421) appliquées par le système. Tout se passe dans la **fenêtre de la boutique**. _(Après la djamz.10 : avant, la boutique vivait dans le [navigateur de compendiums](Navigateur-de-compendiums), qui sert désormais à consulter.)_
+Acheter et revendre du matériel, avec les règles du Livre de base (p. 420-421) appliquées par le système. Tout se passe dans la **fenêtre de la boutique**. _(Depuis la djamz.11 : avant, la boutique vivait dans le [navigateur de compendiums](Navigateur-de-compendiums), qui sert désormais à consulter.)_
 
 ---
 
-## La fenêtre de la boutique _(après la djamz.10)_
+## La fenêtre de la boutique _(depuis la djamz.11)_
 
 ### L'ouvrir
 
@@ -46,7 +46,7 @@ Les objets à 0 ¥ (gabarits, notes, armes de créature) ne sont pas en rayon ; 
 
 Il garde une ligne par objet et par gamme (des yeux alphaware et des yeux standard font deux lignes). Sous le total : ce qui reste après l'achat, le **délai le plus long** et l'**Essence** totale des implants. Une ligne qui ne passera pas à la caisse — au-delà de la limite de création, ou dans une gamme qui n'est plus proposée — est **barrée en rouge** ; le survol dit pourquoi.
 
-### Le mode création et ses limites _(après la djamz.10)_
+### Le mode création et ses limites _(depuis la djamz.11)_
 
 La case **Mode création** (MJ seul, pour toute la table) ajoute sans débiter ni tester. Elle applique aussi les limites d'équipement de la création, au **niveau de jeu** choisi dans les [réglages du monde](Reglages-du-systeme#boutique-et-revente-monde) :
 
@@ -61,7 +61,7 @@ L'indice compté est l'**indice ou l'Indice d'appareil**, le plus haut des deux 
 
 ---
 
-## Ce que la boutique vend _(après la djamz.10)_
+## Ce que la boutique vend _(depuis la djamz.11)_
 
 - **Les compendiums vendus** : le MJ les choisit dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur de compendiums.
 - **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
@@ -84,7 +84,7 @@ Dans tous les cas, **une personne qui joue ne voit que les acteurs dont elle est
 
 Case **Équiper** de la caisse : la liste des destinataires devient **tous les acteurs du monde**. La pose est **gratuite et sans transaction**, sans test ; prototypes et toutes les gammes sont permis. Un message, visible du MJ seul, garde la trace de la pose.
 
-_(Après la djamz.10, mesuré le 06/10.)_ **Un jeton non lié n'est pas dans la liste** : choisir son acteur pose l'objet sur l'acteur de base, et il apparaît alors sur **tous** les jetons de cet acteur. Pour équiper un seul jeton, glissez l'objet sur la fiche ouverte depuis ce jeton.
+_(Depuis la djamz.11, vérifié en jeu.)_ **Un jeton non lié n'est pas dans la liste** : choisir son acteur pose l'objet sur l'acteur de base, et il apparaît alors sur **tous** les jetons de cet acteur. Pour équiper un seul jeton, glissez l'objet sur la fiche ouverte depuis ce jeton.
 
 ## Les gammes d'implants (SR5 p. 454)
 
@@ -111,7 +111,7 @@ Sur chaque ligne de cyberware ou de bioware, un sélecteur de gamme. Le prix, la
 - **−1 Magie par implant GreyWare** est appliqué **automatiquement**, en plus de la perte due à l'Essence (ligne « GreyWare (BTB p. 142) » dans le détail de la Magie). Retirer l'implant rend le point. Cela vaut aussi pour un implant passé en GreyWare à la main sur la fiche.
 - **Le maximum de Magie n'est pas suivi par le système** : ce −1-là est à **reporter à la main**.
 
-### L'Essence de l'acheteur _(après la djamz.10)_
+### L'Essence de l'acheteur _(depuis la djamz.11)_
 
 L'Essence affichée sur chaque ligne, et celle du panier, est **celle que le corps de l'acheteur paiera** : la fiche et la boutique font le même calcul. Changer d'acheteur change les chiffres.
 
@@ -154,11 +154,9 @@ Ces cases et compteurs, et l'Essence perdue au retrait, sont **au MJ** : le joue
 
 _Mesuré en jeu le 06/10 sur l'alpha (fix/essence-g16-g20, instance de test) : Réflexes câblés (1) alphaware posé sous Adapsine 1,4, puis 1,2 avec Biocompatibilité, Datajack 0 ; bioware acheté en création 0,55 offert sur 1, figé hors création ; faille de 1,2 laissée par un retrait côté joueuse, comblée par l'implant suivant, refermée par le MJ ; lot 1,6 → 1,4. Les tentatives de la joueuse de cocher ces cases sont refusées. Puis (fix/essence-g16-g20-suite), avec l'Adapsine et le Prototype des données à venir, cases « actif » décochées : cyberware posé sous Adapsine 1,8 ; retiré par la joueuse, Essence restée à 4 (1,8 perdus) ; reposé sans la règle, Essence 2,2 ; en mode création, retrait sans perte et bioware offert ; avec la règle, l'implant reposé comble le trou ; la joueuse ne peut pas effacer le trou, le MJ le rend._
 
-_Relu par Apolline le 06/10 en trois tours (pas encore dans l'alpha). Premier tour (9ebd2cb8c) : un bioware pris dans un contenant disparaissait. Second tour (ade896857) : chez un vendeur, un bioware du comptoir se payait avant d'être refusé. Les deux sont corrigés. Troisième tour (745502006) : favorable sur le comptoir, mesuré en jeu. Le joueur ou la joueuse est refusé avant tout débit, avec un message, et le comptoir reste intact. Le MJ reçoit la question avant le paiement : « Non » ne change rien, « Oui » vend une seule fois. Mesuré et bon aussi : la duplication et l'import d'un personnage ne perdent rien._
-
 ---
 
-## Les vendeurs du MJ _(après la djamz.10)_
+## Les vendeurs du MJ _(depuis la djamz.11)_
 
 Un vendeur est un **PNJ (Grunt)** qui porte un **Stockage de type « Boutique »**. Ce qui est rangé dans ce stockage est son **stock** : de vrais objets, vendus une fois. Les joueurs et joueuses n'ouvrent jamais sa fiche : tout passe par le comptoir.
 
@@ -180,7 +178,7 @@ Un vendeur est un **PNJ (Grunt)** qui porte un **Stockage de type « Boutique »
 | Sur commande | non | voir plus bas |
 | Bannière (3:1), Portrait, Couleur d'accent | vides | l'enseigne de la fenêtre ; la couleur remplace l'accent du thème |
 
-3. **Réassortir** : complète chaque rayon coché jusqu'au nombre d'articles, au hasard parmi les objets des compendiums vendus qui passent sa légalité et sa Disponibilité max ; les piles déjà là reviennent à leur quantité. Jamais de prototype. Pas d'horloge : le MJ réassortit quand il veut. _(Après la djamz.10, défaut connu, mesuré le 06/10.)_ Juste après le chargement de la page, la première lecture des rayons prend du temps et **Réassortir ne montre rien** pendant ce temps : ne recliquez pas et ne videz pas le stock entre-temps, le premier réassort aboutirait en retard et doublerait le stock (20 articles pour 10 par rayon).
+3. **Réassortir** : complète chaque rayon coché jusqu'au nombre d'articles, au hasard parmi les objets des compendiums vendus qui passent sa légalité et sa Disponibilité max ; les piles déjà là reviennent à leur quantité. Jamais de prototype. Pas d'horloge : le MJ réassortit quand il veut. _(Depuis la djamz.11, défaut connu, vérifié en jeu.)_ Juste après le chargement de la page, la première lecture des rayons prend du temps et **Réassortir ne montre rien** pendant ce temps : ne recliquez pas et ne videz pas le stock entre-temps, le premier réassort aboutirait en retard et doublerait le stock (20 articles pour 10 par rayon).
 4. **Vider le stock** (avec confirmation) supprime les objets de ce stockage seulement. **Ouvrir la boutique** l'ouvre côté MJ.
 5. Un **verrou** sur le stockage protège le stock du [vol à la tire](Vol-a-la-tire) comme tout contenant ; la vente, elle, passe par le MJ.
 
@@ -202,12 +200,12 @@ L'achat est une demande au **MJ connecté**, qui revérifie tout : propriétaire
 
 Coché, les objets de ses rayons qu'il n'a pas en stock (sous sa Disponibilité max, dans sa légalité) apparaissent « **sur commande** » : c'est **le vendeur** qui les cherche, avec sa propre Négociation et son Charisme _(SR5 p. 420)_, au prix du vendeur. La carte du test d'un vendeur s'encaisse à sa caisse.
 
-- **Sans « Le MJ approuve chaque vente »**, un objet sur commande payé à la caisse n'impose pas le test. Avec la [livraison après le délai](#la-livraison-après-la-djamz10) (réglage par défaut), il attend son délai dans « En commande » : celui du test s'il y en a eu un, sinon celui de la table. Avec la livraison **immédiate**, il est livré aussitôt. Pour garder la main, cochez l'approbation, ou demandez le test d'abord.
+- **Sans « Le MJ approuve chaque vente »**, un objet sur commande payé à la caisse n'impose pas le test. Avec la [livraison après le délai](#la-livraison-depuis-la-djamz11) (réglage par défaut), il attend son délai dans « En commande » : celui du test s'il y en a eu un, sinon celui de la table. Avec la livraison **immédiate**, il est livré aussitôt. Pour garder la main, cochez l'approbation, ou demandez le test d'abord.
 - **Un Grunt laissé vide lance 0 dé** : sa réserve est celle de sa fiche (Négociation + Charisme). Donnez-lui ses valeurs, ou imposez une réserve à la main dans la colonne de droite de la boutique.
 
-### Modèles de vendeurs _(après la djamz.10)_
+### Modèles de vendeurs _(depuis la djamz.11)_
 
-Bouton **Nouveau vendeur** (case MJ de la boutique) : choisissez un **modèle**, un nom, **lié** ou non (lié : un seul stock ; non lié : chaque jeton est une boutique), et une **bannière** parmi celles du modèle. Le système crée le Grunt, sa boutique réglée et sa caisse, réassortit, et ouvre la boutique (fermée aux joueurs : cochez « Ouverte aux joueurs »). Tout reste modifiable sur la fiche du stockage.
+Bouton **Nouveau vendeur** (case MJ de la boutique) : choisissez un **modèle**, un nom, **lié** ou non (lié : un seul stock ; non lié : chaque jeton est une boutique), et une **bannière** parmi celles du modèle. Le système crée le Grunt, sa boutique réglée et sa caisse, réassortit, et ouvre la boutique (fermée aux joueurs et joueuses : cochez « Ouverte aux joueurs »). Tout reste modifiable sur la fiche du stockage.
 
 Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livre n'en donne. Chaque modèle donne aussi au vendeur une **réserve de Négociation de 8** (Négociation 4 + Charisme 4, un Grunt professionnel), utilisée tant que sa fiche est vide : modifiable sur la fiche de la boutique (0 = la fiche). Le rayon **Magie** ne contient que les **foci**, seuls objets magiques vendus par les compendiums (réactifs, formules et télesma n'y sont pas des objets).
 
@@ -250,29 +248,29 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 | Divers | Marchand de sommeil (taudis) | Matériel, Drogues | légal + R | 0 % | 6 |
 | Divers | Comptoir corporatiste haut de gamme | Armes, Armures, Électronique, Matériel | légal + R | +25 % | 14 |
 
-**Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Le Mégapack en fournit 147 (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) : _(après la djamz.10)_ réglage vide et Mégapack actif, la boutique les prend d'office ; réglez un autre dossier pour utiliser les vôtres. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
+**Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Le Mégapack en fournit 147 (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) : _(depuis la djamz.11)_ réglage vide et Mégapack actif, la boutique les prend d'office ; réglez un autre dossier pour utiliser les vôtres. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
 
 ### Le contact du vendeur
 
 Sur le bloc Boutique, **Contact** : un contact posé sur le vendeur (glissez un `itemContact` sur sa fiche). Il cherche ce qui est **sur commande** avec sa réserve (sa Connexion, _Run Faster p. 174_) : plus de Grunt à 0 dé. Aucun contact des livres n'est fourni : chaque MJ lie les siens.
 
-_(Après la djamz.10, en relecture.)_ **Glisser un contact sur la fenêtre de la boutique** d'un vendeur en fait son chercheur : le contact (d'un compendium, d'une fiche ou de la barre latérale) est copié sur le vendeur et remplace l'ancien. Posé sur la **fiche** du vendeur, un contact ne prend la place que si elle est vide. Seul le MJ peut le faire : un contact créé ou glissé par le joueur ou la joueuse ne change jamais le chercheur, même sur un vendeur qu'il ou elle possède.
+_(Depuis la djamz.11.)_ **Glisser un contact sur la fenêtre de la boutique** d'un vendeur en fait son chercheur : le contact (d'un compendium, d'une fiche ou de la barre latérale) est copié sur le vendeur et remplace l'ancien. Posé sur la **fiche** du vendeur, un contact ne prend la place que si elle est vide. Seul le MJ peut le faire : un contact créé ou glissé par le joueur ou la joueuse ne change jamais le chercheur, même sur un vendeur qu'il ou elle possède.
 
-_(Après la djamz.10, en relecture ; pas encore dans le Mégapack publié.)_ **Vendeurs prêts** : le Mégapack range 24 vendeurs dans **PNJ > Vendeurs**, chacun avec sa boutique réglée depuis un modèle, sa caisse, sa bannière et son contact chercheur. 13 archétypes de _Run Faster_ et _Hard Targets_ (vendeur d'armes, armurier, doc des rues, marchand de talismans, préparateur en pharmacie, prêteuse sur gages…), et 11 fournisseurs nommés de _Cutting Aces_ (Constantinople : Gerv Deveri, Honest Ernst, Dr Ciftci…) et de _Hard Targets_ (Caraïbes : Mama Pauvre, Lucky Gonzalo, Gingersnap…). Le livre ne donne ni rayons ni marge : le modèle de chacun est un choix, réglable sur la boutique. Le stock se remplit au premier **Réassortir**.
+_(Depuis la djamz.11.)_ **Vendeurs prêts** : le Mégapack range 24 vendeurs dans **PNJ > Vendeurs**, chacun avec sa boutique réglée depuis un modèle, sa caisse, sa bannière et son contact chercheur. 13 archétypes de _Run Faster_ et _Hard Targets_ (vendeur d'armes, armurier, doc des rues, marchand de talismans, préparateur en pharmacie, prêteuse sur gages…), et 11 fournisseurs nommés de _Cutting Aces_ (Constantinople : Gerv Deveri, Honest Ernst, Dr Ciftci…) et de _Hard Targets_ (Caraïbes : Mama Pauvre, Lucky Gonzalo, Gingersnap…). Le livre ne donne ni rayons ni marge : le modèle de chacun est un choix, réglable sur la boutique. Le stock se remplit au premier **Réassortir**.
 
 ### Revendre à un vendeur _(SR5 p. 421)_
 
 Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais l'acheteur est le vendeur. Il ne rachète que **ses rayons** (case **Rachète hors de ses rayons** sur la fiche).
 
-Un **créditube encore chargé** n'est pas racheté : videz-le d'abord, ses nuyens disparaîtraient sinon au comptoir _(après la djamz.10)_. Pour la même raison, un créditube vendu ou mis en rayon arrive toujours vide.
+Un **créditube encore chargé** n'est pas racheté : videz-le d'abord, ses nuyens disparaîtraient sinon au comptoir _(depuis la djamz.11)_. Pour la même raison, un créditube vendu ou mis en rayon arrive toujours vide.
 
 - **Clients contacts** : sur la fiche de la boutique, le MJ tient la liste des personnages pour qui ce vendeur est un contact, avec leur **Loyauté**. Eux seuls revendent à **5 % × Loyauté** du prix listé, sans test. Un contact que le joueur ou la joueuse s'écrirait sur sa propre fiche ne compte pas.
 - Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un, sinon sa **réserve de Négociation**) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur » (arbitrage de DjamZ).
 - **Le prix proposé** vient de la source que l'objet déclare (le compendium d'où il vient), sinon de l'objet du même nom dans les rayons, sinon de la fiche ; la carte dit d'où. Ce n'est **jamais une preuve** : la personne qui joue peut écrire elle-même la source déclarée par sa copie.
 - C'est **le MJ qui lance le test et écrit l'offre** dans le chat ; le joueur ou la joueuse clique **Accepter l'offre** ou **Refuser**.
 - **Toute revente est confirmée par le MJ**, sans exception. Quand le joueur ou la joueuse accepte, une fenêtre s'ouvre chez le MJ : pour chaque objet, son nom, son type, sa catégorie et ses chiffres (VD, PA et mode de tir d'une arme, l'indice sinon), ceux de la source déclarée, le prix proposé et son origine, et un **avertissement** quand le nom, le type, la catégorie ou les chiffres ne correspondent pas. Le MJ **accepte, refuse ou corrige le prix**. Cette fenêtre ne bloque ni les achats ni les autres demandes ; à sa réponse, tout est revérifié avant que l'objet et l'argent bougent.
-- L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage. _(Après la djamz.10.)_ Sur le comptoir, l'objet ne garde comme source que celle que le MJ a vue **sans avertissement** ; sinon il n'en a plus. Une source écrite à la main sur la copie ne trompe donc ni le réassort ni la liste des objets à commander.
-- **Une seule offre ouverte par objet**. Si le **joueur ou la joueuse refuse** l'offre, l'objet reste **verrouillé** chez ce vendeur : il ne peut pas redemander seul ; le MJ le déverrouille depuis la carte (**Déverrouiller**). Une offre que le MJ annule ne verrouille rien. _(Après la djamz.10.)_ Le verrou porte aussi sur la source de référence du prix, celle que lit le MJ : une autre copie du même objet chez ce vendeur reste verrouillée.
+- L'objet entre dans le stock du vendeur, l'argent sort de sa caisse (caisse insuffisante : refus) et arrive sur les comptes du personnage. _(Depuis la djamz.11.)_ Sur le comptoir, l'objet ne garde comme source que celle que le MJ a vue **sans avertissement** ; sinon il n'en a plus. Une source écrite à la main sur la copie ne trompe donc ni le réassort ni la liste des objets à commander.
+- **Une seule offre ouverte par objet**. Si le **joueur ou la joueuse refuse** l'offre, l'objet reste **verrouillé** chez ce vendeur : il ne peut pas redemander seul ; le MJ le déverrouille depuis la carte (**Déverrouiller**). Une offre que le MJ annule ne verrouille rien. _(Depuis la djamz.11.)_ Le verrou porte aussi sur la source de référence du prix, celle que lit le MJ : une autre copie du même objet chez ce vendeur reste verrouillée.
 - Une complication ou un échec critique sur la négociation est annoncé sur la carte ; la suite est au MJ.
 
 ---
@@ -290,7 +288,7 @@ Chaque ligne du panier fait **son propre test de Disponibilité** — ce sont de
 
 Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibilité de l'objet.
 
-**Le MJ lance tous les tests** _(après la djamz.10)_. Quand le joueur ou la joueuse clique sur **Tester**, son navigateur n'envoie qu'une demande au MJ connecté : l'acheteur, le contact, les lignes et le surcoût. Le MJ vérifie que la personne possède bien l'acheteur. Il recalcule lui-même la réserve, la limite, la Disponibilité et le prix depuis l'objet du catalogue (chez un vendeur : boutique ouverte, plafond de Disponibilité). Puis il lance les dés et poste la carte. Il en garde aussitôt l'issue et les lignes dans son registre : l'encaissement et le nouvel essai lisent ce registre, jamais la carte.
+**Le MJ lance tous les tests** _(depuis la djamz.11)_. Quand le joueur ou la joueuse clique sur **Tester**, son navigateur n'envoie qu'une demande au MJ connecté : l'acheteur, le contact, les lignes et le surcoût. Le MJ vérifie que la personne possède bien l'acheteur. Il recalcule lui-même la réserve, la limite, la Disponibilité et le prix depuis l'objet du catalogue (chez un vendeur : boutique ouverte, plafond de Disponibilité). Puis il lance les dés et poste la carte. Il en garde aussitôt l'issue et les lignes dans son registre : l'encaissement et le nouvel essai lisent ce registre, jamais la carte.
 
 - **Sans MJ connecté**, aucun test n'a lieu : un message le dit. Il faut réessayer quand un MJ est là.
 - **La réserve et la limite imposées à la main** sont réservées au MJ : les deux cases ne s'affichent plus chez les joueurs et les joueuses.
@@ -298,11 +296,11 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 
 - **Réussite** : les succès nets divisent le délai de la table de recherche.
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
-- **Échec** : il faut attendre deux fois le délai avant de réessayer. La ligne en échec porte un bouton **Nouvel essai** _(après la djamz.10)_ : l'acheteur peut changer le supplément proposé, puis le MJ vérifie que le double du délai est écoulé sur l'horloge du monde (compté depuis l'apparition de la carte) et relance lui-même le test, avec le même chercheur (le contact ou le vendeur de la carte). Un échec ne sert qu'une fois ; le nouvel échec ouvre une nouvelle attente. Une réserve imposée à la main n'est pas reprise : le MJ recalcule. La boutique n'interdit pas pour autant un nouveau test direct : le MJ reste juge.
+- **Échec** : il faut attendre deux fois le délai avant de réessayer. La ligne en échec porte un bouton **Nouvel essai** _(depuis la djamz.11)_ : l'acheteur peut changer le supplément proposé, puis le MJ vérifie que le double du délai est écoulé sur l'horloge du monde (compté depuis l'apparition de la carte) et relance lui-même le test, avec le même chercheur (le contact ou le vendeur de la carte). Un échec ne sert qu'une fois ; le nouvel échec ouvre une nouvelle attente. Une réserve imposée à la main n'est pas reprise : le MJ recalcule. La boutique n'interdit pas pour autant un nouveau test direct : le MJ reste juge.
   - Ce qui compte comme échec, le MJ le compte **sur les dés** de la carte au moment où elle apparaît, et le garde dans son registre : modifier la carte ensuite ne change rien, et un échec critique ne donne jamais de nouvel essai.
   - Chez un vendeur, le nouvel essai refait les contrôles du premier : boutique ouverte, Disponibilité sous son plafond.
   - La carte du nouvel essai est écrite par le MJ : c'est son navigateur qui l'**encaisse**, une seule fois (le MJ doit être connecté).
-- **Supplément** : il est **facturé** à l'encaissement, au taux noté par le MJ quand la carte est apparue ; le délai et la livraison express restent calculés sur le prix de base. _(après la djamz.10 ; avant, les dés du supplément étaient gratuits)_
+- **Supplément** : il est **facturé** à l'encaissement, au taux noté par le MJ quand la carte est apparue ; le délai et la livraison express restent calculés sur le prix de base. _(depuis la djamz.11 ; avant, les dés du supplément étaient gratuits)_
 - **Échec critique** : aucune chance de trouver l'objet, pas de nouvel essai.
 
 Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur, confirmée par Run Faster p. 216 : « Le temps de livraison est basé sur le prix original de l'objet »). _(depuis la djamz.9)_
@@ -315,19 +313,19 @@ Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé
 | 10 001 à 100 000 ¥ | 1 semaine |
 | plus de 100 000 ¥ | 1 mois |
 
-### La livraison _(après la djamz.10)_
+### La livraison _(depuis la djamz.11)_
 
 Le délai n'est plus seulement affiché : l'objet **arrive après lui**, sur l'horloge du [Calendrier](Calendrier).
 
 - **À l'encaissement**, la commande est **payée tout de suite** (la transaction apparaît dans les dépenses), mais l'objet n'est pas encore sur la fiche. Il attend dans le bloc **En commande** de l'onglet Équipement, avec sa date d'arrivée. La personne qui joue et le MJ le voient.
 - **Le délai** est celui du test : 1 jour pour 5 succès nets donne 4,8 heures ; une égalité donne le double. La caisse le recalcule elle-même depuis le prix et la carte du test ; elle ne reprend jamais un délai envoyé avec l'achat. Acheté **sans test** (bouton du panier), l'objet prend le délai de la table, comme pour un succès net (décision du meneur).
 - **À l'échéance**, le MJ reçoit la carte chuchotée des **Échéances** avec une ligne « commande arrivée » et le bouton **Livrer**. **Rien n'arrive sans ce clic.** Le bouton « Montrer au joueur » existe comme pour les autres échéances. Dans la fiche, la ligne affiche « Arrivée, attend le MJ ».
-- **Le MJ** peut aussi, dans le bloc En commande : **Livrer maintenant** (📦), avant l'échéance ; **Annuler et rembourser** (🚫). Chez un [vendeur du MJ](#les-vendeurs-du-mj-après-la-djamz10), la caisse du MJ inscrit chaque commande dans un registre que seul le MJ écrit : son nom, sa quantité, son montant (express compris) et son vendeur. À l'annulation, la somme de ce registre revient à la fiche ; elle ressort de la **caisse** du vendeur (le créditube qui l'a reçue), puis de ses comptes pour ce que la caisse ne contient plus. La fenêtre de confirmation montre la ligne du registre et nomme le vendeur. Dans la **boutique sans vendeur**, le MJ actif inscrit aussi la commande au registre, au moment de l'achat _(après la djamz.10)_. Il recalcule lui-même le prix depuis l'objet du catalogue (gamme, quantité, express au taux du monde), sans jamais dépasser la dépense que l'achat vient d'inscrire sur la fiche. Une dépense ne sert qu'une fois.
+- **Le MJ** peut aussi, dans le bloc En commande : **Livrer maintenant** (📦), avant l'échéance ; **Annuler et rembourser** (🚫). Chez un [vendeur du MJ](#les-vendeurs-du-mj-depuis-la-djamz11), la caisse du MJ inscrit chaque commande dans un registre que seul le MJ écrit : son nom, sa quantité, son montant (express compris) et son vendeur. À l'annulation, la somme de ce registre revient à la fiche ; elle ressort de la **caisse** du vendeur (le créditube qui l'a reçue), puis de ses comptes pour ce que la caisse ne contient plus. La fenêtre de confirmation montre la ligne du registre et nomme le vendeur. Dans la **boutique sans vendeur**, le MJ actif inscrit aussi la commande au registre, au moment de l'achat _(depuis la djamz.11)_. Il recalcule lui-même le prix depuis l'objet du catalogue (gamme, quantité, express au taux du monde), sans jamais dépasser la dépense que l'achat vient d'inscrire sur la fiche. Une dépense ne sert qu'une fois.
 
 **Une commande absente du registre ne rembourse rien** : la commande inscrite sur la fiche peut avoir été écrite par le joueur ou la joueuse, avec son montant, sa quantité et sa source. C'est le cas d'un achat fait **sans MJ connecté** (un avertissement le dit à l'achat) et des commandes passées avant cette version. La fenêtre du MJ le dit, et le MJ rembourse à la main si la commande est réelle.
-- **Avec deux MJ**, seul le MJ actif livre (bouton **Livrer** des échéances ou 📦 de la fiche) : un autre MJ reçoit un avertissement, et la commande reste où elle est. _(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
+- **Avec deux MJ**, seul le MJ actif livre (bouton **Livrer** des échéances ou 📦 de la fiche) : un autre MJ reçoit un avertissement, et la commande reste où elle est. _(Depuis la djamz.11.)_
 - **Le joueur ou la joueuse** n'a que **Demander l'annulation** (🚫) : le MJ voit une fenêtre et accepte ou refuse ; la réponse arrive dans le chat. Aucune livraison **ne se fait côté joueur** : la date d'arrivée est écrite sur sa fiche, mais rien n'arrive sans le clic du MJ.
-- **Ce qui ne passe pas par le délai** : les objets **sans Disponibilité** (« achetés sans soucis », _SR5 p. 419_), le **stock du comptoir** d'un [vendeur du MJ](#les-vendeurs-du-mj-après-la-djamz10) (il est déjà trouvé), le mode **Équiper** et le **mode création**. Les lignes « sur commande » d'un vendeur, elles, attendent.
+- **Ce qui ne passe pas par le délai** : les objets **sans Disponibilité** (« achetés sans soucis », _SR5 p. 419_), le **stock du comptoir** d'un [vendeur du MJ](#les-vendeurs-du-mj-depuis-la-djamz11) (il est déjà trouvé), le mode **Équiper** et le **mode création**. Les lignes « sur commande » d'un vendeur, elles, attendent.
 - **Livraison immédiate** : le réglage de monde **Livraison des achats** sur « Immédiate » rend la boutique d'avant, où tout arrive à l'encaissement.
 
 #### Livraison express (règle maison)
@@ -352,11 +350,11 @@ Un achat crée **deux documents** : l'objet, et une **transaction** de type dép
 
 Les objets qui portent une quantité (munitions, drogues, équipement, armes) sont achetés **en pile**, pas un par un.
 
-> **Limite acceptée** _(décision de DjamZ, après la djamz.10)_ : une personne qui joue peut toujours ajouter elle-même une transaction de gain, ou un objet, sur la fiche de son propre personnage. C'est le principe de Foundry : la propriétaire d'une fiche peut tout y écrire. Le système empêche seulement qu'**on** la crédite à sa place à partir de ce qu'elle a écrit : remboursements, reventes et versements passent par le MJ et sont plafonnés. La fiche garde l'historique : une ligne ajoutée à la main s'y voit.
+> **Limite acceptée** _(décision de DjamZ, depuis la djamz.11)_ : une personne qui joue peut toujours ajouter elle-même une transaction de gain, ou un objet, sur la fiche de son propre personnage. C'est le principe de Foundry : le ou la propriétaire d'une fiche peut tout y écrire. Le système empêche seulement qu'**on** la crédite à sa place à partir de ce qu'elle a écrit : remboursements, reventes et versements passent par le MJ et sont plafonnés. La fiche garde l'historique : une ligne ajoutée à la main s'y voit.
 >
 > Conséquence relevée par Zélia : une personne qui joue peut inventer une dépense sur sa fiche, puis, dans les deux minutes, une commande du même montant. Le MJ actif l'inscrit alors au registre, et l'annulation la rembourse « depuis le registre ». Elle ne gagne rien : elle récupère seulement ce qu'elle s'est retiré. Mais la ligne de remboursement porte le nom du MJ. C'est la même limite de l'auto-crédit, déjà acceptée, et pas une faille nouvelle.
 >
-> _(Après la djamz.10.)_ La dépense d'un achat est un objet de la fiche : sa propriétaire peut la modifier. À l'annulation, la fenêtre du MJ indique si la dépense liée existe encore, et le remboursement ne dépasse pas ce qu'il en reste. C'est une **limite connue**, de la même famille que celle ci-dessus : le MJ garde l'œil sur l'historique des transactions.
+> _(Depuis la djamz.11.)_ La dépense d'un achat est un objet de la fiche : son ou sa propriétaire peut la modifier. À l'annulation, la fenêtre du MJ indique si la dépense liée existe encore, et le remboursement ne dépasse pas ce qu'il en reste. C'est une **limite connue**, de la même famille que celle ci-dessus : le MJ garde l'œil sur l'historique des transactions.
 
 ---
 

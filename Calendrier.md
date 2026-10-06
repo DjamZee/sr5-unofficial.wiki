@@ -1,6 +1,6 @@
 # Calendrier
 
-Le monde a désormais une date et une heure du Sixième Monde, affichées en haut de l'écran pour tout le monde. Le meneur de jeu avance l'horloge d'un clic, et chaque tour de combat la fait avancer de 3 secondes. _(après la djamz.10)_
+Le monde a désormais une date et une heure du Sixième Monde, affichées en haut de l'écran pour tout le monde. Le meneur de jeu avance l'horloge d'un clic, et chaque tour de combat la fait avancer de 3 secondes. _(depuis la djamz.11)_
 
 Règle appliquée : _Livre de base, p. 51_ (un tour de combat dure environ trois secondes). Le livre compte en durées, pas en dates : l'année de départ est un réglage de monde.
 
@@ -40,7 +40,7 @@ Quand l'horloge dépasse une durée ou une échéance, le meneur reçoit **une c
 
 ## Les effets à durée
 
-Un effet d'objet dont la durée est en **minutes, heures, jours, semaines ou mois** se décompte sur l'horloge _(après la djamz.10)_.
+Un effet d'objet dont la durée est en **minutes, heures, jours, semaines ou mois** se décompte sur l'horloge _(depuis la djamz.11)_.
 
 - Il démarre à l'heure du monde où il est **posé sur un personnage**. Un effet rangé dans l'onglet Objets n'est qu'un modèle : il ne démarre jamais tout seul.
 - Un mois est un mois du calendrier. Un mois ajouté au 31 janvier tombe le 28 février, ou le 29 les années bissextiles.
@@ -93,8 +93,12 @@ Par défaut, les échéances restent au meneur. Deux façons de les montrer :
 | **Calendrier : montrer les échéances aux joueurs** | décoché | Envoie aussi au joueur ou à la joueuse, sans les boutons, les échéances de son personnage. |
 | **Sevrage : modificateur du test selon le niveau** | Aucun | Voir plus haut. |
 
+## Drogues et tests étendus _(depuis la djamz.11)_
+
+- **Drogues.** L'effet d'une drogue dure sa Durée tirée, après sa Vitesse _(Livre de base p. 411-412)_, puis la descente dure la sienne _(Chrome Flesh p. 194)_ ; les deux phases se comptent sur l'horloge du monde. Quand une phase se termine, le MJ reçoit une carte **Drogues : fin d'une phase**, avec **Passer en descente** ou **Terminer la descente** : rien ne change sans son clic. La descente part de la fin de l'effet, même si le MJ clique plus tard. La gamme de la drogue change la durée de la descente : voir [Panorama des objets](Panorama-des-objets#les-drogues).
+- **Tests étendus.** Après un test étendu, le MJ actif se voit proposer **Avancer l'horloge : n × unité**, le temps que le test a pris ; il confirme avant que l'horloge avance.
+- **Livraisons de la boutique.** Elles sont datées sur l'horloge : voir [Boutique et fourgue](Boutique-et-fourgue), section « La livraison ».
+
 ## Ce qui n'est pas encore fait
 
-- Le bouton « avancer l'horloge » des tests étendus est écrit mais pas encore versé. La descente des drogues, elle, suit l'horloge _(après la djamz.10)_.
-- La date de livraison d'une commande de la boutique (Livre de base p. 420) n'est pas datée sur l'horloge : c'est un lot à part.
 - Les drogues des compendiums n'ont pas encore la clé qui permet au système de reconnaître la drogue (effet système de catégorie « drogue ») : tant qu'elles ne l'ont pas, leur durée n'est ni tirée ni comptée sur l'horloge. C'est le lot des drogues sans clé, à part.

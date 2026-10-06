@@ -26,7 +26,7 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
 ### Hors appareil
 
 - **Défense** : la Volonté ou l'Intuition, selon le réglage de monde **IA hors appareil : attribut de défense** (par défaut, la plus haute des deux) — y compris contre une CI _(DT p. 157)_.
-- **Pas de verrouillage de connexion** _(DT p. 157)_ : le programme Verrouillage ne propose pas de bouton contre elle, et aucune CI ne la verrouille. _(Après la djamz.10, en relecture.)_
+- **Pas de verrouillage de connexion** _(DT p. 157)_ : le programme Verrouillage ne propose pas de bouton contre elle, et aucune CI ne la verrouille. _(Depuis la djamz.11.)_
 - **Pas de redémarrage** : il n'y a rien à redémarrer. Le bouton disparaît ; l'IA doit d'abord se charger sur un appareil _(DT p. 157)_.
 - **Actions matricielles : toujours par Émuler** _(DT p. 157 et 159)_. Sans appareil, l'IA n'a ni Attaque, ni Corruption, ni Traitement de données, ni Firewall. L'onglet Matrice liste pourtant ses actions comme celles d'un decker ; la limite s'y lit « Émul. ≤ X » (X = Profondeur).
   - Au clic, la fenêtre de jet impose Émuler, avec un indice proposé à la Profondeur et réglable de 1 à la Profondeur.
@@ -34,17 +34,17 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
   - La Surveillance monte de l'indice, une fois par jet.
   - La case **Action légale**, décochée par défaut, annule cette hausse : émuler pour une action légale ne fait pas monter la Surveillance _(DT p. 157)_.
 - **Pas d'action de Profondeur** : « Redéfinir la propriété » n'apparaît pas, car il faut être chargée sur l'appareil visé _(DT p. 159)_.
-- **Pas d'Effacer une signature matricielle** : ce test demande la Résonance _(SR5 p. 240)_. La ligne n'apparaît pas pour une IA ni pour un décker, sur un appareil ou non, et Émuler ne la rend pas possible (arbitrage de DjamZ). _(Après la djamz.10, en relecture, pas encore dans l'alpha.)_
+- **Pas d'Effacer une signature matricielle** : ce test demande la Résonance _(SR5 p. 240)_. La ligne n'apparaît pas pour une IA ni pour un décker, sur un appareil ou non, et Émuler ne la rend pas possible (arbitrage de DjamZ). _(Depuis la djamz.11.)_
 
 ### Appareil grillé : l'IA est dissipée
 
-Une IA partage le moniteur matriciel de son appareil. Quand il est plein, l'appareil grille et l'IA est **dissipée** : elle reçoit le statut Mort, sans carte de choc d'éjection _(DT p. 161)_. Le dommage peut venir d'un joueur : le meneur connecté applique le statut.
+Une IA partage le moniteur matriciel de son appareil. Quand il est plein, l'appareil grille et l'IA est **dissipée** : elle reçoit le statut Mort, sans carte de choc d'éjection _(DT p. 161)_. Le dommage peut venir d'un joueur ou d'une joueuse : le meneur connecté applique le statut.
 
 Le cœur plein dissipe aussi l'IA, sur un appareil ou hors appareil.
 
 ### Résoudre une dissipation
 
-_Après la djamz.10 (relu par Paul, verdict favorable ; pas encore dans l'alpha)._ Dès qu'une IA reçoit le statut Mort, le meneur reçoit une carte (visible de lui seul), **« Dissipation de … »** _(DT p. 161)_. Rien n'est appliqué d'office : le meneur clique **Résoudre la dissipation**, vérifie le surplus, puis lance.
+_Depuis la djamz.11._ Dès qu'une IA reçoit le statut Mort, le meneur reçoit une carte (visible de lui seul), **« Dissipation de … »** _(DT p. 161)_. Rien n'est appliqué d'office : le meneur clique **Résoudre la dissipation**, vérifie le surplus, puis lance.
 
 - **Le surplus** : les cases de dommages au-delà du moniteur. La carte le propose d'après l'attaque, mais **le meneur le vérifie** : c'est lui qui le confirme dans la fenêtre.
 - **La réserve**, lue sur la fiche au moment du jet :
@@ -58,13 +58,11 @@ _Après la djamz.10 (relu par Paul, verdict favorable ; pas encore dans l'alpha)
 
 Seul le meneur actif peut résoudre la carte, et une fois seulement : le bouton disparaît ensuite. Un second statut Mort posé sur une IA déjà dissipée n'ouvre pas de seconde carte. Quand le surplus a été calculé par le poste d'un joueur ou d'une joueuse, la fenêtre le dit.
 
-_Mesuré en relecture le 06/10._ IA d'un joueur ou d'une joueuse brickée depuis son propre navigateur (14 cases sur un moniteur de 10) : statut Mort posé par le meneur, carte invisible pour le joueur ou la joueuse, réserve Volonté + Profondeur sans Firewall, 7 à résister (surplus 4 + indice 3), Essence et Profondeur appliquées. Jeton non lié : seul le jeton perd l'Essence, l'acteur de base reste intact. Un double clic n'ouvre qu'une fenêtre. Une carte « Dissipation » écrite par un joueur ou une joueuse n'a pas de bouton chez le meneur. **Le surplus proposé n'est qu'une indication** : quand les dommages ont été encaissés sur le navigateur d'un joueur ou d'une joueuse, c'est ce navigateur qui l'a calculé ; vérifiez-le sur la carte d'attaque avant de lancer. Remesuré après correctif : la fenêtre le signale alors (« calculé par le poste d'un joueur ou d'une joueuse »), pas quand le meneur a infligé les dommages ; un second statut Mort sur une IA déjà dissipée n'ouvre pas de seconde carte.
-
 ## Appareils
 
 - **Un appareil ne grille que quand son moniteur matriciel est plein** _(SR5 p. 229)_. Jusqu'ici, la première case suffisait.
-- **Choc d'éjection** : un hacker en RV dont le deck grille est éjecté et reçoit sa carte de choc d'éjection _(SR5 p. 229 et 231)_. _(Après la djamz.10.)_ Il en va de même pour toute sortie de RV sans repasser d'abord en RA : voir [Fiche de personnage](Fiche-de-personnage).
-- **Se débrancher sous verrou de lien** _(SR5 p. 244 et 246)_ : le meneur clique **Résistance à la déconnexion** sur la carte du personnage, et chaque verrou se compare au même jet ; seuls les verrous battus partent. _(Après la djamz.10, en relecture, pas encore dans l'alpha.)_ Les succès comptés sont ceux des dés de la carte, dans la limite de la réserve « Se débrancher » de la fiche et du Firewall. Une carte qui n'a pas été lancée par le propriétaire du personnage, ou qui vient d'une autre action, ne lance rien : un avertissement le dit. _Mesuré le 06/10._ Seul le **MJ actif** lance la résistance, et **une seule fois par carte**. Si la carte indique **Repousser les limites**, la poussée n'est retenue que si la fiche montre de la Chance dépensée, et le MJ l'accorde ou non dans une fenêtre qui affiche les deux résultats : avec la poussée (réserve plus Chance, sans plafond de Firewall) et sans elle. _(En relecture.)_
+- **Choc d'éjection** : un hacker en RV dont le deck grille est éjecté et reçoit sa carte de choc d'éjection _(SR5 p. 229 et 231)_. _(Depuis la djamz.11.)_ Il en va de même pour toute sortie de RV sans repasser d'abord en RA : voir [Fiche de personnage](Fiche-de-personnage).
+- **Se débrancher sous verrou de lien** _(SR5 p. 244 et 246)_ : le meneur clique **Résistance à la déconnexion** sur la carte du personnage, et chaque verrou se compare au même jet ; seuls les verrous battus partent. _(Depuis la djamz.11.)_ Les succès comptés sont ceux des dés de la carte, dans la limite de la réserve « Se débrancher » de la fiche et du Firewall. Une carte qui n'a pas été lancée par le ou la propriétaire du personnage, ou qui vient d'une autre action, ne lance rien : un avertissement le dit. Seul le **MJ actif** lance la résistance, et **une seule fois par carte**. Si la carte indique **Repousser les limites**, la poussée n'est retenue que si la fiche montre de la Chance dépensée, et le MJ l'accorde ou non dans une fenêtre qui affiche les deux résultats : avec la poussée (réserve plus Chance, sans plafond de Firewall) et sans elle. _(Depuis la djamz.11.)_
 - **Appareil supprimé entre l'attaque et le clic** : la défense, la résistance ou les dommages ne partent pas, avec un avertissement. Les dommages ne retombent plus sur un autre appareil.
 - **Bandeau « Deck non configuré »** _(SR5 p. 229)_ : dans l'onglet Matrice, un bandeau rouge s'affiche au-dessus de la collection d'attributs tant qu'une valeur du cyberdeck actif n'est pas posée sur Attaque, Corruption, Traitement de données ou Firewall. Un attribut non assigné vaut 0, et la Limite qui en dépend aussi. Glissez les valeurs sur les attributs : le bandeau disparaît quand les quatre sont posées. Il ne configure rien lui-même. Le glisser fonctionne aussi sans scène affichée, de même que l'échange de deux attributs déjà posés.
 
@@ -86,7 +84,7 @@ Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** qu
 
 Brouiller des signaux **ajoute** ses succès à l'indice de bruit _(SR5 p. 239)_ ; il les retranchait. Le brouillage s'applique sur la scène du brouilleur, quelle que soit la scène qu'affiche le meneur.
 
-_(Après la djamz.10, en relecture, pas encore dans l'alpha.)_ Le bruit qu'un brouilleur donne aux autres est **plafonné à sa réserve « Brouiller des signaux »** et à la limite du test, son **Attaque**. La Chance ne relève pas ce plafond : un brouillage poussé qui l'aurait dépassé est corrigé à la main par le MJ. Avec **deux MJ connectés**, seul le MJ actif pose et retire le bruit. Il en va de même pour les gabarits de bruit ou d'environnement, et pour l'action dépensée en se mettant à couvert ou en se relevant. _Mesuré le 06/10 avec deux MJ et une joueuse : bruit plafonné à la réserve, une seule pose, retrait propre ; gabarit de bruit posé une fois et retiré._
+_(Depuis la djamz.11.)_ Le bruit qu'un brouilleur donne aux autres est **plafonné à sa réserve « Brouiller des signaux »** et à la limite du test, son **Attaque**. La Chance ne relève pas ce plafond : un brouillage poussé qui l'aurait dépassé est corrigé à la main par le MJ. Avec **deux MJ connectés**, seul le MJ actif pose et retire le bruit. Il en va de même pour les gabarits de bruit ou d'environnement, et pour l'action dépensée en se mettant à couvert ou en se relevant.
 
 > ⚠️ Un brouillage lancé **avant cette alpha** garde l'ancien signe jusqu'à son arrêt : arrêtez-le et relancez-le.
 

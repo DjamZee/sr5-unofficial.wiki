@@ -1,6 +1,6 @@
 # Réactifs
 
-_Après la djamz.10._
+_Depuis la djamz.11._
 
 Le réglage de monde **Règles des réactifs** (Paramètres du système) choisit l'une des trois règles publiées. Le livre de base est le défaut. Plus la règle est récente, plus l'alchimiste a d'options. Le réglage recharge le monde.
 
@@ -41,11 +41,11 @@ Tout ce qui précède, plus un bonus selon le palier dépensé _(p. 181)_ :
 - **Récolter** propose en plus les **zones surexploitées** : 1 drachme par 4 succès dans votre tradition, 1 par 6 hors de votre tradition.
 - Il n'existe pas d'errata d'Arcanes Interdites.
 - Un jet sans Limite (réactifs radicaux) n'en affiche aucune sur sa carte. La **Seconde chance** y garde tous ses nouveaux succès _(Livre de base p. 58)_.
-- **Résistance d'objet** _(en relecture, pas encore dans l'alpha)_ : chaque drachme radicale dépensée pour le sort retire 1 dé au test de Résistance d'objet que lance le MJ, comme le dit le texte (arbitrage de DjamZ : par drachme). Le total des bonus ne dépasse pas la Magie du lanceur : avec Magie 6 et 4 points de Drain déjà retirés, il reste au plus −2. Le MJ voit la ligne « Réactifs radicaux » dans sa fenêtre ; elle ne compte que si l'autrice de la carte possède le lanceur, et le MJ peut la modifier. **Limite acceptée** (arbitrage de DjamZ) : le système ne vérifie pas que les drachmes ont vraiment été dépensées ; la borne par la Magie tient quand même.
+- **Résistance d'objet** _(depuis la djamz.11)_ : chaque drachme radicale dépensée pour le sort retire 1 dé au test de Résistance d'objet que lance le MJ, comme le dit le texte (arbitrage de DjamZ : par drachme). Le total des bonus ne dépasse pas la Magie du lanceur : avec Magie 6 et 4 points de Drain déjà retirés, il reste au plus −2. Le MJ voit la ligne « Réactifs radicaux » dans sa fenêtre ; elle ne compte que si l'auteur ou l'autrice de la carte possède le lanceur, et le MJ peut la modifier. **Limite acceptée** (arbitrage de DjamZ) : le système ne vérifie pas que les drachmes ont vraiment été dépensées ; la borne par la Magie tient quand même.
 
 ## Qui peut modifier les stocks
 
-La propriétaire de la fiche peut changer elle-même ses stocks de réactifs, comme ses nuyens. C'est voulu : le système ne vérifie pas les achats.
+Le ou la propriétaire de la fiche peut changer lui-même ou elle-même ses stocks de réactifs, comme ses nuyens. C'est voulu : le système ne vérifie pas les achats.
 
 ## Ce que le système ne fait pas
 

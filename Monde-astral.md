@@ -1,6 +1,6 @@
 # Monde astral : champ magique, mana gris, blight, esprits
 
-Cette page réunit ce que le système automatise des suppléments *Aetherologie*, *Shadow Spells*, *Arcanes Interdites* et *Better Than Bad* autour de l'astral. _(après la djamz.10)_
+Cette page réunit ce que le système automatise des suppléments *Aetherologie*, *Shadow Spells*, *Arcanes Interdites* et *Better Than Bad* autour de l'astral. _(depuis la djamz.11)_
 
 ---
 
