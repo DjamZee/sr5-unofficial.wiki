@@ -105,6 +105,13 @@ Ce qui s'ajoute _(après la djamz.10)_ :
   - jet d'interaction : +1 par drogue de rue du mélange, −1 si toutes sont sur mesure ; un total sous 1 se lit sur la première ligne de la table _(p. 197 ; lecture de la coordination, la table ne prévoit rien sous 1)_.
   - Une drogue sur mesure prise par quelqu'un d'autre compte comme une drogue de rue. Le champ **Préparée pour** (affiché quand la gamme est « Sur mesure ») désigne la personne : si quelqu'un d'autre la consomme, sa descente est doublée au lieu d'être divisée par quatre, et elle compte comme drogue de rue dans le jet d'interaction (+1). Laissé sur « Quiconque », elle reste sur mesure pour tous (comme avant). _(après la djamz.10)_
 
+**Limites connues** _(après la djamz.10, mesurées le 06/10)_ :
+
+- **Préparée pour** : prise depuis la fiche, la drogue garde encore la descente « sur mesure » (divisée par quatre) ; le doublement « de rue » ne se fait pas encore. Seul le jet d'interaction en tient compte.
+- **Descente sans durée** : le Cram, le Hurlg et les autres drogues dont la descente n'est qu'un lot de dommages restent affichés « en descente » après ces dommages, et comptent dans chaque jet d'interaction suivant. Le meneur ou la meneuse les remet à « pas prise » d'un clic droit sur la pastille.
+- **Interaction de 11 à 13** : le total s'affiche, mais les descentes ne passent pas en dommages physiques _(Chrome Flesh, p. 197)_ : à appliquer à la main.
+- **eX et galak** : la Limite sociale −2 disparaît à la fin de la descente, même si la carte annonce une durée plus longue (Constitution heures) ; le meneur ou la meneuse la prolonge à la main.
+
 ## Les effets
 
 Le type **Effet** sert à porter une modification : un bonus, un malus, un état. C'est le cœur de la personnalisation du système.
