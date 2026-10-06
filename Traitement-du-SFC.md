@@ -61,10 +61,10 @@ Un technomancien qui porte l'écho **Défragmentation** peut « démonter » une
 Arbitrage de DjamZ du 06/10 : c'est le joueur ou la joueuse du technomancien qui lance le test, avec sa Chance.
 
 1. Ciblez le jeton de l'IA ou de la Monade, puis, sur la fiche du technomancien (bloc Essence), cliquez **Désactiver la cible (écho Défragmentation)**.
-2. Choisissez le test et le modificateur. La case **Repousser les limites** dépense 1 point de Chance : l'indice de Chance s'ajoute à la réserve, les 6 sont relancés et la limite disparaît _(SR5 p. 58)_.
+2. Choisissez le test et le modificateur. La case **Repousser les limites** ajoute l'indice de Chance à la réserve ; les 6 sont relancés et la limite disparaît _(SR5 p. 58)_. Le point de Chance est dépensé quand le MJ confirme, pas avant. Seule cette dépense de Chance, avant le jet, est proposée : Repousser les limites après le jet, Seconde chance et De justesse se jouent à la main.
 3. Le jet part sur une carte visible du joueur ou de la joueuse et du MJ, **en attente du MJ**.
-4. Le MJ clique **Recompter et confirmer**. Le système recalcule la réserve depuis la fiche (avec l'indice de Chance si la limite a été repoussée) et propose les succès retenus : jamais plus que ceux annoncés, ni plus que la limite, ni, avec la Chance, plus que la réserve plus l'indice de Chance. Le MJ peut changer le modificateur retenu ou retenir moins de succès.
-5. Le système lance alors la résistance de la cible et publie le résultat sur une carte chuchotée au MJ. La demande passe à « Fait ».
+4. Le MJ clique **Recompter et confirmer**. Le système recalcule la réserve depuis la fiche. Le modificateur annoncé est affiché mais pas repris : le MJ saisit celui qu'il retient (0 au départ). L'indice de Chance n'est compté que s'il reste de la Chance au technomancien ; le MJ dépense alors le point lui-même. Les succès retenus ne dépassent jamais ceux annoncés, ni la limite, ni, avec la Chance, la réserve plus l'indice de Chance. Le MJ peut en retenir moins.
+5. Le système lance alors la résistance de la cible et publie le résultat sur une carte chuchotée au MJ seul. La demande passe à « Fait ». Le joueur ou la joueuse ne voit pas la carte de résultat (elle révèle la Profondeur ou la CEM de la cible) : le MJ raconte l'issue.
 
 Pour un **technomancien du MJ**, le lien **Désactivation (écho Défragmentation)** de la fiche de la cible (bloc Essence, visible du MJ seul) lance tout d'un coup : le système jette les dés du technomancien et de la cible.
 
@@ -82,7 +82,8 @@ La protection de l'écho contre les complications : + (Grade de submersion ÷ 3)
 
 ### Sécurité
 
-- Ce que le MJ applique ne vient jamais de la carte du joueur ou de la joueuse au-delà de la borne qu'il recalcule lui-même. Une carte qui annonce 99 succès n'en fait retenir que ce que la réserve permet.
+- Ce que le MJ applique ne vient jamais de la carte du joueur ou de la joueuse au-delà de la borne qu'il recalcule lui-même. Ni le modificateur ni la Chance de la carte ne sont crus : le modificateur est celui du MJ, et la Chance n'est comptée que si elle reste sur la fiche au moment de la confirmation. Une carte forgée qui annonce 50 succès, un modificateur de +40 et la Chance repoussée, sans Chance restante, n'en fait retenir que 7 (limite [Sociale]) (mesuré le 06/10).
+- Une demande en cours de confirmation est verrouillée : une seconde fenêtre ouverte sur la même demande, avant que la première ait publié son résultat, est refusée.
 - L'auteur ou l'autrice de la demande doit posséder le technomancien : une demande au nom du personnage d'un autre est refusée.
 - Une demande ne se confirme qu'une fois : la carte de résultat du MJ garde l'id de la demande, et une carte de joueur ou de joueuse ne compte pas. Remettre le bouton dans une demande déjà confirmée n'y change rien.
 - Le bouton **Résister au Technodrain** n'existe que sur une carte écrite par un MJ, et seulement pour un MJ. Une carte de Technodrain forgée au nom d'un joueur ou d'une joueuse ne retire pas le bouton du MJ.
