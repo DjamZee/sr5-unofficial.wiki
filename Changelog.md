@@ -301,6 +301,12 @@ _Séance de mesures en jeu « IA, appareils, sprites et agents » (Nils, alpha 5
 - **Véhicules et drones** — moniteur matriciel de 8 cases au lieu de 8 + la moitié de l'indice d'appareil _(Livre de base p. 229)_. _(**corrigé, en relecture** : voir « Drones, véhicules et vision partagée » plus haut)_
 - **Inscrire ou décompiler un sprite** — la limite prise est la Résonance, pas le Niveau du sprite ni la limite Sociale _(Livre de base p. 252)_. Corriger la limite dans la fenêtre de jet.
 
+_Séance de mesures en jeu « vision, astral, matérialisation » (Dennis, alpha 99a6cbef6), avec un compte de joueuse non MJ et des jetons non liés. Conformes en jeu : passage direct d'une vision à l'autre en un clic, perception astrale allumée puis éteinte sur un jeton non lié (l'effet disparaît bien), initiative astrale appelée depuis la fiche (le jeton passe en vision astrale), action complexe dépensée à la matérialisation _(p. 401)_, malus de maintien de sort dans la résistance sociale lancée par le joueur ou la joueuse _(p. 284)_, participation à un rituel, yeux cybernétiques avec et sans vision nocturne montée. Rien n'est encore corrigé :_
+
+- **Matérialisation d'un esprit à jeton non lié, en combat** — après un aller-retour, la case de matérialisation et le pouvoir Matérialisation de la fiche peuvent ne plus être d'accord (case cochée et pouvoir éteint, ou l'inverse). En attendant, après chaque bascule, vérifier sur la fiche que le pouvoir suit la case, et le rallumer ou l'éteindre à la main.
+- **Homoncule** — il commence en initiative astrale et lance 6 + 3D6 pour Puissance 3, au lieu de (Puissance + 1) + 1D6 _(Livre de base p. 301)_. En attendant, le MJ clique sur l'initiative physique de sa fiche avant le combat. Sa perception astrale permanente est juste (nature duale).
+- **Perception astrale allumée sur l'acteur du répertoire** — ses jetons non liés affichent l'icône « Perception astrale » sans en avoir la vision. C'est seulement un affichage : on s'y fie à la fiche du jeton, pas à l'icône.
+
 ---
 
 ## 13.0.0-djamz.10

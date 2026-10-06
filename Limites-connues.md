@@ -28,6 +28,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Armure de mana gris contre les sorts bénéfiques.** Le système ne fait pas de jet de résistance à un sort bénéfique, donc l'armure ne joue pas dans ce cas. *À faire :* appliquer son indice à la main si le sort doit être résisté.
 - **Sort d'illusion : choix Physique ou Mana.** Le choix de l'illusionniste n'est pas modélisé. *À faire :* choisir la catégorie du sort selon ce que décide le lanceur ou la lanceuse.
 - **Diminution des réflexes.** En baissant la Réaction, le sort baisse aussi les Initiatives matricielle et astrale. *À faire :* corriger ces Initiatives à la main si besoin.
+- **Potentiel d'une préparation qui baisse avec le temps.** Le livre garde le Potentiel plein pendant (Potentiel × 2) heures, puis le baisse de 1 par heure _(p. 309)_ ; le système ne le fait pas baisser. *À faire :* baisser le Potentiel à la main sur la fiche de la préparation.
 - **Addiction aux focus créée avant la mise à jour.** Les addictions existantes ne sont pas converties. *À faire :* les recréer sur la fiche.
 - **Puissance d'esprit et niveau de sprite modifiables** *(choix, arbitrage de DjamZ du 03/10)*. La joueuse ou le joueur propriétaire peut changer la Puissance de son esprit ou le niveau de son sprite sur sa fiche, alors que le livre les fixe à l'invocation. *À faire :* surveiller la valeur au moment de l'invocation.
 
