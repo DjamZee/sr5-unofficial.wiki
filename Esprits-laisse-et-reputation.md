@@ -6,11 +6,16 @@ Ce que le système applique des règles d'Arcanes Interdites (p. 169-176) et du 
 
 ## Index spirituel et Réputation astrale (Grimoire des Ombres p. 207)
 
-Un bloc **Réputation auprès des esprits** apparaît dans l'onglet Magie de la colonne de gauche. **Seul le MJ le voit et l'écrit** : le livre conseille de garder l'index secret. Une mise à jour faite par une joueuse qui changerait ces valeurs est refusée avant d'être écrite, et la joueuse est prévenue.
+Un bloc **Réputation auprès des esprits** apparaît dans l'onglet Magie de la colonne de gauche. Le MJ seul le voit, car le livre conseille de garder l'index secret.
+
+**Où vivent ces valeurs.** Les index, l'ajustement, la case élémentaliste, les traits d'esprit (élémentaire, sauvage, domaine) et les cumuls de bannissement ne sont pas sur les fiches. Ils sont dans un **registre caché du monde**, et le serveur n'en laisse l'écriture qu'au MJ ; c'est le **MJ actif** qui l'écrit. Une joueuse qui modifie sa propre fiche, même par la console, ne change rien à ces valeurs : la fiche les relit toujours dans le registre. Elle peut en revanche les **lire** dans la console : le secret tient à l'interface, pas aux données.
+
+**Monde déjà joué** : les valeurs qu'une première version aurait laissées sur les fiches passent une fois dans le registre au premier chargement par le MJ actif, puis sont effacées des fiches.
 
 - **Index spirituel** : saisi par le MJ.
 - **Réputation astrale** = index ÷ 25, arrondi à l'inférieur, plus un **ajustement**. L'ajustement sert pour le +6 de l'élémentaliste hermétique, pour le −1 de chaque geas de conjuration et pour l'expiation. Elle ne descend jamais sous 0.
-- **Effet** : un malus égal à la Réputation astrale sur les tests d'**Invocation**, de **Lien d'esprit** et de **Bannissement**. Il est coché d'office dans la fenêtre de jet. Le livre dit « peut subir », donc le MJ peut le décocher (arbitrage de DjamZ, 2026-10-06). Le malus reste en place quand on choisit le type d'esprit dans la fenêtre.
+- **Effet** : un malus égal à la Réputation astrale sur les tests d'**Invocation**, de **Lien d'esprit** et de **Bannissement**. Il est coché d'office dans la fenêtre de jet. Le livre dit « peut subir », donc le MJ peut le décocher (arbitrage de DjamZ, 2026-10-06). Pour une joueuse, la case est grisée. Le malus reste en place quand on choisit le type d'esprit dans la fenêtre.
+- **Limite** : la fenêtre de jet tourne chez la joueuse. Une joueuse décidée à tricher peut toujours retirer le malus par la console, mais la carte de jet affiche les modificateurs, et le MJ le voit.
 - **Pas automatisé** : le malus sur les tests sociaux avec les esprits, et la Loyauté des esprits alliés.
 
 Si votre fiche a une disposition personnalisée, ajoutez-y le bloc par la configuration de la fiche.
@@ -29,14 +34,17 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
   - Logique, Intuition, Charisme et Volonté baissent de Puissance ÷ 2 (arrondi à l'inférieur), sans descendre sous 1. Un élémentaire de Puissance 6 perd 3 points.
   - Une invocation ou un lien qui donne au moins 1 service en donne 1 de plus.
   - Un élémentaire ne teste jamais la laisse.
-- La case **Élémentaliste hermétique** se trouve dans le bloc de réputation (MJ seul). Cochée, toutes les invocations d'esprits de l'air, de la terre, du feu et de l'eau donnent le trait Élémentaire. **Le +6 de Réputation astrale n'est pas mis tout seul** : saisissez-le dans l'ajustement.
+- La case **Élémentaliste hermétique** se trouve dans le bloc de réputation (MJ seul). Cochée, ses esprits de l'air, de la terre, du feu et de l'eau ont le trait Élémentaire, qu'ils soient invoqués ou présents sur la fiche. **Le +6 de Réputation astrale n'est pas mis tout seul** : saisissez-le dans l'ajustement.
+- **Limite** : une joueuse qui crée elle-même un objet esprit « élémentaire » par la console n'en tire rien, puisque le trait se recalcule depuis le registre. En revanche, les services d'un objet esprit restent modifiables par sa propriétaire, comme avant.
 
 ## Esprits sauvages (Arcanes Interdites p. 170-172)
 
 Cases **Sauvage** et **Domaine** dans l'en-tête de la fiche d'esprit, réservées au MJ.
 
 - **Bannissement** : l'esprit résiste avec **Puissance × 2**. Le bouton de la carte devient **Bannissement cumulé**, et **seul le MJ** peut le presser. Les succès excédentaires du bannisseur s'additionnent d'un essai à l'autre. Quand le total atteint Puissance × 2, un message au MJ annonce que l'esprit est dissipé, avec la fenêtre pour le lier.
-  - Les succès sont recomptés avant d'être ajoutés : ceux du bannisseur ne dépassent jamais sa réserve de Bannissement plus sa Chance, ceux de l'esprit jamais Puissance × 2.
+  - Le MJ ne croit pas les cartes. La carte de Bannissement doit être écrite par qui possède le bannisseur, la carte de résistance par le MJ ou par qui possède l'esprit. Sinon, refus et message chuchoté au MJ.
+  - Les succès sont **recomptés sur les dés** des deux cartes, jamais lus sur ce qu'elles annoncent. Pour le bannisseur, seuls comptent les premiers dés, dans la limite de sa réserve de Bannissement que le MJ recalcule, plus sa Chance, et dans sa Limite astrale. Pour l'esprit, au plus Puissance × 2 dés.
+  - Le MJ voit les chiffres recomptés à côté de ceux de la carte, puis confirme. Un même jet de Bannissement ne compte qu'une fois.
   - Le **Drain** vaut les succès de l'esprit (minimum 2), et non le double. Il est physique si la Puissance dépasse la Magie.
 - **Trait Domaine** : sur les pouvoirs **Accident**, **Garde** et **Recherche**, la Magie de l'esprit compte une seconde fois (Magie × 2). Le pouvoir est reconnu à son nom, en français ou en anglais.
 - **Pas automatisé** : l'appel d'un esprit sauvage (Invocation + Magie [Puissance] contre la Puissance, seuil 1 + Réputation astrale, ou appel social), les marqueurs spirituels et la négociation, et les traits de bête. Pour les traits de bête, le MJ les saisit en effets sur l'esprit.
@@ -49,7 +57,9 @@ Une fois le réglage coché :
 
 - **Laisse relâchée ou tendue** : une icône de chaîne apparaît dans la liste des esprits invoqués de la fiche. La joueuse la bascule elle-même (action gratuite). Une laisse **tendue** compte comme un sort maintenu : −2 à tous les jets du contrôleur. Elle ne s'affiche pas pour un élémentaire.
 - **Tester la laisse** : quand un esprit obtient au moins **6 − (Puissance ÷ 2)** succès à un test, la carte affiche un bouton **Tester la laisse** (seuil 5 en Puissance 3, seuil 3 en Puissance 6).
-  - **Seul le MJ** peut le presser. Il lance lui-même Puissance × 2 contre la réserve de résistance au Drain du contrôleur, toutes deux lues sur les fiches, jamais sur la carte.
+  - **Seul le MJ** peut le presser. La carte doit être écrite par le MJ ou par qui possède le contrôleur, et l'esprit doit être l'un de ceux que ce contrôleur a invoqués. Sinon, refus et message chuchoté au MJ.
+  - Les succès qui déclenchent le test sont **recomptés sur les dés** de la carte, dans la limite de la plus grande réserve de l'esprit (ses compétences et ses pouvoirs) plus sa Chance. Le MJ les voit à côté de ceux de la carte, puis confirme.
+  - Le MJ lance lui-même Puissance × 2 contre la réserve de résistance au Drain du contrôleur, toutes deux lues sur les fiches.
   - Chaque succès excédentaire du contrôleur inflige 1 case étourdissante à l'esprit.
   - Chaque succès excédentaire de l'esprit efface 1 service. Si la laisse est tendue, le contrôleur subit à la place 1 case par service, physique si la Puissance dépasse sa Magie.
   - Un message au MJ résume le test. Si l'esprit n'a plus de service, il rappelle ce que fait l'esprit : il regagne son métaplan, ou il attaque son contrôleur s'il a été maltraité ou si la Réputation astrale du contrôleur est de 4 ou plus.
@@ -60,7 +70,7 @@ Déjà présent avant ce lot : voir [Mentors, métamagies, maîtrises](Mentors-m
 
 ## Cristaux de sang (Arcanes Interdites p. 127-129)
 
-Ce sont des **données du Mégapack** (traits, dossier « Cristaux de Sang »). Corrections faites :
+Ce sont des **données du Mégapack** (traits, dossier « Cristaux de Sang »). Comme tous les traits, un cristal posé sur une fiche doit être **coché (actif)** pour que ses effets jouent. Corrections faites :
 
 - **Essence** : chaque cristal implanté porte sa perte d'Essence (1, ou 0,5 par organe interne). Elle **ne réduit pas la Magie**, comme le dit le livre, mais l'Essence plus basse sert ailleurs (la Limite sociale, par exemple).
 - **Moniteurs** : −1 case au moniteur physique et au moniteur étourdissant **par cristal implanté**, 0 pour les maîtrises. Le livre ne chiffre pas ce que coûtent les implantations suivantes : arbitrage de DjamZ (2026-10-06).
