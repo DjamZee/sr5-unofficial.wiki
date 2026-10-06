@@ -142,11 +142,11 @@ Arbitrages de DjamZ en séance G (06/10).
 | **Faille d'Essence** _(règle optionnelle, réglage de monde, décochée)_ | L'Essence perdue au retrait sert de **crédit** : les implants posés ensuite la comblent d'abord, puis coûtent de l'Essence. Décochée, rien ne la comble. | Chrome Flesh p. 74 |
 | **Lots d'augmentations** _(règle optionnelle, réglage de monde, décochée)_ | Une case **« Lot d'augmentations »**, que le MJ seul coche, multiplie par 0,9 l'Essence d'un implant qui fait partie d'un lot complet. Prix et Disponibilité inchangés. | Chrome Flesh p. 96 |
 
-L'**Adapsine** et le **Prototype de transhumain** comptent dès qu'ils sont sur la fiche, même si leur case « actif » n'est pas cochée : un traitement commencé et une qualité de naissance n'ont rien à activer. Rangés dans un contenant, ils ne comptent pas.
+L'**Adapsine**, le **Prototype de transhumain**, la **Biocompatibilité** et le **Système sensible** comptent dès qu'ils sont sur la fiche, même si leur case « actif » n'est pas cochée : un traitement commencé et des qualités n'ont rien à activer. Rangés dans un contenant, ils ne comptent pas.
 
 La caisse tient compte de l'Adapsine, du bioware offert en création et, avec la règle optionnelle, de la faille avant de refuser un achat qui ferait tomber l'Essence à 0.
 
-Ces cases et compteurs sont **au MJ** : le joueur ou la joueuse ne peut pas les modifier depuis sa fiche, et ce qui est posé se calcule sur le corps du personnage au moment de la pose.
+Ces cases et compteurs, et l'Essence perdue au retrait, sont **au MJ** : le joueur ou la joueuse ne peut pas les modifier, et ce qui est posé se calcule sur le corps du personnage au moment de la pose. Le **MJ connecté** tient un registre de ces valeurs et remet en place, avec un avertissement, toute modification qui ne vient pas d'un MJ. Sans MJ connecté, la vérification se fait à l'arrivée du MJ suivant.
 
 **Données** : l'Adapsine et le Prototype de transhumain doivent porter leur effet (champ « Effets système », catégorie « Cas particulier » : « Adapsine… » ou « Prototype de transhumain… »). Les compendiums et le Mégapack le portent à partir de leur prochaine version ; un objet posé avant se remplace par le nouveau, ou le MJ ajoute l'effet à la main.
 
