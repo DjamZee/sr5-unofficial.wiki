@@ -21,4 +21,13 @@ Ce que le système ne fait pas :
 
 **Sécurité.** Le décompte vit dans un registre du monde écrit par le MJ actif seul. Les cartes ne portent que le nom de la créature, jamais un nombre. Pour un pouvoir, le système lit sur la carte de la joueuse l'identité du pouvoir et rien d'autre : le type d'action vient de l'objet, et l'autrice de la carte doit posséder le personnage.
 
+## Données : pouvoirs avancés et traits
+
+_Après la djamz.10 (en relecture, pas encore dans l'alpha ni dans le Mégapack publié)._
+
+- **Drain d'Essence** porte désormais l'effet **Propriétés spéciales > Drain d'essence** dans le Mégapack (objet et créatures ou archétypes qui le portent) et dans les compendiums. Glissé sur une fiche, il fait apparaître **Suivre la faim** au MJ.
+- **Pouvoirs avancés d'infectés** _(Dark Terrors p. 178-184)_ : déjà dans le Mégapack (Créature > Pouvoirs de créatures > Pouvoirs avancés d'infectés). Le type, l'action, la portée et la durée manquaient sur cinq d'entre eux ; ils sont remplis. Ajoutés aux compendiums, sauf Armure mystique, Imitation, Reflet du désir, Salive corrosive et Silence, qui y sont déjà sous leur forme de base.
+- Ce qui s'applique tout seul : **Réflexes évolués** (+1 dé d'initiative), **Armure mystique** (son indice en dés contre les dommages astraux), **Course férale** et **Jambes digitigrades** (déplacement), **Venin mortel aggravé** et **Sécrétion (anticoagulant)**. Les autres pouvoirs sont du texte : le MJ les applique.
+- **Traits d'infectés** _(p. 185-186)_ : Avaleur d'âmes, Avantages chimériques, Harmonisation métavirale (5 Karma, corrigé), Suffit d'y croire. Ils sont dans le Mégapack et dans les compendiums, sans effet automatique.
+
 Réglage : **Perte d'Essence : durée du mois lunaire (jours)**, 29,5 par défaut (le livre dit « mois lunaire » sans chiffre). Voir [Réglages du système](Reglages-du-systeme).
