@@ -35,6 +35,8 @@ Ce que le livre dit et que le système n'applique pas (Puissance selon le vecteu
 
 Les drogues et médicaments du même dossier (DMSO, Laël, Slab, solution saline, nutriments liquides) restent des drogues.
 
+Éprouvé en jeu (relecture d'Églantine, alpha 8543c343, Mégapack ea54a83f) : Narcojet sur un pistolet à fléchettes, de l'attaque jusqu'aux dommages appliqués ; chloroforme arrêté par un masque à gaz ; Neuro-Stun VIII qui passe par le contact malgré le masque ; poudre zubembie (contact) qui paralyse ; toxine de drake dont la Puissance suit la Magie du porteur. **Le bouton « Appliquer l'effet de la toxine » applique tout au clic** : le tour indiqué est un rappel pour le MJ, qui clique quand ce tour arrive. Pour « Résister à la toxine », sélectionner le jeton de la **cible** : le test part du jeton sélectionné.
+
 ## Le bouton « Toxines du livre »
 
 En haut de l'onglet Objets, le MJ dispose d'un bouton **Toxines du livre**. Il crée, dans un dossier **Toxines**, les 23 toxines du livre de base et des créatures, prêtes à être copiées ou modifiées. Un nouveau clic ne crée que celles qui manquent, jamais de doublon.
