@@ -237,6 +237,12 @@ Chaque ligne du panier fait **son propre test de Disponibilité** — ce sont de
 
 Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibilité de l'objet.
 
+**Le MJ lance tous les tests** _(après la djamz.10)_. Quand le joueur ou la joueuse clique sur **Tester**, son navigateur n'envoie qu'une demande au MJ connecté : l'acheteur, le contact, les lignes et le surcoût. Le MJ vérifie que la personne possède bien l'acheteur. Il recalcule lui-même la réserve, la limite, la Disponibilité et le prix depuis l'objet du catalogue (chez un vendeur : boutique ouverte, plafond de Disponibilité). Puis il lance les dés et poste la carte. Il en garde aussitôt l'issue et les lignes dans son registre : l'encaissement et le nouvel essai lisent ce registre, jamais la carte.
+
+- **Sans MJ connecté**, aucun test n'a lieu : un message le dit. Il faut réessayer quand un MJ est là.
+- **La réserve et la limite imposées à la main** sont réservées au MJ : les deux cases ne s'affichent plus chez les joueurs et les joueuses.
+- **Une carte qui n'a pas été lancée par le MJ** (une carte antérieure à cette version, ou une carte fabriquée) ne s'encaisse pas, et ne donne pas de nouvel essai. Il faut refaire le test.
+
 - **Réussite** : les succès nets divisent le délai de la table de recherche.
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
 - **Échec** : il faut attendre deux fois le délai avant de réessayer. La ligne en échec porte un bouton **Nouvel essai** _(après la djamz.10)_ : l'acheteur peut changer le supplément proposé, puis le MJ vérifie que le double du délai est écoulé sur l'horloge du monde (compté depuis l'apparition de la carte) et relance lui-même le test, avec le même chercheur (le contact ou le vendeur de la carte). Un échec ne sert qu'une fois ; le nouvel échec ouvre une nouvelle attente. Une réserve imposée à la main n'est pas reprise : le MJ recalcule. La boutique n'interdit pas pour autant un nouveau test direct : le MJ reste juge.
