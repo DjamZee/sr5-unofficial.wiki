@@ -18,6 +18,23 @@ Une carte de sort qui n'a posé aucun gabarit n'emprunte plus celui d'un autre l
 
 Le rayon d'une préparation de zone est son **Potentiel**, en mètres, et une préparation de détection porte à Puissance × Puissance (× 10 en portée étendue) — quel que soit le porteur, même un profane _(p. 309)_.
 
+## Préparations : perte de Potentiel
+
+_(Après la djamz.10, en relecture.)_ Une préparation garde tout son Potentiel pendant **(Potentiel × 2) heures de jeu**, puis perd 1 point, et 1 de plus à chaque heure qui passe _(p. 309)_. Le système le baisse quand le MJ avance l'heure du monde (seul le MJ connecté l'écrit) ; à 0, la préparation a perdu sa magie : elle ne se déclenche plus, et le MJ reçoit un message.
+
+| Réglage du MJ, sur la fiche de la préparation | Quand le changer |
+|---|---|
+| **Potentiel plein** : × 2 (livre), × 3 ou × 4 | × 3 : maîtrise Préparations durables, ou tradition Godi / maîtres des runes _(Arcanes interdites p. 39, 71)_. × 4 : praticien alchimiste islamique _(p. 39)_, ou Sacrifice de la magie du sang au prix de Potentiel points _(p. 127)_. Seule la plus longue durée compte. |
+| **Perte de Potentiel** : 1 par heure (livre) ou 1 par jour | Métamagie **Fixation**, avec le Karma dépensé à la création _(p. 329)_. |
+
+Ce qui accélère la perte reste au MJ, qui baisse le Potentiel à la main ; le système ne le fait jamais remonter au-dessus de ce qui est inscrit :
+
+- **fovéa** : −1 par demi-heure au lieu de chaque heure _(Grimoire des Ombres p. 34)_ ;
+- **cercle de dispersion** : chaque succès excédentaire avance la perte de 10 minutes _(p. 123)_ ;
+- **alchera par substitution** : Potentiel à 0 tout de suite _(p. 28)_.
+
+Le govi et les composés magiques de l'alchimie avancée (perte par semaine ou par jour, _Grimoire des Ombres p. 214, 217-218_) n'ont pas d'objet dans le système : leur Potentiel se suit à la main. Les préparations faites avant cette version n'ont pas d'heure de création et ne baissent pas.
+
 ## Gabarits et scènes
 
 - Un gabarit ne compte que sur **sa** scène : fumée, bruit matriciel et champ magique d'un gabarit ne suivent plus un acteur lié sur les autres scènes.

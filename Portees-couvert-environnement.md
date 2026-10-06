@@ -143,6 +143,8 @@ Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celle
 
 **Sorts de zone indirects** — ils se lancent avec un seuil de 3 et dévient comme une grenade quand le seuil est manqué : voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort). _(depuis la djamz.9)_
 
+**Sorts de combat indirects et environnement** — ni leur lancement ni la défense contre eux ne subissent les modificateurs d'environnement (visibilité, lumière, vent) : seule compte la ligne de tir dégagée. Le livre est muet ; c'est la décision de DjamZ (06/10), et le comportement de l'alpha.
+
 **Le rayon du gabarit est celui du livre**, exprimé en mètres : le rayon de souffle de la grenade, ou la Puissance du sort pour un sort de zone _(p. 282)_. Il est dessiné à la bonne taille quelle que soit l'unité de votre scène.
 
 **Et une grenade qui rate son point de chute dévie du nombre de mètres que la table de déviation donne** _(p. 183)_ — pas d'autant de cases. Sur une grille à 1,5 m, une déviation de 3 mètres déplace le gabarit de deux cases.
