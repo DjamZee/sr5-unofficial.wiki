@@ -42,7 +42,7 @@ Le cœur plein dissipe aussi l'IA, sur un appareil ou hors appareil.
 
 ### Résoudre une dissipation
 
-_Après la djamz.10._ Dès qu'une IA reçoit le statut Mort, le meneur reçoit une carte (visible de lui seul), **« Dissipation de … »** _(DT p. 161)_. Rien n'est appliqué d'office : le meneur clique **Résoudre la dissipation**, vérifie le surplus, puis lance.
+_Après la djamz.10 (relu par Paul, verdict favorable ; pas encore dans l'alpha)._ Dès qu'une IA reçoit le statut Mort, le meneur reçoit une carte (visible de lui seul), **« Dissipation de … »** _(DT p. 161)_. Rien n'est appliqué d'office : le meneur clique **Résoudre la dissipation**, vérifie le surplus, puis lance.
 
 - **Le surplus** : les cases de dommages au-delà du moniteur. La carte le propose d'après l'attaque, mais **le meneur le vérifie** : c'est lui qui le confirme dans la fenêtre.
 - **La réserve**, lue sur la fiche au moment du jet :
@@ -55,6 +55,8 @@ _Après la djamz.10._ Dès qu'une IA reçoit le statut Mort, le meneur reçoit u
 - **Griller la Chance pour fuir** : avant de résoudre, l'IA peut griller 1 point de Chance pour sauter sur une grille et échapper à la dissipation (elle perd quand même un programme avancé). Dans ce cas, le meneur ne résout pas la carte.
 
 Seul le meneur actif peut résoudre la carte, et une fois seulement : le bouton disparaît ensuite.
+
+_Mesuré en relecture le 06/10._ IA d'un joueur ou d'une joueuse brickée depuis son propre navigateur (14 cases sur un moniteur de 10) : statut Mort posé par le meneur, carte invisible pour le joueur ou la joueuse, réserve Volonté + Profondeur sans Firewall, 7 à résister (surplus 4 + indice 3), Essence et Profondeur appliquées. Jeton non lié : seul le jeton perd l'Essence, l'acteur de base reste intact. Un double clic n'ouvre qu'une fenêtre. Une carte « Dissipation » écrite par un joueur ou une joueuse n'a pas de bouton chez le meneur. **Le surplus proposé n'est qu'une indication** : quand les dommages ont été encaissés sur le navigateur d'un joueur ou d'une joueuse, c'est ce navigateur qui l'a calculé ; vérifiez-le sur la carte d'attaque avant de lancer.
 
 ## Appareils
 
