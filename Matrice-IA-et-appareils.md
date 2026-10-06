@@ -48,7 +48,7 @@ _Après la djamz.10 (relu par Paul, verdict favorable ; pas encore dans l'alpha)
 - **La réserve**, lue sur la fiche au moment du jet :
   - IA hors appareil : **Volonté + Profondeur** ;
   - IA sur un appareil qui n'est pas brické : **Volonté + Firewall + Profondeur** ;
-  - appareil brické : **Volonté + Profondeur**, et l'**indice d'appareil** s'ajoute à l'Essence à résister. Le livre dit que l'IA doit « également » résister à cette perte ; le système l'ajoute au surplus (lecture à confirmer par DjamZ).
+  - appareil brické : **Volonté + Profondeur**, et l'**indice d'appareil** s'ajoute à l'Essence à résister. Le livre dit que l'IA doit « également » résister à cette perte ; le système l'ajoute au surplus (arbitrage de DjamZ).
 - Une case « dés en plus ou en moins » sert pour HELLO WORLD ! (+1 dé par niveau, _DT p. 153_) ou toute autre aide.
 - **Ce qui est appliqué** : 1 point d'Essence toujours perdu, plus 1 par point non résisté (l'Essence ne descend pas sous 0) ; 1 point de Profondeur perdu (jamais sous 1). La carte de résultat va au meneur et au joueur ou à la joueuse qui possède l'IA.
 - **Ce qui reste au meneur**, comme la carte le rappelle : retirer un programme avancé choisi au hasard (jamais réappris), donner un trait de Fragmentation si de l'Essence a été perdue (une fois par événement). À 0 d'Essence, l'IA est détruite.
