@@ -78,5 +78,6 @@ Un objet rangé dans un contenant verrouillé ne peut pas être volé à la tire
 
 - **Lecture par la console** : une personne qui tape des commandes dans la console de son navigateur peut lire le contenu d'un contenant verrouillé, car Foundry envoie toutes les données à tous les joueurs et joueuses. Les écritures (ouvrir, prendre, changer ses droits) sont bien refusées. Décision de DjamZ : on s'en tient là.
 - **Autocrocheteur qui remplace Serrurerie** : la réserve (indice + Agilité) ne tient pas compte des malus de blessure.
+- **Droits changés depuis un dossier** : la fenêtre « Droits » d'un dossier d'acteurs ne connaît pas les droits que le MJ veut donner à l'ouverture d'un contenant verrouillé. Les changer par ce chemin pendant le verrou peut effacer ces souhaits : à l'ouverture, une personne peut rester à Limité au lieu du droit prévu. Personne n'obtient pour autant plus que Limité pendant le verrou. Pour un contenant verrouillé, mieux vaut passer par la fenêtre « Droits » du contenant lui-même.
 
 Voir aussi [Stockage](Stockage-et-rangement).
