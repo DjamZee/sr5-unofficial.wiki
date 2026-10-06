@@ -149,13 +149,13 @@ _Versé dans l'alpha, pas encore publié._
   _Relecture favorable (Timothée, 06/10), mesurée en jeu sur l'alpha plus ce correctif avec un MJ et une joueuse : personnage à trois passes, l'action gratuite de la course est prise une fois en passe 1 et de nouveau en passe 2, pas au second déplacement de la même passe ; un jeton non lié la paie sur lui-même, pas sur l'acteur du monde. Sprints de la joueuse : 1E, puis 2E, deux tests dans la même passe comptés une fois, puis 3E et 4E aux tours suivants ; Constitution + Volonté sans armure (armure 12 portée : la fatigue reste à 7 dés) ; 4E appliqués sur l'étourdissant. Un jeton non lié du MJ qui sprinte a sa propre série. Une carte au nom d'un personnage d'autrui est ignorée. Pas mesuré en jeu : les interrupteurs de la fiche hors combat et en combat (vérifiés par les tests). Question ouverte pour DjamZ : un sprint, puis une phase sans sprint, puis un nouveau sprint compte aujourd'hui comme consécutif._
 
 - **Libellés et traductions** _(en relecture, pas encore dans l'alpha ; Lea, fix/lot-l11)_.
-  - **Fenêtre de partage de vision** : « Chaque joueur ou joueuse coché voit… », et le bouton « Annuler » est traduit même sans module de traduction du cœur de Foundry.
+  - **Fenêtre de partage de vision** : « Les personnes cochées voient… », et le bouton « Annuler » est traduit même sans module de traduction du cœur de Foundry.
   - **Fenêtre des dommages envoyés pour le personnage d'autrui** : le texte ne suppose plus que l'envoi vient d'une joueuse ; boutons « Oui / Non » traduits.
   - **Fenêtre de Fureter** : « Options d'action matricielle » (la coquille est corrigée).
-  - **Ligne d'un agent sur la fiche du décker** : l'aide du bouton dit « Déployer l'agent » / « Retirer l'agent », et non plus « Appeler le sprite ».
+  - **Ligne d'un agent sur la fiche du décker** : au survol, l'aide du bouton dit « Déployer l'agent » / « Retirer l'agent ». Elle disait « Charger le programme », parce que l'aide de la colonne recouvrait celle du bouton ; les programmes ordinaires gardent « Charger le programme ».
   - **Dommages au cœur d'une IA** : la notification dit « 7 Dommages matriciels appliqués », comme pour un appareil.
-  - **Résistance matricielle d'un sprite** : la ligne s'appelle « Niveau », au lieu d'une clé non traduite.
-  - **Défense matricielle d'un appareil, d'un véhicule ou d'un sprite** : la réserve affiche « Indice d'appareil » là où l'indice remplace Intuition, Volonté ou Logique. Le nombre de dés ne change pas.
+  - **Résistance et défense matricielles d'un sprite** : la ligne s'appelle « Niveau », au lieu d'une clé non traduite ou d'« Intuition ».
+  - **Défense matricielle d'un appareil ou d'un véhicule** : la réserve affiche « Indice d'appareil » là où l'indice remplace Intuition, Volonté ou Logique. Le nombre de dés ne change pas.
   - **Bouton « Augmenter le SS » contre un jeton non lié** : il porte le nom du jeton, à qui le score est bien écrit, et non plus celui de l'acteur de base.
   - **Maladies** : quand le réglage « tout montrer » est décoché, le titre du test de résistance ne montre plus la Puissance au joueur ou à la joueuse. **Infecter** prend les jetons sélectionnés, et les jetons ciblés seulement si aucun n'est sélectionné : un jeton resté ciblé n'est plus infecté avec le jeton sélectionné. Voir [Toxines](Toxines#maladies-pathogènes).
 
