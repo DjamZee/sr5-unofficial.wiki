@@ -12,6 +12,14 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Esprits : laisse, élémentaires, esprits sauvages, réputation, cristaux de sang** _(en relecture, pas encore dans l'alpha)_.
+  - Index spirituel et Réputation astrale : malus aux tests d'Invocation, de Lien et de Bannissement, que le MJ peut décocher. Indice et Réputation sauvages. Le MJ seul les voit et les écrit.
+  - Trait Élémentaire (attributs mentaux − Puissance ÷ 2, un service de plus) et élémentaliste hermétique.
+  - Esprit sauvage : bannissement cumulé jusqu'à Puissance × 2, compté par le MJ. Trait Domaine : Magie × 2.
+  - Laisse : réglage optionnel, décoché par défaut ; le MJ lance lui-même le test de la laisse.
+  - Mégapack, cristaux de sang : chaque cristal porte son Essence sans perte de Magie, et −1 case à chaque moniteur (arbitrage de DjamZ).
+  
+  _(Grimoire des Ombres p. 207 ; Arcanes Interdites p. 127-129, 169-176)_. Voir [Esprits : laisse et réputation](Esprits-laisse-et-reputation).
 - **Infectés : la faim** _(en relecture, pas encore dans l'alpha)_. Perte d'un point d'Essence volée par mois lunaire (réglage, 29,5 jours), une semaine plus tôt par pouvoir non automatique utilisé, mort en Constitution + Volonté jours à 0. Registre du MJ actif, cartes à confirmer _(Livre de base p. 403)_. Voir [Infectés](Infectes).
 - **Seuil, Limite remplacée et malus de blessure : trois manques du moteur des effets** _(en relecture, pas encore dans l'alpha)_.
   - **Seuil de tous les tests** : nouvelle cible **Propriétés spéciales > Seuil de tous les tests (+)**. Elle s'ajoute au seuil de tout test qui en a un, et ne fait rien sur un test sans seuil. La fenêtre de jet l'annonce avec ses sources, la carte montre « 5 (4 +1 : Bliss) ». Bliss et Orchidée pourpre portent désormais ce vrai +1 ; le −1 en dés qui en tenait lieu sur l'Orchidée est retiré. Le seuil monte aussi dans les tests étendus hors fenêtre de jet : recherche d'un acheteur à la fourgue, chaque étape du crochetage, test anti-effraction. Il ne monte pas sur la carte de résistance aux dommages (son seuil ne sert qu'au test « Résister au feu » qui suit, relevé là une seule fois) ni dans la résistance à une compétence sociale, qui est un test opposé _(Livre de base p. 141-143, 412 ; Chrome Flesh p. 190)_.

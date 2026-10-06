@@ -45,6 +45,7 @@
 - [Façonnage de sorts](Faconnage-de-sorts)
 - [Types d'esprit](Types-d-esprit-personnalises)
 - [Mentors, métamagies, maîtrises](Mentors-metamagies-et-maitrises)
+- [Esprits : laisse et réputation](Esprits-laisse-et-reputation)
 - [Monde astral](Monde-astral)
 - [Réactifs](Reactifs)
 - [Rituels](Rituels)
