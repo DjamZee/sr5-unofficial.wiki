@@ -98,7 +98,7 @@ Le déroulé, où rien ne bouge sans un clic du MJ :
 3. **Échéance.** Quand l'horloge du monde passe l'échéance, le MJ reçoit une carte avec deux boutons :
    - **Demander le test** : la joueuse reçoit une carte avec le bouton **Lancer la résistance**. Le jet utilise Constitution + Volonté + protections. La Pénétration ne retire que ce que donnent les systèmes de protection.
    - **Traitement (Guérison de maladies)** : le MJ saisit les succès excédentaires du sort, qui comptent en bonus jusqu'à la fin de la maladie _(Livre de base p. 291)_.
-4. **Application.** Sur la carte du jet, seul le MJ actif voit **Appliquer à la maladie**. Il confirme les succès, puis le registre avance :
+4. **Application.** Sur la carte du jet, seul le MJ actif voit **Appliquer à la maladie**. Il confirme les succès, puis le registre avance. _(À partir de la djamz.11)_ La réserve affichée est celle que le MJ recalcule depuis la fiche, pas celle de la carte ; si la carte annonce plus de succès que cette réserve, une alerte s'affiche, le champ reste vide, et les succès retenus ne peuvent pas la dépasser. Un double clic n'ouvre qu'une fenêtre.
    - la Puissance restante s'ajoute au test suivant ;
    - la maladie est vaincue quand le minimum de tests est fait et que la Puissance est à 0.
    Le MJ peut aussi lancer le test lui-même si la joueuse est absente.
