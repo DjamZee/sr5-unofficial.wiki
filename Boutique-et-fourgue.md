@@ -240,6 +240,10 @@ Test opposé **Négociation + Charisme [Sociale]** contre l'indice de Disponibil
 - **Réussite** : les succès nets divisent le délai de la table de recherche.
 - **Égalité** : l'objet est trouvé, mais il faut deux fois plus de temps.
 - **Échec** : il faut attendre deux fois le délai avant de réessayer. La ligne en échec porte un bouton **Nouvel essai** _(après la djamz.10)_ : l'acheteur peut changer le supplément proposé, puis le MJ vérifie que le double du délai est écoulé sur l'horloge du monde (compté depuis l'apparition de la carte) et relance lui-même le test, avec le même chercheur (le contact ou le vendeur de la carte). Un échec ne sert qu'une fois ; le nouvel échec ouvre une nouvelle attente. Une réserve imposée à la main n'est pas reprise : le MJ recalcule. La boutique n'interdit pas pour autant un nouveau test direct : le MJ reste juge.
+  - Ce qui compte comme échec, le MJ le compte **sur les dés** de la carte au moment où elle apparaît, et le garde dans son registre : modifier la carte ensuite ne change rien, et un échec critique ne donne jamais de nouvel essai.
+  - Chez un vendeur, le nouvel essai refait les contrôles du premier : boutique ouverte, Disponibilité sous son plafond.
+  - La carte du nouvel essai est écrite par le MJ : c'est son navigateur qui l'**encaisse**, une seule fois (le MJ doit être connecté).
+- **Supplément** : il est **facturé** à l'encaissement, au taux noté par le MJ quand la carte est apparue ; le délai et la livraison express restent calculés sur le prix de base. _(après la djamz.10 ; avant, les dés du supplément étaient gratuits)_
 - **Échec critique** : aucune chance de trouver l'objet, pas de nouvel essai.
 
 Le **délai** se lit sur le **prix de base** de l'objet, pas sur le prix gonflé par le surcoût (décision du meneur, confirmée par Run Faster p. 216 : « Le temps de livraison est basé sur le prix original de l'objet »). _(depuis la djamz.9)_
