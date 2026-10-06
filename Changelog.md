@@ -115,6 +115,7 @@ _Versé dans l'alpha, pas encore publié._
 
 - **Gamme des drogues** — rue, standard, pharmaceutique ou sur mesure : elle change la durée de la descente, le seuil d'addiction et le jet d'interaction _(Chrome Flesh, p. 194 et 197)_. Voir [Panorama des objets](Panorama-des-objets#les-drogues).
 - **Psychopuce et médicaments** — la psychopuce (48 h, −1 en Réaction pendant l'effet, _Chrome Flesh p. 194_), le cryo, l'HémoSynth, le NanoScan, la néostigmine et l'ondansetron _(Balles et pansements, p. 19-20)_ ont leur durée et préviennent le meneur à la fin de leur effet.
+- **Analyseur audio en implant autonome** _(pas encore dans le module de compendiums installé ni dans le Mégapack publié)_ — à côté de l'accessoire d'oreilles cybernétiques, qui ne fonctionne que posé dans des oreilles, un objet « Analyseur audio (implant autonome) » : 0,1 d'Essence, sans capacité, Dispo 4, 1 000 ¥ ; il ajoute 1 à la Limite de Représentation par une case du jet « pour une performance musicale » _(Chrome Flesh p. 76)_.
 
 ### Modifications
 
@@ -127,6 +128,12 @@ _Versé dans l'alpha, pas encore publié._
 - **Tir de couverture** — il exige maintenant ses 20 balles, pour toutes les armes (20 unités pour un lance-flammes) : avec moins, le jet est refusé avec un message et la fenêtre reste ouverte. Les libellés des modes de tir ferment leur parenthèse _(Livre de base p. 179)_.
 
 ### Corrections
+
+- **Matrice : IA et CI** _(en relecture, pas encore dans l'alpha ; Emil, fix/lot-l5)_.
+  - **Une IA hors de tout appareil ne peut plus être verrouillée** _(Data Trails p. 157)_ : ni par le programme Verrouillage (la carte ne propose plus « Verrouiller la connexion »), ni par une CI (Blue Goo, Tar Baby, Blaster, Black, Clignoteuse). Une IA chargée sur un appareil, elle, se verrouille comme avant. Voir [Matrice : IA et appareils](Matrice-IA-et-appareils#hors-appareil).
+  - **Popup en Cybercombat** inflige des dommages matriciels égaux aux succès, sans +2 par mark _(Kill Code p. 45)_ : le bonus des marks est propre au Pic de données et aux CI. Le programme Marteau s'y ajoute toujours _(SR5 p. 247)_.
+  - **CI, appareil, drone ou agent créé par une macro sans objets** : il reçoit son appareil de base, comme par la fenêtre de création. Une CI ainsi créée attaquait à 0 dé.
+  - **Agent sans créateur** : ses attributs et ses compétences (Informatique, Hacking, Cybercombat) suivent son indice. Seuls ses attributs matriciels restent à 0, faute d'appareil où il serait chargé _(SR5 p. 248)_.
 
 - **Toxines, drogues, radiations, maladies (mesures de Liesel)** _(en relecture, pas encore dans l'alpha ; Jonas, fix/toxines-drogues-mesures-d)_.
   - **Sécurité : effet de toxine appliqué par le MJ** — une carte écrite par un joueur ou une joueuse pouvait viser un autre personnage et y faire poser, par le clic du MJ, n'importe quels dommages et effets (99P, Nausée, Incapable d'agir), sous un bouton qui affichait autre chose. Le MJ relit désormais la toxine sur l'arme, recompte les succès dans la réserve qu'il recalcule et confirme dans une fenêtre ; une carte ne sert qu'une fois ; une carte dont l'auteur ne possède pas le personnage visé n'a pas de bouton. Voir [Toxines](Toxines#ce-que-voit-la-cible).

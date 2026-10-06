@@ -26,6 +26,7 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
 ### Hors appareil
 
 - **Défense** : la Volonté ou l'Intuition, selon le réglage de monde **IA hors appareil : attribut de défense** (par défaut, la plus haute des deux) — y compris contre une CI _(DT p. 157)_.
+- **Pas de verrouillage de connexion** _(DT p. 157)_ : le programme Verrouillage ne propose pas de bouton contre elle, et aucune CI ne la verrouille. _(Après la djamz.10, en relecture.)_
 - **Pas de redémarrage** : il n'y a rien à redémarrer. Le bouton disparaît ; l'IA doit d'abord se charger sur un appareil _(DT p. 157)_.
 - **Actions matricielles : toujours par Émuler** _(DT p. 157 et 159)_. Sans appareil, l'IA n'a ni Attaque, ni Corruption, ni Traitement de données, ni Firewall. L'onglet Matrice liste pourtant ses actions comme celles d'un decker ; la limite s'y lit « Émul. ≤ X » (X = Profondeur).
   - Au clic, la fenêtre de jet impose Émuler, avec un indice proposé à la Profondeur et réglable de 1 à la Profondeur.
