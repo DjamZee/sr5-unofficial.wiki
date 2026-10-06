@@ -200,6 +200,16 @@ _Versé dans l'alpha, pas encore publié._
 - **Drogue sans statistique** — prise, elle ne restait plus muette : le meneur reçoit un message en privé, puisque ni sa durée ni sa descente ne seront comptées.
 - **Drogue sans descente** — elle revient à « non prise » à la fin de son effet, au lieu de rester en descente sans fin.
 
+### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
+
+_Séance de mesures en jeu « combat et environnement » (Klaus). Rien n'est encore corrigé : ces lignes disent ce que le joueur ou la joueuse et le MJ rencontreront._
+
+- **Fragmentation tirée au lance-grenades** — la carte annonce des dommages étourdissants (« 18E »). Le livre donne 18P, et les mini-grenades ont les mêmes effets que les grenades normales _(Livre de base p. 437)_. En attendant, le MJ fait encaisser en physique. La grenade lancée à la main, les missiles et les roquettes sont justes.
+- **Fumée, lumière et autres zones posées par un gabarit** — l'effet se décide sur la position du jeton au début de son déplacement, pas à son arrivée : un jeton qui entre dans la fumée ne la subit qu'à son déplacement suivant, et celui qui en sort la garde jusque-là. Le bruit d'un brouilleur, lui, suit bien la position d'arrivée.
+- **Un personnage lié qui a deux jetons sur la même scène** perd l'effet d'une zone dès qu'un des deux en sort, même si l'autre y est encore.
+- **Accessoire d'arme retiré de l'arme** (corbeille de la ligne) — il ne peut plus être remonté sur aucune arme. Supprimer l'objet et le recréer.
+- **Carte d'attaque d'une grenade** — la ligne « Souffle » s'affiche sans valeur, et pas du tout pour un lance-grenades ou un lance-missiles. Le rayon et la baisse par mètre sont pourtant bien comptés.
+
 ---
 
 ## 13.0.0-djamz.10

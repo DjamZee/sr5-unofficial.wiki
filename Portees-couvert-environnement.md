@@ -151,6 +151,8 @@ Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celle
 
 ### La déviation
 
+> **Défaut connu (mesuré le 06/10, non corrigé).** L'effet d'une fumée ou d'une autre zone posée par un gabarit se décide sur la position du jeton au début de son déplacement, pas à son arrivée. Voir le [Changelog](Changelog).
+
 Le bouton **Déviation** de la carte d'attaque déplace le gabarit **du tir en cours**, même si d'autres cercles de la même grenade sont encore sur la carte.
 
 - **La distance** : 1D6 mètres pour une grenade standard, 2D6 pour une grenade aérodynamique, **3D6 pour une grenade tirée au lance-grenades**, moins les succès du lanceur _(p. 183)_.
