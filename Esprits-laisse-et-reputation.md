@@ -8,7 +8,7 @@ Ce que le système applique des règles d'Arcanes Interdites (p. 169-176) et du 
 
 Un bloc **Réputation auprès des esprits** apparaît dans l'onglet Magie de la colonne de gauche. Le MJ seul le voit, car le livre conseille de garder l'index secret.
 
-**Où vivent ces valeurs.** Les index, l'ajustement, la case élémentaliste, les traits d'esprit (élémentaire, sauvage, domaine) et les cumuls de bannissement ne sont pas sur les fiches. Ils sont dans un **registre caché du monde**, et le serveur n'en laisse l'écriture qu'au MJ ; c'est le **MJ actif** qui l'écrit. Une personne qui joue et modifie sa propre fiche, même par la console, ne change rien à ces valeurs : la fiche les relit toujours dans le registre. Elle peut en revanche les **lire** dans la console : le secret tient à l'interface, pas aux données.
+**Où vivent ces valeurs.** Les index, l'ajustement, la case élémentaliste, les traits d'esprit (élémentaire, sauvage, domaine, pacte de magie, esprit libre et sa Chance) et les cumuls de bannissement ne sont pas sur les fiches. Ils sont dans un **registre caché du monde**, et le serveur n'en laisse l'écriture qu'au MJ ; c'est le **MJ actif** qui l'écrit. Une personne qui joue et modifie sa propre fiche, même par la console, ne change rien à ces valeurs : la fiche les relit toujours dans le registre. Elle peut en revanche les **lire** dans la console : le secret tient à l'interface, pas aux données.
 
 **Monde déjà joué** : les valeurs qu'une première version aurait laissées sur les fiches passent une fois dans le registre au premier chargement par le MJ actif, puis sont effacées des fiches.
 
@@ -36,6 +36,15 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
   - Un élémentaire ne teste jamais la laisse.
 - La case **Élémentaliste hermétique** se trouve dans le bloc de réputation (MJ seul). Cochée, ses esprits de l'air, de la terre, du feu et de l'eau ont le trait Élémentaire, qu'ils soient invoqués ou présents sur la fiche. **Le +6 de Réputation astrale n'est pas mis tout seul** : saisissez-le dans l'ajustement.
 - **Limite** : une personne qui joue et crée elle-même un objet esprit « élémentaire » par la console n'en tire rien, puisque le trait se recalcule depuis le registre. En revanche, les services d'un objet esprit restent modifiables par son ou sa propriétaire, comme avant.
+
+## Chance des esprits, esprit libre (SR5 p. 306-307)
+
+_(Depuis la djamz.12.)_
+
+- **Esprit invoqué ou lié** : il n'a pas de Chance propre. Son invocateur ou son invocatrice peut dépenser **sa propre Chance** pour les tests de l'esprit (Repousser les limites, Seconde chance) _(SR5 p. 306, « Esprits et Chance »)_ : la fenêtre de jet de l'esprit le propose tant qu'il lui reste un point. C'est l'exception que le livre pose à la règle générale de la p. 58. L'invocateur ou l'invocatrice est celui que le MJ actif enregistre au moment où l'esprit est invoqué depuis sa fiche ; il faut pouvoir écrire sur sa fiche pour dépenser sa Chance.
+- **Esprit libre** : case **Esprit libre** dans l'en-tête de la fiche d'esprit, réservée au MJ comme les autres traits. Cochée, l'esprit a sa propre Chance et son moniteur de Chance apparaît en pied de fiche. Elle vaut par défaut **Puissance / 2, arrondie au supérieur** (tableaux _p. 306-307_ ; arrondi, _p. 50_). Un esprit fraîchement libéré débute à 1 et sa Chance grandit en jeu _(Grimoire des Ombres p. 203)_ : le MJ ajuste la valeur dans la case **Chance** à côté. Vide, elle reprend le défaut.
+- Un esprit libre dépense sa propre Chance ; il ne dépense celle de son ancien invocateur ou de son ancienne invocatrice que sous un **Pacte de magie**, case du MJ _(Grimoire des Ombres p. 133)_, une fois la sienne épuisée.
+- Comme les autres traits, la case et la valeur vivent dans le registre du MJ : la fiche ne les écrit pas.
 
 ## Esprits sauvages (Arcanes Interdites p. 170-172)
 

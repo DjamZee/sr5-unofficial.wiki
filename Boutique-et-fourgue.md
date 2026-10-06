@@ -128,7 +128,31 @@ Les deux qualités se cumulent : un cyberware de 2 en alphaware coûte 2,8 à un
 
 Les qualités des compendiums doivent porter leur effet (champ « Effets système », catégorie « Cas particulier ») : c'est le cas une fois les compendiums et le Mégapack mis à jour. Une qualité posée avant cette mise à jour se remplace par la nouvelle, ou se règle à la main dans ses effets.
 
-**Pas encore automatisés, en attente d'arbitrage** : l'Adapsine (Chrome Flesh p. 165), Prototype de transhumain (p. 57), la faille d'Essence (p. 74) et les lots d'augmentations (p. 96). Le MJ les applique à la main.
+#### Adapsine, Prototype de transhumain, faille d'Essence, lots _(depuis la djamz.12)_
+
+Arbitrages de DjamZ en séance G (06/10).
+
+| Règle | Ce que fait le système | Source |
+|---|---|---|
+| **Adapsine** | Chaque cyberware porte une case **« Posé sous Adapsine »**. Elle se coche d'office à la pose (boutique comprise) si le personnage prend **déjà** l'Adapsine ; ensuite, seul le MJ la change. La réduction s'ajoute à celle de la gamme : un alphaware coûte **−30 %** (0,7 au lieu de 0,8). Le bioware n'est pas concerné, ni un cyberware posé avant le traitement. | Chrome Flesh p. 165 |
+| **Adapsine + Biocompatibilité** | (gamme − 10 %) × 0,9, avec **un seul arrondi au dixième inférieur**, à la fin : un cyberware de 2 en alphaware sous les deux coûte 2 × 0,7 × 0,9 = 1,26, soit **1,2**. Sans ces qualités, deux décimales comme avant. | Chrome Flesh p. 56 et 165 |
+| **Datajack et Biocompatibilité** | 0,1 × 0,9 = 0,09, arrondi au dixième inférieur : **0**. C'est la lettre du livre. | Chrome Flesh p. 56 |
+| **Prototype de transhumain** | La qualité porte un compteur **« Essence de bioware offerte »** (1 point, réglable par le MJ seul). Le bioware posé pendant le **mode création** de la boutique puise dedans et ne coûte pas d'Essence, ni de Magie ou de Résonance. Hors création, le compteur est figé et le reliquat est perdu. La fiche de la qualité affiche ce qui a été dépensé et ce qui reste. | Chrome Flesh p. 57-58 |
+| **Implant retiré** _(toujours)_ | « Quand de l'Essence est perdue, elle ne revient pas » : un implant retiré **hors du mode création** ne rend pas son Essence. Une ligne **« Essence perdue (implants retirés) »** apparaît dans l'onglet des augmentations ; le MJ peut rendre cette Essence d'un clic (gomme) si le retrait était une erreur. **C'est le MJ connecté qui tient ce compte** : sans MJ en ligne, un retrait n'en laisse pas. En **mode création**, retirer un implant rend son Essence (le livre ne dit rien d'un retrait à la création). Un implant prend l'Essence **la plus haute** qu'il a coûtée : un implant amélioré en chirurgie (standard → alphaware) garde son coût d'avant, et baisser son indice ou sa gamme ne rend rien ; au retrait, c'est ce coût qui reste perdu. Si ce coût vient d'une erreur (indice cliqué trop haut, coût mal saisi), le MJ connecté le remet au coût actuel depuis la fiche de l'implant (« Remettre l'Essence au coût actuel », avec confirmation). Le coût de base de l'implant, son multiplicateur, la case « accessoire » et la case « Essence rendue au retrait » sont au MJ. Les fiches existantes ne perdent rien : le compte commence à la première vue du MJ. **Exception** : un implant marqué **« Essence rendue au retrait »** (le Tatouage de mana gris) rend son Essence quand on le retire, et coûte exactement son Essence (0,1 par indice), sans gamme ni qualité. Un implant pris dans un compendium, ou dans un objet du monde fait par le MJ, garde ses cases. | SR5 p. 53 (arbitrage de DjamZ, H22) ; Chrome Flesh p. 74 ; Better Than Bad p. 140-141 |
+| **Faille d'Essence** _(règle optionnelle, réglage de monde, décochée)_ | L'Essence perdue au retrait sert de **crédit** : les implants posés ensuite la comblent d'abord, puis coûtent de l'Essence. Décochée, rien ne la comble. | Chrome Flesh p. 74 |
+| **Lots d'augmentations** _(règle optionnelle, réglage de monde, décochée)_ | Une case **« Lot d'augmentations »**, que le MJ seul coche, multiplie par 0,9 l'Essence d'un implant qui fait partie d'un lot complet. Prix et Disponibilité inchangés. | Chrome Flesh p. 96 |
+
+L'**Adapsine**, le **Prototype de transhumain**, la **Biocompatibilité** et le **Système sensible** comptent dès qu'ils sont sur la fiche, même si leur case « actif » n'est pas cochée : un traitement commencé et des qualités n'ont rien à activer. Rangés dans un contenant, ils ne comptent pas.
+
+La caisse tient compte de l'Adapsine, du bioware offert en création et, avec la règle optionnelle, de la faille avant de refuser un achat qui ferait tomber l'Essence à 0.
+
+Ces cases et compteurs, et l'Essence perdue au retrait, sont **au MJ** : le joueur ou la joueuse ne peut pas les modifier, et ce qui est posé se calcule sur le corps du personnage au moment de la pose. Le **MJ connecté** tient un registre de ces valeurs et remet en place, avec un avertissement, toute modification qui ne vient pas d'un MJ. Sans MJ connecté, la vérification se fait à l'arrivée du MJ suivant.
+
+**Données** : l'Adapsine et le Prototype de transhumain doivent porter leur effet (champ « Effets système », catégorie « Cas particulier » : « Adapsine… » ou « Prototype de transhumain… »). Les compendiums et le Mégapack le portent à partir de leur prochaine version ; un objet posé avant se remplace par le nouveau, ou le MJ ajoute l'effet à la main.
+
+**Limites connues** : un implant transféré d'un personnage à un autre par le joueur ou la joueuse perd la case « Lot » et recalcule « Posé sous Adapsine » sur son nouveau corps ; le MJ rectifie si besoin. L'Essence affichée par la fenêtre de la boutique ne déduit pas le bioware offert par le Prototype (la caisse, elle, le déduit).
+
+_Mesuré en jeu le 06/10 sur l'alpha (fix/essence-g16-g20, instance de test) : Réflexes câblés (1) alphaware posé sous Adapsine 1,4, puis 1,2 avec Biocompatibilité, Datajack 0 ; bioware acheté en création 0,55 offert sur 1, figé hors création ; faille de 1,2 laissée par un retrait côté joueuse, comblée par l'implant suivant, refermée par le MJ ; lot 1,6 → 1,4. Les tentatives de la joueuse de cocher ces cases sont refusées. Puis (fix/essence-g16-g20-suite), avec l'Adapsine et le Prototype des données à venir, cases « actif » décochées : cyberware posé sous Adapsine 1,8 ; retiré par la joueuse, Essence restée à 4 (1,8 perdus) ; reposé sans la règle, Essence 2,2 ; en mode création, retrait sans perte et bioware offert ; avec la règle, l'implant reposé comble le trou ; la joueuse ne peut pas effacer le trou, le MJ le rend._
 
 ---
 
