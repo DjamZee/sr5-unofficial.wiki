@@ -126,7 +126,7 @@ Une maladie est une toxine qui revient _(Run Faster p. 111-112)_. Sur l'objet To
 
 Le déroulé, où rien ne bouge sans un clic du MJ :
 
-1. **Exposition.** Le MJ actif clique **Infecter** sur la fiche du pathogène. Il coche les personnages ; s'il a sélectionné ou ciblé des jetons, ils sont déjà cochés. Il choisit le vecteur et le nombre de doses (+1 Puissance par dose en plus, _Livre de base p. 410_). Exposer de nouveau un personnage déjà malade ajoute les doses à son infection.
+1. **Exposition.** Le MJ actif clique **Infecter** sur la fiche du pathogène. Il coche les personnages ; s'il a sélectionné des jetons, ils sont déjà cochés, et à défaut les jetons qu'il cible _(À partir de la djamz.11 : avant, sélectionnés et ciblés étaient pris ensemble)_. Il choisit le vecteur et le nombre de doses (+1 Puissance par dose en plus, _Livre de base p. 410_). Exposer de nouveau un personnage déjà malade ajoute les doses à son infection.
 2. **Incubation.** Il ne se passe rien pendant un intervalle. Le joueur ou la joueuse ne voit rien.
 3. **Échéance.** Quand l'horloge du monde passe l'échéance, le MJ reçoit une carte avec deux boutons :
    - **Demander le test** : le joueur ou la joueuse reçoit une carte avec le bouton **Lancer la résistance**. Le jet utilise Constitution + Volonté + protections. La Pénétration ne retire que ce que donnent les systèmes de protection.

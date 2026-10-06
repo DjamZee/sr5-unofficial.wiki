@@ -129,6 +129,17 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Libellés et traductions** _(en relecture, pas encore dans l'alpha ; Lea, fix/lot-l11)_.
+  - **Fenêtre de partage de vision** : « Chaque joueur ou joueuse coché voit… », et le bouton « Annuler » est traduit même sans module de traduction du cœur de Foundry.
+  - **Fenêtre des dommages envoyés pour le personnage d'autrui** : le texte ne suppose plus que l'envoi vient d'une joueuse ; boutons « Oui / Non » traduits.
+  - **Fenêtre de Fureter** : « Options d'action matricielle » (la coquille est corrigée).
+  - **Ligne d'un agent sur la fiche du décker** : l'aide du bouton dit « Déployer l'agent » / « Retirer l'agent », et non plus « Appeler le sprite ».
+  - **Dommages au cœur d'une IA** : la notification dit « 7 Dommages matriciels appliqués », comme pour un appareil.
+  - **Résistance matricielle d'un sprite** : la ligne s'appelle « Niveau », au lieu d'une clé non traduite.
+  - **Défense matricielle d'un appareil, d'un véhicule ou d'un sprite** : la réserve affiche « Indice d'appareil » là où l'indice remplace Intuition, Volonté ou Logique. Le nombre de dés ne change pas.
+  - **Bouton « Augmenter le SS » contre un jeton non lié** : il porte le nom du jeton, à qui le score est bien écrit, et non plus celui de l'acteur de base.
+  - **Maladies** : quand le réglage « tout montrer » est décoché, le titre du test de résistance ne montre plus la Puissance au joueur ou à la joueuse. **Infecter** prend les jetons sélectionnés, et les jetons ciblés seulement si aucun n'est sélectionné : un jeton resté ciblé n'est plus infecté avec le jeton sélectionné. Voir [Toxines](Toxines#maladies-pathogènes).
+
 - **Matrice : IA et CI** _(en relecture, pas encore dans l'alpha ; Emil, fix/lot-l5)_.
   - **Une IA hors de tout appareil ne peut plus être verrouillée** _(Data Trails p. 157)_ : ni par le programme Verrouillage (la carte ne propose plus « Verrouiller la connexion »), ni par une CI (Blue Goo, Tar Baby, Blaster, Black, Clignoteuse). Une IA chargée sur un appareil, elle, se verrouille comme avant. Voir [Matrice : IA et appareils](Matrice-IA-et-appareils#hors-appareil).
   - **Popup en Cybercombat** inflige des dommages matriciels égaux aux succès, sans +2 par mark _(Kill Code p. 45)_ : le bonus des marks est propre au Pic de données et aux CI. Le programme Marteau s'y ajoute toujours _(SR5 p. 247)_.
