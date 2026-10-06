@@ -18,9 +18,9 @@ _Versé dans l'alpha, pas encore publié._
 
 - **Écho Aegis** _(en relecture, pas encore dans l'alpha)_ — quatre cases de bouclier absorbent les dommages matriciels du technomancien avant son moniteur. Le bouclier revient entier 24 h de jeu après le premier dommage, jamais case par case _(Kill Code p. 112 ; le point de départ des 24 h est un arbitrage de DjamZ)_. C'est le MJ actif qui tient le bouclier : une notification indique ce qui est absorbé et ce qui reste. L'écho est reconnu à son nom, « Aegis ».
 
-- **Boutique, nouvel essai après un échec** _(en relecture, pas encore dans l'alpha)_ — bouton « Nouvel essai » sur la ligne en échec : le MJ vérifie le double du délai et relance le test _(Livre de base p. 420)_. Voir [Boutique](Boutique-et-fourgue).
+- **Boutique, nouvel essai après un échec** _(relu par Ida : verdict défavorable, à reprendre avant l'alpha)_ — bouton « Nouvel essai » sur la ligne en échec : le MJ vérifie le double du délai et relance le test _(Livre de base p. 420)_. Voir [Boutique](Boutique-et-fourgue).
 
-- **Drogue sur mesure « Préparée pour »** _(en relecture, pas encore dans l'alpha)_ — quelqu'un d'autre la prend comme une drogue de rue _(Chrome Flesh p. 194)_. Voir [Panorama des objets](Panorama-des-objets).
+- **Drogue sur mesure « Préparée pour »** _(relu par Ida : favorable pour ce commit, mais il attend la reprise du nouvel essai de la même branche)_ — quelqu'un d'autre la prend comme une drogue de rue _(Chrome Flesh p. 194)_. Voir [Panorama des objets](Panorama-des-objets).
 
 - **Mégapack, toxines** _(en relecture, pas encore dans le Mégapack publié)_ — les toxines du dossier Toxines, celle du drake et la poudre zubembie (20 objets) deviennent des objets Toxine : elles se déposent sur une arme, ouvrent le test de résistance et respectent le masque à gaz. Gamma-scopolamine corrigée en Injection _(Livre de base p. 411)_. Voir [Toxines](Toxines#les-toxines-du-mégapack).
 
