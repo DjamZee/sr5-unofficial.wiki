@@ -203,6 +203,11 @@ _Versé dans l'alpha, pas encore publié._
   - **Pis-aller remplacés depuis par du code** : Bliss et Orchidée pourpre (+1 aux seuils), Sens animal et Œil de la meute (la Limite devient les succès), instruments de No Future (Limite fixée) : voir « Seuil, Limite remplacée et malus de blessure » plus haut ; Antirad (rigueur des radiations) : voir « Masque à gaz, isolation chimique et radiations ».
 - **Drogue sans statistique** — prise, elle ne restait plus muette : le meneur reçoit un message en privé, puisque ni sa durée ni sa descente ne seront comptées.
 - **Drogue sans descente** — elle revient à « non prise » à la fin de son effet, au lieu de rester en descente sans fin.
+- **Petits défauts mesurés en jeu** _(pas encore dans l'alpha, en relecture)_ :
+  - **Carte d'attaque d'une grenade** — la ligne « Souffle » affiche de nouveau le rayon et la baisse par mètre (« Souffle : 18m (-1) ») ; elle apparaît aussi pour un lance-grenades et un lance-missiles.
+  - **Descente d'une drogue résistée sans MJ connecté** — le joueur ou la joueuse ne voit plus le faux avertissement « Aucun MJ connecté… n'a pas été appliquée » : il n'y avait rien à transmettre au MJ.
+  - **Radiations, refus d'un second MJ** — un MJ qui n'est pas le MJ actif lit « Seul le MJ actif tient le registre des radiations » (le message parlait des maladies).
+  - **Archétypes du compendium (Tala, Marcus)** _(données des compendiums, pas encore dans le module de compendiums installé)_ — leurs sorts Heal, Armor et Increase Reflexes n'avaient aucun effet : la carte de Heal n'offrait pas « Appliquer l'effet ». Ils ont maintenant les effets de Soins, Armure et Augmentation de réflexes.
 
 ### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
 
@@ -212,7 +217,7 @@ _Séance de mesures en jeu « combat et environnement » (Klaus). Rien n'est enc
 - **Fumée, lumière et autres zones posées par un gabarit** — l'effet se décide sur la position du jeton au début de son déplacement, pas à son arrivée : un jeton qui entre dans la fumée ne la subit qu'à son déplacement suivant, et celui qui en sort la garde jusque-là. Le bruit d'un brouilleur, lui, suit bien la position d'arrivée.
 - **Un personnage lié qui a deux jetons sur la même scène** perd l'effet d'une zone dès qu'un des deux en sort, même si l'autre y est encore.
 - **Accessoire d'arme retiré de l'arme** (corbeille de la ligne) — il ne peut plus être remonté sur aucune arme. Supprimer l'objet et le recréer.
-- **Carte d'attaque d'une grenade** — la ligne « Souffle » s'affiche sans valeur, et pas du tout pour un lance-grenades ou un lance-missiles. Le rayon et la baisse par mètre sont pourtant bien comptés.
+- **Carte d'attaque d'une grenade** — la ligne « Souffle » s'affiche sans valeur, et pas du tout pour un lance-grenades ou un lance-missiles. Le rayon et la baisse par mètre sont pourtant bien comptés. _(**corrigé, en relecture** : voir « Petits défauts mesurés en jeu » plus haut)_
 - **Régénération d'un esprit** — le test de Régénération lancé sur un esprit s'arrête sur une erreur et ne soigne rien : le système cherche un moniteur de surplus que les esprits n'ont pas. Sur un personnage ou un sbire, il fonctionne. En attendant, le MJ retire les cases à la main. _(relevé par Bernd le 06/10 ; **corrigé, en relecture** : voir « Esprits : Régénération » plus haut)_
 
 ---
