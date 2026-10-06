@@ -10,6 +10,10 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 _Versé dans l'alpha, pas encore publié._
 
+### Modifications
+
+- **Outils de contribution : délais des tests** _(en relecture, pas encore dans l'alpha ; Aristide, fix/outillage-tests)_ — rien ne change en jeu. Le délai des préparations de test revient à sa valeur d'avant : la vraie cause des tests de la boutique qui expiraient est corrigée, et six passes complètes sont vertes sans le délai de 180 s. Le test qui relit tous les modules du système reçoit son propre délai : il dépassait parfois 5 s sur une machine chargée. Voir [Contribuer](Contribuer#contribuer-au-code).
+
 ---
 
 ## 13.0.0-djamz.11
