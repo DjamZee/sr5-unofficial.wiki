@@ -15,6 +15,10 @@ Cet onglet est divisé en 3 sections :
 - les _**Effets sur l'objet**_: c'est à dire les effets qui vont modifier le modèle de données de l'`Item`, et non de l'`Actor`, sur lequel est ajouté l'effet.
 - les _**Effets sur le système**_: des effets particuliers, pour les cas particuliers...
 
+**Qui peut écrire les effets** _(après la djamz.10, en relecture)_ : par défaut, le propriétaire de l'objet, comme avant. Le réglage de monde **Effets des objets écrits par le MJ seul** (voir [Réglages du système](Reglages-du-systeme)) les réserve au MJ : le joueur ou la joueuse voit les trois sections, mais ses champs sont grisés, les boutons d'ajout, de copie et de suppression disparaissent, et une modification des effets est refusée avec un avertissement (le reste de l'objet s'enregistre normalement).
+
+**Une catégorie ou une propriété absente des listes** _(après la djamz.10, en relecture)_ — écrite par un module de contenu plus récent, ou à la main — s'affiche telle quelle, suivie de « (hors liste) », et n'est plus effacée quand on enregistre la fiche.
+
 # Effets sur le propriétaire
 Pour ajouter un effet sur le propriétaire de l'objet, cliquez sur l'icone `+` en bout de ligne.
 Vous pouvez ajouter plusieurs effets sur le même objet, ils s'appliqueront tous.
@@ -168,6 +172,7 @@ TODO: a déplacer dans _Effets sur le système_
 Permet de modifier les différentes actions liées à la magie.
 - **_Dommages astraux_** correspond à la valeur de dommages qu'inflige le personnage.
 - **_Points de pouvoir [Maximum]_** permet d'éditer les Points de pouvoir maximum des adeptes.
+- **_Mana gris_** _(après la djamz.10, en relecture)_ donne l'indice de mana gris d'une armure ou d'un tatouage _(Better Than Bad p. 140-141)_ ; seul le plus haut compte.
 - Les autres sont des réserves de dés.
 
 ### Test de Pilotage
@@ -194,6 +199,13 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 ### Armes
 - _**Précision**_: permet d'ajouter un bonus ou un malus à la précision de toutes les armes de la famille sélectionnée que possède l'`Acteur` (pour le pouvoir d'Adepte Précision Améliorée).
 - _**Valeur de dommages**_: permet d'ajouter un bonus ou un malus à la VD de toutes les armes que possède l'`Acteur` liées à la compétence sélectionnée.
+
+### Attaques ciblées _(après la djamz.10, en relecture)_
+N'importe quel objet (arme, implant, qualité, équipement…) peut réduire le malus d'une attaque ciblée. Choisissez l'attaque ciblée en `Propriété`, le type _Valeur_, et en `V` de combien le malus baisse : avec +1, une Prouesse passe de −4 à −3. Le malus s'arrête à 0 : un bonus ne donne jamais de dés en plus.
+
+Sont proposées les attaques ciblées que la fenêtre de jet connaît en dehors des arts martiaux : Attaque violente et Prouesse _(Livre de base p. 196-197)_, Partager les dommages _(Run & Gun p. 126)_, les attaques ciblées liées aux munitions (tir en ricochet, coup de semonce, doubler la mise, éblouissement…, _Run & Gun p. 129-132_) et les points d'un véhicule (bloc moteur, réservoir, essieu, antenne, poignée de porte, moteur de vitre, _Run & Gun p. 128-129_). Les techniques d'arts martiaux (désarmer, feinte, points du corps…) restent dans la catégorie **Arts martiaux** (voir [Arts martiaux](Arts-martiaux)) : on ne les retrouve pas ici, pour ne pas compter deux fois le même bonus.
+
+L'effet s'applique tout seul, comme celui d'une technique : posé sur une technique d'arts martiaux qui est une action, il n'attend pas qu'on l'active.
 
 ### Personnalisé
 Permet de rentrer manuellement le chemin de la `clé` a modifier.

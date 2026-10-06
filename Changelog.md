@@ -12,6 +12,8 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Ajouts
 
+- **Éditeur d'effets : attaques ciblées, et effets réservés au MJ** _(en relecture, pas encore dans l'alpha ; Barnabé, fix/editeur-effets)_ — n'importe quel objet peut réduire le malus d'une attaque ciblée hors arts martiaux (Prouesse, Attaque violente, Partager les dommages, attaques liées aux munitions, points d'un véhicule ; _Livre de base p. 196-197, Run & Gun p. 126 et 128-132_), jamais en dessous de 0. Nouveau réglage de monde **Effets des objets écrits par le MJ seul**, décoché par défaut. Le mana gris figure dans les propriétés de Magie, et une propriété absente des listes n'est plus effacée à l'enregistrement de la fiche. Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item).
+
 - **Boutique : un contact glissé sur un vendeur cherche pour lui** _(en relecture, pas encore dans l'alpha ; Clara, feat/boutique-contact-glisse)_ — déposé par le MJ sur la fenêtre de la boutique, il est copié sur le vendeur et remplace le chercheur ; posé sur sa fiche, il ne prend qu'une place vide. Voir [Boutique et fourgue](Boutique-et-fourgue#le-contact-du-vendeur).
 
 - **Mégapack : 24 vendeurs prêts** _(en relecture, pas encore dans le Mégapack publié ; Clara, feat/vendeurs-prets)_ — dossier PNJ > Vendeurs : 13 archétypes de Run Faster et Hard Targets, 11 fournisseurs nommés de Cutting Aces et Hard Targets, chacun avec sa boutique, sa caisse et son contact chercheur. Voir [Boutique et fourgue](Boutique-et-fourgue#le-contact-du-vendeur).
