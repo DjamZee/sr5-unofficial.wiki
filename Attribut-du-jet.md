@@ -15,7 +15,7 @@ Il est réglé d'office sur l'attribut associé. Il propose les huit attributs p
 
 Changer d'attribut met à jour la réserve, le détail de la réserve, le titre de la fenêtre et la carte de chat (« Gymnastique + Force »). Le −1 de la défausse _(Livre de base, p. 55)_ est conservé.
 
-**Qui choisit** : le joueur, dans sa fenêtre ; le meneur de jeu arbitre à voix haute, comme pour tout modificateur. La carte de chat montre l'attribut employé.
+**Qui choisit** : le joueur ou la joueuse, dans sa fenêtre ; le meneur de jeu arbitre à voix haute, comme pour tout modificateur. La carte de chat montre l'attribut employé.
 
 ## La Limite ne change pas
 

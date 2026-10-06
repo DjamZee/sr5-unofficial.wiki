@@ -31,7 +31,7 @@ Toutes les fiches s'agrandissent par leur coin inférieur droit, en largeur et e
 
 - On ne peut pas les rendre **plus petites que leur taille d'origine** (800 × 618 pour un PJ, 650 × 445 pour un objet) : la mise en page ne se casse jamais.
 - Le contenu des onglets suit la hauteur et défile.
-- La taille choisie est **retenue par type de fiche et par poste** : chaque joueur retrouve sa taille pour toutes ses fiches de PJ, une autre pour ses fiches d'arme, etc. Rien n'est écrit dans les acteurs ni dans les objets ; un autre ordinateur garde sa propre taille.
+- La taille choisie est **retenue par type de fiche et par poste** : chaque joueur ou joueuse retrouve sa taille pour toutes ses fiches de PJ, une autre pour ses fiches d'arme, etc. Rien n'est écrit dans les acteurs ni dans les objets ; un autre ordinateur garde sa propre taille.
 - Réduire une fiche (double-clic sur sa barre de titre) puis la déplacer ne change pas la taille retenue.
 
 **Limite connue** : il arrive que Foundry restaure une fiche réduite en toute petite fenêtre (environ 200 × 52). La réouverture donne alors la hauteur d'origine au lieu de la taille retenue. Recharger la page (F5) rend la taille retenue.

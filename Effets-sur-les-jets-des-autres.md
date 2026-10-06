@@ -44,7 +44,7 @@ L'effet arrive en **ligne déjà cochée** dans la liste des cases, par exemple
 l'état de la case.
 
 Rien n'est écrit sur les personnages touchés : tout est recalculé à l'ouverture de chaque fenêtre de jet,
-y compris par un joueur.
+y compris côté joueur.
 
 ## Réglage : ce que voit le lanceur
 
@@ -54,11 +54,11 @@ Réglage de monde **Effets portés par la cible ou par une zone** :
 - **Libellé neutre** « Effet extérieur », case décochable ;
 - **Rien** : appliqué sans case, sous le libellé neutre.
 
-**Un effet porté par le personnage d'un joueur est toujours affiché avec son nom**, quel que soit le
-réglage : « Neutre » et « Rien » ne masquent que les effets des personnages du MJ. Un joueur ne peut donc
+**Un effet porté par le personnage d'un joueur ou d'une joueuse est toujours affiché avec son nom**, quel que soit le
+réglage : « Neutre » et « Rien » ne masquent que les effets des personnages du MJ. Côté joueur, on ne peut donc
 pas glisser un malus invisible dans les jets du MJ.
 
-Exception voulue : un effet qu'une joueuse **transmet à un PNJ** (un sort, par exemple), une fois que le MJ l'a confirmé, est porté par ce PNJ. Il suit donc le réglage comme les autres effets du MJ, et peut être masqué.
+Exception voulue : un effet qu'un joueur ou une joueuse **transmet à un PNJ** (un sort, par exemple), une fois que le MJ l'a confirmé, est porté par ce PNJ. Il suit donc le réglage comme les autres effets du MJ, et peut être masqué.
 
 ## Exemple : Rascal (à saisir par le MJ)
 
@@ -97,7 +97,7 @@ Un nouveau lancement remet tout à zéro, et **décocher Maintenir** aussi : ceu
 résister de nouveau. Le Masque ne change aucun dé : sa carte dit seulement si le déguisement est percé.
 
 Le seuil et la liste de ceux qui ont percé sont tenus dans un **registre que seul le MJ écrit, lisible en
-console** ; l'interface ne les montre pas au joueur.
+console** ; l'interface ne les montre pas aux joueurs et joueuses.
 
 **Ce que le MJ vérifie sur chaque carte**, puisqu'une carte de chat est écrite par son auteur :
 - l'auteur possède le personnage (l'observateur, ou le lanceur et son sort) ;
@@ -109,12 +109,12 @@ vraisemblables (6 succès sur 8 dés, par exemple) passent ces contrôles. C'est
 confirmé par le MJ ; une résistance sous ces bornes reste automatique.
 
 _Après la djamz.10._ **Sort de zone posé par son gabarit.** Quand un gabarit applique un sort dont l'effet vaut
-ses succès (Lumière, Ténèbres…) à une cible que la joueuse du lanceur ne possède pas, le MJ ne lit pas les
+ses succès (Lumière, Ténèbres…) à une cible que le joueur ou la joueuse du lanceur ne possède pas, le MJ ne lit pas les
 succès écrits sur la fiche du sort : il les recompte sur la carte du lancement, avec les mêmes bornes, et
 confirme une fois par gabarit. Un écart avec la fiche s'affiche. Sort d'un PNJ, ou cible qui appartient à la
-même joueuse : rien ne change.
+même personne : rien ne change.
 
-Sur un **gabarit posé par une joueuse**, la lumière, la visibilité, le bruit et le champ magique écrits
+Sur un **gabarit posé par un joueur ou une joueuse**, la lumière, la visibilité, le bruit et le champ magique écrits
 dessus sont ignorés : seuls comptent ceux que donne la grenade ou le lanceur qui l'a posé (une grenade fumigène). Un sort de zone qui change la lumière ou la visibilité donne la sienne par son propre effet, une seule fois. Pour une zone d'ambiance (brouillard,
 spam, fond magique), **le MJ pose le gabarit lui-même**. Avec plusieurs MJ, c'est le MJ actif qui confirme.
 

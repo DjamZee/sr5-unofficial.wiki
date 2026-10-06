@@ -8,14 +8,14 @@ Ce que le système applique des règles d'Arcanes Interdites (p. 169-176) et du 
 
 Un bloc **Réputation auprès des esprits** apparaît dans l'onglet Magie de la colonne de gauche. Le MJ seul le voit, car le livre conseille de garder l'index secret.
 
-**Où vivent ces valeurs.** Les index, l'ajustement, la case élémentaliste, les traits d'esprit (élémentaire, sauvage, domaine) et les cumuls de bannissement ne sont pas sur les fiches. Ils sont dans un **registre caché du monde**, et le serveur n'en laisse l'écriture qu'au MJ ; c'est le **MJ actif** qui l'écrit. Une joueuse qui modifie sa propre fiche, même par la console, ne change rien à ces valeurs : la fiche les relit toujours dans le registre. Elle peut en revanche les **lire** dans la console : le secret tient à l'interface, pas aux données.
+**Où vivent ces valeurs.** Les index, l'ajustement, la case élémentaliste, les traits d'esprit (élémentaire, sauvage, domaine) et les cumuls de bannissement ne sont pas sur les fiches. Ils sont dans un **registre caché du monde**, et le serveur n'en laisse l'écriture qu'au MJ ; c'est le **MJ actif** qui l'écrit. Une personne qui joue et modifie sa propre fiche, même par la console, ne change rien à ces valeurs : la fiche les relit toujours dans le registre. Elle peut en revanche les **lire** dans la console : le secret tient à l'interface, pas aux données.
 
 **Monde déjà joué** : les valeurs qu'une première version aurait laissées sur les fiches passent une fois dans le registre au premier chargement par le MJ actif, puis sont effacées des fiches.
 
 - **Index spirituel** : saisi par le MJ.
 - **Réputation astrale** = index ÷ 25, arrondi à l'inférieur, plus un **ajustement**. L'ajustement sert pour le +6 de l'élémentaliste hermétique, pour le −1 de chaque geas de conjuration et pour l'expiation. Elle ne descend jamais sous 0.
-- **Effet** : un malus égal à la Réputation astrale sur les tests d'**Invocation**, de **Lien d'esprit** et de **Bannissement**. Il est coché d'office dans la fenêtre de jet. Le livre dit « peut subir », donc le MJ peut le décocher (arbitrage de DjamZ, 2026-10-06). Pour une joueuse, la case est grisée. Le malus reste en place quand on choisit le type d'esprit dans la fenêtre.
-- **Limite** : la fenêtre de jet tourne chez la joueuse. Une joueuse décidée à tricher peut toujours retirer le malus par la console, mais la carte de jet affiche les modificateurs, et le MJ le voit.
+- **Effet** : un malus égal à la Réputation astrale sur les tests d'**Invocation**, de **Lien d'esprit** et de **Bannissement**. Il est coché d'office dans la fenêtre de jet. Le livre dit « peut subir », donc le MJ peut le décocher (arbitrage de DjamZ, 2026-10-06). Côté joueur, la case est grisée. Le malus reste en place quand on choisit le type d'esprit dans la fenêtre.
+- **Limite** : la fenêtre de jet tourne sur le poste du joueur ou de la joueuse. Une personne décidée à tricher peut toujours retirer le malus par la console, mais la carte de jet affiche les modificateurs, et le MJ le voit.
 - **Pas automatisé** : le malus sur les tests sociaux avec les esprits, et la Loyauté des esprits alliés.
 
 Si votre fiche a une disposition personnalisée, ajoutez-y le bloc par la configuration de la fiche.
@@ -35,7 +35,7 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
   - Une invocation ou un lien qui donne au moins 1 service en donne 1 de plus.
   - Un élémentaire ne teste jamais la laisse.
 - La case **Élémentaliste hermétique** se trouve dans le bloc de réputation (MJ seul). Cochée, ses esprits de l'air, de la terre, du feu et de l'eau ont le trait Élémentaire, qu'ils soient invoqués ou présents sur la fiche. **Le +6 de Réputation astrale n'est pas mis tout seul** : saisissez-le dans l'ajustement.
-- **Limite** : une joueuse qui crée elle-même un objet esprit « élémentaire » par la console n'en tire rien, puisque le trait se recalcule depuis le registre. En revanche, les services d'un objet esprit restent modifiables par sa propriétaire, comme avant.
+- **Limite** : une personne qui joue et crée elle-même un objet esprit « élémentaire » par la console n'en tire rien, puisque le trait se recalcule depuis le registre. En revanche, les services d'un objet esprit restent modifiables par sa propriétaire, comme avant.
 
 ## Esprits sauvages (Arcanes Interdites p. 170-172)
 
@@ -57,7 +57,7 @@ C'est une **règle optionnelle**. Le réglage de monde **Laisse des esprits** es
 
 Une fois le réglage coché :
 
-- **Laisse relâchée ou tendue** : une icône de chaîne apparaît dans la liste des esprits invoqués de la fiche. La joueuse la bascule elle-même (action gratuite). Une laisse **tendue** compte comme un sort maintenu : −2 à tous les jets du contrôleur. Elle ne s'affiche pas pour un élémentaire.
+- **Laisse relâchée ou tendue** : une icône de chaîne apparaît dans la liste des esprits invoqués de la fiche. La personne qui joue la bascule elle-même (action gratuite). Une laisse **tendue** compte comme un sort maintenu : −2 à tous les jets du contrôleur. Elle ne s'affiche pas pour un élémentaire.
 - **Tester la laisse** : quand un esprit obtient au moins **6 − (Puissance ÷ 2)** succès à un test, la carte affiche un bouton **Tester la laisse** (seuil 5 en Puissance 3, seuil 3 en Puissance 6).
   - **Seul le MJ** peut le presser. La carte doit être écrite par le MJ ou par qui possède le contrôleur, et l'esprit doit être l'un de ceux que ce contrôleur a invoqués. Sinon, refus et message chuchoté au MJ.
   - Les succès qui déclenchent le test sont **recomptés sur les dés** de la carte, dans la limite de la plus grande réserve de l'esprit (ses compétences et ses pouvoirs) plus sa Chance. Le MJ les voit à côté de ceux de la carte, puis confirme.

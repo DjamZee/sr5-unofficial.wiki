@@ -19,7 +19,7 @@ Un effet sans cette case reste permanent, comme avant : rien ne change pour les 
 ## Dans la fenêtre de jet
 
 Les effets circonstanciels qui concernent le jet en cours s'affichent sous « Modificateurs divers »,
-**hors de la liste repliée**, une case par effet, **décochée** : le joueur la coche s'il est dans la
+**hors de la liste repliée**, une case par effet, **décochée** : le joueur ou la joueuse la coche si son personnage est dans la
 situation, le MJ valide. La réserve de dés (ou la Limite, marquée « [Limite] ») se met à jour aussitôt,
 et la carte de chat liste l'effet coché.
 

@@ -135,7 +135,7 @@ Permet de modifier les moniteurs de condition de l'`Actor`. Pour chaque type de 
 - _**Case ignorée**_: la valeur entrée est le nombre de cases ignorées avant de calculer les pénalités de dommages. 
 - _**Seuil de Pénalité**_: par défaut, un `Actor` subit une pénalité toutes les 3 cases de dommages. En modifiant ce paramètre de +1, l'`Actor` subit une pénalité toutes les 4 cases de dommages. En mettant un -1, l'`Actor` subit une pénalité toutes les 2 cases de dommages.
 - _**Soins**_: soigne un nombre de case égale à la valeur.
-- _**Dommages non résistés**_: inflige un nombre de case égale à la valeur, sans jet d'encaissement. Le surplus déborde comme pour un encaissement normal (Étourdissant → Physique, puis surplus et mort). Appliqués par le MJ pour une joueuse, ces dommages lui sont soumis pour confirmation _(après la djamz.10)_.
+- _**Dommages non résistés**_: inflige un nombre de case égale à la valeur, sans jet d'encaissement. Le surplus déborde comme pour un encaissement normal (Étourdissant → Physique, puis surplus et mort). Appliqués par le MJ pour un joueur ou une joueuse, ces dommages lui sont soumis pour confirmation _(après la djamz.10)_.
 - _**Dommages temporaires**_: inflige un nombre de case de dommage temporaire égale à la valeur. C'est à dire que quand l'effet se dissipe, les cases sont annulées.
 
 Attention: certains types d'acteur n'ont qu'un moniteur de condition au lieu de 2 (étourdissant et physique). Ce moniteur est appelé _Moniteur_.

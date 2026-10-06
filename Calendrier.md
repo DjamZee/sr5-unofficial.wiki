@@ -8,7 +8,7 @@ Règle appliquée : _Livre de base, p. 51_ (un tour de combat dure environ trois
 
 En haut de l'écran, au centre : **mercredi 1 janvier 2070 · 00:00:00**.
 
-- **Les joueurs** voient la date et l'heure, sans aucun bouton. L'horloge se met à jour chez eux dès que l'heure change.
+- **Les joueurs et joueuses** voient la date et l'heure, sans aucun bouton. L'horloge se met à jour chez eux dès que l'heure change.
 - **Le meneur de jeu** a en plus :
   - **+1 min**, **+10 min**, **+1 h**, **+1 j**, **+1 sem** : avancent l'heure du monde. Plusieurs clics rapides s'additionnent tous (3 clics sur +1 min = 3 minutes).
   - **Aller à une date** (icône de calendrier) : une fenêtre demande la date et l'heure voulues, puis règle l'horloge.
@@ -83,14 +83,14 @@ Un style de vie **loué** (non acheté) décompte ses **mois payés d'avance** s
 
 Par défaut, les échéances restent au meneur. Deux façons de les montrer :
 
-- le bouton **Montrer au joueur**, sur une ligne de la carte : le joueur propriétaire du personnage reçoit cette échéance en texte, sans bouton ;
-- le réglage **Calendrier : montrer les échéances aux joueurs** (décoché par défaut) : coché, chaque joueur reçoit les échéances de ses personnages.
+- le bouton **Montrer au joueur**, sur une ligne de la carte : le joueur ou la joueuse propriétaire du personnage reçoit cette échéance en texte, sans bouton ;
+- le réglage **Calendrier : montrer les échéances aux joueurs** (décoché par défaut) : coché, chaque joueur ou joueuse reçoit les échéances de ses personnages.
 
 ## Réglages de monde ajoutés
 
 | Réglage | Défaut | Rôle |
 |---|---|---|
-| **Calendrier : montrer les échéances aux joueurs** | décoché | Envoie aussi au joueur, sans les boutons, les échéances de son personnage. |
+| **Calendrier : montrer les échéances aux joueurs** | décoché | Envoie aussi au joueur ou à la joueuse, sans les boutons, les échéances de son personnage. |
 | **Sevrage : modificateur du test selon le niveau** | Aucun | Voir plus haut. |
 
 ## Ce qui n'est pas encore fait

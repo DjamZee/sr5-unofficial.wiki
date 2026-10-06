@@ -24,9 +24,9 @@ Les propriétaires du personnage qui a posé le contenant ont la clé : un clic 
 
 ## Ce que voient les autres
 
-Tant qu'il est fermé, les autres joueurs voient la fiche du contenant (le verrou, son indice, « Verrouillé »), mais **pas son contenu**, et ne peuvent ni prendre ni modifier quoi que ce soit.
+Tant qu'il est fermé, les autres joueurs et joueuses voient la fiche du contenant (le verrou, son indice, « Verrouillé »), mais **pas son contenu**, et ne peuvent ni prendre ni modifier quoi que ce soit.
 
-Le système tient leurs droits au niveau **Limité** tant que c'est fermé. Les droits que le MJ leur accorde (y compris pendant le verrou) sont gardés de côté et appliqués à l'ouverture : donner **Propriétaire** aux joueurs leur permet de piller une fois le contenant ouvert.
+Le système tient leurs droits au niveau **Limité** tant que c'est fermé. Les droits que le MJ leur accorde (y compris pendant le verrou) sont gardés de côté et appliqués à l'ouverture : donner **Propriétaire** aux joueurs et joueuses leur permet de piller une fois le contenant ouvert.
 
 ## Crocheter
 
@@ -48,7 +48,7 @@ Le livre se contredit entre la p. 365 (indice en dés, à la place de la compét
 
 ### Anti-effraction (maglock seulement)
 
-Après l'ouverture, un test de plus : la réserve entière, succès plafonnés par la Limite, contre l'indice de l'anti-effraction _(p. 365)_. Le résultat est chuchoté **au MJ seul** : en cas d'échec, l'alarme se déclenche sans que le joueur le sache.
+Après l'ouverture, un test de plus : la réserve entière, succès plafonnés par la Limite, contre l'indice de l'anti-effraction _(p. 365)_. Le résultat est chuchoté **au MJ seul** : en cas d'échec, l'alarme se déclenche sans que le joueur ou la joueuse le sache.
 
 ## Refermer
 
@@ -56,7 +56,7 @@ Une fois ouvert, le bouton devient **Refermer (Serrurerie)** : n'importe quel pe
 
 ## Pirater (maglock sans fil)
 
-Bouton **Pirater** : une carte rappelle la règle au MJ et au joueur. Action **Contrôler un appareil**, 2 marks, Guerre électronique + Intuition [Corruption] contre Intuition + Firewall _(p. 239-240)_. Le MJ ouvre le verrou (clé de la fiche) si l'action réussit.
+Bouton **Pirater** : une carte rappelle la règle au MJ et au joueur ou à la joueuse. Action **Contrôler un appareil**, 2 marks, Guerre électronique + Intuition [Corruption] contre Intuition + Firewall _(p. 239-240)_. Le MJ ouvre le verrou (clé de la fiche) si l'action réussit.
 
 ## Forcer
 
@@ -72,9 +72,9 @@ Un objet rangé dans un contenant verrouillé ne peut pas être volé à la tire
 
 ## Limites connues
 
-- **Lecture par la console** : un joueur qui tape des commandes dans la console de son navigateur peut lire le contenu d'un contenant verrouillé, car Foundry envoie toutes les données à tous les joueurs. Les écritures (ouvrir, prendre, changer ses droits) sont bien refusées. Décision de DjamZ : on s'en tient là.
-- **Droit accordé pendant le verrou** : quand le MJ accorde un droit à un joueur pendant le verrou, il existe une fenêtre de quelques millisecondes pendant laquelle ce droit s'applique, avant que le système le ramène à Limité.
-- **MJ qui met lui-même quelqu'un à Limité** pendant le verrou : le système ne le distingue pas de son propre blocage ; à l'ouverture, ce joueur retrouve le droit qu'il avait avant.
+- **Lecture par la console** : une personne qui tape des commandes dans la console de son navigateur peut lire le contenu d'un contenant verrouillé, car Foundry envoie toutes les données à tous les joueurs et joueuses. Les écritures (ouvrir, prendre, changer ses droits) sont bien refusées. Décision de DjamZ : on s'en tient là.
+- **Droit accordé pendant le verrou** : quand le MJ accorde un droit à un joueur ou une joueuse pendant le verrou, il existe une fenêtre de quelques millisecondes pendant laquelle ce droit s'applique, avant que le système le ramène à Limité.
+- **MJ qui met lui-même quelqu'un à Limité** pendant le verrou : le système ne le distingue pas de son propre blocage ; à l'ouverture, cette personne retrouve le droit qu'elle avait avant.
 - **Crocheter sans MJ connecté** : le crochetage passe par le MJ ; sans MJ, rien ne se passe et aucun avis ne s'affiche.
 - **Autocrocheteur qui remplace Serrurerie** : la réserve (indice + Agilité) ne tient pas compte des malus de blessure.
 

@@ -87,7 +87,7 @@ Une maîtrise est une **qualité**, qui doit être **active** pour s'appliquer, 
 - **Illusionniste** (p. 37) : un sort d'Illusion maintenu sans malus par niveau, si sa Puissance ne dépasse pas la Magie. Le champ **Type de sort d'Illusion** de la qualité (Physique ou Mana) limite la dispense à ce type ; laissé vide, il vaut pour les deux.
 - **Maître manipulateur** (p. 38) : un sort de Manipulation mentale maintenu sans malus par niveau. **Arbitrage de DjamZ** : dès qu'un sort maintenu, quel qu'il soit, a une Puissance supérieure à la Magie, la maîtrise ne dispense plus aucun sort.
 - **Garde du corps arcanique** (p. 36) : la réserve de défense contre les sorts est doublée. La limite « au plus un tiers pour soi » reste à appliquer à la main.
-- **Archiviste** (p. 32) et **Spécialiste de la conjuration** (p. 40) : un bonus de Magie qui sert seulement à décider si le Drain est physique ou étourdissant. Pour l'Archiviste, le joueur saisit comme indice le nombre de paires de connaissances magiques au rang 4 ou plus. Pour le Spécialiste, le +1 ne vaut que pour Invocation, Lien et Bannissement.
+- **Archiviste** (p. 32) et **Spécialiste de la conjuration** (p. 40) : un bonus de Magie qui sert seulement à décider si le Drain est physique ou étourdissant. Pour l'Archiviste, le joueur ou la joueuse saisit comme indice le nombre de paires de connaissances magiques au rang 4 ou plus. Pour le Spécialiste, le +1 ne vaut que pour Invocation, Lien et Bannissement.
 - **Restent en texte** : Électro-mage, Maître du lancement précipité, Gourou, et toutes les maîtrises qui relèvent du jugement du MJ.
 
 ## Arbitrages de DjamZ (2026-10-05)

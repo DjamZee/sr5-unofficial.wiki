@@ -71,7 +71,7 @@ Les succès nets du voleur décident, l'égalité allant à la cible _(p. 422)_ 
 | Égalité ou victoire de la cible | Bouton MJ **Repéré : prévenir la cible** ; la cible apprend **qui** a tenté de la voler. Rien ne bouge. |
 | **Échec critique** du voleur | Pas de Perception : bouton MJ **pris la main dans le sac, prévenir la cible**, qui apprend qui (arbitrage de DjamZ). |
 
-Les avertissements vont en privé aux joueurs de la cible et au MJ ; pour un PNJ, au MJ seul.
+Les avertissements vont en privé aux joueurs et joueuses de la cible et au MJ ; pour un PNJ, au MJ seul.
 
 ## Réglage « le voleur choisit l'objet »
 
@@ -81,7 +81,7 @@ Coché, le voleur choisit lui-même l'objet dans sa fenêtre, parmi les petits o
 
 ## Sécurité
 
-Toutes les écritures (les jets de la cible, le transfert, les avertissements) se font sur le poste du MJ, à son clic. Un joueur ne modifie jamais l'acteur d'un autre. Avant de déplacer quoi que ce soit, le système relit les deux cartes :
+Toutes les écritures (les jets de la cible, le transfert, les avertissements) se font sur le poste du MJ, à son clic. Côté joueur, personne ne modifie jamais l'acteur d'autrui. Avant de déplacer quoi que ce soit, le système relit les deux cartes :
 
 - la carte de Perception, écrite par le MJ, répond bien à cette carte de voleur ;
 - elles parlent du même voleur et de la même cible ;
@@ -93,7 +93,7 @@ Toutes les écritures (les jets de la cible, le transfert, les avertissements) s
 ## Limites connues
 
 - **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol. Elle ne peut plus annoncer plus de succès que la réserve d'Escamotage et la Chance de la fiche, et une carte au nom d'un voleur que son autrice ne joue pas est refusée.
-- **Une retouche sous le plafond ne se voit pas** _(limite acceptée : le MJ confirme)_. Une joueuse qui fait passer ses succès de 4 à 7, avec un plafond de 9, n'est pas détectée. Le texte de la carte garde le jet d'origine : le MJ peut le comparer au chiffre annoncé avant de confirmer.
+- **Une retouche sous le plafond ne se voit pas** _(limite acceptée : le MJ confirme)_. Un joueur ou une joueuse qui fait passer ses succès de 4 à 7, avec un plafond de 9, n'est pas détectée. Le texte de la carte garde le jet d'origine : le MJ peut le comparer au chiffre annoncé avant de confirmer.
 - **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, qu'elle peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. Le MJ voit la carte : c'est à lui de juger.
 
 Voir aussi : [Token HUD et statuts](Token-HUD-et-statuts), [Stockage et rangement](Stockage-et-rangement), [Limites, Chance, complications](Limites-Chance-et-complications).

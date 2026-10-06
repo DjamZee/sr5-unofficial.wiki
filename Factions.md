@@ -2,7 +2,7 @@
 
 _(Après la djamz.10.)_ La règle de **réputation de faction** de _Cutting Aces_ (p. 156-160) : chaque personnage a une réputation auprès de chaque faction avec laquelle il a traité (gang, corporation, quartier, syndicat du crime, cercle social…). Cette réputation rend les membres de la faction plus ou moins bien disposés, et le personnage peut en dépenser une partie pour obtenir des avantages.
 
-Tout se tient dans un **registre du MJ** : seul le MJ actif l'écrit, les joueuses le lisent sans pouvoir le changer.
+Tout se tient dans un **registre du MJ** : seul le MJ actif l'écrit, les joueurs et joueuses le lisent sans pouvoir le changer.
 
 ---
 
@@ -13,7 +13,7 @@ On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par
 - **Créer une faction** : un nom et un type (table des factions types, p. 156).
 - **Crayon** : renommer, changer le type, écrire une note, et cocher les **factions ennemies** (l'inimitié vaut dans les deux sens).
 - **Membres** : sélectionnez les jetons des PNJ sur la scène, puis **Ajouter les jetons sélectionnés**. Un PNJ n'a qu'une faction principale (p. 156) : l'ajouter ailleurs le retire de la précédente.
-- **Contacts** : choisissez un contact d'un personnage dans la liste, puis **Ajouter le contact**. La joueuse voit la faction sur la fiche du contact, mais ne peut pas la changer.
+- **Contacts** : choisissez un contact d'un personnage dans la liste, puis **Ajouter le contact**. Le joueur ou la joueuse voit la faction sur la fiche du contact, mais ne peut pas la changer.
 
 ### Mouvements de réputation (p. 157)
 
@@ -81,11 +81,11 @@ Sans cible, ou contre un PNJ sans faction, l'attitude reste « Neutre » (0), et
 
 ---
 
-## Côté joueuse
+## Côté joueur
 
 L'onglet Social montre l'encart **Réputation de faction** : chaque faction avec laquelle le personnage a traité, son score, les points en attente, et le décalage d'attitude. Il est en lecture seule.
 
-L'interface ne montre jamais à une joueuse à quelle faction appartiennent les PNJ. Mais le registre est un réglage de monde que Foundry envoie à chaque client : un joueur averti peut le lire dans la console de son navigateur. Il ne peut pas l'écrire. **C'est une limite acceptée** (arbitrage de DjamZ, 06/10), comme le contenu des coffres : Foundry n'a aucune cachette qu'un client ne puisse lire.
+L'interface ne montre jamais à un joueur ou une joueuse à quelle faction appartiennent les PNJ. Mais le registre est un réglage de monde que Foundry envoie à chaque client : une personne avertie peut le lire dans la console de son navigateur. Elle ne peut pas l'écrire. **C'est une limite acceptée** (arbitrage de DjamZ, 06/10), comme le contenu des coffres : Foundry n'a aucune cachette qu'un client ne puisse lire.
 
 ## Plusieurs MJ
 

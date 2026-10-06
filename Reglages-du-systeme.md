@@ -9,7 +9,7 @@ Deux portées coexistent :
 
 Les réglages marqués ↻ demandent de recharger la page pour prendre effet : c'est normal.
 
-> Depuis la djamz.8 — après **Enregistrer**, Foundry pose **une seule** question « recharger maintenant ? », une fois tous les réglages enregistrés. Pour un réglage de monde, répondre **Oui** recharge aussi la page de tous les joueurs connectés ; répondre **Non** garde les réglages, qui s'appliqueront au prochain rechargement.
+> Depuis la djamz.8 — après **Enregistrer**, Foundry pose **une seule** question « recharger maintenant ? », une fois tous les réglages enregistrés. Pour un réglage de monde, répondre **Oui** recharge aussi la page de tous les joueurs et joueuses connectés ; répondre **Non** garde les réglages, qui s'appliqueront au prochain rechargement.
 >
 > Avant la djamz.8, la page se rechargeait d'elle-même au premier réglage ↻ modifié, et **les réglages suivants de la fenêtre n'étaient pas enregistrés**. Si vous changez plusieurs réglages ↻ d'un coup sur une version plus ancienne, vérifiez-les après le rechargement.
 
@@ -31,7 +31,7 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Mêlée : ignorer l'environnement s'il est égal pour les deux** | désactivé | Option du meneur écrite dans le livre _(Livre de base p. 188)_ : quand l'attaquant et le défenseur subissent le même malus de lumière et de visibilité, chacun calculé avec sa propre vision, il est ignoré des deux côtés. Décoché, il s'applique à tout le monde. Voir [Portées, couvert et environnement](Portees-couvert-environnement#modificateurs-environnementaux). |
 | **Exiger une IND pour basculer le wifi en action gratuite** | désactivé | **Couper** le sans-fil d'un appareil est toujours une action gratuite _(Livre de base p. 424)_. L'**allumer** est une action gratuite par interface neurale directe, une action simple sinon _(p. 165 et 167)_. Coché, une case **Relié par IND** apparaît sur la fiche de chaque personnage et décide du coût de l'allumage ; pour un drone, c'est l'IND de son propriétaire. Décoché, l'allumer est une action gratuite pour tous. _Depuis la djamz.8 ; couper toujours gratuit depuis la djamz.10._ |
 | **Laisse des esprits (Arcanes Interdites p. 176)** | désactivé | Règle optionnelle du livre. Cochée, une laisse tendue compte comme un sort maintenu (−2), et un esprit qui obtient 6 − (Puissance ÷ 2) succès ou plus fait apparaître le bouton « Tester la laisse », réservé au MJ. Voir [Esprits : laisse et réputation](Esprits-laisse-et-reputation#la-laisse-arcanes-interdites-p-176). _Après la djamz.10._ |
-| **Maladies : tout montrer aux joueurs** | désactivé | Décoché, la joueuse ne voit rien pendant l'incubation, puis seulement le nom de la maladie et ce qu'elle ressent. Coché, elle voit aussi la Puissance et le nombre de tests _(Run Faster p. 111-112)_. Voir [Toxines](Toxines#maladies-pathogènes). _Après la djamz.10._ |
+| **Maladies : tout montrer aux joueurs** | désactivé | Décoché, le joueur ou la joueuse ne voit rien pendant l'incubation, puis seulement le nom de la maladie et ce que ressent son personnage. Coché, s'y ajoutent la Puissance et le nombre de tests _(Run Faster p. 111-112)_. Voir [Toxines](Toxines#maladies-pathogènes). _Après la djamz.10._ |
 | **Perte d'Essence : durée du mois lunaire (jours)** | 29,5 | Un infecté perd 1 point d'Essence volée par mois lunaire _(Livre de base p. 403)_ ; le livre ne chiffre pas le mois. Voir [Infectés](Infectes). _Après la djamz.10._ |
 | **Bloquer une action qu'on n'a plus** | désactivé | Par passe d'initiative, un personnage a une action gratuite, et deux actions simples **ou** une action complexe _(Livre de base p. 164-165)_. Coché, une action qui n'est plus disponible en combat est refusée avec un avertissement, et rien n'est dépensé. Décoché, elle passe quand même : appliquer le décompte reste l'arbitrage du meneur. Coché, il refuse aussi une action simple ou complexe à un score d'initiative de 0 ou moins _(p. 162)_ ; décoché, elle n'est qu'avertie. Voir [Tracker d'initiative](Tracker-d-initiative#les-actions). |
 | **IA hors appareil : attribut qui remplace la Logique en défense et en résistance** ↻ | la plus haute des deux | Une IA qui n'habite aucun appareil se défend avec sa seule Volonté ou Intuition _(Data Trails p. 157)_. Le livre ne dit pas laquelle remplace la Logique quand une défense la demande : choisissez **Volonté**, **Intuition** ou **la plus haute des deux**. Les défenses déjà en Volonté ou en Intuition les gardent. Le même attribut sert à résister aux dommages matriciels, que le livre ne chiffre pas dans ce cas. |
@@ -56,7 +56,7 @@ Voir [Calendrier](Calendrier). L'année et le combat sont sans effet quand un mo
 |---|---|---|
 | **Calendrier : année de départ** ↻ | 2070 | L'heure zéro du monde tombe le 1er janvier de cette année, à minuit. Le changer décale toutes les dates du monde. |
 | **Calendrier : le combat avance l'heure** | coché | Chaque tour de combat avance l'heure du monde de 3 secondes _(Livre de base p. 51)_. |
-| **Calendrier : montrer les échéances aux joueurs** | décoché | Coché, le joueur reçoit aussi, sans les boutons du meneur, les échéances de son personnage (sevrage, loyer). Décoché, le meneur peut en montrer une à la fois depuis sa carte. |
+| **Calendrier : montrer les échéances aux joueurs** | décoché | Coché, le joueur ou la joueuse reçoit aussi, sans les boutons du meneur, les échéances de son personnage (sevrage, loyer). Décoché, le meneur peut en montrer une à la fois depuis sa carte. |
 | **Sevrage : modificateur du test selon le niveau** | Aucun (le livre ne le chiffre pas) | Le livre demande « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer _(Livre de base p. 417)_. **Malus du manque** : −2 Légère, −4 Modérée ou Grave, −6 Dévorante, valeurs de la p. 79 (arbitrage de DjamZ). |
 
 ---
@@ -90,19 +90,19 @@ Ces valeurs chiffrent les règles d'achat et de revente du Livre de base. Les d�
 | **Boutique : rayons et acheteurs** (bouton _Configurer la boutique_) | tout est vendu ; acheteurs = personnages joueurs | Coche les compendiums vendus (un compendium ajouté plus tard est vendu d'office) et choisit qui peut acheter : les personnages joueurs, un dossier d'acteurs (sous-dossiers compris), la case « Peut acheter », ou le dossier ou la case. |
 | **Boutique : gamme gamma (Chrome Flesh p. 74)** | décoché | Propose le gammaware à l'achat, jamais en mode création. |
 | **Boutique : GreyWare (Better Than Bad p. 142)** | décoché | Propose la GreyWare, pour le cyberware seul, création comprise. |
-| **Boutique : le marché est ouvert aux joueurs** _(après la djamz.10)_ | coché | Décoché, les joueurs n'achètent que chez les [vendeurs du MJ](Boutique-et-fourgue#les-vendeurs-du-mj-après-la-djamz10). |
+| **Boutique : le marché est ouvert aux joueurs** _(après la djamz.10)_ | coché | Décoché, les joueurs et joueuses n'achètent que chez les [vendeurs du MJ](Boutique-et-fourgue#les-vendeurs-du-mj-après-la-djamz10). |
 | **Boutique : test de Disponibilité aussi chez un vendeur** _(après la djamz.10)_ | décoché | Par défaut, un objet en rayon est déjà trouvé : pas de test (SR5 p. 420, le test sert à trouver). Coché, le test et la pastille reviennent sur le stock. |
 | **Livraison des achats** _(après la djamz.10)_ | après le délai de recherche | Un objet qui a une Disponibilité arrive après le délai de recherche _(SR5 p. 420)_ : payé à la commande, il attend dans « En commande » et le MJ le livre d'un clic à l'échéance. « Immédiate » livre à l'encaissement, comme avant. Voir [Boutique et fourgue](Boutique-et-fourgue#la-livraison-après-la-djamz10). |
-| **Livraison express (règle maison)** _(après la djamz.10)_ | décoché | Absente du livre (arbitrage de DjamZ). Cochée, la joueuse peut choisir l'express à la commande : surcoût sur le prix de base, délai divisé. Plus avantageux que la surenchère du livre, et c'est voulu. |
+| **Livraison express (règle maison)** _(après la djamz.10)_ | décoché | Absente du livre (arbitrage de DjamZ). Cochée, le joueur ou la joueuse peut choisir l'express à la commande : surcoût sur le prix de base, délai divisé. Plus avantageux que la surenchère du livre, et c'est voulu. |
 | **Express : surcoût (%)** _(après la djamz.10)_ | 25 | Part du prix de base ajoutée à une ligne livrée en express. |
 | **Express : délai divisé par** _(après la djamz.10)_ | 2 | Le délai obtenu au test est divisé par ce nombre. |
 | **Boutique : dossier des bannières** _(après la djamz.10)_ | vide | Dossier des bannières 3:1 des vendeurs, nommées comme les modèles. Vide : celles du Mégapack s'il est actif (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`), sinon pas de bannière. Voir [Boutique et fourgue](Boutique-et-fourgue). |
-| **Mode création** (case dans la boutique) | décoché | **Réglage de monde, réservé au MJ** (arbitrage de DjamZ) : ajoute sans débiter. Avant, chaque joueur le cochait pour lui-même ; l'ancienne valeur est oubliée à la mise à jour. |
+| **Mode création** (case dans la boutique) | décoché | **Réglage de monde, réservé au MJ** (arbitrage de DjamZ) : ajoute sans débiter. Avant, chaque joueur ou joueuse le cochait pour soi ; l'ancienne valeur est oubliée à la mise à jour. |
 | **Boutique : niveau de création** | Runner expérimenté (Disponibilité 12, indice 6) | Limites d'équipement du mode création (arbitrage de DjamZ : un réglage, le livre par défaut). Niveau rue 10 / 4 et runner d'élite 15 / 6 _(SR5 p. 66)_, runner expérimenté 12 / 6 _(SR5 p. 420)_, ou **Libre**. L'indice compté est l'indice ou l'Indice d'appareil. Au-delà, la ligne est grisée et la caisse refuse ; le MJ passe outre par Équiper. |
 | **Boutique : Disponibilité maximum à la création (libre)** | 12 | Utilisée seulement au niveau **Libre**. `0` = pas de limite. |
 | **Boutique : indice maximum à la création (libre)** | 6 | Utilisé seulement au niveau **Libre**. `0` = pas de limite. |
 
-Les couleurs de la boutique suivent le réglage client **Style** (SR5 ou SR6) : chaque joueur garde le sien.
+Les couleurs de la boutique suivent le réglage client **Style** (SR5 ou SR6) : chaque joueur ou joueuse garde le sien.
 
 ---
 
@@ -158,7 +158,7 @@ Voir [Types de vision](Types-de-vision).
 
 | Réglage | Défaut | Rôle |
 |---|---|---|
-| **Effets portés par la cible ou par une zone** | nom de l'effet et de son porteur | Ce que voit le lanceur d'un effet qu'un autre personnage porte sur ses jets (« qui me cible », zone autour de moi) : le nom, un libellé neutre « Effet extérieur », ou rien (appliqué sans case). Un effet porté par un personnage de joueur est **toujours nommé**, chez le MJ comme ailleurs : « neutre » et « rien » ne masquent que les effets des personnages du MJ. |
+| **Effets portés par la cible ou par une zone** | nom de l'effet et de son porteur | Ce que voit le lanceur d'un effet qu'un autre personnage porte sur ses jets (« qui me cible », zone autour de moi) : le nom, un libellé neutre « Effet extérieur », ou rien (appliqué sans case). Un effet porté par un personnage de joueur ou de joueuse est **toujours nommé**, chez le MJ comme ailleurs : « neutre » et « rien » ne masquent que les effets des personnages du MJ. |
 
 Voir [Effets sur les jets des autres](Effets-sur-les-jets-des-autres).
 

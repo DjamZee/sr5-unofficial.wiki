@@ -6,7 +6,7 @@ Le SFC (syndrome de fragmentation cognitive, CFD en VO) se soigne en deux temps 
 
 ## Administrer un traitement
 
-Sur la fiche d'un personnage qui a un Volume de nanites, le MJ voit sous l'Essence un bloc **Traitement du SFC** et un lien **Administrer un traitement**. La joueuse ne le voit pas. La fenêtre demande :
+Sur la fiche d'un personnage qui a un Volume de nanites, le MJ voit sous l'Essence un bloc **Traitement du SFC** et un lien **Administrer un traitement**. Le joueur ou la joueuse ne le voit pas. La fenêtre demande :
 
 - le **produit** : nanites Overwriters ou NanoScrub ;
 - le nombre de **doses** : une dose vaut Indice 1, plusieurs doses données avant que le traitement agisse s'additionnent ;
@@ -47,9 +47,9 @@ Le lien **Ne plus suivre** efface le suivi du personnage.
 
 ## Sécurité
 
-Le suivi vit dans un registre du monde écrit par le MJ actif seul. Une joueuse ne peut ni lancer un traitement, ni résoudre les tours, ni écrire le registre (vérifié en console joueuse). Tous les jets partent du client du MJ, sur le VN qu'il lit lui-même sur la fiche. Le bouton **Détruire** n'agit que sur un implant que le registre a retenu pour ce personnage : une carte forgée par une joueuse arrive chez le MJ sans bouton, et même avec, ne viserait rien.
+Le suivi vit dans un registre du monde écrit par le MJ actif seul. Un joueur ou une joueuse ne peut ni lancer un traitement, ni résoudre les tours, ni écrire le registre (vérifié en console joueur). Tous les jets partent du client du MJ, sur le VN qu'il lit lui-même sur la fiche. Le bouton **Détruire** n'agit que sur un implant que le registre a retenu pour ce personnage : une carte forgée par un joueur ou une joueuse arrive chez le MJ sans bouton, et même avec, ne viserait rien.
 
-**Limite acceptée** : comme les autres registres du système (factions, faim…), ce registre est un réglage du monde. Une joueuse peut donc le **lire** en console, y compris la date d'écrasement d'une Monade psychotique. Elle ne peut pas l'écrire.
+**Limite acceptée** : comme les autres registres du système (factions, faim…), ce registre est un réglage du monde. Une personne qui joue peut donc le **lire** en console, y compris la date d'écrasement d'une Monade psychotique. Elle ne peut pas l'écrire.
 
 ## Données
 

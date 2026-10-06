@@ -111,7 +111,7 @@ Deux règles optionnelles de _Balles et Pansements_, chacune un réglage de mond
 
 **Médikits avancés** _(Balles et Pansements p. 16-19)_ : l'indice du médikit est un bonus de dés (et toujours de Limite) ; ses **fournitures** sont ses charges, une de moins par patient soigné ou stabilisé ; vide, il garde son bonus mais le −3 « sans fournitures » revient. Le meneur corrige les charges sur l'objet.
 
-Les compteurs (saignement, stabilisation, diagnostic) vivent dans un registre que **seul le meneur actif** écrit ; un joueur qui clique un bouton du meneur reçoit un avertissement et rien ne change.
+Les compteurs (saignement, stabilisation, diagnostic) vivent dans un registre que **seul le meneur actif** écrit ; un joueur ou une joueuse qui clique un bouton du meneur reçoit un avertissement et rien ne change.
 
 Non automatisé : drogues et équipement des p. 19-23 (Cryo, HémoSynth, HoméoStatiX…), traits Guérisseur doué et Torturé, pose du médikit en test, matériel improvisé, amélioration de médikit, contrôle à distance.
 

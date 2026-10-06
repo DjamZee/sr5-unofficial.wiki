@@ -8,7 +8,7 @@ Un infecté n'a pas d'Essence à lui : il vit de celle qu'il vole, et il la perd
 
 Rien ne bouge sans un clic du MJ :
 
-1. **Suivre la faim.** Sur la fiche d'un personnage qui a le pouvoir **Drain d'Essence** (effet **Propriétés spéciales > Drain d'essence**) ou la faiblesse **Perte d'Essence**, le MJ voit sous l'Essence un lien **Suivre la faim**. La joueuse ne le voit pas. Le décompte part de la date du monde ([Calendrier](Calendrier)).
+1. **Suivre la faim.** Sur la fiche d'un personnage qui a le pouvoir **Drain d'Essence** (effet **Propriétés spéciales > Drain d'essence**) ou la faiblesse **Perte d'Essence**, le MJ voit sous l'Essence un lien **Suivre la faim**. Le joueur ou la joueuse ne le voit pas. Le décompte part de la date du monde ([Calendrier](Calendrier)).
 2. **L'horloge.** Quand le MJ avance l'heure du monde, il reçoit une carte (« X perd 1 point d'Essence volée ») avec un bouton **Appliquer**. Le bouton retire l'Essence de la fiche. Plusieurs mois écoulés d'un coup donnent une seule carte avec le total.
 3. **Un pouvoir utilisé.** Quand la propriétaire de l'infecté lance un pouvoir **non automatique**, le MJ reçoit la carte « la prochaine perte avance d'une semaine ? » et confirme d'un clic sur **+1 semaine**. Les pouvoirs automatiques et permanents ne proposent rien. Le MJ a aussi un lien **+1 semaine** sur la fiche, pour un pouvoir utilisé hors jet.
 4. **À 0.** Le MJ est prévenu de la date de la mort. Le jour venu, une carte la lui annonce. Le système ne tue personne : le MJ décide.
@@ -19,7 +19,7 @@ Ce que le système ne fait pas :
 - **Le Drain d'Essence lui-même** (le test pour voler l'Essence) reste à la main. La contagion du VVHMH a sa section, plus bas.
 - **Le plafond d'Essence** (deux fois l'Essence naturelle, Expansion d'Essence de _Dark Terrors p. 169_) n'est pas contrôlé.
 
-**Sécurité.** Le décompte vit dans un registre du monde écrit par le MJ actif seul. Les cartes ne portent que le nom de la créature, jamais un nombre. Si plusieurs MJ sont connectés, seul le MJ actif peut cliquer **Appliquer** ou **+1 semaine** ; les autres reçoivent un message qui le leur dit. Pour un pouvoir, le système lit sur la carte de la joueuse l'identité du pouvoir et rien d'autre : le type d'action vient de l'objet, et l'autrice de la carte doit posséder le personnage.
+**Sécurité.** Le décompte vit dans un registre du monde écrit par le MJ actif seul. Les cartes ne portent que le nom de la créature, jamais un nombre. Si plusieurs MJ sont connectés, seul le MJ actif peut cliquer **Appliquer** ou **+1 semaine** ; les autres reçoivent un message qui le leur dit. Pour un pouvoir, le système lit sur la carte du joueur ou de la joueuse l'identité du pouvoir et rien d'autre : le type d'action vient de l'objet, et l'autrice de la carte doit posséder le personnage.
 
 ## Infection : la contagion du VVHMH
 
@@ -36,7 +36,7 @@ Tout passe par le MJ :
 
 Le système ne pose pas d'état « inconscient » pendant le coma : la carte le dit, et le MJ décide.
 
-**Sécurité.** Les réserves sont calculées et les dés lancés par le MJ actif, jamais lus sur une carte. Le coma vit dans un registre du monde que le MJ actif est seul à écrire. Une carte postée par une joueuse n'affiche aucun bouton chez le MJ. Les boutons ne portent que le nom de la victime : le bouton **Essence à 1** ne fait rien si le registre ne dit pas qu'elle s'est réveillée.
+**Sécurité.** Les réserves sont calculées et les dés lancés par le MJ actif, jamais lus sur une carte. Le coma vit dans un registre du monde que le MJ actif est seul à écrire. Une carte postée par un joueur ou une joueuse n'affiche aucun bouton chez le MJ. Les boutons ne portent que le nom de la victime : le bouton **Essence à 1** ne fait rien si le registre ne dit pas qu'elle s'est réveillée.
 
 ## Données : pouvoirs avancés et traits
 
