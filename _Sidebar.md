@@ -36,6 +36,7 @@
 - [Lutte](Lutte)
 - [Toxines](Toxines)
 - [Infectés](Infectes)
+- [Traitement du SFC](Traitement-du-SFC)
 - [Vol à la tire](Vol-a-la-tire)
 
 **Matrice**
