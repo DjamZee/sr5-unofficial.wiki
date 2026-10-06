@@ -28,7 +28,7 @@ Toutes réduisent de 1 le malus d'une attaque ciblée _(Run & Gun, p. 148-151)_ 
 
 Le Mégapack livre ces techniques **déjà épinglées** : elles s'appliquent dès qu'elles sont sur la fiche. Il ajoute aussi deux variantes épinglées de la technique « Attaque ciblée » : _briser l'arme_ et _renversement de situation_.
 
-_(Après la djamz.10, en relecture, pas encore dans l'alpha.)_ **Une technique apprise s'applique d'office**, épinglée ou non, et la punaise disparaît de sa ligne (arbitrage de DjamZ). Les attaques ciblées qu'elle débloque apparaissent dans la fenêtre de jet, et sa réduction ne compte que si cette attaque est choisie. Les techniques qui sont des **actions choisies au moment du jet**, **Attaque à outrance** (+2 dés à l'attaque) et **Balestra** (−1 en défense) _(Run & Gun, p. 134)_, n'ont pas de punaise non plus : leur effet est une **case à cocher de la fenêtre de jet** (« en exécutant une attaque à outrance »), que le joueur ou la joueuse coche quand il ou elle s'en sert. Seule une technique faite à la main dont l'effet n'est pas circonstanciel garde sa punaise.
+_(Après la djamz.10.)_ **Une technique apprise s'applique d'office**, épinglée ou non, et la punaise disparaît de sa ligne (arbitrage de DjamZ). Les attaques ciblées qu'elle débloque apparaissent dans la fenêtre de jet, et sa réduction ne compte que si cette attaque est choisie. Les techniques qui sont des **actions choisies au moment du jet**, **Attaque à outrance** (+2 dés à l'attaque) et **Balestra** (−1 en défense) _(Run & Gun, p. 134)_, n'ont pas de punaise non plus : leur effet est une **case à cocher de la fenêtre de jet** (« en exécutant une attaque à outrance »), que le joueur ou la joueuse coche quand il ou elle s'en sert. Seule une technique faite à la main dont l'effet n'est pas circonstanciel garde sa punaise.
 
 ## Localisation spécifique
 
@@ -56,7 +56,7 @@ Sans option, le système ne suit pas la lutte elle-même : qui tient qui, la pos
 
 ## Ce qui reste à la main
 
-- **Narguer** réduit au choix le malus de Renversement de situation ou le seuil de l'action d'interruption du même nom _(Run & Gun, p. 150)_, au choix du joueur ou de la joueuse. La réduction du malus d'attaque ciblée s'applique d'office, épinglée ou non (elle ne joue que si cette attaque est choisie) ; celle du seuil de l'action d'interruption reste au meneur. _(Avant ce changement, encore en relecture et pas dans l'alpha, il fallait épingler la technique.)_
+- **Narguer** réduit au choix le malus de Renversement de situation ou le seuil de l'action d'interruption du même nom _(Run & Gun, p. 150)_, au choix du joueur ou de la joueuse. La réduction du malus d'attaque ciblée s'applique d'office, épinglée ou non (elle ne joue que si cette attaque est choisie) ; celle du seuil de l'action d'interruption reste au meneur. _(Jusqu'à la djamz.10, il fallait épingler la technique.)_
 - La **saisie** et l'**immobilisation** elles-mêmes (statuts, position avantageuse, prise) ne sont automatisées qu'avec le réglage de lutte : voir [Lutte](Lutte).
 
 ## Voir aussi
