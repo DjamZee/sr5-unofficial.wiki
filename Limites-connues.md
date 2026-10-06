@@ -43,12 +43,15 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Brouillages lancés avant la mise à jour.** Un brouillage posé avec une ancienne version peut encore donner des dés. *À faire :* le relancer.
 - **Spam modifié.** Changer la valeur d'un Spam ne change pas l'effet déjà posé. *À faire :* retirer l'effet et le poser à nouveau.
 - **CI qui verrouille.** Sur une cible déjà verrouillée, le bouton de verrou de la CI est caché, et poser un second verrou est malaisé. *À faire :* poser le second verrou à la main.
+- **IA hors de tout appareil verrouillée quand même** _(après la djamz.10, mesuré le 06/10)_. Data Trails (p. 157) la dit insensible au verrouillage de connexion, mais la carte propose « Verrouiller la connexion » (programme Verrouillage, et sans doute les CI qui verrouillent) et le verrou se pose. *À faire :* ne pas cliquer ce bouton, ou retirer l'effet « Connexion verrouillée » de la fiche de l'IA.
+- **Inscrire ou décompiler un sprite : la limite affichée est la Résonance** _(après la djamz.10, mesuré le 06/10)_. Le livre (p. 252) donne le Niveau du sprite pour l'inscription et la limite Sociale pour la décompilation ; la carte écrit « Limite (Niveau) » mais prend la Résonance du technomancien ou de la technomancienne. *À faire :* corriger la limite dans la fenêtre de jet avant de lancer (par exemple 4 pour un sprite de Niveau 4).
 
 ## Soins et augmentations
 
 - **Premiers soins à travers une armure complète.** La carte annonce le nombre entier de cases ; la moitié n'est appliquée qu'au clic, avec une notification. *À faire :* se fier à la notification, pas au chiffre de la carte.
 - **Matériel improvisé.** Le malus est appliqué, mais un nouvel essai au double du délai n'est pas suivi. *À faire :* compter le délai vous-même.
 - **Contrôle surrénal.** Son effet se retire à la main. *À faire :* le désactiver sur la fiche quand il prend fin.
+- **Premiers soins sur une IA** _(après la djamz.10, mesuré le 06/10)_. Le jet est proposé et, une fois confirmé par le MJ, il retire des cases du cœur de l'IA. Or le cœur est un dommage matriciel : il se répare avec le programme Médic ou la guérison dans un appareil (Data Trails), pas avec les premiers soins (p. 208). *À faire :* que le MJ réponde « Non » à la demande de premiers soins sur une IA.
 - **Implant livré inactif** *(choix, arbitrage de DjamZ du 06/10)*. Un implant acheté arrive inactif ; l'Essence ne baisse qu'une fois sa case cochée sur la fiche. *À faire :* cocher la case à l'installation.
 
 ## Objets, drogues et effets
@@ -67,6 +70,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 ## Véhicules
 
 - **AGP.** La vitesse n'est pas calculée. *À faire :* l'indiquer à la main.
+- **Moniteur matriciel des véhicules et des drones trop court** _(après la djamz.10, mesuré le 06/10)_. Il vaut toujours 8 cases, alors que le livre donne 8 + la moitié de l'indice d'appareil (p. 229) : 10 pour un Autopilote 3. *À faire :* compter vous-même les cases manquantes avant de déclarer le véhicule ou le drone brické.
 
 ## Boutique
 

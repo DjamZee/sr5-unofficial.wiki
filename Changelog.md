@@ -257,6 +257,13 @@ _Séance de mesures en jeu « combat et environnement » (Klaus). Rien n'est enc
 - **Carte d'attaque d'une grenade** — la ligne « Souffle » s'affiche sans valeur, et pas du tout pour un lance-grenades ou un lance-missiles. Le rayon et la baisse par mètre sont pourtant bien comptés. _(**corrigé, en relecture** : voir « Petits défauts mesurés en jeu » plus haut)_
 - **Régénération d'un esprit** — le test de Régénération lancé sur un esprit s'arrête sur une erreur et ne soigne rien : le système cherche un moniteur de surplus que les esprits n'ont pas. Sur un personnage ou un sbire, il fonctionne. En attendant, le MJ retire les cases à la main. _(relevé par Bernd le 06/10 ; **corrigé, en relecture** : voir « Esprits : Régénération » plus haut)_
 
+_Séance de mesures en jeu « IA, appareils, sprites et agents » (Nils, alpha 5ba480c83). Conformes en jeu : plafond de programmes d'une IA, défense et résistance d'une IA sans appareil, dissipation (cœur dépassé et appareil brické, cartes forgées sans bouton), Se débrancher avec deux verrous, SS d'un jeton non lié, dommages sur un sprite, un agent (ils vont au deck) et un véhicule, compilation, inscription et décompilation avec leur Technodrain. Rien n'est encore corrigé :_
+
+- **Premiers soins sur une IA** — ils retirent des cases du cœur, qui est un dommage matriciel _(Data Trails ; Livre de base p. 208)_. Le MJ répond « Non » à la demande. Voir [Limites connues](Limites-connues#soins-et-augmentations).
+- **IA hors de tout appareil** — on peut la verrouiller, alors qu'elle y est insensible _(Data Trails p. 157)_. Ne pas cliquer « Verrouiller la connexion », ou retirer l'effet.
+- **Véhicules et drones** — moniteur matriciel de 8 cases au lieu de 8 + la moitié de l'indice d'appareil _(Livre de base p. 229)_.
+- **Inscrire ou décompiler un sprite** — la limite prise est la Résonance, pas le Niveau du sprite ni la limite Sociale _(Livre de base p. 252)_. Corriger la limite dans la fenêtre de jet.
+
 ---
 
 ## 13.0.0-djamz.10
