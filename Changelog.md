@@ -254,6 +254,7 @@ _Versé dans l'alpha, pas encore publié._
   - **Scène copiée avec ses jetons** — les vérifications du meneur (carte de jet, maglock, dommages matriciels, marks, Score de Surveillance, effacement de mark) visent maintenant la même copie de PNJ que l'action, et plus celle de la scène affichée.
   - **Migration des modificateurs** — elle attend aussi un combat dont les initiatives sont tirées sans qu'il ait commencé ; et un monde déjà propre ne voit plus « Migration en cours » sans bilan.
   - **Archétypes Tala et Marcus** _(données des compendiums, pas encore dans le module de compendiums installé)_ — leur sort Armure se défend en Force + Constitution, comme le sort du compendium des sorts.
+  - **Mégapack : Ares PED Mk III en double** _(pas encore dans le Mégapack publié)_ — il n'en reste qu'un, « Ares PED mark III », dans Matos > Armures (le nom que porte l'archétype Pilote des Rues). Sa description dit la protection, son effet dit l'étanchéité, la réserve d'oxygène et la balise GPS.
 
 ### Défauts connus (mesurés le 06/10 sur l'alpha, non corrigés)
 
