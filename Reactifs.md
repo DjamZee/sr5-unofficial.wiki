@@ -41,6 +41,7 @@ Tout ce qui précède, plus un bonus selon le palier dépensé _(p. 181)_ :
 - **Récolter** propose en plus les **zones surexploitées** : 1 drachme par 4 succès dans votre tradition, 1 par 6 hors de votre tradition.
 - Il n'existe pas d'errata d'Arcanes Interdites.
 - Un jet sans Limite (réactifs radicaux) n'en affiche aucune sur sa carte. La **Seconde chance** y garde tous ses nouveaux succès _(Livre de base p. 58)_.
+- **Résistance d'objet** _(en relecture, pas encore dans l'alpha)_ : chaque drachme radicale dépensée pour le sort retire 1 dé au test de Résistance d'objet que lance le MJ, comme le dit le texte (arbitrage de DjamZ : par drachme). Le total des bonus ne dépasse pas la Magie du lanceur : avec Magie 6 et 4 points de Drain déjà retirés, il reste au plus −2. Le MJ voit la ligne « Réactifs radicaux » dans sa fenêtre ; elle ne compte que si l'autrice de la carte possède le lanceur.
 
 ## Qui peut modifier les stocks
 
@@ -48,7 +49,7 @@ La propriétaire de la fiche peut changer elle-même ses stocks de réactifs, co
 
 ## Ce que le système ne fait pas
 
-- Le « −1 à la Résistance d'objet par drachme » des réactifs radicaux _(Arcanes Interdites p. 181)_ n'est pas encore automatisé : le MJ le retire à la main du test d'Enchantement.
+- Le « −1 à la Résistance d'objet par drachme » ne vaut que pour le test de Résistance d'objet d'un sort. Pour un autre test (Enchantement…), le MJ le retire lui-même.
 - Il ne compte pas le temps de recharge d'une zone récoltée (2 jours par drachme) ni l'heure d'observation astrale.
 - Il ne gère ni la qualité de récolte d'Arcanes Interdites (contaminé → primordial), ni la fabrication de l'orichalque, ni les loges temporaires.
 - Les réactifs d'un focus se retirent à la main.
