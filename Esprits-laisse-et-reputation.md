@@ -41,6 +41,8 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
 
 Cases **Sauvage** et **Domaine** dans l'en-tête de la fiche d'esprit, réservées au MJ.
 
+- **Jetons non liés** : cochés sur l'esprit du monde, les traits valent pour tous ses jetons, déjà posés ou posés ensuite. Cochés sur la fiche d'un jeton, ils l'emportent pour ce jeton seul. Le cumul du bannissement est propre à chaque jeton.
+
 - **Bannissement** : l'esprit résiste avec **Puissance × 2**. Le bouton de la carte devient **Bannissement cumulé**, et **seul le MJ** peut le presser. Les succès excédentaires du bannisseur s'additionnent d'un essai à l'autre. Quand le total atteint Puissance × 2, un message au MJ annonce que l'esprit est dissipé, avec la fenêtre pour le lier.
   - Le MJ ne croit pas les cartes. La carte de Bannissement doit être écrite par qui possède le bannisseur, la carte de résistance par le MJ ou par qui possède l'esprit. Sinon, refus et message chuchoté au MJ.
   - Les succès sont **recomptés sur les dés** des deux cartes, jamais lus sur ce qu'elles annoncent. Pour le bannisseur, seuls comptent les premiers dés, dans la limite de sa réserve de Bannissement que le MJ recalcule, plus sa Chance, et dans sa Limite astrale. Pour l'esprit, au plus Puissance × 2 dés.
