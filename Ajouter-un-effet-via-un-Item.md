@@ -172,7 +172,7 @@ TODO: a déplacer dans _Effets sur le système_
 Permet de modifier les différentes actions liées à la magie.
 - **_Dommages astraux_** correspond à la valeur de dommages qu'inflige le personnage.
 - **_Points de pouvoir [Maximum]_** permet d'éditer les Points de pouvoir maximum des adeptes.
-- **_Mana gris_** _(après la djamz.10, en relecture)_ donne l'indice de mana gris d'une armure ou d'un tatouage _(Better Than Bad p. 140-141)_ ; seul le plus haut compte.
+- **_Mana gris_** _(après la djamz.10, en relecture)_ donne l'indice de mana gris d'une armure ou d'un tatouage _(Better Than Bad p. 140-141)_ ; seul le plus haut compte. Les objets de mana gris du compendium et du Mégapack visent déjà cette propriété.
 - Les autres sont des réserves de dés.
 
 ### Test de Pilotage
@@ -203,7 +203,9 @@ Certains cas spéciaux, impossibles à coder autrement, sont gérés ici. La plu
 ### Attaques ciblées _(après la djamz.10, en relecture)_
 N'importe quel objet (arme, implant, qualité, équipement…) peut réduire le malus d'une attaque ciblée. Choisissez l'attaque ciblée en `Propriété`, le type _Valeur_, et en `V` de combien le malus baisse : avec +1, une Prouesse passe de −4 à −3. Le malus s'arrête à 0 : un bonus ne donne jamais de dés en plus.
 
-Sont proposées les attaques ciblées que la fenêtre de jet connaît en dehors des arts martiaux : Attaque violente et Prouesse _(Livre de base p. 196-197)_, Partager les dommages _(Run & Gun p. 126)_, les attaques ciblées liées aux munitions (tir en ricochet, coup de semonce, doubler la mise, éblouissement…, _Run & Gun p. 129-132_) et les points d'un véhicule (bloc moteur, réservoir, essieu, antenne, poignée de porte, moteur de vitre, _Run & Gun p. 128-129_). Les techniques d'arts martiaux (désarmer, feinte, points du corps…) restent dans la catégorie **Arts martiaux** (voir [Arts martiaux](Arts-martiaux)) : on ne les retrouve pas ici, pour ne pas compter deux fois le même bonus.
+Sont proposées les attaques ciblées que la fenêtre de jet connaît en dehors des arts martiaux : Attaque violente, Partager les dommages et Prouesse _(Livre de base p. 196-197)_, les attaques ciblées liées aux munitions (tir en ricochet, coup de semonce, doubler la mise, éblouissement…, _Run & Gun p. 129-132_) et les points d'un véhicule (bloc moteur, réservoir, essieu, antenne, poignée de porte, moteur de vitre, _Run & Gun p. 128-129_). Les autres attaques ciblées (arracher des mains, briser l'arme, coup en traître, désarmer, enchevêtrer, feinte, projeter au sol, clouer, renversement de situation, ébranler, point vital, contre-lutte) et les points du corps d'une cible spécifique passent par la catégorie **Arts martiaux**, utilisable elle aussi sur n'importe quel objet (voir [Arts martiaux](Arts-martiaux)) : on ne les retrouve pas ici, pour ne pas compter deux fois le même bonus.
+
+Quand on change la catégorie d'un effet, la propriété choisie dans l'ancienne catégorie est vidée : il faut en choisir une nouvelle.
 
 L'effet s'applique tout seul, comme celui d'une technique : posé sur une technique d'arts martiaux qui est une action, il n'attend pas qu'on l'active.
 
