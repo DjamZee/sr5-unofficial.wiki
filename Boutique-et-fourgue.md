@@ -149,7 +149,7 @@ Un Grunt **non lié** est une boutique par jeton : chaque jeton a son stock et s
 
 ### Où va l'argent
 
-L'achat est une demande au **MJ connecté**, qui revérifie tout : propriétaire de l'acheteur, règle des acheteurs, boutique ouverte, objet dans ce stock et en quantité, **prix recalculé** (celui qu'envoie le joueur ou la joueuse est ignoré), solde. Puis l'objet du vendeur passe à l'acheteur et **le total entre dans la caisse**. Caisse pleine : le reste va sur les comptes du vendeur, et la carte le dit. Deux joueurs qui prennent le dernier exemplaire en même temps : un seul l'obtient.
+L'achat est une demande au **MJ connecté**, qui revérifie tout : propriétaire de l'acheteur, règle des acheteurs, boutique ouverte, objet dans ce stock et en quantité, **prix recalculé** (celui qu'envoie le joueur ou la joueuse est ignoré), solde. Puis l'objet du vendeur passe à l'acheteur et **le total entre dans la caisse**. Caisse pleine : le reste va sur les comptes du vendeur, et la carte le dit. Deux personnes qui prennent le dernier exemplaire en même temps : une seule l'obtient.
 
 ### Sur commande
 
