@@ -40,11 +40,37 @@ Au départ, le système lance autant de dés que l'Indice pour les effets second
 
 Le lien **Ne plus suivre** efface le suivi du personnage.
 
+## La Désactivation (écho Défragmentation)
+
+_(lot (a), en relecture ; pas encore dans l'alpha)_
+
+Un technomancien qui porte l'écho **Défragmentation** peut « démonter » une IA ou une Monade : l'expulser de son hôte ou de son appareil d'origine _(Dark Terrors p. 89-90)_.
+
+**La Concentration d'Entité Matricielle (CEM)** d'une Monade se saisit sur sa fiche, sous le Volume de nanites, quand le VN est l'attribut spécial actif. C'est le MJ qui la fixe _(Lockdown p. 203)_. Une Monade sans CEM ne peut pas être désactivée : le système le dit.
+
+Le MJ lance l'action depuis la fiche de la cible : bloc Essence, lien **Désactivation (écho Défragmentation)**. Le lien apparaît sur toute fiche dont l'attribut spécial actif est la Profondeur (IA) ou le Volume de nanites (Monade). Dans la fenêtre, il choisit :
+
+- **le technomancien** : seuls les personnages du monde qui portent l'écho sont proposés. L'écho est reconnu à son nom (« Défragmentation », « Defragmentation »), comme Aegis ;
+- **le test** : Charisme + Volonté, ou, si le technomancien a la compétence Décompilation, Décompilation + Résonance + Volonté. « Le meilleur disponible » prend la plus grosse des deux réserves ;
+- **un modificateur de réserve** pour la situation (le système compte déjà les malus de blessures du technomancien).
+
+Le livre exige une connexion matricielle avec la cible, ou un appareil qu'elle peut habiter : c'est au MJ d'en juger, la fenêtre le rappelle.
+
+Le système lance le test **[Sociale]**. Le livre ne donne pas de limite, mais il parle du « test habituel » de Décompilation, et Décompiler un sprite est [Sociale] _(SR5 p. 252)_. La cible résiste avec **Profondeur × 2** (IA) ou **CEM × 2** (Monade). Si les succès excédentaires atteignent la Profondeur ou la CEM, la cible est expulsée et s'échappe dans la Matrice. Une IA qui résidait dans son appareil d'origine le perd aussi comme résidence principale. La carte, chuchotée au MJ, donne les dés et le résultat. **Le système ne modifie pas la fiche** : la suite de l'expulsion se joue à la main.
+
+**Technodrain** : 2 par succès de la cible (pas seulement les excédentaires), au moins 2. Le bouton **Résister au Technodrain** de la carte ouvre le test de Technodrain habituel du technomancien, avec sa carte et son bouton de dommages. Le Technodrain est **physique quand la Profondeur ou la CEM dépasse la Résonance** du technomancien, sinon étourdissant. Le livre ne le dit pas : c'est notre lecture, par analogie avec Décompiler un sprite (physique quand le Niveau du sprite dépasse la Résonance, _SR5 p. 254_). **À confirmer par DjamZ.**
+
+**Pas encore automatisé** : la protection de l'écho contre les complications (+ Grade de submersion ÷ 3 au nombre de 1 nécessaires, sur 1 + Grade de submersion PAN, _p. 89_). Elle toucherait au calcul de complication de tous les jets ; elle attend l'avis de DjamZ. Le MJ l'applique à la main.
+
+**Sécurité** : tout est lancé par le client du MJ actif, sur des réserves qu'il recalcule lui-même depuis les fiches au moment du jet (l'écho, la CEM ou la Profondeur, les attributs). Le bouton de la carte n'existe que sur une carte écrite par un MJ, et seulement pour un MJ : une carte forgée par un joueur ou une joueuse arrive sans bouton. Depuis sa console, une personne qui joue ne peut ni lancer la Désactivation ni voir le lien (vérifié en jeu). **Limite acceptée**, comme pour toute carte chuchotée de Foundry : le contenu de la carte du MJ parvient à chaque client sans s'afficher, et peut donc se lire en console.
+
+**Données** : l'écho **Défragmentation** rejoint le pack Échos des compendiums.
+
 ## Ce que le système ne fait pas
 
 - **La riposte de la Monade** : quand le traitement agit, elle tente de prendre le contrôle par un test de Contrôle _(Lockdown p. 203)_ et peut menacer de tuer son hôte (« Si je meurs, il meurt aussi » : 1 case de dommages physiques en excès par action complexe). Le MJ les joue à la main.
 - **Les nanoruches** infectées ne sont pas touchées par ces traitements. Le système les laisse intactes, mais il ne simule pas leur reconstitution du VN avec le temps _(Lockdown p. 204)_ : le MJ remonte le VN à la main.
-- **L'approche « logicielle »** (pirater l'esprit d'une Monade, _Dark Terrors p. 88_), **l'écho Défragmentation** et son action Désactivation (_p. 89-90_), le **test hebdomadaire de Résistance** et les **tests de Contrôle**, au minimum quotidiens _(Âmes Volées p. 199-200)_, viendront dans des lots suivants, avec la Concentration d'Entité Matricielle.
+- **L'approche « logicielle »** (pirater l'esprit d'une Monade, _Dark Terrors p. 88_), le **test hebdomadaire de Résistance** et les **tests de Contrôle**, au minimum quotidiens _(Âmes Volées p. 199-200)_, viendront dans des lots suivants.
 - **Les survivants** (Page blanche, Amnésie, Flash-backs…) _(Dark Terrors p. 90-91)_ : défauts à poser à la main.
 
 ## Sécurité
