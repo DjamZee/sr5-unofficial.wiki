@@ -29,6 +29,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 - [Réglages du système](Reglages-du-systeme)
 - [Premiers pas MJ](Premiers-pas-MJ)
 - [FAQ et problèmes courants](FAQ)
+- [Limites connues](Limites-connues) — ce que le système ne fait pas (encore), et comment le MJ s'en charge à la main
 
 ### 2. Les acteurs
 - [Fiche de personnage](Fiche-de-personnage) — le PJ et ses onglets

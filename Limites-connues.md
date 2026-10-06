@@ -1,0 +1,93 @@
+# Limites connues
+
+Cette page recense ce que le système **ne fait pas**, ou fait seulement en partie, à la date de la version qui suit la djamz.10. Aucune de ces limites n'empêche de jouer : pour chacune, la page dit ce que le MJ peut faire à la main.
+
+Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décision au MJ, ou une automatisation complète coûterait plus qu'elle ne rapporterait. Elles sont signalées comme telles.
+
+> Une limite qui disparaît dans une version suivante est retirée de cette page et signalée dans le [Changelog](Changelog).
+
+---
+
+## Combat
+
+- **Lampe d'arme standard reconnue par son nom.** La lampe du compendium agit parce que le système reconnaît son nom ; renommée, ou affichée sous un autre nom dans une autre langue, elle n'éclaire plus. *À faire :* garder son nom d'origine, ou retirer à la main le malus d'obscurité.
+- **Fumée côté tireur seulement.** Quand le tireur est dans la fumée et la cible dehors, le système applique la visibilité sans chercher à l'annuler ; l'option du MJ de la p. 188 ne vaut que pour la mêlée. *À faire :* corriger le modificateur dans la fenêtre de jet si vous jugez autrement.
+- **Scènes créées avant le passage au mètre.** Les scènes déjà existantes gardent leur ancienne taille de case (1 m ou 5 m) ; seules les nouvelles scènes prennent 1,5 m. *À faire :* régler la case à 1,5 m dans la configuration de chaque ancienne scène (voir [Configuration de scène](Configuration-de-scene)).
+- **Effets circonstanciels : Initiative et Allonge.** Un effet circonstanciel ne sait pas modifier l'Initiative (−5) ni l'Allonge (+1). *À faire :* les ajuster à la main sur la fiche le temps de l'effet (voir [Effets circonstanciels](Effets-circonstanciels)).
+- **PNJ non lié qui tire depuis sa fiche de base.** Le recul progressif n'est compté que pour le jeton présent dans le combat. *À faire :* faire tirer le PNJ depuis son jeton, pas depuis l'acteur du répertoire.
+- **Une seule attaque par phase : non contrôlée** *(choix, arbitrage de DjamZ : « restons souple »)*. Le système avertit d'une action hors phase, mais laisse passer deux attaques avec deux actions simples. *À faire :* veiller vous-même à la règle de la p. 166.
+- **Réglages gardés sous zéro action.** Changer de choke, de mode de tir, de mode matriciel, se relever ou se mettre à couvert ne sont pas bloqués quand le personnage n'a plus l'action nécessaire. *À faire :* arbitrer à la table (le blocage des autres actions est un réglage de monde, décoché par défaut).
+- **Défenses actives des suppléments.** Les défenses actives ajoutées par les suppléments n'ont ni limite ni contrôle de coût en actions. *À faire :* compter vous-même l'action et la limite.
+- **Aztechnology Defender.** Ses particularités ne sont pas automatisées. *À faire :* les appliquer à la main d'après sa description.
+- **Déviation en diagonale** *(choix, arbitrage de DjamZ du 06/10)*. Une grenade qui dévie compte les diagonales comme Foundry les mesure. *À faire :* rien, c'est voulu.
+
+## Magie
+
+- **Focus de contresort et de protection d'autrui** *(choix, arbitrage de DjamZ)*. Seul le plus puissant compte, et il est toujours appliqué. *À faire :* le retirer à la main si sa catégorie ne convient pas (voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort)).
+- **Résistances dont le lanceur a été supprimé.** Si l'acteur qui maintient un effet est supprimé, les résistances liées s'arrêtent sans prévenir. *À faire :* retirer ou relancer l'effet à la main.
+- **Armure de mana gris contre les sorts bénéfiques.** Le système ne fait pas de jet de résistance à un sort bénéfique, donc l'armure ne joue pas dans ce cas. *À faire :* appliquer son indice à la main si le sort doit être résisté.
+- **Sort d'illusion : choix Physique ou Mana.** Le choix de l'illusionniste n'est pas modélisé. *À faire :* choisir la catégorie du sort selon ce que décide le lanceur ou la lanceuse.
+- **Diminution des réflexes.** En baissant la Réaction, le sort baisse aussi les Initiatives matricielle et astrale. *À faire :* corriger ces Initiatives à la main si besoin.
+- **Addiction aux focus créée avant la mise à jour.** Les addictions existantes ne sont pas converties. *À faire :* les recréer sur la fiche.
+- **Puissance d'esprit et niveau de sprite modifiables** *(choix, arbitrage de DjamZ du 03/10)*. La joueuse ou le joueur propriétaire peut changer la Puissance de son esprit ou le niveau de son sprite sur sa fiche, alors que le livre les fixe à l'invocation. *À faire :* surveiller la valeur au moment de l'invocation.
+
+## Vision
+
+- **Jeton sur une scène non affichée.** La portée de vision d'un jeton placé sur une scène que personne ne regarde peut être lue comme 0. *À faire :* afficher la scène une fois pour que la vision se recalcule (voir [Types de vision](Types-de-vision)).
+- **Cyberyeux et cyberoreilles du compendium.** Certaines variantes, par exemple Yeux (1) à (6) et Oreilles (5) et (6), donnent les trois visions à la fois. *À faire :* retirer sur l'objet les visions qu'il ne doit pas fournir.
+
+## Matrice
+
+- **Plafond de programmes d'une IA** *(choix, arbitrage de DjamZ du 05/10)*. Le plafond vaut le plus petit de Profondeur × 2 et des emplacements de l'appareil, 0 sans appareil ; au-delà, un avertissement s'affiche sans bloquer. *À faire :* trancher vous-même si un programme de trop doit être retiré (voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils)).
+- **Convergence non automatisée.** Quand le Score de Surveillance atteint 40, rien ne se déclenche. *À faire :* appliquer la convergence à la main.
+- **Brouillages lancés avant la mise à jour.** Un brouillage posé avec une ancienne version peut encore donner des dés. *À faire :* le relancer.
+- **Spam modifié.** Changer la valeur d'un Spam ne change pas l'effet déjà posé. *À faire :* retirer l'effet et le poser à nouveau.
+- **CI qui verrouille.** Sur une cible déjà verrouillée, le bouton de verrou de la CI est caché, et poser un second verrou est malaisé. *À faire :* poser le second verrou à la main.
+
+## Soins et augmentations
+
+- **Premiers soins à travers une armure complète.** La carte annonce le nombre entier de cases ; la moitié n'est appliquée qu'au clic, avec une notification. *À faire :* se fier à la notification, pas au chiffre de la carte.
+- **Matériel improvisé.** Le malus est appliqué, mais un nouvel essai au double du délai n'est pas suivi. *À faire :* compter le délai vous-même.
+- **Contrôle surrénal.** Son effet se retire à la main. *À faire :* le désactiver sur la fiche quand il prend fin.
+- **Implant livré inactif** *(choix, arbitrage de DjamZ du 06/10)*. Un implant acheté arrive inactif ; l'Essence ne baisse qu'une fois sa case cochée sur la fiche. *À faire :* cocher la case à l'installation.
+
+## Objets, drogues et effets
+
+- **Objets déjà posés sur une fiche.** Un objet glissé avant une mise à jour garde ses anciens effets ; la mise à jour ne le convertit pas. *À faire :* le supprimer de la fiche et le reprendre dans le compendium.
+- **Bonus « au choix ».** Les objets qui offrent un bonus au choix sont livrés avec un choix par défaut *(choix)*. *À faire :* modifier l'effet selon le choix du personnage.
+- **Qualités d'addiction.** Elles ne sont pas fournies *(choix)*. *À faire :* les créer si vous en avez besoin.
+- **Toxines du Mégapack.** Le dossier Toxines du Mégapack contient des objets de type Drogue. *À faire :* pour un empoisonnement, passer par la page [Toxines](Toxines).
+- **Yamaha Pulsar.** Le compendium porte la version 7P au lieu de 7E(e). *À faire :* corriger l'objet après l'avoir pris.
+
+## Véhicules
+
+- **AGP.** La vitesse n'est pas calculée. *À faire :* l'indiquer à la main.
+
+## Boutique
+
+- **Poids de la boutique.** La boutique charge environ 35 Mo ; en cas de plantage, la recherche peut perdre le focus. *À faire :* recliquer dans le champ de recherche (voir [Boutique et fourgue](Boutique-et-fourgue)).
+- **Petites fenêtres.** Sous environ 1 100 pixels de large, la colonne des noms de la grille disparaît. *À faire :* agrandir la fenêtre.
+- **Tables de réponse.** Elles ne donnent rien au-dessus de AAA ni en dessous de Z. *À faire :* choisir la ligne la plus proche.
+
+## Interface
+
+- **Monde sans canevas.** Sans canevas, ou avec un canevas sans taille, le HUD de jeton est absent. *À faire :* activer le canevas.
+- **Liste du drone.** Contre le bord droit de l'écran, « VÉHICULE » est coupé. *À faire :* déplacer la fenêtre.
+- **Modificateurs d'environnement.** Ils sont dans une section repliée de la fenêtre de jet. *À faire :* la déplier pour les voir.
+- **Verrou d'un contenant.** Si le MJ ferme son navigateur pendant qu'une demande attend, son choix est perdu. *À faire :* refaire la demande (voir [Verrou des contenants](Verrou-des-contenants)).
+
+## Sécurité et confiance
+
+Foundry envoie à chaque client les données de tous les acteurs et réglages : rien n'y est vraiment caché, et le propriétaire d'une fiche peut l'écrire. Le système refuse ce qui compte (le MJ recalcule et confirme), mais certaines choses restent possibles. DjamZ les a **acceptées** le 06/10 :
+
+- **Factions lisibles en console.** Une personne avertie peut lire le registre des factions dans la console de son navigateur, sans pouvoir l'écrire (voir [Factions](Factions)).
+- **Contenu des coffres lisible.** Le contenu d'un contenant verrouillé se lit de la même façon ; l'ouvrir ou s'y servir reste refusé (voir [Verrou des contenants](Verrou-des-contenants)).
+- **Auto-crédit.** Le joueur ou la joueuse peut changer l'argent inscrit sur sa propre fiche. *À faire :* garder un œil sur les comptes.
+- **Puissance d'esprit.** Voir la section Magie.
+- **Score de Surveillance de sa propre fiche.** Le joueur ou la joueuse peut baisser le Score de Surveillance de son personnage sur sa fiche. *À faire :* le noter de votre côté lors d'une passe matricielle risquée.
+- **Complication du voleur.** Pour un vol à la tire, la complication est lue sur la carte du voleur ou de la voleuse (voir [Vol à la tire](Vol-a-la-tire)). *À faire :* vérifier le jet si un doute existe.
+- **Cartes de chat fabriquées.** Une carte de jet peut être fabriquée de toutes pièces depuis la console. Le système recalcule ce qu'il applique, mais *à faire :* ne valider une carte inattendue qu'après l'avoir vérifiée.
+
+## Multi-MJ et scènes
+
+- **Brouilleur posé par un joueur ou une joueuse.** S'il n'y a que des MJ qui regardent une autre scène, le bruit du brouilleur n'est pas calculé. *À faire :* que l'un des MJ affiche la scène du brouilleur.
