@@ -61,7 +61,7 @@ maximum ou le **multiplicateur** d'un mode (marche, course, nage…). Aucun jet 
 une **case du bloc Déplacement** de la fiche du personnage, nommée par le champ « Quand ? » et
 l'objet : « Course à quatre pattes, mains libres (Course Férale) ».
 
-- La case est **décochée par défaut**. Cochée par la propriétaire (ou le MJ), ses effets comptent
+- La case est **décochée par défaut**. Cochée par le joueur ou la joueuse qui possède le personnage (ou par le MJ), ses effets comptent
   dans les vitesses affichées ; décochée, ils ne comptent pas.
 - Elle **reste cochée** jusqu'à ce qu'on la décoche : elle n'est liée ni au tour de combat ni à
   l'état « En course ».

@@ -25,18 +25,27 @@ Ce que le système ne fait pas :
 
 _Après la djamz.10 (en relecture, pas encore dans l'alpha)._
 
-Quand une créature dotée du pouvoir **Infection** vide l'Essence de sa victime avec son **Drain d'Essence**, elle tente de lui transmettre le virus. C'est un **test opposé** : Magie + Charisme de la créature contre Constitution + Volonté de la victime. **En cas d'égalité, la victime résiste.** Si la créature l'emporte, la victime tombe dans le coma et **s'éveille 24 heures plus tard**, devenue un Infecté à **1 point d'Essence** _(Livre de base p. 401 ; égalité : p. 174)_.
+Quand une créature dotée du pouvoir **Infection** vide l'Essence de sa victime avec son **Drain d'Essence**, elle tente de lui transmettre le virus. C'est un **test opposé** : Magie + Charisme de la créature contre Constitution + Volonté de la victime. **En cas d'égalité, la victime résiste.** Si la créature l'emporte, la victime tombe dans le coma et **s'éveille 24 heures plus tard**, devenue un Infecté à **1 point d'Essence** _(Livre de base p. 401)_. Le livre ne dit rien de l'égalité : le système applique la **règle générale du combat**, où le défenseur l'emporte « généralement » en cas d'égalité _(p. 174)_. Le MJ peut en décider autrement.
+
+**Quelles créatures.** Seules celles qui ont le **pouvoir Infection** (un pouvoir de créature dont le nom commence par « Infection ») **et** l'effet **Propriétés spéciales > Drain d'essence** actif. Une créature qui draine l'Essence sans le pouvoir Infection (un chupacabra, une sangsue de mer…) n'infecte personne et n'est jamais proposée.
+
+**Avec le Mégapack.** L'effet Drain d'essence n'est actif sur les pouvoirs Drain d'Essence du Mégapack qu'à partir du commit `d8757e0e`, qui n'est pas encore dans une version publiée. Avec un Mégapack publié plus ancien, il faut activer le pouvoir Drain d'Essence de la créature à la main : sinon, aucune carte n'est proposée et la fenêtre ne trouve aucune créature.
 
 Tout passe par le MJ :
 
-1. **La proposition.** Quand l'Essence d'un personnage tombe à 0 et qu'une créature qui draine l'Essence se trouve dans la scène, le MJ reçoit une carte « tenter l'Infection ? », une seule fois. Sur la fiche de la victime, sous l'Essence, le MJ a aussi un lien **Tenter l'infection** (visible seulement à 0 d'Essence).
+1. **La proposition.** Quand l'Essence d'un personnage tombe à 0 et qu'une créature dotée de l'Infection se trouve dans la scène, le MJ reçoit une carte « tenter l'Infection ? », une seule fois. Le système ne sait pas si c'est le Drain de cette créature qui a vidé la victime (le livre l'exige) : **c'est au MJ de le vérifier** avant de cliquer. Sur la fiche de la victime, sous l'Essence, le MJ a aussi un lien **Tenter l'infection** (visible seulement à 0 d'Essence). Un jeton non lié est nommé avec sa scène, « Rita [Docks] », pour qu'on ne le confonde pas avec la fiche du personnage.
 2. **Le test.** Une fenêtre propose la créature (celle de la scène, ou celle que le MJ a sélectionnée) et montre les deux réserves. Le MJ peut ajouter un modificateur de chaque côté. Il clique **Lancer les deux tests** : les deux jets partent ensemble, et une carte chuchotée au MJ donne les dés, les succès et le résultat. Les attributs sont relus sur les fiches au moment du jet.
 3. **Le coma.** La fiche de la victime affiche, pour le MJ seul, « Coma de l'Infection : réveil le … ». La date suit l'horloge du monde ([Calendrier](Calendrier)).
 4. **Le réveil.** Quand le MJ avance l'heure au-delà des 24 heures, il reçoit la carte « X s'éveille du coma » avec un bouton **Essence à 1**. Le reste de la transformation (le type d'Infecté dépend du métatype d'origine) se fait à la main.
 
 Le système ne pose pas d'état « inconscient » pendant le coma : la carte le dit, et le MJ décide.
 
-**Sécurité.** Les réserves sont calculées et les dés lancés par le MJ actif, jamais lus sur une carte. Le coma vit dans un registre du monde que le MJ actif est seul à écrire. Une carte postée par un joueur ou une joueuse n'affiche aucun bouton chez le MJ. Les boutons ne portent que le nom de la victime : le bouton **Essence à 1** ne fait rien si le registre ne dit pas qu'elle s'est réveillée.
+Ce que le système ne fait pas :
+
+- **Les complications et échecs critiques** des deux jets n'ont aucun effet : le livre n'en dit rien. Les dés sont sur la carte, le MJ en tire ce qu'il veut.
+- **Une victime supprimée** (jeton ou acteur) pendant le coma sort du registre sans carte. Si elle est supprimée après la carte de réveil, le bouton **Essence à 1** la retire du registre et le dit au MJ.
+
+**Sécurité.** Les réserves sont calculées et les dés lancés par le MJ actif, jamais lus sur une carte. Le coma vit dans un registre du monde que le MJ actif est seul à écrire. Une carte postée par un joueur ou une joueuse n'affiche aucun bouton chez le MJ. Les boutons ne portent que le nom de la victime : le bouton **Essence à 1** ne fait rien si le registre ne dit pas qu'elle s'est réveillée. **Limite acceptée** : comme tout réglage de monde, le registre peut être **lu** depuis la console du navigateur par un joueur ou une joueuse (pas modifié). Il ne contient que les noms, l'état et la date de réveil.
 
 ## Données : pouvoirs avancés et traits
 
