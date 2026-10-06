@@ -30,6 +30,8 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 
 ## Magie
 
+- **Engloutissement d'un personnage joueur** *(après la djamz.11)*. Le MJ retient quel esprit engloutit quelle victime, et les dommages de chaque phase se calculent sur cet esprit. Pour son propre personnage, un joueur ou une joueuse peut encore fausser cette source avec une manipulation volontaire ; cela n'affecte jamais que sa propre fiche, ni un PNJ ni le personnage d'un autre. *À faire :* rien, sauf si le MJ constate des dommages d'engloutissement incohérents sur la fiche d'un personnage joueur.
+
 - **Environnement et sorts de combat indirects.** _(Après la djamz.10, question posée à DjamZ.)_ Ni le lancement ni la défense d'un sort indirect (Boule de feu, Éclair…) ne lisent la visibilité ou la lumière, alors qu'une attaque à distance les lit. *À faire :* ajouter le modificateur à la main dans la fenêtre de jet si vous jugez qu'il s'applique.
 - **Drain d'un rituel toujours étourdissant** _(après la djamz.10, mesuré le 06/10)_. Quand les succès du leader dépassent sa Magie, le Drain de tous les participants devrait être physique _(SR5 p. 299, errata)_ ; le système le laisse étourdissant. *À faire :* dans ce cas, appliquer le Drain en dommages physiques à la main.
 - **Sort de zone résisté : un seul personnage du MJ interrogé** _(après la djamz.10, mesuré le 06/10)_. Quand plusieurs personnages du MJ sont dans le gabarit d'un sort à résister, une seule fenêtre de résistance s'ouvre ; les autres ne sont pas interrogés, même s'ils bougent dans la zone. *À faire :* sortir le jeton oublié du gabarit puis l'y remettre : la résistance lui est demandée.
