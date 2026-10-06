@@ -107,6 +107,7 @@ _Versé dans l'alpha, pas encore publié._
 
 ### Corrections
 
+- **Dommages non résistés : les cases restent** _(en relecture, pas encore dans l'alpha)_ — un effet « Dommages non résistés » affichait ses cases sur la fiche, mais rien n'était enregistré : elles disparaissaient au rafraîchissement. Corrigé : les cases sont écrites (jetons non liés compris), l'Étourdissant qui déborde passe en Physique (une case pour deux), le Physique qui déborde va dans le surplus, puis la mort ; KO et mort sont posés comme pour un encaissement normal. Une joueuse ne peut plus en infliger à un acteur qu'elle ne possède pas ; quand le MJ applique des dommages venus d'une joueuse, il voit le nombre de cases et confirme.
 - **Sorts maintenus : dissipation et fin du sort** _(en relecture, pas encore dans l'alpha)_ — un sort (ou forme complexe, pouvoir, pouvoir d'adepte) qui avait posé un effet sur une cible plantait à la dissipation, partielle ou totale, et à la fin volontaire du sort : l'effet restait sur la cible. Corrigé. Les sorts enregistrés avant ce correctif ont perdu le lien vers leurs effets : si un effet reste sur une cible après la fin d'un tel sort, le MJ le retire à la main (une seule fois, le lien se refait au prochain lancement).
 
 - **Soins et Peau en granit** _(second tour, à vérifier par Élise ; pas encore dans l'alpha ni dans les compendiums et le Mégapack publiés)_.
