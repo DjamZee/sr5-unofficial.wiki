@@ -59,6 +59,31 @@ La case **Mode création** (MJ seul, pour toute la table) ajoute sans débiter n
 
 L'indice compté est l'**indice ou l'Indice d'appareil**, le plus haut des deux _(p. 420)_. Une ligne au-delà est grisée, avec la page citée, et **la caisse la refuse** aussi. Le MJ passe outre avec **Équiper**. En création, seules les gammes occasion, standard et alphaware sont proposées.
 
+### Un personnage « en création » _(après la djamz.12)_
+
+Le **Mode création** ci-dessus vaut pour toute la table et ne débite rien. Pour un seul personnage, le MJ ouvre sa fiche (PJ) et choisit **En création** dans le menu d'en-tête (les trois points) ; **Création terminée** le retire. Ce geste est réservé au MJ : le joueur ou la joueuse ne voit pas l'entrée, et une tentative de poser ou de retirer la marque est refusée (« Seul le MJ met un personnage en création ou y met fin »).
+
+Pour ce personnage :
+- la boutique applique les **limites de création** du niveau de jeu (Disponibilité, indice, gammes, pas de gamma), chez les vendeurs du MJ aussi ;
+- chaque achat **est débité** : les nuyens de création se comptent ainsi tout seuls. Si le **Mode création** de la table est coché, il reste gratuit, comme avant ;
+- retirer un implant ne laisse **pas de faille d'Essence** (comme en mode création) ;
+- le **Prototype de transhumain** offre son bioware.
+
+La caisse de la joueuse ou du joueur affiche « Personnage en création (Dispo ≤ 12, indice ≤ 6) » et le bouton reste **Payer**.
+
+**Pour les modules** (le créateur de personnage `createur-sr5`, par exemple) : la marque est le drapeau `flags.sr5.creation = {active: true, by: <id du MJ qui l'a posée>}`. Pour la lire :
+
+```js
+const enCreation = actor.getFlag("sr5", "creation")?.active === true
+// ou, réglage de la table compris (les limites de création s'appliquent) :
+const { creationModeFor } = await import("/systems/sr5/modules/system/creation-actor.js")
+creationModeFor(actor)
+```
+
+Pour la poser ou la retirer depuis un module, côté MJ : `setActorCreation(actor, true | false)`, du même fichier (sans effet si l'utilisateur n'est pas MJ). Un module ne doit pas écrire le drapeau depuis le poste d'une joueuse ou d'un joueur : la mise à jour entière serait refusée.
+
+_Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) : marque posée par le menu d'en-tête ; la joueuse achète une Dague à mémoire (Disponibilité 14), refusée en niveau Standard, puis un Bâton étourdissant (Disponibilité 8), débité de 1 000 ¥ ; Armure dermique posée puis retirée par la joueuse, Essence revenue à 6 sans faille (témoin sans la marque : faille de 0,5) ; la joueuse ne peut ni poser ni retirer la marque, son renommage de la fiche passe ; bandeau de la caisse affiché chez elle._
+
 ---
 
 ## Ce que la boutique vend _(depuis la djamz.11)_
