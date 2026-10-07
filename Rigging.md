@@ -25,6 +25,27 @@ _Livre de base p. 201, 239-240, 267-268, 272, et son errata ; Rigger 5.0 p. 173.
 - En plongée, le câblage ajoute encore ses dés à la Perception et à la discrétion du drone ; le livre ne les donne qu'aux tests de pilotage. Signalé, pas encore tranché.
 - Un test de véhicule lancé depuis la fiche n'a pas de seuil : la réduction se voit sur les tests qui en ont un (défense contre un éperonnage).
 
+## Éjection
+
+_Livre de base p. 203, 229, 231, 268, 271._
+
+Un rigger plongé dans un véhicule ou un drone en est **éjecté** quand :
+- le véhicule est **détruit** (moniteur de condition plein) ou **brické** (moniteur matriciel plein) ;
+- le commlink ou la console de rigger qu'il utilise est **brické**.
+
+Le rigger subit alors le **choc d'éjection** : VD 6, étourdissants en RV cold sim, physiques en RV hot sim, résistés par Volonté + Firewall (Volonté seule si c'est son appareil qui est brické), avec la désorientation habituelle. La fenêtre de résistance s'ouvre **chez le joueur ou la joueuse** qui possède le rigger, s'il ou elle est connecté(e) ; sinon chez le MJ. Un rigger plongé est toujours en RV, même si sa fiche indique RA : il subit le choc en cold sim. Une IA n'en subit pas _(Data Trails p. 151)_.
+
+Le véhicule passe aussitôt en mode **Autonome** et reçoit l'état **Hors de contrôle** (_Livre de base p. 203_) jusqu'au **début du prochain tour de combat** : l'autopilote reprend alors le contrôle, et un message le dit dans le chat. Hors combat, l'autopilote reprend tout de suite. Un véhicule sans indice d'Autopilote reste hors de contrôle jusqu'à ce que quelqu'un d'autre en prenne le contrôle (changer son mode sur la fiche retire l'état). Si la rencontre se termine avant, l'état tombe avec elle.
+
+Un rigger qui contrôle le drone **à distance** n'est pas éjecté : rien ne se passe pour lui.
+
+### Limites connues
+
+- Le câble arraché (troisième cas du livre) n'est pas connu du système : le MJ passe le véhicule en mode Autonome et lance lui-même le choc.
+- Une console ou un commlink **détruit** physiquement (et non brické) n'éjecte pas le rigger : le système ne tient pas de dommages physiques sur les appareils.
+- Quand c'est un joueur ou une joueuse qui brique l'appareil d'un autre personnage, la fenêtre du choc d'éjection s'ouvre encore chez l'attaquant ou l'attaquante, comme avant ce lot.
+- La résistance aux dommages de biofeedback du drone touché (moitié des dommages, _p. 268_) s'ouvre encore chez le MJ.
+
 ## Console de rigger et autosofts
 
 _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
