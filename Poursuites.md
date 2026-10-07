@@ -2,7 +2,7 @@
 
 _(Après la djamz.12.)_ _Livre de base p. 199-205 ; Rigger 5.0 p. 175-185._
 
-Le MJ tient la poursuite dans une fenêtre à part : les véhicules engagés, leur Vitesse actuelle, la portée d'engagement entre chaque paire, le terrain, et qui est hors de contrôle. Le système applique de lui-même ce que le livre fait découler de la fin d'un tour. Les jets restent ceux d'aujourd'hui (test de véhicule depuis la fiche) : les actions de poursuite en jets préréglés et les cascades viendront ensuite.
+Le MJ tient la poursuite dans une fenêtre à part : les véhicules engagés, leur Vitesse actuelle, la portée d'engagement entre chaque paire, le terrain, et qui est hors de contrôle. Le système applique de lui-même ce que le livre fait découler de la fin d'un tour. Chaque action de poursuite est un bouton de la fenêtre qui prépare le jet du pilote et reporte son résultat dans la poursuite (voir [Actions de poursuite](#actions-de-poursuite)). Les cascades viendront ensuite.
 
 ## Deux jeux de règles
 
@@ -30,6 +30,54 @@ Avec Rigger 5.0, chaque véhicule a aussi un **type** (terrestre, nautique, aér
 
 Le **journal** de la fenêtre et un message dans le chat disent ce qui s'est passé à chaque fin de tour.
 
+## Actions de poursuite
+
+_(Après la djamz.12.)_ _Livre de base p. 203-205 ; Rigger 5.0 p. 176-181._
+
+Sous chaque véhicule, la ligne **Action de poursuite** : choisir l'action, le véhicule visé (**Contre**) quand elle en demande un, puis **Lancer**. Le MJ peut lancer pour tous les véhicules ; le joueur ou la joueuse qui possède un véhicule lance pour le sien, depuis sa propre fenêtre. La liste ne propose que les actions du jeu de règles en vigueur et du type du véhicule ; une action impossible (mauvaise portée, déjà tentée ce tour, véhicule semé) est refusée avec sa raison.
+
+**Le jet** est le test de véhicule de la fiche, tel qu'il est déjà calculé : compétence de pilotage + Réaction [Maniabilité] du pilote à la main ou à distance, Autopilote + autosoft en autopilote, plongée avec le câblage de contrôle (qui abaisse le seuil, _Livre de base p. 200_). La boîte de jet arrive avec le **seuil** déjà posé, et la limite **Vitesse** au lieu de Maniabilité quand le livre de base le demande (environnement rapide, _p. 205_). Le seuil reste modifiable dans la boîte, comme pour tout jet.
+
+**Le déroulé** :
+
+1. La carte du jet dit l'action. Si l'action est opposée, la carte porte un bouton **« … s'oppose »**, que voit seul le joueur ou la joueuse qui possède le véhicule visé (et le MJ) ; il lance le même test, sans seuil.
+2. Le MJ clique **Appliquer à la poursuite** sur la dernière carte. Le système reporte le résultat : portée de la paire, rôles, contrôle, Vitesse, Maniabilité, terrain. Une carte s'applique une seule fois.
+3. Quand l'action demande un test de plus (rester à portée Extrême, éviter l'accident, suivre sur le nouveau terrain…), la carte du MJ porte un bouton par véhicule concerné, pour son propriétaire. Son résultat s'applique de la même façon.
+
+Chaque résultat va aussi dans le journal de la fenêtre.
+
+### Livre de base (réglage décoché)
+
+| Action | Test | Seuil | Effet |
+|---|---|---|---|
+| Contrôler un véhicule _(p. 203)_ | aucun | — | le véhicule est sous contrôle ce tour ; le malus « hors de contrôle » tombe |
+| Rattraper son retard / Prendre de l'avance _(p. 205)_ | [Vitesse ou Maniabilité] selon l'environnement | seuil de manœuvre (table p. 200, **Moyenne (2)** par défaut, choisi au lancer) + terrain | une portée par succès excédentaire, au plus l'Accélération ; le poursuivant se rapproche, le poursuivi s'éloigne. Au-delà d'Extrême, le poursuivant fait le même test pour rester à Extrême, sinon il est semé |
+| Couper la route _(Courte, p. 205)_ | opposé [Maniabilité] | — | si l'initiateur l'emporte, la cible fait un test seuil = succès excédentaires + terrain ; raté, elle est hors de contrôle et le MJ décide de l'accident |
+| Percuter _(Courte, p. 205)_ | opposé [Vitesse ou Maniabilité] | — | la carte donne les dommages : Structure de l'attaquant + succès excédentaires pour la cible, moitié de sa Structure pour l'attaquant |
+
+### Rigger 5.0 (réglage coché)
+
+Le seuil part du **terrain** (celui du tour pour ce véhicule, voir Semer le chaos et Ouvrir la voie) ; une action à **Vitesse optimale** ajoute l'écart entre la Vitesse actuelle et cette Vitesse _(p. 176)_.
+
+| Action | Seuil | Effet appliqué |
+|---|---|---|
+| Faire un demi-tour rapide _(p. 176)_ | terrain + Vitesse de la cible | un succès excédentaire : derrière la cible à Extrême, puis une portée de moins par succès en plus, jusqu'à Contact ; l'initiateur devient poursuivant |
+| Rattraper son retard / Prendre de l'avance _(opposé, p. 177)_ | terrain + écart de Vitesse (terrain seul pour le plus rapide de tous) | une portée par succès net au-delà du seuil, au plus l'Accélération ; au-delà d'Extrême, test final du poursuivant (même seuil) : chacun de ses succès nets retire une portée |
+| Couper la route _(opposé, Courte, p. 178)_ | terrain | la cible teste terrain + succès excédentaires, sinon accident et hors de contrôle |
+| Passer dans les six _(opposé, p. 179)_ | terrain | la cible a +1 dé par portée au-delà de Courte ; réussi : derrière la cible à Extrême, une portée de moins par succès en plus, jusqu'à Courte ; les rôles s'inversent |
+| TIP _(opposé, Courte, p. 179)_ | terrain | réussi : la Maniabilité de la cible baisse des succès excédentaires (effet « Maniabilité réduite » sur le véhicule, jusqu'à la fin de la poursuite ; à 0 il est coincé) ; raté : la Vitesse de l'initiateur baisse de l'écart |
+| Comme un chef _(p. 178)_ | modificateur du nouveau terrain, choisi au lancer | raté : la carte donne les dommages (Vitesse + terrain choisi), le terrain ne change pas ; réussi : nouveau terrain jusqu'à la fin du combat (le MJ le change ensuite dans la fenêtre), et chaque véhicule adverse teste avec lui : raté, il recule de deux portées et a −2 dés à Rattraper tant que ce terrain dure |
+| Comme un chef, chemin impossible à suivre _(encart « Fin de course-poursuite », p. 178)_ | +2 si les véhicules diffèrent par le type ou la taille (case au lancer) | réussi : la poursuite est finie pour les poursuivants (paires semées) |
+| Semer le chaos _(p. 179)_ | terrain | terrain +1 pour les poursuivants à moins de 100 m (portée Moyenne ou plus près) jusqu'à la fin du tour ; une fois par tour |
+| Ouvrir la voie _(terrestre, Vitesse optimale 4, p. 180-181)_ | terrain + écart | terrain −1 par succès excédentaire jusqu'à la fin du tour pour les véhicules du même camp à moins de 100 m ; la carte donne les dommages de l'initiateur |
+| Drifter _(terrestre, Vitesse optimale 2, p. 180)_ | terrain + écart | +1 dé à Rattraper ce tour |
+| Feuille morte _(aéronef, Vitesse optimale 2, p. 181)_ | terrain + écart | réussi : Vitesse 0, l'aéronef quitte la poursuite ; complication : hors de contrôle et test seuil Maniabilité, chaque succès manquant ôte 1 en Maniabilité |
+| Rafaler _(aéronef, Courte ou Moyenne, p. 181)_ | terrain + écart | la carte donne le bonus aux tirs ; plus de Rattraper ce tour |
+
+Les autres actions de Rigger 5.0 ont leur jet préréglé et leur résultat sur la carte, sans rien changer à la poursuite : Manœuvre d'Ivan le Fou, Prendre en filature (seuil terrain + distance), Mitrailler en passant, Embarquer à l'arrache, Collision (dommages selon l'angle choisi au lancer), Sortie contrôlée, Contrôle de l'essaim.
+
+**Tests opposés avec seuil** _(arbitrage de DjamZ, 08/10)_ : Rigger 5.0 décrit ces actions comme un « test opposé » avec un seuil sans dire comment les deux se combinent, ni en VF _(p. 177)_ ni en VO _(p. 174-175)_. Le système compte les **succès nets** (ceux de l'initiateur moins ceux de la cible), puis ceux qui dépassent le seuil.
+
 ## Hors de contrôle
 
 _(Livre de base p. 203, Rigger 5.0 p. 176.)_
@@ -54,7 +102,9 @@ La Vitesse actuelle choisie dans la fenêtre est celle du véhicule : quand sa f
 
 ## Limites connues
 
-- Les **actions de poursuite** (Rattraper son retard, Prendre de l'avance, Couper la route, Percuter et celles de Rigger 5.0) ne sont pas encore des jets préréglés : le MJ les fait lancer comme un test de véhicule et reporte le résultat (portée, Vitesse) dans la fenêtre. Les **cascades** et les dépenses de Chance de Rigger 5.0 (Tiens bon bébé, Pilotage zen) viendront avec elles.
+- Les **cascades** et les dépenses de Chance de Rigger 5.0 (Tiens bon bébé, Pilotage zen, Comme une feuille au vent) ne sont pas encore proposées ; les actions des passagers (Éjection, Aborder) non plus.
+- Les **dommages** des actions (Percuter, Collision, Comme un chef raté, Ouvrir la voie, accident) sont donnés sur la carte : le MJ les applique avec les outils habituels.
+- Les effets sur la **perception** (Ivan le Fou, filature) et sur les **tirs** (Mitrailler en passant, Rafaler, Contrôle de l'essaim) sont donnés sur la carte, pas appliqués aux jets suivants.
 - Les portées se tiennent paire par paire ; le regroupement de véhicules sous un leader _(Livre de base p. 204)_ n'est pas proposé.
 - La position des jetons sur la scène n'est pas lue : la portée est celle que tient le MJ.
 - Le système ne connaît pas les places assises : un passager est à bord parce que le MJ l'a embarqué dans la fenêtre.
