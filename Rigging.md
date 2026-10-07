@@ -189,3 +189,29 @@ Les deux ne se combinent pas sur les mêmes dommages. Le système reconnaît la 
 
 - Les **dommages matriciels** d'un drone (Livre de base p. 230, Matériel électronique + Logique) ne passent pas par ce bouton : aucun flux de réparation matricielle n'existe encore.
 - Les **pièces cannibalisées** (Rigger 5.0 p. 34) ne sont pas automatisées.
+
+## L'Atelier
+
+_(Après la djamz.12.)_ _Rigger 5.0 p. 153-156 ; Livre de base p. 148._
+
+La fiche d'un drone déployé et celle de l'objet véhicule ont un onglet **Atelier** (icône d'engrenages) : au centre l'image du véhicule (sinon l'icône drone ou véhicule du système), autour les **six jauges d'emplacements** (Groupe motopropulseur, Blindage, Armement, Structure, Électromagnétique, Apparence : autant d'emplacements que la Structure dans chacune), colorées quand elles sont pleines. Dessous, le **coût** : véhicule nu + modifications = total (l'équipement d'origine compte 0, il est payé avec le véhicule), et qui paie, avec son solde. Puis une case par catégorie, où chaque modification montre ses emplacements, son seuil, ses outils et son prix.
+
+**Acheter une modification.** On glisse une modification depuis un compendium dans l'Atelier du drone. Une fenêtre affiche son **prix sur ce véhicule** (certains prix sont multipliés par la Maniabilité, la Vitesse ou le prix du véhicule), son seuil, ses outils et le rigger qui paie. **Acheter** passe par la boutique, avec ses contrôles habituels (acheteur autorisé, solde, mode création, disponibilité) : le rigger est débité, la modification arrive **à bord, à installer**. Une modification glissée depuis l'inventaire d'un personnage monte à bord sans paiement.
+
+**Installer selon le livre.** Sur une modification à installer, l'icône des dés ouvre la fenêtre d'installation : le mécanicien (jeton sélectionné, sinon le personnage du joueur ou de la joueuse, sinon le propriétaire du véhicule), sa compétence de Mécanique (selon le véhicule, modifiable) et **les outils dont il dispose**. Le test est un **test étendu Mécanique + Logique [Logique]**, seuil de la modification, intervalle **1 heure** ; des outils inférieurs à ceux demandés (Kit, Atelier, Installation) coûtent **−2 dés**, aucun outil **−4 dés** (déjà réglés dans la fenêtre de jet, avec les plans et les conditions de travail). Le seuil atteint, la carte propose **Installer** : un clic pose la modification. Un **échec critique** fait perdre les pièces : le bouton de la carte les retire du véhicule. Une modification qui demande une compétence spéciale le rappelle : il reste un test de cette compétence + Logique [Logique] (4).
+
+**Retirer selon le livre.** Sur une modification installée, l'icône des dés lance le même test au **seuil divisé par deux** (arrondi au supérieur). La modification retirée reste à bord, à installer ; une modification d'origine retirée reste gratuite.
+
+**Pose directe par le MJ.** Le MJ glisse une modification et choisit **Poser directement** : pas de test, pas de paiement. La clé et le tournevis de chaque ligne posent ou ôtent sans test. Sur l'**objet véhicule** (non déployé), seul le MJ pose ou ôte ; l'achat et l'installation se font sur le drone déployé.
+
+Une modification au-delà des emplacements de sa catégorie est refusée (voir [Équipement d'un véhicule](Rigging#équipement-dun-véhicule)) : l'installation refusée laisse la modification à installer.
+
+Un monde dont la fiche de drone a une disposition personnalisée ajoute le bloc **Atelier** depuis la configuration de la fiche.
+
+### Limites connues
+
+- Les **Points de Modification** des drones (Rigger 5.0 p. 126-128) ne sont pas encore proposés dans l'Atelier.
+- Une modification achetée qui attend son délai de livraison arrive dans l'inventaire du rigger : il la glisse ensuite dans l'Atelier.
+- Le test de **compétence spéciale** (4) se lance à la main depuis la fiche.
+- Plusieurs modifications du Mégapack n'ont pas encore de catégorie ou de prix : elles se rangent dans « Sans catégorie ».
+- La fenêtre à part du **concessionnaire**, pour construire un véhicule et voir son prix d'un coup d'œil, viendra ensuite.
