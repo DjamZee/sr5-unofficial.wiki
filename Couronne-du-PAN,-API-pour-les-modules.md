@@ -124,6 +124,14 @@ Hooks.on("sr5.matrixDirectConnection", (attaquant, appareil, verdict) => {
 if (await game.sr5.combat.spendAction(decker, "simple")) entrerDansLaZone(decker)
 ```
 
+### Changer d'initiative
+
+_(Après la djamz.12.)_ `await game.sr5.combat.switchInitiative(acteur, initiative)` fait passer l'acteur dans une autre initiative comme la case de sa fiche : `"physicalInit"`, `"astralInit"` ou `"matrixInit"`. Le coût du changement est compté en combat (action complexe vers ou depuis l'astral, action simple vers ou depuis la Matrice hors RA) et l'effet de l'initiative est posé. Rend `false` si l'initiative est inconnue ou absente de l'acteur, ou si le système refuse (`canSwitchToInitiative` : plus d'action et réglage bloquant, projection astrale interdite) ; `true` sinon. À préférer à l'import de `utilityActor.js` par son chemin, qui casse avec un `routePrefix`.
+
+```js
+if (await game.sr5.combat.switchInitiative(decker, "matrixInit")) entrerEnRV(decker)
+```
+
 ### Le serveur d'une CI (A6)
 
 Les CI sont des programmes du serveur _(Livre de base p. 247-248)_. Sur la fiche d'une CI, le MJ choisit son **Serveur** parmi les serveurs du monde : `system.matrix.hostUuid`, l'uuid de l'acteur serveur, vide sinon. La couronne de la CI trace son trait vers ce serveur (`graph.wan = {uuid, actorId, isHost: true}`), la CI gardant son propre mode. Le système ne recopie pas l'indice du serveur sur la CI.

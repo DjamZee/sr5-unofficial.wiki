@@ -93,7 +93,7 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 
 **Quels drones en profitent.** Un drone reçoit les autosofts partagés s'il est **en autopilote**, **asservi** (case « Asservi » de son mode de contrôle) et contrôlé par un personnage dont la console est équipée. Un autosoft [Modèle] ne sert qu'au drone de ce modèle.
 
-**Dans la couronne du PAN** _(après la djamz.12)_. La console est dessinée en maître des drones cochés « Asservi », même s'ils ne figurent pas dans la liste de son PAN : un trait va de la console à chacun, ils passent en silencieux avec elle et comptent dans ses Indice × 3 places _(Livre de base p. 269)_. Le persona d'un Machiniste fait de même. Avec un commlink ou un cyberdeck, seule la liste du PAN compte.
+**Dans la couronne du PAN** _(après la djamz.12)_. Le maître du rigger, qu'il soit commlink, cyberdeck ou console, est dessiné en maître des drones cochés « Asservi », même s'ils ne figurent pas dans la liste de son PAN : un trait va du maître à chacun, ils passent en silencieux avec lui et comptent dans ses Indice × 3 places _(Livre de base p. 234, 269)_. C'est la case que lit déjà la défense matricielle du drone. Le persona d'un Machiniste fait de même. Les fonctions propres de la console (réduction de bruit, partage des autosofts) restent réservées à la console.
 
 **Un drone qui fait tourner ses propres autosofts n'utilise aucun de ceux de la console**, y compris l'Acquisition de ses armes. Sur la fiche du drone, chaque autosoft de la console est marqué : utilisé (icône pleine), partagé mais écarté (croix : le drone a le sien, n'est pas en autopilote ou n'est pas asservi), ou non partagé.
 
