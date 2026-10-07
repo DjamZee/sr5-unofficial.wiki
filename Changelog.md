@@ -6,6 +6,14 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
+## Après la djamz.12
+
+### Corrections
+
+- **Mode silencieux** : cocher ou décocher la case de la fiche coûte désormais une **action simple** en combat, et non plus une action gratuite _(Livre de base p. 236 ; décision de DjamZ)_. Hors combat, rien n'est compté. Mesuré en jeu : actions simples 2 → 1, l'action gratuite reste disponible.
+
+---
+
 ## 13.0.0-djamz.12
 
 _Alpha de test du fork. ⚠️ **Sauvegardez le monde avant d'installer** : au premier chargement par le MJ, chaque personnage et chaque PNJ est réécrit une fois (biographie des fiches d'avant la V13). À installer avec le **Mégapack 2.0.17** (nécessaire) et **sr5-compendiums 13.0.0-alpha.8**. Deux réglages de monde neufs, décochés : failles d'Essence et lots d'augmentations (voir [Réglages du système](Reglages-du-systeme))._
