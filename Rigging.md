@@ -171,13 +171,14 @@ _(Après la djamz.12.)_ _Rigger 5.0 p. 37-38._
 - **Démon de la vitesse** : +1 dé aux tests de véhicule et d'éperonnage quand la Vitesse actuelle est de 3 ou plus (4 pour un aéronef, c'est-à-dire un véhicule piloté avec Appareils volants ou Appareils spatiaux), le rigger à bord (mode manuel) ou en plongée. Rien à distance ni en autopilote.
 - **Surcharge d'informations** : dès que quatre drones ou véhicules contrôlés par le rigger ont une Vitesse actuelle au-dessus de 0 (ceux en autopilote comptent), ses tests de véhicule et d'éperonnage de ces véhicules prennent −2 dés. La ligne apparaît dans la fenêtre de jet ; le compte se fait au moment du jet. Le test propre d'un drone en autopilote n'est pas touché.
 - **Relation avec un concessionnaire** : −10 % sur un véhicule de la catégorie choisie (véhicules terrestres, bateaux, avions ou drones), à la boutique et chez un vendeur du MJ, panier compris. Le rabais vient après le surcoût payé pour la disponibilité, arrondi au nuyen. La catégorie se choisit dans les **Effets sur le système** de la qualité, une qualité par catégorie (celle du Mégapack est réglée sur les véhicules terrestres).
+- **Cascadeur** : +2 dés aux tests de cascade de la poursuite ; **Poursuivant infatigable** : +2 dés aux actions de poursuite lancées depuis la fenêtre. Voir [Poursuites, qualités](Poursuites#qualités).
 - **Ingénieur créatif** (+1 dé aux quatre Mécaniques) et **Prédisposé aux accidents** (−2 dés aux compétences de pilotage) agissent par l'effet que porte la qualité du Mégapack.
 
 Les qualités se reconnaissent par leur effet système (catégorie « Cas spécial » des **Effets sur le système**), pas par leur nom : une qualité faite à la main reçoit l'effet voulu dans cette liste.
 
 ### Limites connues
 
-- **Cascadeur** et **Poursuivant infatigable** attendent les règles de poursuite ; **Pilote subtil** n'est pas automatisé : le MJ applique le −2 au test de Perception de l'observateur.
+- **Pilote subtil** n'est pas automatisé : le MJ applique le −2 au test de Perception de l'observateur.
 - Les deux qualités de vitesse ne portent que sur les tests lancés depuis la fiche du drone ou du véhicule (test de véhicule, éperonnage), pas sur un jet de compétence de pilotage lancé depuis la fiche du personnage.
 - La Surcharge compte les drones du monde (onglet Acteurs) ; un drone qui n'existe que comme jeton non lié ne compte que pour son propre jet.
 - Dans la boutique, la ligne du catalogue garde le prix catalogue (elle sert aussi au filtre de prix et au délai) ; le panier et la caisse appliquent le rabais du concessionnaire. Mesuré en jeu : une Thundercloud Morgan à 7 500 ¥ entre au panier à 6 750 ¥ et la caisse débite 6 750 ¥.
