@@ -16,7 +16,7 @@ _Livre de base p. 201, 239-240, 267-268, 272, et son errata ; Rigger 5.0 p. 173.
 - Précision des armes montées + N, et rien d'autre ;
 - Perception : limite Senseurs + N ;
 - discrétion du drone : Discrétion + Intuition du rigger [Maniabilité + N] ;
-- les N dés du câblage ne vont qu'aux **tests de pilotage** (test de véhicule, éperonnage), _livre de base p. 200, 268 et 455_ : ni la Perception, ni la discrétion, ni les Armes de véhicule, ni la défense du drone (Réaction + Intuition) ne les reçoivent ; seules leurs limites montent. Le +1 dé du hot sim, lui, vaut pour toutes les actions de véhicule.
+- les N dés du câblage ne vont qu'aux **tests de compétences de pilotage** (test de véhicule, éperonnage, et Armes de véhicule, rangée parmi elles), _livre de base p. 149, 200, 268 et 455_ : ni la Perception, ni la discrétion, ni la défense du drone (Réaction + Intuition) ne les reçoivent ; seules leurs limites montent. Le +1 dé du hot sim, lui, vaut pour toutes les actions de véhicule.
 
 **À distance** (commlink ou console comme télécommande) : chaque limite est plafonnée par le Traitement de données de l'appareil qui contrôle : test de véhicule, éperonnage, Précision des armes, Perception et discrétion. La discrétion se lance avec la Discrétion et l'Agilité de la personne qui contrôle, la compétence et l'attribut habituels _(décision de DjamZ)_.
 
