@@ -29,7 +29,8 @@ La touche ne réagit pas quand on écrit dans un champ de texte (chat, fiche, fe
 - Un appareil **allumé et utilisé hors de tout PAN** (une arme dégainée, un équipement actif) est une icône à lui seul, reliée directement au jeton. Un appareil éteint qui n'appartient à aucun PAN n'est pas une icône.
 - **Trait plein** : sans fil actif. **Pointillé** : mode silencieux. **Gris** : hors ligne.
 - Un esclave passe en silencieux quand son maître l'est _(Kill Code p. 39)_. Un **maître hors ligne ne transmet rien à ses esclaves** : chacun garde son propre mode.
-- Au survol : le nom de l'appareil et son mode.
+- Au survol : le nom de l'appareil et son mode. L'appareil d'un drone, d'une caméra ou d'un serveur porte le nom de l'acteur.
+- **Une couronne chargée ne se serre pas** : deux icônes gardent toujours entre elles assez de place pour leurs losanges de mark, leur barre de moniteur et le compte des marks. Quand un anneau est plein, un **second anneau** s'ouvre plus loin, légèrement tourné pour que ses traits passent entre les icônes du premier. Les esclaves s'ouvrent en éventail autour du maître, du côté opposé au jeton ; les appareils hors PAN, autour du jeton, du côté opposé au maître.
 
 ## Drones et décor
 
@@ -48,6 +49,14 @@ Chaque appareil prend l'icône de sa catégorie. Les 27 icônes sont livrées av
 - **cyan, la Matrice** : persona, serveur, CI, sprite, agent, fichier ; et la **mark**, en violet.
 
 L'icône n'a pas de cadre : c'est la couronne qui dessine le disque autour, et la couleur de son anneau dit le mode de l'appareil. Hors ligne, l'icône s'assombrit.
+
+Comment la catégorie est choisie :
+
+- **Appareil** : commlink, cyberdeck, console de rigger selon son type ; persona incarné et headcase : persona.
+- **Implant** : oculaire, auditif, de réflexes (celui qui touche aux dés d'initiative ou à la Réaction), arme implantée = **arme**, le reste = autre implant. **Le bioware, la génétique et les symbiotes ne sont jamais des icônes** : ils n'ont pas de fonction sans fil _(Livre de base p. 462)_.
+- **Véhicule** : drone ou véhicule selon son type.
+- **Équipement** : caméra, senseur ou maglock quand son nom le dit (« Micro-caméra », « Senseur (…) », « Maglock ») ; sinon autre appareil.
+- **Acteur** (sa propre couronne, ou dans celle de son maître) : drone ou véhicule, sprite, agent ; un acteur Appareil de type serveur, CI ou maglock prend cette icône. **Un appareil de décor se reconnaît à son nom**, ou à celui de son appareil, en français comme en anglais : caméra, porte, capteur / senseur / détecteur, tourelle, ascenseur, éclairage / lampe, terminal / ordinateur, maglock / serrure. « Porte à maglock » donne le maglock, « Tourelle caméra » la tourelle. Un nom qui ne dit rien donne l'icône « autre appareil » : le MJ lui en choisit une autre (voir ci-dessous).
 
 ### Une icône à soi
 
@@ -84,6 +93,8 @@ Le joueur ou la joueuse ne voit que **sa propre couronne** et les appareils que 
 ## Menu
 
 Un clic sur une icône ouvre autour d'elle un **menu radial**. Ce qu'il propose dépend de qui regarde (le jeton contrôlé, sinon le personnage assigné). On le ferme avec Échap ou d'un clic ailleurs.
+
+Les entrées se rangent en deux colonnes arrondies, une ligne chacune, sans jamais se chevaucher : **à droite les actions matricielles**, **à gauche celles du propriétaire** (mode, PAN) puis, un peu à l'écart et bordée de violet, celle **du MJ**. Près d'un bord de l'écran, le menu se décale pour rester entier.
 
 ### Les actions matricielles (attaquant)
 
@@ -176,4 +187,5 @@ _(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
 - Le rattachement d'un appareil de décor aux zones d'un serveur et au bâtiment vient avec le module Matrice v1.
 - Le mode silencieux d'un appareil, posé depuis le menu, compte pour la couronne (trait pointillé, visibilité) mais ne se voit pas encore sur la fiche de l'objet : cela vient avec le lot du mode par appareil.
 - Le bouton « Poser une mark » d'une défense perdue reste chez le MJ (ou le propriétaire de la cible), comme pour un jet lancé depuis la fiche.
-- Les catégories du décor et de la Matrice (caméra, porte, serveur, CI…) n'apparaissent encore que comme icône choisie sur un objet : les jetons de décor et les icônes de la Matrice viendront avec leurs lots.
+- Un appareil de décor dont le nom ne dit pas ce qu'il est prend l'icône « autre appareil » ; la fiche d'un acteur Appareil n'a pas encore de champ **Icône du PAN**. L'icône « fichier » attend que les fichiers deviennent des objets du système.
+- Dans une couronne très chargée (au-delà de six esclaves), quelques traits du maître vers le second anneau passent au bord du disque d'une icône du premier : les traits sont droits.
