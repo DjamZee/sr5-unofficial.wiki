@@ -8,6 +8,10 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la djamz.12
 
+### Ajouts
+
+- **Couronne du PAN, premier dessin** — un bouton **PAN** dans le HUD du jeton ouvre et ferme sa couronne : le maître du PAN (commlink, cyberdeck, console de rigger) relié au jeton, ses esclaves reliés au maître _(Livre de base p. 233-234)_. Trait plein : sans fil actif ; pointillé : mode silencieux ; gris : hors ligne. Le nom et le mode s'affichent au survol. La couronne suit le jeton pendant un déplacement et se redessine quand un appareil change. Elle montre ce que le joueur ou la joueuse a le droit de voir selon les règles du livre (son propre PAN, les appareils sans fil actif à moins de 100 m, mais pas un appareil en mode silencieux non repéré). Les icônes sont **provisoires**, en attendant les icônes définitives. Le clic sur une icône ne fait encore rien : le menu des actions matricielles viendra ensuite. Mesuré en jeu : suivi image par image d'un jeton déplacé, 20 couronnes ouvertes pour un surcoût d'environ 0,8 ms par image, vue d'une joueuse conforme.
+
 ### Corrections
 
 - **Mode silencieux** : cocher ou décocher la case de la fiche coûte désormais une **action simple** en combat, et non plus une action gratuite _(Livre de base p. 236 ; décision de DjamZ)_. Hors combat, rien n'est compté. Mesuré en jeu : actions simples 2 → 1, l'action gratuite reste disponible.
