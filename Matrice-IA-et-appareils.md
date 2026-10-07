@@ -66,6 +66,25 @@ Seul le meneur actif peut résoudre la carte, et une fois seulement : le bouton 
 - **Appareil supprimé entre l'attaque et le clic** : la défense, la résistance ou les dommages ne partent pas, avec un avertissement. Les dommages ne retombent plus sur un autre appareil.
 - **Bandeau « Deck non configuré »** _(SR5 p. 229)_ : dans l'onglet Matrice, un bandeau rouge s'affiche au-dessus de la collection d'attributs tant qu'une valeur du cyberdeck actif n'est pas posée sur Attaque, Corruption, Traitement de données ou Firewall. Un attribut non assigné vaut 0, et la Limite qui en dépend aussi. Glissez les valeurs sur les attributs : le bandeau disparaît quand les quatre sont posées. Il ne configure rien lui-même. Le glisser fonctionne aussi sans scène affichée, de même que l'échange de deux attributs déjà posés.
 
+### Type de serveur
+
+Sur la fiche d'un acteur « Appareil » de type serveur, le champ **Type de serveur** _(Kill Code p. 48-52)_ choisit : données, industriel, destination, obsolète, hors ligne ou renégat. **Aucun** (par défaut) garde la saisie manuelle, comme avant.
+
+Un type choisi **remplace** la collection habituelle (indice, +1, +2, +3) par la sienne (arbitrage de DjamZ) ; un attribut que le livre mettrait à 0 passe à 1 :
+
+| Type | Attributs (I = indice) |
+|---|---|
+| Données, industriel _(p. 49)_ | I, I+1, I+2, I+3, au choix |
+| Destination _(p. 50)_ | Traitement de données I+3 ; les autres I−2, I−3, I+2 au choix |
+| Obsolète, hors ligne _(p. 52)_ | Traitement de données I−3, Firewall I−2 ; Attaque et Corruption I+1, I+2 au choix |
+| Renégat _(p. 52)_ | I à I+3, jusqu'à 3 points déplacés, la somme restant la même |
+
+Les attributs fixés par le type ne s'échangent pas. Ceux « au choix du MJ » se réarrangent en les échangeant sur la fiche, et l'arrangement est gardé tant qu'il reste valable ; changer l'indice ou le type le redistribue dans l'ordre par défaut. La bulle de chaque attribut porte une ligne « fixé par le type » ou « réparti par le type ». Un serveur imbriqué prend le type qu'il imite. Le comportement propre à chaque type (CI, alertes, connexions directes) n'est pas automatisé par le système.
+
+Limite connue : le transfert de points du serveur renégat ne se saisit pas sur la fiche (un arrangement déjà enregistré qui le respecte est gardé).
+
+Dans le Mégapack, les 18 modèles par type (indices 3, 6, 9) et le serveur du Grid Guide portent leur type.
+
 ### Actions de propriétaire
 
 Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** quand le personnage a créé l'appareil ou le drone visé. Pour tout autre personnage, un avertissement s'affiche et le meneur arbitre ; rien n'est bloqué.
