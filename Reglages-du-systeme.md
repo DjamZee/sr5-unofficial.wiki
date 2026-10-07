@@ -1,6 +1,35 @@
 # Réglages du système
 
-Tous ces réglages se trouvent dans **Réglages → Configurer les réglages → Shadowrun 5**.
+> **À partir de la djamz.13** — les réglages du système ont leur propre fenêtre, rangée par onglets. Avant, ils se trouvaient en une seule longue liste dans **Réglages → Configurer les réglages → Shadowrun 5**.
+
+## La fenêtre « Réglages Shadowrun »
+
+Dans **Réglages → Configurer les réglages → Shadowrun 5**, il ne reste plus qu'un bouton : **Ouvrir les réglages**. Il ouvre la fenêtre **Réglages Shadowrun**, avec un onglet par famille :
+
+| Onglet | Ce qu'on y trouve |
+|---|---|
+| **Combat** | décompte des actions, rechargement, attaques ciblées, lutte, course, environnement en mêlée |
+| **Magie** | réactifs, Drain des sorts innés, masque du mentor, laisse des esprits, homoncule |
+| **Matrice** | Grilles, Kill Code, IA hors appareil, IND et sans-fil |
+| **Rigging** | actions matricielles de Rigger 5, compétence Vol |
+| **Couronne du PAN** | visibilité et plafond d'ambiance (MJ), ouverture, touche de la vue RA et ambiance (chacun pour soi) — voir [Couronne du PAN](Couronne-du-PAN) |
+| **Perception et vision** | yeux cybernétiques, portées de vision, teinte verte |
+| **Corps, santé et augmentations** | plafond des augmentations, failles d'Essence, lots, Balles et Pansements, maladies, sevrage, mois lunaire des infectés |
+| **Objets et stockage** | kit de serrurerie, vol à la tire, dépouille, garages |
+| **Boutique** | le bouton **Configurer la boutique** (rayons et acheteurs), puis l'achat, la création, la livraison et la revente |
+| **Calendrier** | année de départ, temps du combat, échéances montrées aux joueurs et aux joueuses |
+| **Outils du MJ** | registre des factions, réparation de la Négociation, compendiums de référence, effets des objets écrits par le MJ seul |
+| **Interface** | apparence, aide, jet masqué des tables, effets portés par les autres, journal de développement |
+
+Ce qui change, et ce qui ne change pas :
+
+- **Aucune valeur n'est perdue** : chaque réglage garde son nom interne, sa portée et sa valeur par défaut. Un monde existant retrouve ses réglages tels quels, dans leur nouvel onglet.
+- Chaque réglage **rappelle sa valeur par défaut** à la fin de sa description (« Défaut : décoché. »).
+- Une petite étiquette signale ce qui s'écarte du livre de base : **option du livre** (une règle optionnelle imprimée, en bleu) ou **règle maison** (une règle qu'aucun livre ne donne, en rouge). Le champ de recherche en haut à gauche les trouve : tapez « maison » ou « option du livre » pour les voir toutes, onglet par onglet.
+- **Le joueur ou la joueuse** qui ouvre la fenêtre n'y voit que ses propres réglages (couronne du PAN, interface) : les réglages de monde et les sous-menus du MJ n'apparaissent pas.
+- **Enregistrer** et **Réinitialiser** fonctionnent comme dans la fenêtre de Foundry, rechargement proposé compris.
+
+Le détail de chaque réglage suit, par thème.
 
 Deux portées coexistent :
 
@@ -36,7 +65,7 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Perte d'Essence : durée du mois lunaire (jours)** | 29,5 | Un infecté perd 1 point d'Essence volée par mois lunaire _(Livre de base p. 403)_ ; le livre ne chiffre pas le mois. Voir [Infectés](Infectes). _Depuis la djamz.11._ |
 | **Bloquer une action qu'on n'a plus** | désactivé | Par passe d'initiative, un personnage a une action gratuite, et deux actions simples **ou** une action complexe _(Livre de base p. 164-165)_. Coché, une action qui n'est plus disponible en combat est refusée avec un avertissement, et rien n'est dépensé. Décoché, elle passe quand même : appliquer le décompte reste l'arbitrage du meneur. Coché, il refuse aussi une action simple ou complexe à un score d'initiative de 0 ou moins _(p. 162)_ ; décoché, elle n'est qu'avertie. Voir [Tracker d'initiative](Tracker-d-initiative#les-actions). |
 | **Effets des objets écrits par le MJ seul** | désactivé | Coché, seul le MJ ajoute, modifie ou retire les effets d'un objet (onglet Modificateurs) : le joueur ou la joueuse les voit sans pouvoir les changer, pour que personne ne s'accorde un bonus. Décoché, le ou la propriétaire d'un objet écrit ses effets, comme avant. Coché, le joueur ou la joueuse peut toujours **ajouter** sur sa fiche un objet qui porte des effets (glissé d'un compendium, par exemple), mais le MJ en est averti, comme de toute modification d'effets faite par une personne qui joue _(depuis la djamz.12)_. Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item). _Depuis la djamz.11._ |
-| **IA hors appareil : attribut qui remplace la Logique en défense et en résistance** ↻ | la plus haute des deux | Une IA qui n'habite aucun appareil se défend avec sa seule Volonté ou Intuition _(Data Trails p. 157)_. Le livre ne dit pas laquelle remplace la Logique quand une défense la demande : choisissez **Volonté**, **Intuition** ou **la plus haute des deux**. Les défenses déjà en Volonté ou en Intuition les gardent. Le même attribut sert à résister aux dommages matriciels, que le livre ne chiffre pas dans ce cas. |
+| **IA hors appareil : attribut qui remplace la Logique en défense et en résistance** ↻ | la plus haute des deux | Une IA qui n'habite aucun appareil se défend avec sa seule Volonté ou Intuition _(Data Trails p. 157)_. Le livre ne dit pas laquelle remplace la Logique quand une défense la demande : choisissez **Volonté**, **Intuition** ou **la plus haute des deux**. Les défenses déjà en Volonté ou en Intuition les gardent. Le même attribut sert à résister aux dommages matriciels, que le livre ne chiffre pas dans ce cas, et contre une CI. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils). _Depuis la djamz.8._ |
 | **Façonnage de sorts : coût d'une bulle** | 1 | Points de façonnage dépensés pour épargner un personnage (Livre de base p. 329). Le livre ne donne aucune conversion entre une bulle d'un mètre et un nombre de personnages : ce réglage est le taux d'approximation de la table. Voir [Façonnage de sorts](Faconnage-de-sorts). |
 | **Homoncule : Blindage du matériau en Armure** ↻ | désactivé | Le livre donne à l'homoncule la Structure de son matériau comme Constitution, et aucune Armure _(Livre de base p. 301)_. Coché, il reçoit aussi en Armure le Blindage de ce matériau _(table des barrières, p. 198)_. Voir [Fiche de personnage](Fiche-de-personnage). _Depuis la djamz.10._ |
 | **Plafond des augmentations** ↻ | +4 au plus sur l'attribut naturel | Le livre limite à +4 ce que les augmentations ajoutent à un attribut physique ou mental _(Livre de base p. 96)_. Autres choix : le maximum augmenté seulement (maximum du métatype + 4, _p. 68, 290, 312_) ou aucun plafond. La bulle de l'attribut montre la valeur réelle, la valeur retenue et la raison. Voir [Plafond des augmentations et rechargement](Plafond-des-augmentations-et-rechargement). _Depuis la djamz.11._ |
@@ -46,9 +75,6 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Failles d'Essence (Chrome Flesh p. 74)** ↻ | désactivé | Par défaut, l'Essence d'un implant retiré hors du mode création reste perdue _(Livre de base p. 53)_. Règle optionnelle : cette Essence perdue sert de crédit, les implants posés ensuite la comblent avant de coûter de l'Essence. Tenue par le MJ connecté. Voir [Boutique et fourgue](Boutique-et-fourgue#adapsine-prototype-de-transhumain-faille-dessence-lots-depuis-la-djamz12). _Depuis la djamz.12._ |
 | **Lots d'augmentations (Chrome Flesh p. 96)** ↻ | désactivé | Règle optionnelle : une case « Lot d'augmentations », cochée par le MJ seul, multiplie par 0,9 l'Essence d'un implant d'un lot complet. _Depuis la djamz.12._ |
 | **Recharger sans dépenser d'action (règle maison)** | désactivé | Le livre fait payer le rechargement en actions _(Livre de base p. 167 et 169)_. Coché, recharger en combat ne coûte aucune action quand les munitions du bon type sont dans l'inventaire ; éjecter seul garde son coût. Voir [Plafond des augmentations et rechargement](Plafond-des-augmentations-et-rechargement#recharger-sans-dépenser-daction-règle-maison). _Depuis la djamz.11._ |
-| **Mêlée : ignorer l'environnement s'il est égal pour les deux** | désactivé | Option du meneur _(Livre de base p. 188)_ : en mêlée, quand l'attaquant et le défenseur subissent le même modificateur de lumière et de visibilité (calculé pour chacun avec sa vision), il est ignoré des deux côtés. Décoché, il s'applique à tous. _Depuis la djamz.8._ |
-| **Bloquer une action qu'on n'a plus** | désactivé | Par passe, une action gratuite, et deux simples ou une complexe _(Livre de base p. 164-165)_. Coché, une action qui n'est plus disponible en combat est refusée, rien n'est dépensé. Décoché, elle passe et le meneur arbitre. _Depuis la djamz.8._ |
-| **IA hors appareil : attribut qui remplace la Logique en défense et en résistance** ↻ | la plus haute | Une IA hors appareil se défend avec sa seule Volonté ou Intuition _(Data Trails p. 157)_ ; le livre ne dit pas laquelle remplace la Logique. Choix : la plus haute des deux, l'Intuition ou la Volonté. Sert aussi à résister aux dommages matriciels et contre une CI. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils). _Depuis la djamz.8._ |
 
 ---
 
