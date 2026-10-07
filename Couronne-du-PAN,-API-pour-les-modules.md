@@ -28,8 +28,8 @@ Tous sont appelés par `Hooks.callAll` : chaque abonné a son tour.
 | Hook | Arguments | Ce que l'abonné en fait |
 |---|---|---|
 | `sr5.panCrownGraph` | `(graph, token, actor)` | Ajoute des nœuds à `graph.nodes` et des traits à `graph.links`. |
-| `sr5.panCrownVisibility` | `(node, viewer, verdict)` | Met `verdict.visible = false` (et une `verdict.reason` à lui) pour masquer. Appelé seulement pour ce que le système montre, et jamais pour le MJ. |
-| `sr5.panCrownActions` | `(node, viewer, actions)` | Ajoute des entrées `{key, label, tooltip, enabled, onClick}` ; met `enabled = false` (et un `tooltip`) sur une entrée du système pour la griser. |
+| `sr5.panCrownVisibility` | `(node, viewer, verdict, crown)` | Met `verdict.visible = false` (et une `verdict.reason` à lui) pour masquer. Appelé seulement pour ce que le système montre, et jamais pour le MJ. _(Après la djamz.12.)_ `crown` vaut `{token, actor}` : le jeton de la couronne (`null` sans jeton) et son acteur, les mêmes que reçoit `sr5.panCrownGraph` ; un abonné à trois arguments n'y voit rien de changé. |
+| `sr5.panCrownActions` | `(node, viewer, actions)` | Ajoute des entrées `{key, label, tooltip, enabled, onClick}` ; met `enabled = false` (et un `tooltip`) sur une entrée du système pour la griser. _(Après la djamz.12.)_ `extraReason` (un texte) sur une entrée grisée, par le système (marks manquantes) ou par l'abonné, s'affiche à la suite de sa raison, après un tiret : la raison du système reste. Ignoré sur une entrée active. |
 | `sr5.panCrownRendered` | `(token, decor, graph)` | Dessin libre dans `decor`, un conteneur PIXI sous les traits, vidé à chaque redessin et agrandi avec la couronne quand elle se déploie. |
 | `sr5.panCrownClosed` | `(token)` | Prévenu qu'une couronne se ferme. |
 | `sr5.matrixActionResolved` | `({actor, key, target, …})` | Prévenu qu'une action matricielle est résolue, en lecture seule ([A5](#après-une-action-matricielle-a5)). |
