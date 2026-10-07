@@ -42,6 +42,7 @@
 
 **Matrice**
 - [IA, appareils et véhicules](Matrice-IA-et-appareils)
+- [Fichiers](Fichiers)
 
 **Magie et Résonance**
 - [Façonnage de sorts](Faconnage-de-sorts)
