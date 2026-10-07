@@ -51,7 +51,7 @@ _(Livre de base p. 236-238)_
 - Les autres, à condition d'avoir eux-mêmes un commlink ou un deck allumé, voient :
   - les appareils **sans fil actif à moins de 100 m** de leur antenne ;
   - les appareils qu'ils ont **markés**, à toute distance ;
-  - les appareils qu'ils ont **repérés** par Perception matricielle (le report automatique de la Perception viendra plus tard).
+  - les appareils qu'ils ont **repérés** par Perception matricielle (voir [Perception matricielle](#perception-matricielle)).
 - Un appareil **hors ligne** n'est vu que de son propriétaire et du MJ. **Une mark ne fait pas voir un appareil hors ligne**, et elle ne sert à rien sans antenne allumée.
 - Sans commlink ni deck allumé, le joueur ou la joueuse ne voit que sa propre couronne.
 - Celui qui regarde est le jeton contrôlé, sinon le personnage assigné.
@@ -104,10 +104,38 @@ Un **contour violet** entoure, chez le MJ seulement, les icônes qu'aucun joueur
 
 Une icône que l'observateur a markée porte au-dessus d'elle **un petit losange violet par mark** (l'icône « Mark » de la série). Il ne s'affiche que chez celui ou celle qui a posé la mark _(Livre de base p. 238)_ ; le MJ ne le voit que s'il contrôle le jeton qui l'a posée. Une mark posée sur un esclave l'est aussi sur le maître, qui porte donc lui aussi son losange.
 
+## Perception matricielle
+
+_(Livre de base p. 236-237 et 242)_
+
+La Perception matricielle se lance depuis la fiche ou depuis le menu de la couronne (sur l'icône visée).
+
+- **Sur une icône qui n'est pas en mode silencieux**, c'est un test simple : la carte porte aussitôt le bouton **Obtenir des informations (n)**, une information par succès. Une icône à plus de 100 m se repère avec le premier succès.
+- **Sur une icône en mode silencieux**, c'est un test opposé (Logique + Corruption) : le bouton apparaît sur la carte de défense, chez l'observateur, avec les succès excédentaires.
+- **Sans cible**, seules les questions sur les alentours sont proposées.
+
+Le bouton ouvre la liste complète du livre, et l'on coche au plus autant d'informations que de succès :
+
+- repérer l'icône ; son moniteur de condition matriciel ; les programmes activés sur un persona ; l'indice d'appareil ; le **commcode** ; un attribut matriciel au choix (un appareil n'a que Traitement de données et Firewall, _Livre de base p. 227_) ; le type d'icône ; la grille utilisée ; la dernière action matricielle et quand ; le nombre de marks, sans leurs propriétaires ;
+- les icônes en mode silencieux à moins de 100 m ;
+- et quatre questions auxquelles **le MJ répond en tapant la réponse** : la date d'édition d'un fichier, une bombe matricielle sur un fichier, la protection d'un fichier et son indice, les icônes silencieuses dans ce serveur.
+
+**Toute information obtenue repère l'icône**, même silencieuse _(Livre de base p. 237)_.
+
+Le MJ reçoit la demande dans une fenêtre qui montre les réponses calculées et un champ pour chaque réponse à taper ; pour une carte lancée par un joueur ou une joueuse, cette fenêtre vaut aussi confirmation (**Envoyer** ou **Refuser** ; un refus laisse le bouton en place). Les réponses arrivent dans un **message privé**, lu par l'observateur et le MJ seulement. Sur la couronne de l'observateur, l'icône repérée devient visible ; si la Perception a lu le moniteur, une **barre** s'affiche sous l'icône, et si elle a compté les marks, un **◇ n** à son côté. Rien de cela n'apparaît chez les autres.
+
+**Le repérage se perd** _(Livre de base p. 236)_ quand l'icône redémarre ou se débranche (pour tous ceux qui l'avaient repérée), quand l'observateur redémarre ou se débranche lui-même (il repart de zéro), et quand l'icône réussit **Se cacher** contre lui.
+
+Le **commcode** se renseigne sur la fiche d'un commlink, d'un cyberdeck ou d'une console de rigger ; vide, la Perception répond « non renseigné ».
+
+**Pour un module** : le hook `sr5.matrixPerceptionInfo` reçoit `{observer, target, choices, answers}` chez le MJ avant sa fenêtre ; un fournisseur (le futur module Matrice v1) remplit `answers.fileEdited`, `answers.fileBomb`, `answers.fileProtection` ou `answers.silentInHost`. Une réponse fournie n'est plus à taper : pour une carte du MJ, la fenêtre ne s'ouvre alors plus.
+
 ## Limites connues
 
 - La couronne d'un jeton n'est visible que si le jeton lui-même l'est (vision des jetons, brouillard).
-- Le repérage par Perception matricielle et le moniteur obtenu par Perception viennent avec les prochains lots.
+- Le nombre d'icônes silencieuses à moins de 100 m se compte sur la scène affichée chez le MJ : si le MJ regarde une autre scène que celle de l'observateur, la réponse est « pas de réponse ».
+- La dernière action matricielle n'est connue que pour les actions lancées depuis cette version, et seulement pour un persona (le maître du PAN ou l'acteur lui-même).
+- Le moniteur et le nombre de marks dessinés sur l'icône sont ceux du moment de la Perception : ils ne se mettent pas à jour tout seuls.
 - Quand la couronne d'un rigger et celle de son drone sont ouvertes ensemble, deux traits presque parallèles relient les deux jetons (un par couronne) ; de même pour une porte et son serveur.
 - Le rattachement d'un appareil de décor aux zones d'un serveur et au bâtiment vient avec le module Matrice v1.
 - Le mode silencieux d'un appareil, posé depuis le menu, compte pour la couronne (trait pointillé, visibilité) mais ne se voit pas encore sur la fiche de l'objet : cela vient avec le lot du mode par appareil.
