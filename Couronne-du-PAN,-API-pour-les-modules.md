@@ -221,6 +221,30 @@ Hooks.on("sr5.matrixActionResolved", ({ actor, key, netHits, marksPlaced, refres
 })
 ```
 
+## Coût d'Essence à l'achat
+
+_(Après la djamz.12.)_ Avant de refuser un achat qui ferait tomber l'Essence de l'acheteur à 0 (`SR5Shop.essenceAllows`, boutique et vendeurs du MJ), la caisse appelle le crochet `sr5.essenceCostFor` **pour chaque ligne d'implant**, chez le client qui tient la caisse (le joueur, la joueuse ou le MJ). Il sert à une règle maison du monde, qui reste dans le module : le système compte toujours le coût du livre.
+
+Son unique argument : `{actor, item, cost, creation}`.
+
+| Champ | Ce qu'il porte |
+|---|---|
+| `actor` | l'acheteur |
+| `item` | une **copie** de la ligne : `{type, name, system, grade, quantity}` |
+| `cost` | le coût d'Essence de toute la ligne (quantité comprise), gamme, Adapsine et effets du corps appliqués ; **l'abonné le remplace** |
+| `creation` | `true` si l'acheteur est en création (réglage de la table ou drapeau `flags.sr5.creation`) |
+
+Un `cost` qui n'est pas un nombre fini ≥ 0, ou un abonné en erreur, laisse le coût du livre. Le bioware offert du Prototype de transhumain et la faille d'Essence se décomptent ensuite, sur le coût retenu. Le crochet ne change que le contrôle de la caisse : le coût posé sur la fiche reste celui de l'implant (`system.essenceCost.base`, champ réservé au MJ, que le module écrit depuis le client du MJ actif).
+
+```js
+// Règles Maison, règle 7 : Essence à moitié prix pour un personnage non Éveillé
+Hooks.on("sr5.essenceCostFor", data => {
+  if (data.creation && !estEveille(data.actor)) data.cost = data.cost / 2
+})
+```
+
+Sur un personnage en création, le système ne note **aucun pic d'Essence** : l'implant prend son coût du moment, et le pic part de ce coût quand le MJ termine la création _(Livre de base p. 53, p. 454)_. Voir [Boutique et fourgue](Boutique-et-fourgue), « Un personnage en création ».
+
 ## Mesuré en jeu
 
 Avec un module d'essai sur une instance de test : un nœud et un trait ajoutés et dessinés, une icône de catégorie neuve, une entrée de menu cliquée, un appareil masqué à la vue d'un joueur ou d'une joueuse et toujours visible du MJ, les dévoilements tentés par l'abonné sans effet, l'ouverture et la fermeture notifiées, et un abonné qui lève une erreur à chaque appel sans que la couronne en souffre.

@@ -67,7 +67,8 @@ Pour ce personnage :
 - la boutique applique les **limites de création** du niveau de jeu (Disponibilité, indice, gammes, pas de gamma), chez les vendeurs du MJ aussi ;
 - chaque achat **est débité** : les nuyens de création se comptent ainsi tout seuls. Si le **Mode création** de la table est coché, il reste gratuit, comme avant ;
 - retirer un implant ne laisse **pas de faille d'Essence** (comme en mode création) ;
-- le **Prototype de transhumain** offre son bioware.
+- le **Prototype de transhumain** offre son bioware ;
+- aucun **pic d'Essence** n'est noté : un implant prend son coût du moment, même si ce coût baisse ensuite (gamme, indice, ou un module qui applique une règle maison). Acheter un implant à la création n'est pas une chirurgie : la cyber-chirurgie vient « après sa création » _(Livre de base p. 454)_, et l'Essence qui « ne revient pas » _(p. 53)_ se perd en jeu. C'est la règle du livre, pas une règle maison. Quand le MJ choisit **Création terminée**, le pic de chaque implant part de son coût à ce moment-là ; ensuite, il joue comme avant (baisser l'indice ou la gamme ne rend rien). _(Après la djamz.12.)_
 
 La caisse de la joueuse ou du joueur affiche « Personnage en création (Dispo ≤ 12, indice ≤ 6) » et le bouton reste **Payer**.
 
@@ -81,6 +82,10 @@ creationModeFor(actor)
 ```
 
 Pour la poser ou la retirer depuis un module, côté MJ : `setActorCreation(actor, true | false)`, du même fichier (sans effet si l'utilisateur n'est pas MJ). Un module ne doit pas écrire le drapeau depuis le poste d'une joueuse ou d'un joueur : la mise à jour entière serait refusée.
+
+**Coût d'Essence d'une règle maison** _(après la djamz.12)_ : la caisse compte le coût du livre avant de refuser un achat qui ferait tomber l'Essence à 0. Un module qui change ce coût (par exemple la règle 7 des Règles Maison, Essence à moitié prix pour un personnage non Éveillé) le dit à la caisse par le crochet `sr5.essenceCostFor` ; la règle elle-même reste dans le module. Voir [Couronne du PAN, API pour les modules](Couronne-du-PAN,-API-pour-les-modules#coût-dessence-à-lachat).
+
+_Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) pour le pic et le crochet : la joueuse achète des Réflexes câblés (2) (Essence 3) pour un personnage en création, livrés par le MJ : aucun pic noté ; coût ramené à 1,5 par le MJ, Essence 4,5 ; **Création terminée** : pic de 1,5 ; implant retiré : 1,5 d'Essence perdue (et non 3). Témoin hors création : le pic de 3 reste après la baisse à 1,5. Chez la joueuse, Réflexes câblés (1) (Essence 2) refusés pour une Essence de 1,5, acceptés avec un abonné au crochet qui divise le coût par deux._
 
 _Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) : marque posée par le menu d'en-tête ; la joueuse achète une Dague à mémoire (Disponibilité 14), refusée en niveau Standard, puis un Bâton étourdissant (Disponibilité 8), débité de 1 000 ¥ ; Armure dermique posée puis retirée par la joueuse, Essence revenue à 6 sans faille (témoin sans la marque : faille de 0,5) ; la joueuse ne peut ni poser ni retirer la marque, son renommage de la fiche passe ; bandeau de la caisse affiché chez elle._
 
