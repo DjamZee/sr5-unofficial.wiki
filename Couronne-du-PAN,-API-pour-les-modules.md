@@ -32,6 +32,7 @@ Tous sont appelés par `Hooks.callAll` : chaque abonné a son tour.
 | `sr5.panCrownActions` | `(node, viewer, actions)` | Ajoute des entrées `{key, label, tooltip, enabled, onClick}` ; met `enabled = false` (et un `tooltip`) sur une entrée du système pour la griser. |
 | `sr5.panCrownRendered` | `(token, decor, graph)` | Dessin libre dans `decor`, un conteneur PIXI sous les traits, vidé à chaque redessin et agrandi avec la couronne quand elle se déploie. |
 | `sr5.panCrownClosed` | `(token)` | Prévenu qu'une couronne se ferme. |
+| `sr5.matrixActionResolved` | `({actor, key, target, …})` | Prévenu qu'une action matricielle est résolue, en lecture seule ([A5](#après-une-action-matricielle-a5)). |
 
 `viewer` vaut `{actor, token, isGM, ids}`. Les clés des entrées du système : l'action matricielle (`hackOnTheFly`, `bruteForce`…), `mode-active`, `mode-silent`, `mode-offline`, `pan-slave`, `pan-free`, `reveal`. `onClick` reçoit `{token, node, viewer, graph}`.
 
@@ -159,8 +160,71 @@ Hooks.on("sr5.panCrownGraph", (graph, token, actor) => {
 })
 ```
 
+### Poser des marks (A11)
+
+_(Après la djamz.12.)_ `await game.sr5.matrix.placeMarks(attaquant, cible, nombre, {source, watchdog})` pose des marks de l'attaquant sur la cible par le chemin du système : les marks de l'appareil (ou du persona d'une IA hors de tout appareil), la trace sur le deck de l'attaquant, le maître du PAN d'un appareil asservi, les jetons d'un serveur. **Trois marks au plus** _(Livre de base p. 237)_ : un nombre plus grand est ramené à 3, et des marks déjà posées s'ajoutent sans dépasser 3.
+
+- `attaquant` : un acteur, un jeton, ou l'uuid de l'un d'eux ;
+- `cible` : un acteur ou un jeton (son appareil actif), un objet (un appareil, un fichier), ou l'uuid de l'un d'eux ;
+- `source` : la raison, nommée dans la notification (`"convergence"`) ; `watchdog` : les marks viennent d'une action Watchdog _(Kill Code p. 45)_ ;
+- rend `false` si rien n'est posé (pas d'attaquant, une cible qui ne porte pas de marks, un nombre qui n'est pas un entier de 1 ou plus, aucun MJ connecté) ; `true` une fois posées ; `"relayed"` chez un joueur ou une joueuse.
+
+**Chez un joueur ou une joueuse**, la demande passe au MJ actif, qui écrit. Sur une cible que l'expéditeur possède, aussitôt ; sur une autre, le MJ voit « … demande, par un module : … Aucune carte ne l'appuie. Appliquer ? » et décide, puisque aucune carte de jet ne justifie la pose.
+
+```js
+// À la convergence dans un serveur, le serveur pose 3 marks sur le persona (Livre de base p. 249)
+await game.sr5.matrix.placeMarks(serveur, decker, 3, { source: "convergence" })
+```
+
+### La convergence (A12)
+
+_(Après la djamz.12.)_ `await game.sr5.matrix.converge(persona, {host})` applique la convergence quand le module décide que le Score de Surveillance l'atteint. Le système ne la déclenche pas de lui-même.
+
+- **Sur la grille** _(Livre de base p. 233)_ : une carte du MJ « Convergence de la grille » porte le bouton **Encaisser les dommages matriciels (12)**, que le joueur ou la joueuse lance comme toute résistance (VD 12, Indice d'appareil + Firewall) ; puis le persona reboote de force (marks posées et reçues effacées, Score de Surveillance remis à 0, **choc d'éjection** en RV hot sim ou RV cold sim). Si les dommages grillent le deck, il n'y a **pas de second choc d'éjection** : le personnage n'est éjecté qu'une fois. Le MJ reçoit en aparté le rappel de la position physique signalée au propriétaire de la grille, sauf si le programme **Discrétion** tourne _(p. 247)_ ; pour un sprite, qu'il disparaît _(p. 256)_.
+- **Dans un serveur** (`host` : l'acteur, le jeton ou l'uuid du serveur) _(Livre de base p. 249)_ : ni dommages ni reboot ni éjection. Le serveur pose 3 marks sur le persona (par `placeMarks`) et le MJ est alerté qu'il déploie ses CI. Le Score de Surveillance n'est pas remis à 0 : s'il quitte le serveur, le module appelle `converge` sans `host`.
+- Rend `false` sans persona, avec un serveur introuvable, ou sans MJ connecté ; `true` une fois faite ; `"relayed"` chez un joueur ou une joueuse, avec la même règle que pour les marks (le MJ confirme pour un persona que l'expéditeur ne possède pas).
+
+```js
+if (decker.system.matrix.overwatchScore >= 40) await game.sr5.matrix.converge(decker, { host: serveurOuNull })
+```
+
+### Après une action matricielle (A5)
+
+_(Après la djamz.12.)_ Le crochet `sr5.matrixActionResolved` est appelé, en **lecture seule**, quand le système résout une action matricielle, **chez le client qui la résout** :
+
+- la **carte de défense**, quand une défense s'y oppose (Hacker à la volée, Passer en force, Pic de données, Fureter…) : chez celui ou celle qui lance la défense, souvent le MJ ;
+- la **carte de l'action**, quand rien ne s'y oppose : Recherche matricielle, Redéfinir la propriété, Se débrancher sans verrouillage, Détecter un verrouillage, Atténuer le bruit, Perception sans défense, Brouiller les signaux, Je suis le pare-feu, Intervenir, et toute action sans succès.
+
+Il n'est pas appelé pour les actions qui passent par un test à part (Effacer une mark, Vérifier son score de surveillance, Se débrancher sous verrouillage, les actions sur un fichier) ni pour les attaques des CI.
+
+Son unique argument : `{actor, key, target, successes, netHits, marksPlaced, defenderMarks, itemUuid, refreshed, card}`.
+
+| Champ | Ce qu'il porte |
+|---|---|
+| `actor` | l'acteur qui agit |
+| `key` | l'action (`hackOnTheFly`, `bruteForce`, `matrixSearch`…) |
+| `target` | l'acteur qui se défend, ou `null` |
+| `successes`, `netHits` | les succès de l'acteur, et ses succès excédentaires (sur la défense, ou sur le seuil) ; 0 ou moins : échec |
+| `marksPlaced` | les marks que l'acteur gagne (Hacker à la volée, Passer en force, Watchdog) ; le bouton de la carte les pose |
+| `defenderMarks` | la mark que gagne le défenseur sur une action de Corruption ratée _(Livre de base p. 232)_ |
+| `itemUuid` | l'appareil visé, s'il y en a un |
+| `refreshed` | `true` quand la même carte est rejouée (Seconde chance, Repousser les limites) |
+| `card` | une **copie** des données de la carte (`flags.sr5data`), avant qu'elle soit postée |
+
+Ce que l'abonné change n'atteint ni la carte ni la fiche. Une erreur d'un abonné s'inscrit dans la console sans empêcher la carte.
+
+```js
+Hooks.on("sr5.matrixActionResolved", ({ actor, key, netHits, marksPlaced, refreshed }) => {
+  // Appelé chez un seul client : celui qui résout, joueur, joueuse ou MJ
+  if (refreshed) return
+  if (key === "hackOnTheFly" && netHits > 0) avancerAlerte(actor, marksPlaced)
+})
+```
+
 ## Mesuré en jeu
 
 Avec un module d'essai sur une instance de test : un nœud et un trait ajoutés et dessinés, une icône de catégorie neuve, une entrée de menu cliquée, un appareil masqué à la vue d'un joueur ou d'une joueuse et toujours visible du MJ, les dévoilements tentés par l'abonné sans effet, l'ouverture et la fermeture notifiées, et un abonné qui lève une erreur à chaque appel sans que la couronne en souffre.
 
 API pour Matrice v1, avec des abonnés posés en console sur une instance de test, un compte MJ et un compte joueuse : un decker sur la scène du serveur vise par uuid une caméra posée sur la scène du site (Fureter refusé faute de marks, Perception lancée avec la caméra et son appareil sur la carte) ; une porte à 150 m invisible (`outOfRange`), puis vue à 0 m une fois la scène marquée ; une action simple comptée sur l'acteur et le combattant, une interruption refusée ; une CI reliée à son serveur, son trait recoloré en orange, `kind` inchangé ; défense d'une caméra d'indice 2 asservie à un serveur d'indice 5 : 5 dés, 4 en connexion directe (case de la fiche ou crochet pour ce decker), 5 quand le crochet ne vise qu'un autre attaquant, 4 sans maître ; Score de Surveillance monté chez la joueuse sans chiffre, puis « Score de surveillance actuel : 3 » une fois le réglage décoché.
+
+_(Après la djamz.12.)_ A11, A12 et A5 sur une instance de test, un compte MJ et un compte joueuse, appels depuis la console : `placeMarks(serveur, decker, 2)` puis `(…, 5)` : 3 marks sur le deck et la trace 3 sur le serveur, `0` refusé, un acteur sans appareil refusé ; la même pose demandée par la joueuse sur son decker, écrite par le MJ sans question ; son decker posant une mark sur le serveur, écrite après le « Appliquer ? » du MJ. `converge(decker, {host})` : 3 marks du serveur, Score de Surveillance resté à 40, alerte au MJ. `converge(decker)` en RV hot sim : carte « Encaisser les dommages matriciels (12) », marks effacées des deux côtés, Score à 0, choc d'éjection ouvert chez la joueuse ; 2 succès, 10 cases, deck grillé, sans second choc d'éjection. Le crochet : vu chez le MJ sur la défense d'un serveur contre Hacker à la volée (égalité : `netHits` 0, `defenderMarks` 1 ; puis réussite : `netHits` 2, `marksPlaced` 1), et chez la joueuse sur une Recherche matricielle sans succès.
