@@ -33,7 +33,7 @@ La valeur **Aug.** de l'attribut est la valeur retenue. Sa bulle (survol) détai
 
 > Plafond : valeur réelle 13, retenue 9 (augmentations plafonnées à +4, SR5 p. 96) — −4
 
-Les Limites et tout ce qui dépend de l'attribut utilisent la valeur retenue.
+Les Limites et tout ce qui dépend de l'attribut utilisent la valeur retenue. La ligne d'aide d'une Limite (« Limite retenue 8, sans plafond 9 ») ne vaut rien en dés : elle reste sur la fiche, mais n'apparaît ni dans les fenêtres de jet ni sur les cartes. Seul un plafond qui retire quelque chose s'y affiche.
 
 ### Cas particuliers
 

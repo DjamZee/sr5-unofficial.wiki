@@ -100,7 +100,7 @@ _(À partir de la djamz.13)_ _(Livre de base p. 135 et 422)_
 
 **Cacher sur soi.** Sur la fiche, dépliez une arme, une protection, un équipement ou un appareil : le bouton **Cacher sur soi** lance Escamotage + Agilité [Physique], une action complexe. La carte est chuchotée au MJ. L'objet garde ses succès : un œil barré suit son nom sur la fiche, et la bulle dit « Dissimulé (N succès) ». Une arme prête est rangée en même temps. Sans Escamotage appris, le jet est refusé ; un échec critique ne cache rien.
 
-**Sortir l'objet** efface cet état : par le bouton **Sortir** de la fiche ou de la carte, en rendant l'arme prête, ou quand l'objet passe à quelqu'un d'autre (vol, butin, don, copie).
+**Sortir l'objet** efface cet état : par le bouton **Sortir** de la fiche ou de la carte, en rendant l'arme prête (la case **Équiper** de la fiche comme toute autre voie : une arme en main n'est jamais cachée), ou quand l'objet passe à quelqu'un d'autre (vol, butin, don, copie).
 
 **Chercher ou fouiller.** Ciblez le jeton, puis sur la ligne **Perception** de l'onglet Compétences : la loupe pour **chercher un objet dissimulé**, la main pour une **fouille au corps** (au contact). Choisissez la compétence (Perception, ou Escamotage à la place) et, en fouille au corps, l'attribut (Intuition [Mentale] ou Agilité [Physique]). Le MJ reçoit la demande et clique **Résoudre** : il voit les objets cachés et leurs succès, coche la situation (« cherche attentivement +3 », cochée d'office ; « distrait -2 ») et ajoute un modificateur libre (distance, visibilité). Le système jette alors un test par objet caché, avec la dissimulation de l'objet ; en fouille au corps, une dissimulation négative est divisée par deux (arrondie vers zéro) et une positive doublée.
 

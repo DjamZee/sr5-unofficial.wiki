@@ -37,7 +37,7 @@ Un rigger plongé dans un véhicule ou un drone en est **éjecté** quand :
 
 Le rigger subit alors le **choc d'éjection** : VD 6, étourdissants en RV cold sim, physiques en RV hot sim, résistés par Volonté + Firewall (Volonté seule si c'est son appareil qui est brické), avec la désorientation habituelle. La fenêtre de résistance s'ouvre **chez le joueur ou la joueuse** qui possède le rigger, s'il ou elle est connecté(e) ; sinon chez le MJ. Un rigger plongé est toujours en RV, même si sa fiche indique RA : il subit le choc en cold sim. Une IA n'en subit pas _(Data Trails p. 151)_.
 
-Le véhicule passe aussitôt en mode **Autonome** et reçoit l'état **Hors de contrôle** (_Livre de base p. 203_) jusqu'au **début du prochain tour de combat** : l'autopilote reprend alors le contrôle, et un message le dit dans le chat. Hors combat, l'autopilote reprend tout de suite. Un véhicule sans indice d'Autopilote reste hors de contrôle jusqu'à ce que quelqu'un d'autre en prenne le contrôle (changer son mode sur la fiche retire l'état). Si la rencontre se termine avant, l'état tombe avec elle.
+Le véhicule passe aussitôt en mode **Autonome** et reçoit l'état **Hors de contrôle** (_Livre de base p. 203_) jusqu'au **début du prochain tour de combat** : l'autopilote reprend alors le contrôle, et un message le dit dans le chat. Hors combat, l'autopilote reprend tout de suite. Un véhicule sans indice d'Autopilote reste hors de contrôle jusqu'à ce que quelqu'un d'autre en prenne le contrôle (changer son mode sur la fiche retire l'état). Si la rencontre se termine avant, l'état tombe avec elle. Un véhicule **détruit ou brické** n'a plus d'autopilote pour le reprendre : le message de l'éjection le dit, et aucun message « l'autopilote reprend le contrôle » ne suit.
 
 Un rigger qui contrôle le drone **à distance** n'est pas éjecté : rien ne se passe pour lui.
 
@@ -78,7 +78,7 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 
 **Un drone qui fait tourner ses propres autosofts n'utilise aucun de ceux de la console**, y compris l'Acquisition de ses armes. Sur la fiche du drone, chaque autosoft de la console est marqué : utilisé (icône pleine), partagé mais écarté (croix : le drone a le sien, n'est pas en autopilote ou n'est pas asservi), ou non partagé.
 
-**Plafond de l'Autopilote.** Un autosoft installé sur le drone tourne au plus à l'indice de son Autopilote (un Acuité 6 sur un Autopilote 3 compte 3, signalé sur la fiche). Partagé par la console, un autosoft garde son indice.
+**Plafond de l'Autopilote.** Un autosoft installé sur le drone tourne au plus à l'indice de son Autopilote (un Acuité 6 sur un Autopilote 3 compte 3, signalé sur la fiche). Un autopilote remplacé (modification **Remplacement de l'Autopilote**, installée et non d'usine) fait plafond à son nouvel indice _(Rigger 5.0 p. 131)_. Partagé par la console, un autosoft garde son indice.
 
 **Changer d'autosoft** : en combat, charger un autosoft (sur la console ou sur le drone), ou n'importe quel programme sur un drone, coûte une **action complexe**. Le décharger reste gratuit.
 
