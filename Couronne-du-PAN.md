@@ -10,6 +10,14 @@ La couronne montre le PAN d'un jeton sur la carte : ses appareils sous forme d'i
 - Un esclave passe en silencieux quand son maître l'est _(Kill Code p. 39)_. Un **maître hors ligne ne transmet rien à ses esclaves** : chacun garde son propre mode.
 - Au survol : le nom de l'appareil et son mode.
 
+## Drones et décor
+
+- **Un drone déployé** n'a pas d'icône en double : la couronne de son rigger trace un trait du maître du PAN jusqu'au **jeton du drone**, où qu'il soit sur la scène. La couronne du drone, elle, montre son propre appareil et un trait qui **remonte vers le jeton de son rigger**. Les traits suivent les deux jetons quand l'un ou l'autre se déplace. Un drone asservi passe en silencieux quand le maître de son rigger l'est _(Kill Code p. 39)_.
+- **Un appareil de décor** (porte à maglock, caméra, tourelle…) est un acteur « Appareil » posé sur la carte. Sur sa fiche, le champ **Asservi à** choisit son maître : un **serveur** du monde, ou l'appareil maître (commlink, cyberdeck, console de rigger) d'un personnage. Sa couronne trace alors un trait vers le jeton du maître, et la couronne du maître un trait vers chacun de ses appareils de décor.
+- **Un serveur n'a ni plafond ni distance** : il asservit autant d'appareils qu'il veut _(Livre de base p. 234)_. Un commlink ou un cyberdeck en asservit au plus son indice × 3 _(Livre de base p. 234)_ ; les appareils de décor comptent dans ce total.
+- Le trait vers le maître se montre avec l'appareil d'où il part : une porte en mode silencieux que le joueur ou la joueuse n'a pas repérée ne se trahit pas par son trait.
+- Un maître dont le jeton n'est pas sur la scène (un serveur sans jeton) apparaît comme une icône dans la couronne.
+
 ## Icônes
 
 Chaque appareil prend l'icône de sa catégorie. Les 27 icônes sont livrées avec le système, dans une couleur par famille :
@@ -99,7 +107,9 @@ Une icône que l'observateur a markée porte au-dessus d'elle **un petit losange
 ## Limites connues
 
 - La couronne d'un jeton n'est visible que si le jeton lui-même l'est (vision des jetons, brouillard).
-- Le repérage par Perception matricielle, le moniteur obtenu par Perception, les drones et le décor viennent avec les prochains lots.
+- Le repérage par Perception matricielle et le moniteur obtenu par Perception viennent avec les prochains lots.
+- Quand la couronne d'un rigger et celle de son drone sont ouvertes ensemble, deux traits presque parallèles relient les deux jetons (un par couronne) ; de même pour une porte et son serveur.
+- Le rattachement d'un appareil de décor aux zones d'un serveur et au bâtiment vient avec le module Matrice v1.
 - Le mode silencieux d'un appareil, posé depuis le menu, compte pour la couronne (trait pointillé, visibilité) mais ne se voit pas encore sur la fiche de l'objet : cela vient avec le lot du mode par appareil.
 - Le bouton « Poser une mark » d'une défense perdue reste chez le MJ (ou le propriétaire de la cible), comme pour un jet lancé depuis la fiche.
 - Les catégories du décor et de la Matrice (caméra, porte, serveur, CI…) n'apparaissent encore que comme icône choisie sur un objet : les jetons de décor et les icônes de la Matrice viendront avec leurs lots.
