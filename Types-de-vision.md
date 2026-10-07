@@ -133,6 +133,8 @@ La **Lampe torche** ordinaire montée sur une arme donne une **lumière partiell
 
 La lampe est reconnue par son **effet spécial** « Lampe torche » (celui de l'objet du Mégapack), plus par son nom. Au premier chargement du monde, les lampes déjà créées sans cet effet (objets du monde, des personnages et des jetons, compendiums du monde) le reçoivent une fois pour toutes. _(Après la djamz.12.)_
 
+Une lampe faite main, ou tout accessoire d'arme créé à la main, reçoit son effet sur **sa propre fiche** : la catégorie « Accessoire d'arme » affiche un champ **Effet spécial** (lampe torche, lampe à vision nocturne ou thermographique, système smartgun interne ou externe, lunette de visée, silencieux, holster dissimulable, revêtement caméléon, lance-flammes, surtension). Le joueur ou la joueuse qui possède l'objet le choisit, comme ses dommages ou sa précision. Mesuré en jeu : une lampe faite main réglée sur « Lampe torche » ramène un tir dans le noir complet à la lumière partielle, comme celle du Mégapack. _(Après la djamz.12.)_
+
 > **Depuis la djamz.8.** Avant cela, le bonus d'une lampe était porté par le personnage et valait pour toutes ses armes et pour sa défense ; et la lampe ordinaire ne faisait rien du tout (−6 dans le noir complet).
 
 ---

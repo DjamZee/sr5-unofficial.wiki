@@ -68,7 +68,7 @@ Seul le meneur actif peut résoudre la carte, et une fois seulement : le bouton 
 
 ### Type de serveur
 
-Sur la fiche d'un acteur « Appareil » de type serveur, le champ **Type de serveur** _(Kill Code p. 48-52)_ choisit : données, industriel, destination, obsolète, hors ligne ou renégat. **Aucun** (par défaut) garde la saisie manuelle, comme avant.
+Sur la fiche d'un acteur « Appareil » de type serveur, le champ **Type de serveur** _(Kill Code p. 48-52)_ choisit : données, industriel, destination, obsolète, hors ligne ou renégat. **Aucun** (par défaut) garde la saisie manuelle, comme avant. Un serveur sans type que le MJ n'a jamais arrangé (aucune valeur posée) ne reste plus à quatre attributs à 0 : il reçoit l'ordre par défaut du livre, Attaque I, Corruption I+1, Traitement de données I+2, Firewall I+3 _(Livre de base p. 248)_, avec une ligne dans la bulle de chaque attribut. Échanger deux attributs sur la fiche enregistre cet ordre, qui devient celui du MJ ; un serveur déjà arrangé, même en partie, garde sa saisie. _(Après la djamz.12.)_
 
 Un type choisi **remplace** la collection habituelle (indice, +1, +2, +3) par la sienne (arbitrage de DjamZ) ; un attribut que le livre mettrait à 0 passe à 1 :
 
@@ -155,18 +155,20 @@ Un flux est un **trait** (20 karma, jamais doublé après la création). Pour le
 | Cyberadepte | le cyberware (nouvelle cible de forme complexe « Cyberware ») | Erreur, Compagnon | la Résonance perdue à cause du cyberware revient, jusqu'à la moitié du grade de submersion (arrondi au supérieur) |
 | Machiniste | un appareil | Machine, Généraliste | le persona incarné sert de console de rigger (voir [Rigging](Rigging#technomanciens-riggers)) |
 | Sourcier | toutes | — | moitié du grade de submersion (arrondi à l'inférieur) en formes complexes maintenues sans pénalité |
-| Technochaman | — (technodrain −2 pour compiler et décompiler) | — | — (sprites de forme majeure : voir les limites) |
+| Technochaman | — (technodrain −2 pour compiler et décompiler) | — | sprites de forme majeure (voir ci-dessous) |
 | Morphinae | un serveur ou une CI | Erreur, Généraliste | un point de bruit ignoré par grade de submersion |
 | Apophénien | un appareil | Donnée, Généraliste | moitié du grade de submersion (arrondi au supérieur) ajoutée à la Corruption du persona incarné |
 | Érisien | un persona | Cracker, Généraliste | moitié du grade de submersion (arrondi au supérieur) ajoutée au Firewall du persona incarné |
 
 Le technodrain réduit se voit sur la fiche de la forme complexe et dans la fenêtre de jet (ligne « Flux »). Tout technodrain a un plancher de 2 _(Livre de base p. 254)_ ; quand un flux le baisse, il descend jusqu'à 1, comme dans l'exemple du livre où un Machiniste résiste à 1 au lieu de 3 _(arbitrage de DjamZ, d'après l'exemple de Kill Code p. 101)_. Cela vaut aussi pour la compilation et la décompilation du Technochaman. _(Après la djamz.12.)_ Les +2 dés apparaissent dans la fenêtre de compilation dès que le type de sprite est choisi, et dans celle de décompilation quand le sprite visé est du bon type. Le bruit ignoré par les Morphinae s'ajoute à la ligne Réduction de bruit de la fenêtre de jet. Le grade de submersion est celui de l'onglet Matrice.
 
+**Sprites de forme majeure (démon du Technochaman)** _(Kill Code p. 102-103)_ : la fenêtre de compilation d'un Technochaman, et de lui seul, propose une case **Forme majeure**. Cochée, le technodrain de la compilation est doublé : celui du flux (succès du sprite × 2, −2, jusqu'à 1), puis × 2 (arbitrage : le livre double « la valeur de technodrain à laquelle le technochaman doit résister »). Le sprite compilé porte « Forme majeure » dans son nom et, dans sa description, le pouvoir de son type : Coursier → Freenet, Cracker → Gardien des portes (le tableau du livre l'appelle Sentinelle), Donnée → Supercalculateur, Erreur → Annihilation, Machine → Overdrive, Compagnon → Sacrifice, Généraliste → Co-routine, avec le rappel que l'utiliser consomme toutes ses tâches restantes et le décompile. Mesuré en jeu : Technochaman de Résonance 6, sprite Erreur de niveau 6, technodrain 8 pour 3 succès du sprite (4 sans la forme majeure), 2 pour 1 succès ; sprite créé « Sprite compilé (Erreur, 6, Forme majeure) » avec Annihilation dans sa description. _(Après la djamz.12.)_
+
 ### Limites connues
 
 - Les formes complexes propres à chaque flux (Overdrive, Blocage/Verrouillage, Hypertissage, Sprite de compagnie, Heuristique forcée, Nexus de causalité, Pic de dissonance) sont des objets de compendium, pas du code : le système ne réserve pas leur achat au bon flux.
 - Morphinae : le livre réduit le technodrain des formes qui « affectent les attributs des serveurs ou des CI » ; le système se fie à la cible de la forme (serveur, CI).
-- Technochaman : les sprites de forme majeure (technodrain doublé, pouvoir qui consomme toutes les tâches) ne sont pas automatisés ; le MJ double le technodrain à la main.
+- Technochaman : les pouvoirs de forme majeure se jouent depuis la description du sprite ; aucun n'est automatisé (ni le test d'Annihilation, ni le bonus d'Overdrive ou de Sacrifice, ni la décompilation après usage).
 - Cyberadepte : seuls les implants de type Cyberware comptent (pas le nanocyber).
 - Hypertissage (Sourcier) se résout à la main : un seul jet pour plusieurs formes.
 
