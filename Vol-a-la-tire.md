@@ -94,8 +94,23 @@ Une carte de voleur ne sert qu'une fois, et c'est le MJ qui le sait : le systèm
 
 Quand le réglage « le voleur choisit l'objet » est actif, l'objet nommé par la carte ne s'impose au MJ que si c'est un petit objet que le voleur pouvait choisir. Un objet plus grand (une carte retouchée) laisse le choix au MJ _(depuis la djamz.11)_.
 
+## Cacher un objet sur soi et fouille au corps
+
+_(À partir de la djamz.13)_ _(Livre de base p. 135 et 422)_
+
+**Cacher sur soi.** Sur la fiche, dépliez une arme, une protection, un équipement ou un appareil : le bouton **Cacher sur soi** lance Escamotage + Agilité [Physique], une action complexe. La carte est chuchotée au MJ. L'objet garde ses succès : un œil barré suit son nom sur la fiche, et la bulle dit « Dissimulé (N succès) ». Une arme prête est rangée en même temps. Sans Escamotage appris, le jet est refusé ; un échec critique ne cache rien.
+
+**Sortir l'objet** efface cet état : par le bouton **Sortir** de la fiche ou de la carte, en rendant l'arme prête, ou quand l'objet passe à quelqu'un d'autre (vol, butin, don, copie).
+
+**Chercher ou fouiller.** Ciblez le jeton, puis sur la ligne **Perception** de l'onglet Compétences : la loupe pour **chercher un objet dissimulé**, la main pour une **fouille au corps** (au contact). Choisissez la compétence (Perception, ou Escamotage à la place) et, en fouille au corps, l'attribut (Intuition [Mentale] ou Agilité [Physique]). Le MJ reçoit la demande et clique **Résoudre** : il voit les objets cachés et leurs succès, coche la situation (« cherche attentivement +3 », cochée d'office ; « distrait -2 ») et ajoute un modificateur libre (distance, visibilité). Le système jette alors un test par objet caché, avec la dissimulation de l'objet ; en fouille au corps, une dissimulation négative est divisée par deux (arrondie vers zéro) et une positive doublée.
+
+**Le résultat.** L'objet est trouvé si le fouilleur obtient au moins un succès et au moins autant que celui ou celle qui l'a caché : l'égalité va au fouilleur, comme pour le vol à la tire. Le MJ reçoit le détail de chaque jet ; le fouilleur reçoit seulement ce qu'il trouve, ou « ne trouve rien », sans apprendre combien d'objets étaient cachés. En fouille au corps, la personne fouillée reçoit aussi le résultat. Un objet trouvé reste dissimulé pour les autres : c'est au MJ de dire s'il est confisqué.
+
+Exemple mesuré en jeu : pistolet de poche (-4) caché avec 4 succès. Un garde qui cherche à vue (Perception 3 + Intuition 3, +3, -4 : 5 dés) fait 1 succès, pas trouvé ; en fouille au corps avec Agilité 5 (-4 devient -2 : 9 dés, limite Physique 4), il fait 4 succès, trouvé à égalité.
+
 ## Limites connues
 
+- **Cacher et fouiller** : seuls les objets cachés par le bouton **Cacher sur soi** sont cherchés ; une arme simplement portée sous un manteau, sans ce jet, reste à l'appréciation du MJ. La loupe et la main n'apparaissent que si la ligne Perception est affichée sur la fiche. Le test du fouilleur est jeté par le MJ, sans Chance ni seconde chance.
 - **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol. Elle ne peut plus annoncer plus de succès que la réserve d'Escamotage et la Chance de la fiche, et une carte au nom d'un voleur que son auteur ou son autrice ne joue pas est refusée.
 - **Une retouche sous le plafond ne se voit pas** _(limite acceptée : le MJ confirme)_. Un joueur ou une joueuse qui fait passer ses succès de 4 à 7, avec un plafond de 9, n'est pas détectée. Le texte de la carte garde le jet d'origine : le MJ peut le comparer au chiffre annoncé avant de confirmer.
 - **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, que le joueur ou la joueuse peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. **Décision de DjamZ (06/10) : on s'en tient là, rien ne change au jeu** ; le MJ juge sur les dés affichés sur la carte.
