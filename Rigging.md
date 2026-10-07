@@ -90,6 +90,22 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 - En autopilote, le test de véhicule et la défense du drone n'intègrent un autosoft (Manœuvre, Évasion) que si l'objet porte un effet qui le fait : c'est le cas des autosofts du Mégapack, sauf Évasion.
 - Le partage et la réduction de bruit sont lus sur la copie du rigger que porte le drone, mise à jour à chaque modification du rigger.
 
+## Bruit entre le rigger et ses drones
+
+_(Après la djamz.12.)_ Un rigger en sans fil subit le bruit à toutes ses actions ; en connexion directe, aucun _(Livre de base p. 268)_. Quand un drone est **en contrôle à distance ou en plongée**, chacune de ses actions (test de véhicule, percussion, tir, compétence, ciblage par senseurs) reçoit dans la fenêtre de jet la ligne **Bruit (distance au rigger)** : le bruit de la distance entre le jeton du drone et celui de son contrôleur, mesurée sur la scène affichée _(table p. 232 : 0 jusqu'à 100 m, 1 jusqu'à 1 km, 3 jusqu'à 10 km, 5 jusqu'à 100 km, 8 au-delà)_, moins la **réduction de bruit** du contrôleur (celle de sa console de rigger, et ce qui l'augmente jusqu'à la fin du tour, comme la Suppression du bruit). Un drone éloigné de 120 m de son rigger lance donc avec −1 dé.
+
+Les défenses et les résistances du drone ne subissent pas ce bruit, ni un drone en autopilote ou conduit à bord.
+
+**Connexion directe.** Sur la fiche du drone, bloc Mode de contrôle, la case **Connexion directe au rigger** (le drone est relié par un câble) supprime ce bruit. Un drone dont le sans fil est coupé n'en subit pas non plus.
+
+**Unité de relais.** Un drone du même contrôleur qui porte une **Unité de relais** active (modification de véhicule, reconnue par son nom ou par l'effet système « relayUnit ») mesure le bruit depuis lui-même : on prend le plus mauvais des deux tronçons, et le système choisit le meilleur chemin, chaîne de relais comprise _(Rigger 5.0 p. 170)_. Un rigger à 1,2 km de son drone (−3) qui pose un drone relais à mi-chemin ne subit plus que −1.
+
+### Limites connues
+
+- Si le jeton du drone ou celui du contrôleur n'est **pas sur la scène affichée**, rien n'est compté : le MJ ajoute le bruit à la main, comme avant. Le bruit de la scène (zone de bruit, brouillage) reste aussi à poser par le MJ.
+- Lancé depuis la fiche du drone du monde (et non depuis celle de son jeton), le système mesure depuis le jeton de ce drone que l'on a sélectionné ; sans jeton sélectionné, rien n'est compté.
+- Le contrôleur est celui choisi sur la fiche du drone, ou à défaut le rigger qui l'a déployé.
+
 ## Technomanciens riggers
 
 _Livre de base p. 261 ; Data Trails p. 63 ; Kill Code p. 100-101._
