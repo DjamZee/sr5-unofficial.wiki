@@ -109,6 +109,35 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 - En autopilote, le test de véhicule et la défense du drone n'intègrent un autosoft (Manœuvre, Évasion) que si l'objet porte un effet qui le fait : c'est le cas des autosofts du Mégapack, sauf Évasion.
 - Le partage et la réduction de bruit sont lus sur la copie du rigger que porte le drone, mise à jour à chaque modification du rigger. _(Après la djamz.12 :)_ y compris quand on ajoute, modifie ou supprime un objet du rigger (un autosoft installé sur sa console) ; avant, il fallait rechoisir le contrôleur du drone.
 
+## Essaims
+
+_(Après la djamz.12.)_ _Rigger 5.0 p. 35, p. 181._
+
+**Former un essaim.** Sur la console de rigger, un programme de type **Programme de rigging : Essaim** (600 ¥), actif. Sur la fiche de chaque drone (bloc Mode de contrôle), cocher **Asservi** et donner le même **Essaim n°** (0 : hors essaim). Le numéro suit le drone quand on le rappelle puis le redéploie. Un rigger peut avoir plusieurs essaims, un par numéro, dans la limite d'asservissement de sa console (Indice d'appareil × 3).
+
+**Ce qui compte comme un corps de l'essaim.** Un drone du même rigger, du même numéro, asservi, ni détruit ni briqué, **dont le jeton est sur la scène affichée**. Il en faut deux au moins. La fiche du drone dit sous le numéro : « Essaim 1 : 3 drones, +2 aux dés et à la limite », ou pourquoi l'essaim est inactif (programme arrêté, moins de deux drones, drone détruit ou hors de la scène).
+
+**Ce que l'essaim change** _(p. 35)_. Chaque drone de l'essaim prend les valeurs de l'essaim, visibles sur sa fiche avec la ligne « Essaim » :
+- **Autopilote** : le plus haut des drones, ou l'Indice d'appareil de la console s'il est plus haut ; **Senseurs** : le plus haut ;
+- **Maniabilité, Vitesse, Accélération** : les plus faibles (tout-terrain compris, sauf pour un drone qui n'a pas de valeur tout-terrain) ;
+- **chaque autosoft** : le plus haut indice parmi ceux qui tournent sur les drones et sur la console (partagés ou non), y compris l'Acquisition d'une arme. Un drone qui n'a pas l'autosoft le reçoit de l'essaim ;
+- **à chaque action** lancée depuis un drone de l'essaim, deux cases cochées dans la fenêtre de jet : **Essaim (3 drones)** en dés et en limite, nombre de drones − 1. Elles ne sont pas proposées pour une défense ni une résistance.
+
+**La perte d'un drone.** Un drone détruit (moniteur de condition plein), briqué (moniteur matriciel plein), qu'on n'asservit plus ou dont on retire le jeton quitte l'essaim **aussitôt**, chez le MJ comme chez les joueurs et joueuses : valeurs et bonus sont recalculés.
+
+**Contrôle de l'essaim** (poursuite, réglage Rigger 5.0, _p. 181_) : le nombre de drones est prérempli avec ceux de l'essaim du véhicule qui lance l'action.
+
+**Dans la couronne du PAN**, chaque drone de l'essaim reste une icône à part, puisque chacun se cible séparément, y compris dans la Matrice. Le survol ajoute « Essaim 1 (3 corps) ».
+
+Mesuré en jeu avec un compte MJ et un compte joueuse : trois Fly-Spy en essaim (Autopilote 4, Senseurs 4, Maniabilité 3, Vitesse 2) ; test de pilotage de l'essaim à 4 + 2 dés, limite 3 + 2 ; Acuité 3 installée sur un seul drone et reçue par un autre ; un drone détruit par le MJ, l'essaim passe chez la joueuse à 2 drones (Senseurs 3, Vitesse 3) et son test à 4 + 1 dés, limite 3 + 1.
+
+### Limites connues
+
+- **L'initiative** : le livre ne dit pas si l'essaim agit sur une seule initiative. Le système ne change rien au suivi de combat : le MJ fait agir l'essaim depuis un seul drone et retire les autres du combat s'il le souhaite.
+- **Les armes** : tous les drones attaquent, mais on n'utilise les valeurs que d'une seule arme ; la dispersion d'une arme explosive se lance pour chaque drone _(p. 35)_. Le système ne lance qu'un tir, celui du drone choisi ; les jets de dispersion des autres drones restent au MJ.
+- Un drone dont le jeton n'est pas sur la scène affichée ne compte pas dans l'essaim : un essaim réparti sur deux scènes n'en forme pas un.
+- Les deux cases d'essaim ne sont pas proposées pour une défense ni une résistance ; le MJ les décoche s'il juge qu'un autre test n'est pas une action de l'essaim.
+
 ## Bruit entre le rigger et ses drones
 
 _(Après la djamz.12.)_ Un rigger en sans fil subit le bruit à toutes ses actions ; en connexion directe, aucun _(Livre de base p. 268)_. Quand un drone est **en contrôle à distance ou en plongée**, chacune de ses actions (test de véhicule, percussion, tir, compétence, ciblage par senseurs) reçoit dans la fenêtre de jet la ligne **Bruit (distance au rigger)** : le bruit de la distance entre le jeton du drone et celui de son contrôleur, mesurée sur la scène affichée _(table p. 232 : 0 jusqu'à 100 m, 1 jusqu'à 1 km, 3 jusqu'à 10 km, 5 jusqu'à 100 km, 8 au-delà)_, moins la **réduction de bruit** du contrôleur (celle de sa console de rigger, et ce qui l'augmente jusqu'à la fin du tour, comme la Suppression du bruit). Un drone éloigné de 120 m de son rigger lance donc avec −1 dé.
