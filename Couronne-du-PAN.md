@@ -23,6 +23,20 @@ Le réglage **Touche de la vue RA**, propre à chaque utilisateur, choisit son c
 
 La touche ne réagit pas quand on écrit dans un champ de texte (chat, fiche, fenêtre).
 
+## Ambiances
+
+Chacun règle l'animation des couronnes selon sa machine, dans les réglages du système (réglage **Ambiance des couronnes de PAN**, propre à chaque utilisateur) :
+
+- **Statique** : la couronne sans aucune animation, et sans aucun calcul par image.
+- **Sobre** (par défaut) : la couronne se déploie depuis son jeton en une demi-seconde, et des impulsions courent le long des traits (sauf vers un appareil hors ligne).
+- **Spectaculaire** : en plus, un halo sous les icônes, un scintillement de temps en temps, et une **pluie de code** au-dessus des couronnes ouvertes **une à une** (bouton du HUD ou survol), jamais sur la vue RA ni en « Toujours visible ». La pluie est bornée à 400 caractères sur toute la carte.
+
+Le MJ fixe un **plafond** pour la table (réglage de monde **Plafond d'ambiance des couronnes de PAN**, Spectaculaire par défaut) : dans les réglages d'un joueur ou d'une joueuse, les niveaux au-dessus du plafond sont grisés, et un choix plus riche déjà fait est ramené au plafond.
+
+La couronne reste **statique**, quel que soit le réglage, si le système du joueur ou de la joueuse demande de réduire les animations (option d'accessibilité de Windows, de macOS ou du navigateur), ou si le **mode de performance** de Foundry est « Faible » (Configurer les réglages, Cœur).
+
+Les icônes, les marks, le moniteur et le contour jaune du MJ sont les mêmes à tous les niveaux, le clic et le survol aussi.
+
 ## Ce qu'elle dessine
 
 - Le **maître du PAN** (commlink, cyberdeck, console de rigger) est relié au jeton ; ses **esclaves** sont reliés au maître _(Livre de base p. 233-234)_. Le maître porte un second anneau fin.
