@@ -242,10 +242,25 @@ _(Après la djamz.12.)_ Le bouton en forme de voiture de la barre latérale, à 
 
 **Le MJ** coche **Équiper (gratuit)** pour équiper n'importe quel acteur sans débit, livré tout de suite. La clé d'une ligne **pose d'office** la modification, sans test ; elle est refusée au-delà des emplacements de sa catégorie, avec le même message que sur un drone (verrou de règle « Objets »).
 
+### Points de Modification (règle optionnelle)
+
+_(Après la djamz.12.)_ _Rigger 5.0 p. 126-128._ Le réglage de monde **Modifications des drones** (onglet Rigging des réglages) propose les **Points de Modification** au lieu des emplacements. Il ne vise que les **drones** : un véhicule garde ses six catégories d'emplacements. Sur « Emplacements », le défaut, rien ne change.
+
+Sous ce réglage, l'Atelier et le concessionnaire d'un drone montrent **une seule jauge, « Points de Modification »**, et la colonne **PM** remplace celle des emplacements :
+
+- **La réserve** : autant de points que la Structure. Quand le livre donne Structure X(Y), le MJ écrit Y dans le champ **PM disponibles (Y)** de l'Atelier ; vide, c'est la Structure. L'équipement d'origine posé en modifications prend ses points (et reste gratuit) : dans ce cas, laisser Y vide.
+- **Monter un attribut** (Maniabilité, Vitesse, Accélération, Blindage, Senseurs) : **+1 gratuit** sur le drone, puis le montant moins 1 : **+2 en Vitesse coûte 1 point**, +4 en coûte 3. Le prix est celui du livre : nouvelle valeur × Structure × 200 ¥ (× 2 pour la Vitesse ; Senseurs : nouvelle valeur × 1 000 ¥). Un attribut ne dépasse jamais le **double** de sa valeur de départ (0 compte pour 0,5).
+- **Les autres modifications** (Amphibie, bras de drone, montures…) prennent les points écrits dans leur champ d'emplacements, comme dans le Mégapack.
+- **Dégradations** : baisser un ou plusieurs attributs rend **1 point** en tout ; baisser la Structure de 1 rend **1 point net**, jamais sous la moitié de la Structure.
+- **Blindage** : jusqu'à **3 × Structure** sans pénalité ; au-delà, **−1 Maniabilité et −1 Vitesse par 3 points**, **−1 Accélération par 6 points**, visibles sur la fiche.
+
+Une pose qui dépasse les points restants est **refusée**, pour le joueur ou la joueuse comme pour le MJ, avec le compte dans le message (« il faut 3 Point(s) de Modification, il en reste 1 ») ; une modification qui ne demande pas plus de points n'est jamais refusée. Mesuré en jeu avec un compte MJ et un compte joueuse, sous chaque réglage : sous les Points de Modification, Vitesse +2 sur un drone de Structure 3 prend **1 point** et coûte **6 000 ¥**, Maniabilité +3 est refusée faute de points (dans l'Atelier pour la joueuse, dans le concessionnaire pour le MJ), Blindage 15 sur Structure 3 retire 2 en Maniabilité et en Vitesse, 1 en Accélération ; sous les emplacements, les mêmes poses suivent les emplacements comme avant.
+
 ### Limites connues
 
-- Les **Points de Modification** des drones (Rigger 5.0 p. 126-128) ne sont pas encore proposés dans l'Atelier.
-- Une modification achetée depuis l'Atelier qui attend son délai de livraison arrive dans l'inventaire du rigger : il la glisse ensuite dans l'Atelier. (Celles du concessionnaire arrivent à bord avec le véhicule.)
+- **Points de Modification, lectures à confirmer** : le +1 gratuit compte **une fois par drone** (« un de ses attributs ») ; le Blindage compte **par paliers de 3 points** (+6 de Blindage coûte 1 point, comme +2 ailleurs) ; le plafond au double ne s'applique pas au Blindage, borné par sa pénalité au-delà de 3 × Structure. Le livre ne chiffre pas ces trois points.
+- Sous les Points de Modification, l'onglet **Modifications** de la fiche du drone montre encore les six catégories d'emplacements : c'est l'Atelier qui compte les points.
+- Le drone qui ne peut plus se déplacer (Maniabilité sous 1, Vitesse ou Accélération sous 0, _Rigger 5.0 p. 128_) n'est pas signalé : ses attributs l'affichent.- Une modification achetée depuis l'Atelier qui attend son délai de livraison arrive dans l'inventaire du rigger : il la glisse ensuite dans l'Atelier. (Celles du concessionnaire arrivent à bord avec le véhicule.)
 - Le test de **compétence spéciale** (4) se lance à la main depuis la fiche.
 - Plusieurs modifications du Mégapack n'ont pas encore de catégorie ou de prix : elles se rangent dans « Sans catégorie », et le concessionnaire ne propose pas celles dont le prix de base est 0.
 - Le concessionnaire vend depuis les rayons de la boutique, pas depuis le comptoir d'un vendeur.
