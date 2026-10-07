@@ -52,9 +52,41 @@ _(Livre de base p. 236-238)_
 
 Le joueur ou la joueuse ne voit que **sa propre couronne** et les appareils que **le MJ a dévoilés**. Ni la distance, ni les marks, ni le repérage n'entrent en compte.
 
-## Dévoiler un appareil (MJ)
+## Menu
 
-Un clic du MJ sur une icône ouvre un petit menu : **Dévoiler à toute la table** ou **Ne plus dévoiler**. Le menu dit aussi si l'appareil est aujourd'hui vu par au moins un joueur ou une joueuse. Un appareil dévoilé est visible de toute la table, dans les deux réglages, même hors ligne ou loin. Seul le MJ peut dévoiler. Ce menu est provisoire : le menu des actions matricielles le remplacera.
+Un clic sur une icône ouvre autour d'elle un **menu radial**. Ce qu'il propose dépend de qui regarde (le jeton contrôlé, sinon le personnage assigné). On le ferme avec Échap ou d'un clic ailleurs.
+
+### Les actions matricielles (attaquant)
+
+Sur l'appareil d'un autre, le menu liste les actions matricielles qui visent un appareil _(Livre de base p. 238-245)_ : Perception matricielle, Hacker à la volée, Passer en force, Pic de données, Fureter, Imiter un ordre, Contrôler un appareil, Formater un appareil, Rebooter un appareil, Inverser les entrées/sorties, Effacer une mark, et Déni de service _(Kill Code p. 43)_. S'y ajoutent Plonger dans un véhicule interfacé sur un drone ou un véhicule, et, sur le maître du PAN, qui représente le persona _(Livre de base p. 236)_ : Traquer une icône, Planter un programme et Détraquer _(Kill Code p. 43)_.
+
+Une action est **grisée** quand elle ne peut pas partir, et sa raison s'affiche au survol :
+
+- il manque des marks sur l'appareil (« Marks requises : 3 (posées : 1) ») ; une action de propriétaire en demande 4, plus que personne ne peut en poser _(Livre de base p. 238)_ ;
+- pour **Imiter un ordre**, la mark se compte sur l'icône du propriétaire (le maître du PAN), pas sur la cible _(Livre de base p. 241)_ ;
+- le personnage n'a ni commlink ni deck allumé ;
+- l'action manque à la fiche, ou demande la Résonance.
+
+**Contrôler un appareil** reste ouvert : ses marks dépendent de l'action faite à travers l'appareil _(Livre de base p. 239)_.
+
+Un clic sur une action lance **le test habituel du système**, avec sa fenêtre de jet : le jeton porteur est ciblé, et l'appareil est déjà choisi. À la défense, le MJ n'a plus à choisir l'appareil visé : c'est l'attaquant qui l'a choisi sur la couronne (décision de DjamZ). Un jet lancé depuis la fiche garde la fenêtre de choix habituelle à la défense. Une mark posée sur un esclave l'est aussi sur le maître, comme avant.
+
+### Le propriétaire
+
+Sur ses propres appareils, le propriétaire trouve :
+
+- **Passer en sans fil actif / en mode silencieux / hors ligne**. Entrer en mode silencieux ou en sortir coûte une **action simple** en combat _(Livre de base p. 236)_ ; couper ou rallumer le sans fil coûte ce qu'il coûte sur la fiche. Le mode silencieux posé ici est celui de l'appareil seul. Sur le maître du PAN, le mode silencieux est celui du personnage (la case de la fiche), et la mise hors ligne se fait depuis la fiche, qui gère le choc d'éjection en RV.
+- **Libérer du PAN** sur un esclave, ou **Asservir à** son commlink ou son deck sur un appareil libre, dans la limite d'Indice × 3 _(Livre de base p. 233)_.
+
+Hors combat, rien n'est décompté.
+
+### Dévoiler un appareil (MJ)
+
+Le menu du MJ porte toujours **Dévoiler à toute la table** ou **Ne plus dévoiler**, avec au survol l'état du moment (vu ou non par au moins un joueur ou une joueuse). Un appareil dévoilé est visible de toute la table, dans les deux réglages, même hors ligne ou loin. Seul le MJ peut dévoiler. Sans jeton contrôlé, le MJ n'a que cette entrée ; s'il contrôle un jeton, il a aussi les actions ou les entrées de propriétaire de ce jeton.
+
+### Pour un module
+
+`game.sr5.panCrown.rollMatrixActionOn(acteur, "hackOnTheFly", {targetTokenId, targetUuid})` lance la même chose qu'un clic du menu.
 
 ## Ce que le MJ voit en plus
 
@@ -67,5 +99,7 @@ Une icône que l'observateur a markée porte au-dessus d'elle **un petit losange
 ## Limites connues
 
 - La couronne d'un jeton n'est visible que si le jeton lui-même l'est (vision des jetons, brouillard).
-- Le repérage par Perception matricielle, le moniteur obtenu par Perception, le menu des actions matricielles, le mode silencieux par appareil, les drones et le décor viennent avec les prochains lots.
+- Le repérage par Perception matricielle, le moniteur obtenu par Perception, les drones et le décor viennent avec les prochains lots.
+- Le mode silencieux d'un appareil, posé depuis le menu, compte pour la couronne (trait pointillé, visibilité) mais ne se voit pas encore sur la fiche de l'objet : cela vient avec le lot du mode par appareil.
+- Le bouton « Poser une mark » d'une défense perdue reste chez le MJ (ou le propriétaire de la cible), comme pour un jet lancé depuis la fiche.
 - Les catégories du décor et de la Matrice (caméra, porte, serveur, CI…) n'apparaissent encore que comme icône choisie sur un objet : les jetons de décor et les icônes de la Matrice viendront avec leurs lots.
