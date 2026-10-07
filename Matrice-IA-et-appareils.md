@@ -144,6 +144,34 @@ Les murs, que la page laisse au meneur, ne sont pas pris en compte : à lui d'aj
 
 Le bonus « dure jusqu'au début de la prochaine passe d'initiative du hacker » _(Kill Code, p. 43)_ : le système le retire au **début réel** de cette passe, même au tour de combat suivant. Il tombe aussi quand le meneur amène le tour du hacker à la main dans le tracker (tour précédent, ou combattant choisi).
 
+## Flux des technomanciens
+
+_Kill Code p. 99-103 (flux résonants) et p. 145-146 (flux dissonants)._
+
+Un flux est un **trait** (20 karma, jamais doublé après la création). Pour le créer : un objet Trait dont l'onglet Effets porte un **effet système** de catégorie **Cas spécial** et de valeur **Flux : …** (Cyberadepte, Machiniste, Sourcier, Technochaman, Morphinae, Apophénien, Érisien). Un technomancien ne suit qu'un flux : si la fiche en porte deux, le premier compte.
+
+| Flux | Technodrain −2 pour les formes complexes qui visent… | +2 dés pour compiler et décompiler les sprites | Démon |
+|---|---|---|---|
+| Cyberadepte | le cyberware (nouvelle cible de forme complexe « Cyberware ») | Erreur, Compagnon | la Résonance perdue à cause du cyberware revient, jusqu'à la moitié du grade de submersion (arrondi au supérieur) |
+| Machiniste | un appareil | Machine, Généraliste | le persona incarné sert de console de rigger (voir [Rigging](Rigging#technomanciens-riggers)) |
+| Sourcier | toutes | — | moitié du grade de submersion (arrondi à l'inférieur) en formes complexes maintenues sans pénalité |
+| Technochaman | — (technodrain −2 pour compiler et décompiler) | — | — (sprites de forme majeure : voir les limites) |
+| Morphinae | un serveur ou une CI | Erreur, Généraliste | un point de bruit ignoré par grade de submersion |
+| Apophénien | un appareil | Donnée, Généraliste | — (voir les limites) |
+| Érisien | un persona | Cracker, Généraliste | moitié du grade de submersion (arrondi au supérieur) ajoutée au Firewall du persona incarné |
+
+Le technodrain réduit se voit sur la fiche de la forme complexe et dans la fenêtre de jet (ligne « Flux ») ; il ne descend jamais sous 2 _(Livre de base p. 254)_. Les +2 dés apparaissent dans la fenêtre de compilation dès que le type de sprite est choisi, et dans celle de décompilation quand le sprite visé est du bon type. Le bruit ignoré par les Morphinae s'ajoute à la ligne Réduction de bruit de la fenêtre de jet. Le grade de submersion est celui de l'onglet Matrice.
+
+### Limites connues
+
+- Les formes complexes propres à chaque flux (Overdrive, Blocage/Verrouillage, Hypertissage, Sprite de compagnie, Heuristique forcée, Nexus de causalité, Pic de dissonance) sont des objets de compendium, pas du code : le système ne réserve pas leur achat au bon flux.
+- Le livre donne en exemple un technodrain de 1 (Blocage/Verrouillage tissé au niveau 6 par un Machiniste) : le système garde le plancher de 2 du livre de base.
+- Morphinae : le livre réduit le technodrain des formes qui « affectent les attributs des serveurs ou des CI » ; le système se fie à la cible de la forme (serveur, CI).
+- Apophénien : le démon ajoute à l'attribut Corruption, que le système ne connaît pas. À noter sur la fiche.
+- Technochaman : les sprites de forme majeure (technodrain doublé, pouvoir qui consomme toutes les tâches) ne sont pas automatisés ; le MJ double le technodrain à la main.
+- Cyberadepte : seuls les implants de type Cyberware comptent (pas le nanocyber).
+- Hypertissage (Sourcier) se résout à la main : un seul jet pour plusieurs formes.
+
 ## Voir aussi
 
 - [Configuration de scène](Configuration-de-scene) — bruit matriciel

@@ -6,7 +6,9 @@ Ce que le système automatise pour les drones et les véhicules.
 
 _Livre de base p. 201, 239-240, 267-268, 272, et son errata ; Rigger 5.0 p. 173._
 
-**Interface de rigging.** Tout drone en est équipé d'office : sur sa fiche, la case **Module de rigging** est cochée et grisée, et le mode **Rigging** (la plongée) est toujours proposé dès qu'un rigger contrôle le drone. La case ne compte que pour les véhicules, qui ne proposent la plongée que si elle est cochée.
+**Interface de rigging.** Tout drone en est équipé d'office : sur sa fiche, la case **Module de rigging** est cochée et grisée. La case ne compte que pour les véhicules, qui ne proposent la plongée que si elle est cochée.
+
+**Câblage de contrôle.** Plonger demande un câblage de contrôle de véhicules _(Livre de base p. 243, 267)_ : le mode **Rigging** n'est proposé que si le personnage qui contrôle le drone en a un, ou l'écho **Possession de la machine** qui en tient lieu (voir [Technomanciens riggers](#technomanciens-riggers)). Sans câblage, il pilote à distance. Un véhicule déjà en mode Rigging garde ce mode sur sa fiche.
 
 **En plongée** (le rigger est en RV), avec un câblage de contrôle de véhicules d'indice N :
 - test de véhicule et éperonnage : limite = Maniabilité + 2 (RV) + N ; réserve + N ; +1 dé en hot sim ;
@@ -69,6 +71,23 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 - ⚠️ **Mise à jour** : jusqu'ici, la console partageait tous ses autosofts actifs. Il faut désormais **cocher le partage** des autosofts voulus, et **cocher « Asservi »** sur les drones.
 - En autopilote, le test de véhicule et la défense du drone n'intègrent un autosoft (Manœuvre, Évasion) que si l'objet porte un effet qui le fait : c'est le cas des autosofts du Mégapack, sauf Évasion.
 - Le partage et la réduction de bruit sont lus sur la copie du rigger que porte le drone, mise à jour à chaque modification du rigger.
+
+## Technomanciens riggers
+
+_Livre de base p. 261 ; Data Trails p. 63 ; Kill Code p. 100-101._
+
+**Possession de la machine.** Un technomancien qui a cet écho a le bénéfice d'un câblage de contrôle d'indice 1, sans implant ; pris deux ou trois fois (ou avec un rang de 2 ou 3), d'indice 2 ou 3. Il plonge donc dans ses drones, avec les bonus du câblage décrits plus haut. S'il a aussi un vrai câblage, le plus haut des deux compte.
+
+**IRHM** (Interface de résonance homme-machine). Avec cet écho, le technomancien plonge aussi dans un véhicule qui n'a pas de module d'interface pour rigging ; il lui faut toujours Possession de la machine (ou un câblage).
+
+Les deux échos sont reconnus à leur nom (« Possession de la machine » ou « Machine Mind », « IRHM »), ou à un effet système de la catégorie Cas spécial.
+
+**Machiniste.** Le persona incarné d'un technomancien qui suit le flux Machiniste **sert de console de rigger** : il prend jusqu'à Résonance × 3 esclaves, sa **Réduction de bruit est égale à sa Volonté** et son **Partage à son Charisme**. Ces deux indices s'affichent dans l'onglet Matrice et ne se règlent pas au clic. Les autosofts du technomancien se partagent comme ceux d'une console (icône de partage, drones asservis en autopilote). Le livre dit que ces autosofts viennent de l'écho [Programme] de résonance : le système ne le vérifie pas. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils#flux-des-technomanciens).
+
+### Limites connues
+
+- Le persona d'un Machiniste ne peut ni créer ni rejoindre un WAN _(Kill Code p. 101)_ : le système n'en propose à aucun persona incarné, il n'y a donc rien à interdire.
+- Un autosoft ajouté au technomancien n'arrive sur le drone qu'à la prochaine mise à jour de la copie qu'il porte ; choisir de nouveau le contrôleur sur la fiche du drone la force.
 
 ## Réparer
 
