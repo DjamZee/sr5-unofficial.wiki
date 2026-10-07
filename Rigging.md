@@ -106,6 +106,23 @@ Les défenses et les résistances du drone ne subissent pas ce bruit, ni un dron
 - Lancé depuis la fiche du drone du monde (et non depuis celle de son jeton), le système mesure depuis le jeton de ce drone que l'on a sélectionné ; sans jeton sélectionné, rien n'est compté.
 - Le contrôleur est celui choisi sur la fiche du drone, ou à défaut le rigger qui l'a déployé.
 
+## Guerre électronique
+
+_(Après la djamz.12.)_ Les actions de guerre électronique de Rigger 5.0 (réglage « Actions de Rigger 5.0 ») appliquent maintenant leurs effets _(Rigger 5.0 p. 34-35, Livre de base p. 269-271)_. La **réduction de bruit de la console de rigger** s'ajoute bien à la réserve de ces cinq actions (elle n'y entrait pas) ; ce que la Suppression du bruit ajoute pour le tour n'y entre pas.
+
+- **Cibler un appareil.** Défense perdue, la carte de défense propose **Cibler l'appareil : +N** (N = succès excédentaires), cliqué par qui joue la cible (en général le MJ). Jusqu'à la fin du tour de combat, un **drone asservi au rigger**, ou un tireur dont l'arme à smartlink est dans le PAN du rigger, voit dans sa fenêtre d'attaque contre cette cible une case cochée **Appareil ciblé par …** qui ajoute N dés.
+- **Suppression du bruit.** Test simple, sans défense : la carte propose **Réduire le bruit de N** (N = succès). La réduction de bruit du rigger augmente de N jusqu'à la fin du tour, en plus de celle de sa console ; elle compte dans la fenêtre des actions matricielles et dans le bruit entre le rigger et ses drones. Le jet ne demande plus de marks sur un jeton ciblé (pas plus que Détecter le ciblage) : il porte sur sa propre console.
+- **Rompre le ciblage.** Défense perdue, le joueur ou la joueuse qui a lancé l'action clique **Réduire le verrouillage de N** : le verrouillage par senseurs que ce drone tenait sur son personnage baisse de N, et disparaît à 0.
+- **Embrouiller l'autopilote.** Défense perdue, la carte propose **Test d'Autopilote × 2 (seuil)** : le drone lance son test « Autopilote face à l'imprévu » avec pour seuil la moitié des succès excédentaires, arrondie au supérieur. La carte dit si l'autopilote garde la tête froide ou s'il est embrouillé (il continue ce qu'il faisait, ou s'arrête et attend des ordres) ; au MJ d'en jouer la suite.
+
+Un même rigger qui relance Cibler un appareil ou la Suppression du bruit remplace son effet au lieu de l'empiler.
+
+### Limites connues
+
+- « Jusqu'à la fin du tour » se compte au passage au tour de combat suivant, comme les autres effets d'un tour : un personnage **hors du combat** garde l'effet jusqu'à ce qu'on le retire de sa fiche.
+- Cibler un appareil vise l'acteur qui porte l'appareil : le bonus vaut pour toute attaque asservie contre ce personnage, quel que soit l'appareil choisi.
+- La conduite d'un autopilote embrouillé n'est pas automatisée.
+
 ## Technomanciens riggers
 
 _Livre de base p. 261 ; Data Trails p. 63 ; Kill Code p. 100-101._
