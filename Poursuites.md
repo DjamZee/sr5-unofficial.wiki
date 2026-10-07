@@ -46,6 +46,10 @@ Sous chaque véhicule, la ligne **Action de poursuite** : choisir l'action, le v
 
 Chaque résultat va aussi dans le journal de la fenêtre.
 
+**Ce qui coûte une action** _(Livre de base p. 205, arbitrage de DjamZ)_ : l'action que l'on lance (Contrôler un véhicule, une action de poursuite, une cascade choisie) compte son action complexe. **S'opposer** à l'action d'un autre et les **tests de suite** (suivre une cascade, éviter l'accident, rester à Extrême, suivre sur le nouveau terrain…) sont gratuits, comme une défense : ni action ni initiative, même quand le véhicule n'a plus d'action ce tour.
+
+**Les dommages** : quand une action en inflige (Percuter, Collision, Comme un chef raté), la carte du MJ porte un bouton **Appliquer les dommages** par véhicule touché, que voient son propriétaire et le MJ. Il ouvre la résistance habituelle du véhicule : Structure + Blindage, PA −6 _(Livre de base p. 204-205)_ ; le bouton disparaît une fois la résistance jetée, et la carte de résistance applique les dommages comme d'habitude. Pour un **accident** (cascade ratée, test d'accident raté), le MJ clique **Accident : …, fixer les dommages** : le livre lit la VD sur la table des collisions avec la Vitesse du véhicule et la Structure de ce qu'il percute, que le système ne connaît pas ; une valeur est proposée (un choc latéral contre un obstacle aussi solide que le véhicule), modifiable. Une nouvelle carte donne alors un bouton au véhicule et à chacun de ceux qui sont à bord (pilote à la main, passagers embarqués) : Constitution + Armure − PA 6 pour une personne, des dommages étourdissants si la VD est sous son Armure _(p. 202)_.
+
 ### Livre de base (réglage décoché)
 
 | Action | Test | Seuil | Effet |
@@ -71,7 +75,7 @@ Le seuil part du **terrain** (celui du tour pour ce véhicule, voir Semer le cha
 | Semer le chaos _(p. 179)_ | terrain | terrain +1 pour les poursuivants à moins de 100 m (portée Moyenne ou plus près) jusqu'à la fin du tour ; une fois par tour |
 | Ouvrir la voie _(terrestre, Vitesse optimale 4, p. 180-181)_ | terrain + écart | terrain −1 par succès excédentaire jusqu'à la fin du tour pour les véhicules du même camp à moins de 100 m ; la carte donne les dommages de l'initiateur |
 | Drifter _(terrestre, Vitesse optimale 2, p. 180)_ | terrain + écart | +1 dé à Rattraper ce tour |
-| Feuille morte _(aéronef, Vitesse optimale 2, p. 181)_ | terrain + écart | réussi : Vitesse 0, l'aéronef quitte la poursuite ; complication : hors de contrôle et test seuil Maniabilité, chaque succès manquant ôte 1 en Maniabilité |
+| Feuille morte _(aéronef, Vitesse optimale 2, p. 181)_ | terrain + écart | réussi : chaque succès excédentaire l'éloigne d'une portée de chacun de ses poursuivants, puis Vitesse 0 et l'aéronef quitte la poursuite ; complication : hors de contrôle et test seuil Maniabilité, chaque succès manquant ôte 1 en Maniabilité |
 | Rafaler _(aéronef, Courte ou Moyenne, p. 181)_ | terrain + écart | la carte donne le bonus aux tirs ; plus de Rattraper ce tour |
 
 Les autres actions de Rigger 5.0 ont leur jet préréglé et leur résultat sur la carte, sans rien changer à la poursuite : Manœuvre d'Ivan le Fou, Prendre en filature (seuil terrain + distance), Mitrailler en passant, Embarquer à l'arrache, Collision (dommages selon l'angle choisi au lancer), Sortie contrôlée, Contrôle de l'essaim.
@@ -99,8 +103,9 @@ Au lancer, la fenêtre demande l'**avantage** que donnera la cascade si l'action
 |---|---|
 | Succès en plus au changement de portée (Rattraper / Prendre de l'avance, Demi-tour rapide, Passer dans les six) | ajoutés aux succès nets ; ils peuvent dépasser l'Accélération, jamais son double |
 | Maniabilité + niveau ce tour | ajoutée à la limite des tests de poursuite du véhicule jusqu'à la fin du tour, jamais au-delà du double de sa Maniabilité |
-| Ralentir le véhicule visé | sa Vitesse actuelle baisse du niveau, ou sa Maniabilité jusqu'à la fin du tour (au choix) |
-| Dés pour encaisser les dommages, succès pour éviter une attaque, dés à un test social, cascade folle | donnés sur la carte (au plus +4 dés) ; le MJ les applique |
+| Ralentir le véhicule visé | sa Vitesse actuelle ou sa Maniabilité (au choix) baisse du niveau jusqu'à la fin du tour ; la Vitesse revient au tour suivant, sans dépasser l'attribut |
+| Cascade folle | elle exige un point de Chance du pilote : la fenêtre demande confirmation et le débite au lancer, et le test repousse ses limites (les dés de Chance habituels) sans qu'on en dépense un autre ; réussie, son effet est celui que le MJ accorde |
+| Dés pour encaisser les dommages, succès pour éviter une attaque, dés à un test social | donnés sur la carte (au plus +4 dés) ; le MJ les applique |
 
 **Cascade ratée**, seule ou intégrée : la carte du MJ porte un test **éviter l'accident après la cascade**, avec **−niveau en dés**, seuil = terrain ; raté, le véhicule est hors de contrôle et la carte annonce l'accident. Le livre dit « un modificateur égal au niveau de la cascade » sans en donner le signe ni le seuil : _arbitrage de DjamZ (08/10)_.
 
@@ -114,7 +119,7 @@ Le point de Chance est celui du **pilote** (le personnage qui contrôle le véhi
 | **Tiens bon, bébé** _(R5 p. 178)_ | rigger plongé, moniteur de condition du véhicule plein | le véhicule ne quitte pas la poursuite à la fin de ce tour ; à refaire chaque tour ; ses malus de dommages restent |
 | **Comme une feuille au vent** _(R5 p. 181)_ | pilote d'un aéronef détruit ou à Vitesse 0, pas l'autopilote | test (terrain + malus de dommages) ; chaque succès excédentaire réduit d'autant le malus de dommages du test Contrôler un véhicule qui amortit l'atterrissage (donné sur la carte) |
 
-**La Chance sur les tests de véhicule** : la boîte de jet d'un test de véhicule propose désormais la Chance du pilote (repousser les limites, puis seconde chance sur la carte), à la main, à distance ou en plongée, jamais en autopilote _(arbitrage de DjamZ, 08/10)_. C'est aussi par là que la cascade folle reçoit ses dés de Chance.
+**La Chance sur les tests de véhicule** : la boîte de jet d'un test de véhicule propose désormais la Chance du pilote (repousser les limites, puis seconde chance sur la carte), à la main, à distance ou en plongée, jamais en autopilote _(arbitrage de DjamZ, 08/10)_. La cascade folle, elle, paie son point au lancer et son test repousse les limites de lui-même _(Rigger 5.0 p. 182)_.
 
 ### Qualités
 
@@ -146,8 +151,8 @@ La Vitesse actuelle choisie dans la fenêtre est celle du véhicule : quand sa f
 
 - Les actions des passagers (Éjection, Aborder) ne sont pas proposées.
 - Une cascade de Rigger 5.0 n'est proposée que dans les actions de la fenêtre : une cascade jointe à une attaque de mêlée ou à un tir _(exemple p. 185)_ se règle à la main.
-- Les tests de suite (suivre la cascade, éviter l'accident…) passent par le test de véhicule de la fiche, qui compte une action complexe : le MJ la rend si le test ne doit pas en coûter.
-- Les **dommages** des actions (Percuter, Collision, Comme un chef raté, Ouvrir la voie, accident) sont donnés sur la carte : le MJ les applique avec les outils habituels.
+- Les dommages d'**Ouvrir la voie** sont donnés sur la carte, sans bouton : le MJ les applique avec les outils habituels.
+- Le test de pilotage après une collision hors de la fenêtre de poursuite (seuils 2 et 3, _Livre de base p. 204_) compte encore son action complexe.
 - Les effets sur la **perception** (Ivan le Fou, filature) et sur les **tirs** (Mitrailler en passant, Rafaler, Contrôle de l'essaim) sont donnés sur la carte, pas appliqués aux jets suivants.
 - Les portées se tiennent paire par paire ; le regroupement de véhicules sous un leader _(Livre de base p. 204)_ n'est pas proposé.
 - La position des jetons sur la scène n'est pas lue : la portée est celle que tient le MJ.
