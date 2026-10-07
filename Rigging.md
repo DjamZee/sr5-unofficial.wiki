@@ -2,6 +2,30 @@
 
 Ce que le système automatise pour les drones et les véhicules.
 
+## Console de rigger et autosofts
+
+_Livre de base p. 269-272 ; Rigger 5.0 p. 131._
+
+**Réduction de bruit et Partage.** Sur la fiche du rigger, onglet Matrice, une console de rigger (CCR) équipée affiche ses deux indices, réglés au clic ; leur total ne dépasse jamais l'Indice d'appareil. Avec un commlink ou un cyberdeck équipé à la place, ni l'un ni l'autre ne compte plus.
+
+**Choisir ce que la console partage.** Dans la liste des programmes du rigger, chaque autosoft porte une icône de partage. Le joueur ou la joueuse coche ceux que la console partage, **autant que l'indice de Partage** : au-delà, le système refuse et le dit. Seuls les autosofts partagés **et actifs** arrivent sur les drones.
+
+**Quels drones en profitent.** Un drone reçoit les autosofts partagés s'il est **en autopilote**, **asservi** (case « Asservi » de son mode de contrôle) et contrôlé par un personnage dont la console est équipée. Un autosoft [Modèle] ne sert qu'au drone de ce modèle.
+
+**Un drone qui fait tourner ses propres autosofts n'utilise aucun de ceux de la console**, y compris l'Acquisition de ses armes. Sur la fiche du drone, chaque autosoft de la console est marqué : utilisé (icône pleine), partagé mais écarté (croix : le drone a le sien, n'est pas en autopilote ou n'est pas asservi), ou non partagé.
+
+**Plafond de l'Autopilote.** Un autosoft installé sur le drone tourne au plus à l'indice de son Autopilote (un Acuité 6 sur un Autopilote 3 compte 3, signalé sur la fiche). Partagé par la console, un autosoft garde son indice.
+
+**Changer d'autosoft** : en combat, charger un autosoft (sur la console ou sur le drone), ou n'importe quel programme sur un drone, coûte une **action complexe**. Le décharger reste gratuit.
+
+**Autopilote face à l'imprévu.** Sur la fiche d'un drone en autopilote, onglet Combat, bloc Actions de véhicule : la ligne **Autopilote face à l'imprévu** lance l'Indice d'appareil × 2. Le MJ compare les succès au seuil qu'il juge selon la confusion de la situation ; en cas d'échec, le drone continue ce qu'il faisait ou s'arrête et attend des instructions.
+
+### Limites connues
+
+- ⚠️ **Mise à jour** : jusqu'ici, la console partageait tous ses autosofts actifs. Il faut désormais **cocher le partage** des autosofts voulus, et **cocher « Asservi »** sur les drones.
+- En autopilote, le test de véhicule et la défense du drone n'intègrent un autosoft (Manœuvre, Évasion) que si l'objet porte un effet qui le fait : c'est le cas des autosofts du Mégapack, sauf Évasion.
+- Le partage et la réduction de bruit sont lus sur la copie du rigger que porte le drone, mise à jour à chaque modification du rigger.
+
 ## Réparer
 
 _Rigger 5.0 p. 33-34 et p. 167 ; Livre de base p. 146-148._
