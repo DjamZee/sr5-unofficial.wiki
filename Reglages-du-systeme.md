@@ -8,14 +8,15 @@ Dans **Réglages → Configurer les réglages → Shadowrun 5**, il ne reste plu
 
 | Onglet | Ce qu'on y trouve |
 |---|---|
-| **Combat** | décompte des actions, rechargement, attaques ciblées, lutte, course, environnement en mêlée |
+| **Verrous de règles** | le bouton **Régler les verrous** (MJ seul) : quelles règles du livre le système fait respecter en refusant une action — voir [Verrous de règles](#verrous-de-règles-monde) |
+| **Combat** | rechargement, attaques ciblées, lutte, course, environnement en mêlée |
 | **Magie** | réactifs, Drain des sorts innés, masque du mentor, laisse des esprits, homoncule |
 | **Matrice** | Grilles, Kill Code, IA hors appareil, IND et sans-fil |
 | **Rigging** | actions matricielles de Rigger 5, compétence Vol |
 | **Couronne du PAN** | visibilité et plafond d'ambiance (MJ), ouverture, touche de la vue RA et ambiance (chacun pour soi) — voir [Couronne du PAN](Couronne-du-PAN) |
 | **Perception et vision** | yeux cybernétiques, portées de vision, teinte verte |
 | **Corps, santé et augmentations** | plafond des augmentations, failles d'Essence, lots, Balles et Pansements, maladies, sevrage, mois lunaire des infectés |
-| **Objets et stockage** | kit de serrurerie, vol à la tire, dépouille, garages |
+| **Objets et stockage** | vol à la tire, dépouille |
 | **Boutique** | le bouton **Configurer la boutique** (rayons et acheteurs), puis l'achat, la création, la livraison et la revente |
 | **Calendrier** | année de départ, temps du combat, échéances montrées aux joueurs et aux joueuses |
 | **Outils du MJ** | registre des factions, réparation de la Négociation, compendiums de référence, effets des objets écrits par le MJ seul |
@@ -28,6 +29,22 @@ Ce qui change, et ce qui ne change pas :
 - Une petite étiquette signale ce qui s'écarte du livre de base : **option du livre** (une règle optionnelle imprimée, en bleu) ou **règle maison** (une règle qu'aucun livre ne donne, en rouge). Le champ de recherche en haut à gauche les trouve : tapez « maison » ou « option du livre » pour les voir toutes, onglet par onglet.
 - **Le joueur ou la joueuse** qui ouvre la fenêtre n'y voit que ses propres réglages (couronne du PAN, interface) : les réglages de monde et les sous-menus du MJ n'apparaissent pas.
 - **Enregistrer** et **Réinitialiser** fonctionnent comme dans la fenêtre de Foundry, rechargement proposé compris.
+
+## Verrous de règles (monde)
+
+> **À partir de la djamz.13.** Premier pas de l'« automatisation légère » : la fenêtre et ses cases existent. Aujourd'hui, seules agissent la case Actions et initiative (comme l'ancien « Bloquer une action qu'on n'a plus ») et les deux cases garages et kit de serrurerie ; les autres refus du système viendront s'y brancher famille par famille dans les versions suivantes.
+
+À plusieurs endroits, le système **refuse une action** au nom d'une règle du livre : plus d'action dans la passe, cible hors de portée, munitions insuffisantes, esprit déjà lié, marks manquantes… Une table qui joue plus librement peut lever ces refus, **famille par famille**, sans rien perdre des calculs.
+
+Onglet **Verrous de règles**, bouton **Régler les verrous** (réservé au MJ : le joueur ou la joueuse ne voit pas cet onglet).
+
+- **Préréglage** : **Livre** (tout coché), **Léger** (tout décoché) ou **Personnalisé**. Choisir Livre ou Léger coche ou décoche toutes les cases d'un coup ; toucher une case fait passer à Personnalisé.
+- **Une case par famille** : Actions et initiative · Portée et cibles · Munitions et armes · Magie · Matrice · Corps et soins · Objets. La famille Objets porte en plus deux cases qui étaient des réglages à part : **Vérifier le Niveau de vie des garages** _(Run Faster p. 216)_ et **Le crochetage exige un kit de serrurerie** _(Livre de base p. 450)_ ; chacune ne joue que si la case Objets est cochée.
+- **Coché**, le système applique la règle du livre et refuse l'action, avec son message habituel. **Décoché**, il s'écarte du livre : l'action part quand même, les calculs et les compteurs ne changent pas (un malus reste un malus, un chargeur ne passe jamais sous zéro), et **le MJ reçoit un murmure** dans le chat (« Verrou levé (Portée et cibles) — Clo : La cible est trop éloignée. »), une seule fois par personnage, par message et par tour de combat. Le MJ qui agit lui-même reçoit une simple notification.
+- **Ce qui ne se lève jamais** : les registres et les champs réservés au MJ, les cartes à usage unique (on n'encaisse pas deux fois la même attaque), les nuyens, les réactifs et la Chance déjà dépensée, les droits de Foundry, une tradition par personnage, et les issues d'un calcul (hors de la zone d'un sort, seuil non atteint…).
+- **La boutique** garde ses propres règles (acheteurs, plafonds de création, disponibilité) dans l'onglet Boutique.
+
+**À la mise à jour, aucun monde ne change de comportement** : la première fois que le MJ s'y connecte, les cases reprennent les valeurs des trois anciens réglages (**Bloquer une action qu'on n'a plus** → Actions et initiative ; garages et kit de serrurerie → leurs cases de la famille Objets). Ces trois réglages quittent les onglets Combat et Objets et stockage. Comme **Bloquer une action qu'on n'a plus** était décoché par défaut, un monde qui ne l'avait pas touché arrive en **Personnalisé**, la famille Actions décochée : les actions y passent toujours, comme avant. Le préréglage **Livre** les fait respecter.
 
 Le détail de chaque réglage suit, par thème.
 
@@ -63,7 +80,7 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Esprits : attribut de résistance au Drain d'un sort inné** ↻ | Charisme | Les créatures et les esprits résistent au Drain d'un sort inné avec l'Intuition ou le Charisme, à la discrétion du meneur de jeu _(Livre de base p. 403)_. Le système ajoute l'attribut choisi à la Volonté, comme l'attribut de tradition d'un magicien _(Shadow Spells p. 19)_ : c'est une lecture, le livre ne nomme pas la Volonté. Ne vaut que pour les fiches d'esprit. _Depuis la djamz.11._ |
 | **Maladies : tout montrer aux joueurs et aux joueuses** | désactivé | Décoché, le joueur ou la joueuse ne voit rien pendant l'incubation, puis seulement le nom de la maladie et ce que ressent son personnage (le titre du test de résistance ne donne pas la Puissance, _Depuis la djamz.11_). Coché, s'y ajoutent la Puissance et le nombre de tests _(Run Faster p. 111-112)_. Voir [Toxines](Toxines#maladies-pathogènes). _Depuis la djamz.11._ |
 | **Perte d'Essence : durée du mois lunaire (jours)** | 29,5 | Un infecté perd 1 point d'Essence volée par mois lunaire _(Livre de base p. 403)_ ; le livre ne chiffre pas le mois. Voir [Infectés](Infectes). _Depuis la djamz.11._ |
-| **Bloquer une action qu'on n'a plus** | désactivé | Par passe d'initiative, un personnage a une action gratuite, et deux actions simples **ou** une action complexe _(Livre de base p. 164-165)_. Coché, une action qui n'est plus disponible en combat est refusée avec un avertissement, et rien n'est dépensé. Décoché, elle passe quand même : appliquer le décompte reste l'arbitrage du meneur. Coché, il refuse aussi une action simple ou complexe à un score d'initiative de 0 ou moins _(p. 162)_ ; décoché, elle n'est qu'avertie. Voir [Tracker d'initiative](Tracker-d-initiative#les-actions). |
+| **Bloquer une action qu'on n'a plus** | désactivé | _À partir de la djamz.13 : c'est la case **Actions et initiative** de l'onglet [Verrous de règles](#verrous-de-règles-monde)._ Par passe d'initiative, un personnage a une action gratuite, et deux actions simples **ou** une action complexe _(Livre de base p. 164-165)_. Coché, une action qui n'est plus disponible en combat est refusée avec un avertissement, et rien n'est dépensé. Décoché, elle passe quand même : appliquer le décompte reste l'arbitrage du meneur. Coché, il refuse aussi une action simple ou complexe à un score d'initiative de 0 ou moins _(p. 162)_ ; décoché, elle n'est qu'avertie. Voir [Tracker d'initiative](Tracker-d-initiative#les-actions). |
 | **Effets des objets écrits par le MJ seul** | désactivé | Coché, seul le MJ ajoute, modifie ou retire les effets d'un objet (onglet Modificateurs) : le joueur ou la joueuse les voit sans pouvoir les changer, pour que personne ne s'accorde un bonus. Décoché, le ou la propriétaire d'un objet écrit ses effets, comme avant. Coché, le joueur ou la joueuse peut toujours **ajouter** sur sa fiche un objet qui porte des effets (glissé d'un compendium, par exemple), mais le MJ en est averti, comme de toute modification d'effets faite par une personne qui joue _(depuis la djamz.12)_. Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item). _Depuis la djamz.11._ |
 | **IA hors appareil : attribut qui remplace la Logique en défense et en résistance** ↻ | la plus haute des deux | Une IA qui n'habite aucun appareil se défend avec sa seule Volonté ou Intuition _(Data Trails p. 157)_. Le livre ne dit pas laquelle remplace la Logique quand une défense la demande : choisissez **Volonté**, **Intuition** ou **la plus haute des deux**. Les défenses déjà en Volonté ou en Intuition les gardent. Le même attribut sert à résister aux dommages matriciels, que le livre ne chiffre pas dans ce cas, et contre une CI. Voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils). _Depuis la djamz.8._ |
 | **Façonnage de sorts : coût d'une bulle** | 1 | Points de façonnage dépensés pour épargner un personnage (Livre de base p. 329). Le livre ne donne aucune conversion entre une bulle d'un mètre et un nombre de personnages : ce réglage est le taux d'approximation de la table. Voir [Façonnage de sorts](Faconnage-de-sorts). |
@@ -160,9 +177,9 @@ La valeur par défaut, **Automatique**, lit **d'abord le Mégapack**, puis, en s
 
 | Réglage | Défaut | Rôle |
 |---|---|---|
-| **Vérifier le Niveau de vie des garages** | activé | Un garage est un Atout de style de vie avec un niveau minimum selon le véhicule _(Run Faster, p. 216)_. Décochez si votre table ne suit pas les styles de vie. |
+| **Vérifier le Niveau de vie des garages** | activé | _À partir de la djamz.13 : case de la famille Objets, onglet [Verrous de règles](#verrous-de-règles-monde)._ Un garage est un Atout de style de vie avec un niveau minimum selon le véhicule _(Run Faster, p. 216)_. Décochez si votre table ne suit pas les styles de vie. |
 | **Laisser une dépouille à la mort** | désactivé | À la mort d'un personnage, un sac apparaît sur son corps avec une partie de ce qu'il portait. |
-| **Le crochetage exige un kit de serrurerie** | activé | Sans kit de serrurerie ni autocrocheteur dans l'inventaire, pas de crochetage _(Livre de base, p. 450)_. Voir [Verrou des contenants](Verrou-des-contenants). |
+| **Le crochetage exige un kit de serrurerie** | activé | _À partir de la djamz.13 : case de la famille Objets, onglet [Verrous de règles](#verrous-de-règles-monde)._ Sans kit de serrurerie ni autocrocheteur dans l'inventaire, pas de crochetage _(Livre de base, p. 450)_. Voir [Verrou des contenants](Verrou-des-contenants). |
 | **Part du matériel laissée (%)** | 50 | Chance, pour chaque objet porté, de finir dans la dépouille. |
 
 > La dépouille est un **confort de table** : aucune règle de _Shadowrun 5_ ne la prévoit. D'où le réglage éteint par défaut. Le matériel tombé quitte le corps, donc annuler une mort demande de ramasser le sac.
