@@ -4,13 +4,19 @@
 
 ### Le système n'apparaît pas dans la liste d'installation
 
-Installez-le par son manifeste :
+La liste de Foundry ne propose que le système officiel. L'alpha du fork s'installe par son manifeste, **par version** (remplacez N par le numéro de la version, par exemple 12) :
 
 ```
-https://github.com/shadowfoundry/sr5/releases/latest/download/system.json
+https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.N/system.json
 ```
 
-Voir [Installation et mise à jour](Installation-et-mise-a-jour).
+Le lien en `releases/latest/download/…` ne marche pas pour le fork (ses publications sont des préversions) ; celui de shadowfoundry mène à la version 12.0.5, faite pour Foundry v12. Voir [Installation et mise à jour](Installation-et-mise-a-jour#quelle-version-installer-).
+
+---
+
+### Foundry ne me propose pas la nouvelle version
+
+C'est normal avec l'alpha du fork : le manifeste de chaque préversion renvoie à cette même version, donc Foundry ne voit jamais de mise à jour. Sauvegardez le monde, puis installez la nouvelle version par son propre lien de manifeste. Voir [Mettre à jour](Installation-et-mise-a-jour#mettre-à-jour).
 
 ---
 
