@@ -12,7 +12,7 @@ Dans **Réglages → Configurer les réglages → Shadowrun 5**, il ne reste plu
 | **Combat** | rechargement, attaques ciblées, lutte, course, environnement en mêlée |
 | **Magie** | réactifs, Drain des sorts innés, masque du mentor, laisse des esprits, homoncule |
 | **Matrice** | Grilles, Kill Code, IA hors appareil, IND et sans-fil |
-| **Rigging** | actions matricielles de Rigger 5, compétence Vol |
+| **Rigging** | actions matricielles de Rigger 5, conduite avancée de Rigger 5.0, compétence Vol |
 | **Couronne du PAN** | visibilité et plafond d'ambiance (MJ), ouverture, touche de la vue RA et ambiance (chacun pour soi) — voir [Couronne du PAN](Couronne-du-PAN) |
 | **Perception et vision** | yeux cybernétiques, portées de vision, teinte verte |
 | **Corps, santé et augmentations** | plafond des augmentations, failles d'Essence, lots, Balles et Pansements, maladies, sevrage, mois lunaire des infectés |
@@ -74,6 +74,7 @@ Ce sont les interrupteurs qui décident quelles règles le système applique. Il
 | **Utiliser les règles de Kill Code** ↻ | désactivé | Ajoute les règles matricielles de _Kill Code_. |
 | **Utiliser le système de lutte** ↻ | désactivé | Saisie, immobilisation, évasion et renversement de situation _(Livre de base p. 195-196, Run & Gun p. 126 et 133-138)_ : statuts liés sur les jetons, prise et seuils calculés, position avantageuse et malus appliqués. Décoché, rien ne change. Voir [Lutte](Lutte). _Depuis la djamz.10._ |
 | **Utiliser les actions matricielles de Rigger 5** ↻ | désactivé | Ajoute les actions matricielles propres au rigging. |
+| **Règles de conduite avancées (Rigger 5.0)** | désactivé | Option écrite dans le livre _(Rigger 5.0 p. 175-185)_ : la poursuite suit Rigger 5.0 (Vitesse actuelle bornée par l'Accélération, portée Contact, terrain en six crans). Décoché, la course-poursuite du livre de base _(p. 204-205)_. Voir [Poursuites](Poursuites). _Après la djamz.12._ |
 | **Compétence Vol pour les personnages** ↻ | désactivé | Ajoute la compétence _Vol_ aux fiches de PJ, dans le groupe Athlétisme. Utile pour une table avec des métatypes ailés. |
 | **Masquer le jet sur les tables aléatoires** ↻ | désactivé | Retire le dé et la face obtenue des cartes de tirage : il ne reste que le résultat. Le tirage a toujours lieu, et aucune table n'est modifiée. |
 | **Mêlée : ignorer l'environnement s'il est égal pour les deux** | désactivé | Option du meneur écrite dans le livre _(Livre de base p. 188)_ : quand l'attaquant et le défenseur subissent le même malus de lumière et de visibilité, chacun calculé avec sa propre vision, il est ignoré des deux côtés. Décoché, il s'applique à tout le monde. Voir [Portées, couvert et environnement](Portees-couvert-environnement#modificateurs-environnementaux). |
