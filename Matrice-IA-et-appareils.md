@@ -83,6 +83,10 @@ Les attributs fixés par le type ne s'échangent pas. Ceux « au choix du MJ » 
 
 Limite connue : le transfert de points du serveur renégat ne se saisit pas sur la fiche (un arrangement déjà enregistré qui le respecte est gardé).
 
+### Les CI d'un serveur
+
+_(Après la djamz.12.)_ Une CI rattachée à un serveur sur sa fiche prend l'**Attaque**, la **Corruption**, le **Traitement de données** et le **Firewall** de ce serveur _(Livre de base p. 249 : « Les CI utilisent les attributs matriciels de leur serveur »)_. Sa limite d'attaque et ses dommages suivent donc l'Attaque du serveur, et la bulle de chaque attribut porte une ligne « Attribut du serveur … ». Quand le serveur change (indice, type, arrangement), ses CI suivent. Une CI sans serveur garde ses propres attributs, comme avant. L'indice de la CI, qui donne sa réserve d'attaque (indice × 2), reste celui de sa fiche : le MJ lui donne l'indice du serveur.
+
 Dans le Mégapack, les 18 modèles par type (indices 3, 6, 9) et le serveur du Grid Guide portent leur type.
 
 ### Actions de propriétaire

@@ -218,3 +218,4 @@ _(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
 - Le bouton « Poser une mark » d'une défense perdue reste chez le MJ (ou le propriétaire de la cible), comme pour un jet lancé depuis la fiche.
 - Un appareil de décor dont le nom ne dit pas ce qu'il est prend l'icône « autre appareil » ; la fiche d'un acteur Appareil n'a pas encore de champ **Icône du PAN**. L'icône « fichier » est celle des [fichiers](Fichiers), dessinés dans la couronne de leur porteur.
 - Dans une couronne très chargée (au-delà de six esclaves), quelques traits du maître vers le second anneau passent au bord du disque d'une icône du premier : les traits sont droits.
+- Les actions matricielles du menu, et la guerre électronique de Rigger 5.0 (dont **Cibler un appareil**), ne regardent pas le sans-fil de la cible : elles sont proposées aussi sur un appareil hors ligne ou sur le persona d'un technomancien. C'est au MJ de refuser celles que le livre ne permet pas.
