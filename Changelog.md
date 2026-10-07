@@ -64,6 +64,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ### Corrections
 
+- **Atelier, pose du MJ sur l'objet véhicule** — une modification posée directement par le MJ sur un véhicule non déployé n'était pas comptée dans la jauge de sa catégorie (elle affichait 0 emplacement). Elle compte maintenant ses emplacements. Mesuré en jeu : Blindage (standard) posé sur un Doberman non déployé, jauge Blindage 2 / 4. Voir [Rigging](Rigging#latelier).
 - **Rigging, emplacements d'un drone de jeton non lié** — ajouter une modification de trop sur un drone dont le jeton n'est pas lié à son acteur n'était pas refusé (l'agrandir l'était déjà) _(Rigger 5.0 p. 153-154)_. Mesuré par test.
 
 - **Boutique, commande d'un véhicule avec la Relation avec un concessionnaire** — le registre du MJ chiffrait la commande au prix plein, au-dessus de ce que le joueur ou la joueuse avait payé avec la remise de 10 % _(Rigger 5.0 p. 37)_ : la commande n'était jamais inscrite, et son annulation affichait « Absente du registre du MJ ». Le registre applique désormais la remise comme la caisse. Mesuré par test (le cas en jeu passe par le concessionnaire, voir ci-dessus).
