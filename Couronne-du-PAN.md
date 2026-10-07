@@ -130,8 +130,23 @@ Le **commcode** se renseigne sur la fiche d'un commlink, d'un cyberdeck ou d'une
 
 **Pour un module** : le hook `sr5.matrixPerceptionInfo` reçoit `{observer, target, choices, answers}` chez le MJ avant sa fenêtre ; un fournisseur (le futur module Matrice v1) remplit `answers.fileEdited`, `answers.fileBomb`, `answers.fileProtection` ou `answers.silentInHost`. Une réponse fournie n'est plus à taper : pour une carte du MJ, la fenêtre ne s'ouvre alors plus.
 
+## Technomanciens
+
+_(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
+
+**Le persona incarné est géré par le système.** Tout technomancien (Résonance comme attribut spécial) a son objet « Persona incarné » dans l'onglet Matrice : s'il n'en a pas, le MJ connecté le crée de lui-même (à l'ouverture du monde, à la création de l'acteur, ou quand l'attribut spécial passe à Résonance). Il ne se supprime pas, ne change pas de type d'appareil et ne se donne pas à un autre acteur. Son indice est la Résonance, ses attributs viennent des attributs mentaux ; sa fiche ne laisse rien saisir de cela.
+
+- **Maître et antenne** : le maître de sa couronne est son persona incarné, qui a **sa propre antenne** : un technomancien voit donc les couronnes des autres comme un utilisateur de commlink. Le persona n'existe que tant que le personnage est **éveillé** : inconscient (moniteur Étourdissant ou Physique plein, état « inconscient »), il sort de la Matrice et perd son antenne.
+- **Mode silencieux** : comme pour tout persona, par la case de la fiche ou le menu de la couronne, une **action simple**, −2 dés aux actions matricielles _(Livre de base p. 236)_.
+- **PAN** : le persona incarné **n'est pas un appareil** et n'a pas de PAN _(Livre de base p. 253)_. Exception, le trait **Fusion avec la matrice** _(Kill Code p. 107)_ : à 2 karma, le persona peut être **esclave** du PAN d'un deck ou d'un commlink (il est alors proposé dans la fenêtre d'ajout au PAN) ; à 8 karma, il est **maître** d'un PAN de Résonance × 3 appareils ; à 10 karma, les deux. Le système lit le trait sur la fiche par ses **effets système** (cas spécial « persona esclave », « persona maître ») ; sinon, la fiche du persona porte un choix **Fusion avec la matrice** à régler à la main.
+- **Sous couverture** : un technomancien peut se connecter par un **commlink** ou un deck pour cacher ce qu'il est (RV cold sim, _Livre de base p. 253_ ; il ne peut alors plus se servir de son persona, _Data Trails p. 63_). Il suffit d'équiper le commlink sur la fiche. Les autres voient alors **un utilisateur de commlink ordinaire** : le commlink pour maître, son antenne, rien d'autre. Son persona incarné n'est montré, en gris, qu'au joueur ou à la joueuse et au MJ (avec le contour violet). Débranché (aucun appareil équipé), de même.
+- **Sprites** : un sprite compilé (acteur Sprite dont le créateur est le technomancien) est un **persona à part entière**, avec l'icône « sprite », placé là où se tient le technomancien _(Livre de base p. 256 : pister un sprite mène à son propriétaire)_. Les autres le repèrent selon les règles habituelles (moins de 100 m sans mode silencieux), mais **le trait qui le relie au technomancien n'est montré qu'au joueur ou à la joueuse et au MJ**. Son menu propose les actions visant un persona ; son propriétaire peut le passer en silencieux. Sous couverture ou débranché, ses sprites ne se montrent pas non plus aux autres.
+
 ## Limites connues
 
+- Les traits **Fusion avec la matrice** du Mégapack ne portent pas encore les effets système : en attendant, régler le choix sur la fiche du persona.
+- Le flux du **Machiniste** _(Kill Code p. 100-101 : le persona incarné sert de console de rigger)_ n'est pas automatisé.
+- Un sprite dont le jeton n'est pas sur la scène se dessine dans la couronne de son technomancien, mais une action lancée depuis son icône demande son jeton.
 - La couronne d'un jeton n'est visible que si le jeton lui-même l'est (vision des jetons, brouillard).
 - Le nombre d'icônes silencieuses à moins de 100 m se compte sur la scène affichée chez le MJ : si le MJ regarde une autre scène que celle de l'observateur, la réponse est « pas de réponse ».
 - La dernière action matricielle n'est connue que pour les actions lancées depuis cette version, et seulement pour un persona (le maître du PAN ou l'acteur lui-même).
