@@ -61,6 +61,7 @@ Chaque appareil sans fil (arme, armure, implant, équipement, appareil, véhicul
 ## Drones et décor
 
 - **Un drone déployé** n'a pas d'icône en double : la couronne de son rigger trace un trait du maître du PAN jusqu'au **jeton du drone**, où qu'il soit sur la scène. La couronne du drone, elle, montre son propre appareil et un trait qui **remonte vers le jeton de son rigger**. Les traits suivent les deux jetons quand l'un ou l'autre se déplace. Un drone asservi passe en silencieux quand le maître de son rigger l'est _(Kill Code p. 39)_.
+- **Une console de rigger** est le maître des drones cochés « Asservi » sur leur fiche, sans qu'il faille les ajouter à la liste de son PAN _(Livre de base p. 269)_ : le trait part de la console, et ils comptent dans ses places. Voir [Rigging](Rigging#console-de-rigger-et-autosofts).
 - **Un appareil de décor** (porte à maglock, caméra, tourelle…) est un acteur « Appareil » posé sur la carte. Sur sa fiche, le champ **Asservi à** choisit son maître : un **serveur** du monde, ou l'appareil maître (commlink, cyberdeck, console de rigger) d'un personnage. Sa couronne trace alors un trait vers le jeton du maître, et la couronne du maître un trait vers chacun de ses appareils de décor.
 - **Un serveur n'a ni plafond ni distance** : il asservit autant d'appareils qu'il veut _(Livre de base p. 234)_. Un commlink ou un cyberdeck en asservit au plus son indice × 3 _(Livre de base p. 234)_ ; les appareils de décor comptent dans ce total.
 - Le trait vers le maître se montre avec l'appareil d'où il part : une porte en mode silencieux que le joueur ou la joueuse n'a pas repérée ne se trahit pas par son trait.
@@ -127,6 +128,8 @@ Les entrées se rangent en deux colonnes arrondies, une ligne chacune, sans jama
 ### Les actions matricielles (attaquant)
 
 Sur l'appareil d'un autre, le menu liste les actions matricielles qui visent un appareil _(Livre de base p. 238-245)_ : Perception matricielle, Hacker à la volée, Passer en force, Pic de données, Fureter, Imiter un ordre, Contrôler un appareil, Formater un appareil, Rebooter un appareil, Inverser les entrées/sorties, Effacer une mark, et Déni de service _(Kill Code p. 43)_. S'y ajoutent Plonger dans un véhicule interfacé sur un drone ou un véhicule, et, sur le maître du PAN, qui représente le persona _(Livre de base p. 236)_ : Traquer une icône, Planter un programme et Détraquer _(Kill Code p. 43)_.
+
+Quand le monde joue les actions de Rigger 5.0 (réglage « Actions de Rigger 5.0 »), la **guerre électronique** s'y ajoute _(Rigger 5.0 p. 34-35, aucune mark requise)_ : **Cibler un appareil** sur tout appareil ; **Embrouiller l'autopilote** et **Rompre le ciblage** sur un drone, à côté de Plonger, que le drone soit vu dans la couronne de son rigger ou dans la sienne. Leurs effets sont décrits dans [Rigging](Rigging#guerre-électronique).
 
 Une action est **grisée** quand elle ne peut pas partir, et sa raison s'affiche au survol :
 

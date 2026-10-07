@@ -77,6 +77,8 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 
 **Quels drones en profitent.** Un drone reçoit les autosofts partagés s'il est **en autopilote**, **asservi** (case « Asservi » de son mode de contrôle) et contrôlé par un personnage dont la console est équipée. Un autosoft [Modèle] ne sert qu'au drone de ce modèle.
 
+**Dans la couronne du PAN** _(après la djamz.12)_. La console est dessinée en maître des drones cochés « Asservi », même s'ils ne figurent pas dans la liste de son PAN : un trait va de la console à chacun, ils passent en silencieux avec elle et comptent dans ses Indice × 3 places _(Livre de base p. 269)_. Le persona d'un Machiniste fait de même. Avec un commlink ou un cyberdeck, seule la liste du PAN compte.
+
 **Un drone qui fait tourner ses propres autosofts n'utilise aucun de ceux de la console**, y compris l'Acquisition de ses armes. Sur la fiche du drone, chaque autosoft de la console est marqué : utilisé (icône pleine), partagé mais écarté (croix : le drone a le sien, n'est pas en autopilote ou n'est pas asservi), ou non partagé.
 
 **Plafond de l'Autopilote.** Un autosoft installé sur le drone tourne au plus à l'indice de son Autopilote (un Acuité 6 sur un Autopilote 3 compte 3, signalé sur la fiche). Un autopilote remplacé (modification **Remplacement de l'Autopilote**, installée et non d'usine) fait plafond à son nouvel indice _(Rigger 5.0 p. 131)_. Partagé par la console, un autosoft garde son indice.
@@ -117,6 +119,8 @@ _(Après la djamz.12.)_ Les actions de guerre électronique de Rigger 5.0 (régl
 - **Embrouiller l'autopilote.** Défense perdue, la carte propose **Test d'Autopilote × 2 (seuil)** : le drone lance son test « Autopilote face à l'imprévu » avec pour seuil la moitié des succès excédentaires, arrondie au supérieur. La carte dit si l'autopilote garde la tête froide ou s'il est embrouillé (il continue ce qu'il faisait, ou s'arrête et attend des ordres) ; au MJ d'en jouer la suite.
 
 Un même rigger qui relance Cibler un appareil ou la Suppression du bruit remplace son effet au lieu de l'empiler.
+
+**Depuis la couronne du PAN** _(après la djamz.12)_. Cibler un appareil, Embrouiller l'autopilote et Rompre le ciblage se lancent aussi d'un clic sur le drone visé dans la [couronne](Couronne-du-PAN#les-actions-matricielles-attaquant), le drone déjà choisi : il n'y a plus à le cibler sur la scène.
 
 ### Limites connues
 
