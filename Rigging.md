@@ -13,7 +13,8 @@ _Livre de base p. 201, 239-240, 267-268, 272, et son errata ; Rigger 5.0 p. 173.
 - seuil des tests de pilotage réduit de N, sans descendre sous 1 : la fenêtre de jet l'annonce et la carte l'affiche (« Seuil : 1 (3 −2 : Câblage de contrôle de véhicules) ») ;
 - Précision des armes montées + N, et rien d'autre ;
 - Perception : limite Senseurs + N ;
-- discrétion du drone : Discrétion + Intuition du rigger [Maniabilité + N].
+- discrétion du drone : Discrétion + Intuition du rigger [Maniabilité + N] ;
+- les N dés du câblage ne vont qu'aux **tests de pilotage** (test de véhicule, éperonnage), _livre de base p. 200, 268 et 455_ : ni la Perception, ni la discrétion, ni les Armes de véhicule, ni la défense du drone (Réaction + Intuition) ne les reçoivent ; seules leurs limites montent. Le +1 dé du hot sim, lui, vaut pour toutes les actions de véhicule.
 
 **À distance** (commlink ou console comme télécommande) : chaque limite est plafonnée par le Traitement de données de l'appareil qui contrôle : test de véhicule, éperonnage, Précision des armes, Perception et discrétion. La discrétion se lance avec la Discrétion et l'Agilité de la personne qui contrôle, la compétence et l'attribut habituels _(décision de DjamZ)_.
 
@@ -22,7 +23,6 @@ _Livre de base p. 201, 239-240, 267-268, 272, et son errata ; Rigger 5.0 p. 173.
 ### Limites connues
 
 - Le plafond du contrôle à distance porte sur la limite de la fiche : un bonus de limite ajouté à la main dans la fenêtre de jet peut le dépasser.
-- En plongée, le câblage ajoute encore ses dés à la Perception et à la discrétion du drone ; le livre ne les donne qu'aux tests de pilotage. Signalé, pas encore tranché.
 - Un test de véhicule lancé depuis la fiche n'a pas de seuil : la réduction se voit sur les tests qui en ont un (défense contre un éperonnage).
 
 ## Éjection
