@@ -62,10 +62,26 @@ _Rigger 5.0 p. 129, 154-156, 182 ; Livre de base p. 134._
 
 **Description.** Un drone a un onglet **Bio** avec sa description, reprise de l'objet véhicule au déploiement et rendue à l'objet au rappel. Les liens vers un journal ou un objet (@UUID) y sont cliquables, comme dans toute description d'objet.
 
+**Modifications qui ont un effet.** _(Après la djamz.12.)_ Une modification de véhicule a un champ **Effet calculé** (onglet de ses caractéristiques). Laissé vide, le système reconnaît les modifications à leur nom, en français ou en anglais, comme celles du Mégapack. Ce qu'il calcule _(Rigger 5.0 p. 153-173)_ :
+
+- **Remplacement de l'Autopilote / des Senseurs** : l'indice de la modification **remplace** l'Autopilote ou les Senseurs imprimés, au lieu de s'y ajouter ; les autres modifications s'y ajoutent ensuite _(p. 170)_. Un Autopilote 2 avec un Remplacement d'indice 5 vaut 5. D'origine, le remplacement est déjà dans le profil imprimé.
+- **Plafond du Blindage** : les modifications **Blindage (standard ou dissimulé)** ajoutent au plus la Structure du véhicule ; l'excédent est retiré par une ligne visible sur le Blindage _(p. 161)_. Le blindage d'origine ne compte pas.
+- **Emplacements** : une modification installée au-delà des emplacements libres de sa catégorie est **refusée**, avec un message (« il faut 4 emplacement(s) Électromagnétique, il en reste 3 ») ; de même quand on l'active ou qu'on l'agrandit _(p. 153-154)_. Le MJ peut lever ce refus dans les **verrous de règles** (famille Objets). L'équipement d'origine n'est jamais refusé, et un véhicule déjà au-delà de ses emplacements garde ce qu'il a.
+- **Pare-buffle** : les dommages d'un éperonnage montent d'un cran, comme si le véhicule allait une catégorie de vitesse plus vite ; ceux que subit le véhicule qui percute ne changent pas _(p. 164)_.
+- **Système de protection des passagers (SPP)** et **Cocon de rigger** : la fiche du personnage a une résistance **Accident** (Constitution + Armure, PA −6, _Livre de base p. 202_). Au jet, le SPP le plus fort des véhicules qu'il pilote (mode manuel) ou dans lesquels il plonge ajoute son indice, et le cocon du véhicule où il plonge ajoute +6 dés _(p. 157, 162)_.
+- **Senseurs tactiles** : un rigger en plongée gagne +2 dés en Perception (donc au ciblage par senseurs), +1 en Maniabilité, et −2 dés pour résister au biofeedback quand le véhicule est touché _(p. 170)_.
+- **Camouflage de la signature** : son indice est retiré au test de ciblage par senseurs de qui verrouille le véhicule ciblé _(p. 169)_.
+- **Adaptation métahumaine** : un ork ou un elfe aux commandes d'un véhicule non adapté perd 1 dé aux tests de pilotage (test de véhicule, éperonnage, discrétion), un nain ou un troll 2 _(p. 171)_.
+
+Les autres modifications passent par leurs effets (données du Mégapack).
+
 ### Limites connues
 
 - Effacer toute la description sur le drone déployé ne l'efface pas de l'objet véhicule : au rappel, une description vide laisse à l'objet la sienne.
 - Une fiche dont la disposition a été personnalisée ne reçoit pas d'elle-même les nouveaux blocs (Équipement, Armes de mêlée, Bio) : les ajouter depuis la configuration de la fiche.
+- _(Après la djamz.12.)_ Le système ne connaît pas les places assises : un personnage est à bord des véhicules qu'il pilote lui-même ou dans lesquels il plonge, et le cocon est celui du véhicule où il plonge _(arbitrage)_. Un rigger plongé dans un drone depuis le cocon de son fourgon reçoit donc le cocon du drone, s'il en a un : le MJ retire la ligne dans la fenêtre de jet.
+- L'Adaptation métahumaine ne joue qu'en mode manuel (personne n'est assis aux commandes à distance ou en plongée), et toute adaptation installée lève le malus, quel que soit le métatype pour lequel elle a été faite.
+- Le Camouflage de la signature ne joue qu'au ciblage par senseurs (verrouillage) : le repérage par un test de Senseurs ordinaire reste au MJ.
 
 ## Console de rigger et autosofts
 
