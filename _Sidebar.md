@@ -35,6 +35,7 @@
 - [Arts martiaux](Arts-martiaux)
 - [Lutte](Lutte)
 - [Toxines](Toxines)
+- [Concepteur de drogue](Concepteur-de-drogue)
 - [Infectés](Infectes)
 - [Traitement du SFC](Traitement-du-SFC)
 - [Vol à la tire](Vol-a-la-tire)
