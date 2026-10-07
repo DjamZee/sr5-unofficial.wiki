@@ -41,12 +41,30 @@ Le véhicule passe aussitôt en mode **Autonome** et reçoit l'état **Hors de c
 
 Un rigger qui contrôle le drone **à distance** n'est pas éjecté : rien ne se passe pour lui.
 
+**Biofeedback et brick, chez le bon joueur.** La résistance au biofeedback d'un drone touché pendant la plongée (moitié des dommages, _Livre de base p. 268_) s'ouvre chez le joueur ou la joueuse qui possède le rigger, s'il ou elle est connecté(e), et non plus chez le MJ. Quand un joueur ou une joueuse brique l'appareil d'un autre personnage, le navigateur du MJ écrit le brick et envoie le choc d'éjection au joueur ou à la joueuse de la cible : il ne s'ouvre plus chez l'attaquant ou l'attaquante.
+
 ### Limites connues
 
 - Le câble arraché (troisième cas du livre) n'est pas connu du système : le MJ passe le véhicule en mode Autonome et lance lui-même le choc.
 - Une console ou un commlink **détruit** physiquement (et non brické) n'éjecte pas le rigger : le système ne tient pas de dommages physiques sur les appareils.
-- Quand c'est un joueur ou une joueuse qui brique l'appareil d'un autre personnage, la fenêtre du choc d'éjection s'ouvre encore chez l'attaquant ou l'attaquante, comme avant ce lot.
-- La résistance aux dommages de biofeedback du drone touché (moitié des dommages, _p. 268_) s'ouvre encore chez le MJ.
+
+## Équipement d'un véhicule
+
+_Rigger 5.0 p. 129, 154-156, 182 ; Livre de base p. 134._
+
+**Équipement d'origine.** Une modification de véhicule a une case **D'origine** (onglet de ses caractéristiques). Une modification d'origine **occupe ses emplacements** même désactivée, **ne coûte rien** en plus du véhicule, et ses effets sur les **attributs du véhicule** (Maniabilité, Vitesse, Accélération, Structure, Blindage, Autopilote, Senseurs, Places) ne s'appliquent pas : ils sont déjà dans le profil imprimé _(Rigger 5.0 p. 156)_. Ses autres effets s'appliquent : la case de moniteur d'un bras de drone, par exemple. La liste des modifications du drone signale « (D'origine) ». Les copies d'origine du Mégapack sont reconnues d'elles-mêmes.
+
+**Équipement divers.** Un drone ou un véhicule déployé porte de l'**équipement** (brouilleur, scanner, kit, lampe, commlink), qui n'est pas une modification _(Rigger 5.0 p. 154)_ : on le glisse sur la fiche, il apparaît dans l'onglet Modifications. Il repart avec le véhicule au rappel et revient au déploiement suivant.
+
+**Arme de mêlée.** Un drone accepte une arme de mêlée (onglet Combat), et une monture d'arme la propose. **Montée sur une monture**, elle frappe avec la moitié de la Structure comme Force _(Rigger 5.0 p. 182)_ et le contrôleur lance **Armes de véhicule** _(Livre de base p. 134)_. **Hors monture**, elle est tenue par un **bras de drone**, qui frappe avec la Structure comme Force _(Rigger 5.0 p. 129)_, et le contrôleur lance la compétence de l'arme. Dans les deux cas la **Vitesse** du véhicule s'ajoute aux dommages _(p. 182)_. En autopilote : Autopilote + autosoft de l'arme, comme pour une arme à distance.
+
+**Description.** Un drone a un onglet **Bio** avec sa description, reprise de l'objet véhicule au déploiement et rendue à l'objet au rappel. Les liens vers un journal ou un objet (@UUID) y sont cliquables, comme dans toute description d'objet.
+
+### Limites connues
+
+- La Force et l'Agilité d'un bras de drone ne se règlent pas : le bras frappe avec la Structure, même si son nom annonce une autre Force (« Bras de drone (Force 6, Agilité 2) » du Mégapack).
+- Effacer toute la description sur le drone déployé ne l'efface pas de l'objet véhicule : au rappel, une description vide laisse à l'objet la sienne.
+- Une fiche dont la disposition a été personnalisée ne reçoit pas d'elle-même les nouveaux blocs (Équipement, Armes de mêlée, Bio) : les ajouter depuis la configuration de la fiche.
 
 ## Console de rigger et autosofts
 
