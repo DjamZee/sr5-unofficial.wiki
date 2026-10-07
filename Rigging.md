@@ -228,10 +228,23 @@ Une modification au-delà des emplacements de sa catégorie est refusée (voir [
 
 Un monde dont la fiche de drone a une disposition personnalisée ajoute le bloc **Atelier** depuis la configuration de la fiche.
 
+### Le concessionnaire
+
+_(Après la djamz.12.)_ Le bouton en forme de voiture de la barre latérale, à côté de la boutique, ouvre la fenêtre du **concessionnaire** (pour une macro : `game.sr5.dealership.open()`). Elle sert à construire un drone ou un véhicule et à voir son prix avant de l'acheter.
+
+- **À gauche, les modèles** : les véhicules et drones des rayons de la boutique (compendiums et Mégapack, sauf les compendiums que le MJ a exclus). Un champ filtre la liste ; on peut aussi glisser un véhicule depuis un compendium.
+- **Au centre, la configuration** : l'image du véhicule (sinon l'icône drone ou véhicule du système) entre les **six jauges d'emplacements**. Une jauge montre ce qui est posé, puis, hachuré, ce qui reste à installer ; « 2 + 3 / 4 » se lit « 2 posés, 3 à installer, 4 emplacements ». Un dépassement est signalé : l'installation de trop sera refusée _(Rigger 5.0 p. 154)_. Dessous, l'équipement livré avec le véhicule, puis chaque modification ajoutée, avec sa catégorie, ses emplacements et son **prix sur ce véhicule** _(Rigger 5.0 p. 156)_ ; la poubelle la retire.
+- **À droite, les modifications** des rayons, par catégorie, avec leur prix de base (le vrai prix dépend du véhicule et s'affiche une fois la modification ajoutée). Un clic l'ajoute.
+- **Le prix** : véhicule (moins 10 % avec la qualité **Relation avec un concessionnaire** de la bonne catégorie, _Rigger 5.0 p. 37_), modifications, express s'il est ouvert, **total**, **disponibilité du lot** (la plus haute de ses éléments, avec la légalité la plus stricte) et **solde après l'achat** (en rouge s'il ne suffit pas).
+
+**Acheter.** Le bouton passe par la boutique, avec les contrôles d'un achat ordinaire (acheteur autorisé, rayons, mode création, solde) : tout le lot ou rien. Le véhicule arrive dans l'inventaire avec ses modifications **à bord, à installer** ; on les installe selon le livre depuis l'Atelier du véhicule déployé (voir plus haut). Si le lot a une disponibilité et que la livraison est différée _(Livre de base p. 420)_, il part en **une seule commande**, au délai le plus long de ses éléments, et arrive **monté** quand le MJ la livre. Le test de disponibilité et son surcoût restent ceux de la fenêtre de la boutique.
+
+**Le MJ** coche **Équiper (gratuit)** pour équiper n'importe quel acteur sans débit, livré tout de suite. La clé d'une ligne **pose d'office** la modification, sans test ; elle est refusée au-delà des emplacements de sa catégorie, avec le même message que sur un drone (verrou de règle « Objets »).
+
 ### Limites connues
 
 - Les **Points de Modification** des drones (Rigger 5.0 p. 126-128) ne sont pas encore proposés dans l'Atelier.
-- Une modification achetée qui attend son délai de livraison arrive dans l'inventaire du rigger : il la glisse ensuite dans l'Atelier.
+- Une modification achetée depuis l'Atelier qui attend son délai de livraison arrive dans l'inventaire du rigger : il la glisse ensuite dans l'Atelier. (Celles du concessionnaire arrivent à bord avec le véhicule.)
 - Le test de **compétence spéciale** (4) se lance à la main depuis la fiche.
-- Plusieurs modifications du Mégapack n'ont pas encore de catégorie ou de prix : elles se rangent dans « Sans catégorie ».
-- La fenêtre à part du **concessionnaire**, pour construire un véhicule et voir son prix d'un coup d'œil, viendra ensuite.
+- Plusieurs modifications du Mégapack n'ont pas encore de catégorie ou de prix : elles se rangent dans « Sans catégorie », et le concessionnaire ne propose pas celles dont le prix de base est 0.
+- Le concessionnaire vend depuis les rayons de la boutique, pas depuis le comptoir d'un vendeur.
