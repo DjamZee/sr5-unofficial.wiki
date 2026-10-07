@@ -131,6 +131,8 @@ Montée sur une arme équipée, une **Lampe torche (vision nocturne)** remonte l
 
 La **Lampe torche** ordinaire montée sur une arme donne une **lumière partielle** _(Run & Gun, p. 69)_ : un tir fait avec cette arme ne subit jamais pire que la lumière partielle (−1 en obscurité totale), et la vision nocturne la traite comme une pleine lumière.
 
+La lampe est reconnue par son **effet spécial** « Lampe torche » (celui de l'objet du Mégapack), plus par son nom. Au premier chargement du monde, les lampes déjà créées sans cet effet (objets du monde, des personnages et des jetons, compendiums du monde) le reçoivent une fois pour toutes. _(Après la djamz.12.)_
+
 > **Depuis la djamz.8.** Avant cela, le bonus d'une lampe était porté par le personnage et valait pour toutes ses armes et pour sa défense ; et la lampe ordinaire ne faisait rien du tout (−6 dans le noir complet).
 
 ---
