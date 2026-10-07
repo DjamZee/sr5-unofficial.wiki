@@ -160,6 +160,90 @@ autrement, sélectionnez un seul personnage et arbitrez.
 
 ---
 
+## Relancer et partager une carte
+
+_À partir de la djamz.13._
+
+Sous chaque carte de tirage, deux boutons :
+
+- **Relancer** refait le même tirage : la même table, sa formule et son nombre
+  de tirages relus à neuf, dans le même mode que la carte (publique, privée pour
+  le MJ, pour soi seul, ou en aveugle). C'est un **nouveau** tirage, sur une
+  nouvelle carte : la première reste dans le chat.
+- **Partager** rend publique une carte tirée en privé ou en aveugle. C'est le
+  « Révéler à tous » du menu du chat, mis à portée de clic.
+
+Qui les voit :
+
+- **Le MJ**, sur toutes les cartes.
+- **Le joueur ou la joueuse**, sur ses propres tirages seulement. Une carte
+  tirée par le MJ ne se relance que par le MJ, même si la table est visible des
+  joueurs et des joueuses. Un tirage en aveugle n'est pas lisible par la
+  personne qui l'a lancé : elle n'y voit donc aucun bouton, seul le MJ peut le
+  relancer ou le partager.
+- Relancer une table qu'on ne peut plus voir (supprimée, compendium désactivé
+  ou caché) affiche un avertissement et ne tire rien.
+
+Une carte relancée par un joueur ou une joueuse passe, comme toute carte, par la
+relecture du MJ avant que **Donner** ou **Verser** ne remette quoi que ce soit.
+
+---
+
+## Un compendium comme une table
+
+_À partir de la djamz.13._
+
+### Tirer au hasard
+
+Pas besoin de monter une table pour sortir un objet, un acteur ou un journal au
+hasard. **Tirer au hasard** se trouve :
+
+- dans le **menu (clic droit) d'un compendium**, dans la barre latérale ;
+- dans le **menu de la fenêtre** d'un compendium ouvert ;
+- dans le **menu (clic droit) d'un dossier** à l'intérieur d'un compendium : le
+  tirage se fait parmi ce dossier et ses sous-dossiers ;
+- dans le **navigateur de compendiums**, à côté de « Boutique » : le tirage se
+  fait parmi **tout ce que les filtres laissent voir**, toutes pages comprises.
+
+Une fenêtre demande combien de tirages (1 par défaut, 100 au plus). Chaque
+entrée a la même chance de sortir, et la même entrée peut sortir deux fois : la
+carte l'écrit alors une seule fois, avec **×2** devant.
+
+La carte est la carte de tirage habituelle : en-tête au nom du compendium (ou
+du dossier, ou de la recherche du navigateur), regroupement des doublons,
+bouton **Donner** pour les objets, **Relancer** qui tire de nouveau au même
+endroit. Rien n'est créé dans le monde.
+
+Un compendium de **tables** donne des tables, pas ce qu'elles tireraient.
+
+### Créer une table pondérée
+
+_Réservé au MJ._ Pour une table qu'on gardera, avec des chances inégales :
+**Créer une table pondérée**, aux mêmes endroits que _Tirer au hasard_
+(navigateur compris).
+
+La fenêtre liste les entrées, par ordre alphabétique, chacune avec un **poids** :
+
+- **1** par défaut ;
+- **3** : sort trois fois plus souvent qu'une entrée de poids 1 ;
+- **0** : n'entre pas dans la table.
+
+Le champ **Filtrer par nom** masque les lignes qui ne correspondent pas, sans
+toucher aux poids déjà réglés. **Exclure les masquées** met à 0 tout ce que le
+filtre cache, pour ne garder que ce qu'on voit ; **Tout à 1** remet tous les
+poids à 1.
+
+**Créer la table** crée une table du monde, avec remise, dont la formule couvre
+exactement les poids (deux entrées de poids 3 et 1 donnent `1d4`, plages 1-3 et
+4), et l'ouvre. On peut ensuite lui ajouter un nombre de tirages, une quantité
+par ligne ou des nuyens, comme à toute table.
+
+Foundry propose déjà, sur un dossier, « Créer une table aléatoire » : elle
+donne le même poids à tout. La fenêtre du système sert quand les poids
+comptent.
+
+---
+
 ## La fenêtre d’une ligne et l’onglet Résumé
 
 - **Le bouton qui ajoute un document à une ligne est lisible.** Sur une ligne de type _Document_, le petit bouton à droite du champ « Document référencé » (celui où l’on colle un UUID) était écrasé à quelques pixels de haut. Il s’affiche maintenant comme le bouton du sélecteur de fichier juste en dessous.
