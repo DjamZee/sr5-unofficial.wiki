@@ -20,7 +20,7 @@ Réglage **Plafond des augmentations** (la page se recharge quand on le change) 
 |---|---|
 | **+4 au plus sur l'attribut naturel** _(défaut, livre p. 96)_ | L'attribut augmenté ne dépasse pas l'attribut naturel + 4. |
 | **Maximum augmenté seulement** | L'attribut augmenté ne dépasse pas le maximum du métatype + 4 _(p. 68, 290, 312)_. Un troll de Force 5 peut donc monter jusqu'à 14. _Arbitrage de DjamZ._ |
-| **Aucun plafond** | Les augmentations comptent en entier. _Arbitrage de DjamZ._ |
+| **Aucun plafond** | Les augmentations comptent en entier, sauf les sorts et pouvoirs d'adepte qui augmentent un attribut, toujours bornés au maximum augmenté (voir plus bas). _Arbitrage de DjamZ._ |
 
 Ce qui est plafonné :
 
