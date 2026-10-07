@@ -58,11 +58,12 @@ _Rigger 5.0 p. 129, 154-156, 182 ; Livre de base p. 134._
 
 **Arme de mêlée.** Un drone accepte une arme de mêlée (onglet Combat), et une monture d'arme la propose. **Montée sur une monture**, elle frappe avec la moitié de la Structure comme Force _(Rigger 5.0 p. 182)_ et le contrôleur lance **Armes de véhicule** _(Livre de base p. 134)_. **Hors monture**, elle est tenue par un **bras de drone**, qui frappe avec la Structure comme Force _(Rigger 5.0 p. 129)_, et le contrôleur lance la compétence de l'arme. Dans les deux cas la **Vitesse** du véhicule s'ajoute aux dommages _(p. 182)_. En autopilote : Autopilote + autosoft de l'arme, comme pour une arme à distance.
 
+**Bras de drone.** _(Après la djamz.12.)_ Une modification de véhicule de catégorie Structure a une case **Bras de drone** ; cochée, elle montre deux champs, **Force** et **Agilité**. À 0, le bras a sa valeur de départ : Force = Structure, Agilité = Autopilote ; sinon la valeur indiquée, plafonnée au double de celle du drone _(Rigger 5.0 p. 129)_. Une arme de mêlée tenue hors monture frappe avec la Force du bras, et en autopilote l'Agilité du bras remplace l'Autopilote. Une modification nommée « Bras de drone (Force 6, Agilité 2) », comme celles du Mégapack, est reconnue et lue sans cocher la case. Avec plusieurs bras, le plus fort tient l'arme _(arbitrage : le livre ne dit pas lequel)_.
+
 **Description.** Un drone a un onglet **Bio** avec sa description, reprise de l'objet véhicule au déploiement et rendue à l'objet au rappel. Les liens vers un journal ou un objet (@UUID) y sont cliquables, comme dans toute description d'objet.
 
 ### Limites connues
 
-- La Force et l'Agilité d'un bras de drone ne se règlent pas : le bras frappe avec la Structure, même si son nom annonce une autre Force (« Bras de drone (Force 6, Agilité 2) » du Mégapack).
 - Effacer toute la description sur le drone déployé ne l'efface pas de l'objet véhicule : au rappel, une description vide laisse à l'objet la sienne.
 - Une fiche dont la disposition a été personnalisée ne reçoit pas d'elle-même les nouveaux blocs (Équipement, Armes de mêlée, Bio) : les ajouter depuis la configuration de la fiche.
 
@@ -88,7 +89,7 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 
 - ⚠️ **Mise à jour** : jusqu'ici, la console partageait tous ses autosofts actifs. Il faut désormais **cocher le partage** des autosofts voulus, et **cocher « Asservi »** sur les drones.
 - En autopilote, le test de véhicule et la défense du drone n'intègrent un autosoft (Manœuvre, Évasion) que si l'objet porte un effet qui le fait : c'est le cas des autosofts du Mégapack, sauf Évasion.
-- Le partage et la réduction de bruit sont lus sur la copie du rigger que porte le drone, mise à jour à chaque modification du rigger.
+- Le partage et la réduction de bruit sont lus sur la copie du rigger que porte le drone, mise à jour à chaque modification du rigger. _(Après la djamz.12 :)_ y compris quand on ajoute, modifie ou supprime un objet du rigger (un autosoft installé sur sa console) ; avant, il fallait rechoisir le contrôleur du drone.
 
 ## Bruit entre le rigger et ses drones
 
