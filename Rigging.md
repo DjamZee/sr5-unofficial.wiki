@@ -2,6 +2,29 @@
 
 Ce que le système automatise pour les drones et les véhicules.
 
+## Modes de contrôle, plongée et contrôle à distance
+
+_Livre de base p. 201, 239-240, 267-268, 272, et son errata ; Rigger 5.0 p. 173._
+
+**Interface de rigging.** Tout drone en est équipé d'office : sur sa fiche, la case **Module de rigging** est cochée et grisée, et le mode **Rigging** (la plongée) est toujours proposé dès qu'un rigger contrôle le drone. La case ne compte que pour les véhicules, qui ne proposent la plongée que si elle est cochée.
+
+**En plongée** (le rigger est en RV), avec un câblage de contrôle de véhicules d'indice N :
+- test de véhicule et éperonnage : limite = Maniabilité + 2 (RV) + N ; réserve + N ; +1 dé en hot sim ;
+- seuil des tests de pilotage réduit de N, sans descendre sous 1 : la fenêtre de jet l'annonce et la carte l'affiche (« Seuil : 1 (3 −2 : Câblage de contrôle de véhicules) ») ;
+- Précision des armes montées + N, et rien d'autre ;
+- Perception : limite Senseurs + N ;
+- discrétion du drone : Discrétion + Intuition du rigger [Maniabilité + N].
+
+**À distance** (commlink ou console comme télécommande) : chaque limite est plafonnée par le Traitement de données de l'appareil qui contrôle : test de véhicule, éperonnage, Précision des armes, Perception et discrétion. La discrétion se lance avec la Discrétion et l'Agilité de la personne qui contrôle, la compétence et l'attribut habituels _(décision de DjamZ)_.
+
+**En autonome** : discrétion = Autopilote + autosoft Furtivité [Maniabilité] ; l'autosoft s'ajoute par son effet (ceux du Mégapack en portent un).
+
+### Limites connues
+
+- Le plafond du contrôle à distance porte sur la limite de la fiche : un bonus de limite ajouté à la main dans la fenêtre de jet peut le dépasser.
+- En plongée, le câblage ajoute encore ses dés à la Perception et à la discrétion du drone ; le livre ne les donne qu'aux tests de pilotage. Signalé, pas encore tranché.
+- Un test de véhicule lancé depuis la fiche n'a pas de seuil : la réduction se voit sur les tests qui en ont un (défense contre un éperonnage).
+
 ## Console de rigger et autosofts
 
 _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
