@@ -1,6 +1,27 @@
 # Couronne du PAN
 
-La couronne montre le PAN d'un jeton sur la carte : ses appareils sous forme d'icônes, reliés par des traits. Elle s'ouvre et se ferme avec le bouton **PAN** du HUD du jeton.
+La couronne montre le PAN d'un jeton sur la carte : ses appareils sous forme d'icônes, reliés par des traits. Elle s'ouvre et se ferme avec le bouton **PAN** du HUD du jeton, au survol, en permanence ou d'une touche (voir [Ouvrir la couronne](#ouvrir-la-couronne)).
+
+## Ouvrir la couronne
+
+Chacun choisit pour lui-même, dans les réglages du système (réglage **Ouverture des couronnes de PAN**, propre à chaque utilisateur) :
+
+- **Bouton du HUD seulement** (par défaut) : le bouton **PAN** du HUD d'un jeton ouvre et ferme sa couronne.
+- **Au survol** : la couronne d'un jeton s'ouvre quand le pointeur passe dessus et se ferme peu après qu'il en est sorti. Elle reste ouverte tant que le pointeur va du jeton à ses icônes.
+- **Toujours visible** : les couronnes de tous les jetons visibles restent ouvertes.
+
+Dans les trois cas, le bouton **PAN** du HUD et la touche de la vue RA restent disponibles. Une couronne fermée au bouton du HUD reste fermée jusqu'à la prochaine vue RA.
+
+### Vue RA
+
+Une touche affiche d'un coup les couronnes de **tous les jetons visibles**, chacune montrant ce que celui qui regarde a le droit de voir. Par défaut c'est **M** (libre dans le cœur de Foundry et dans le système) ; elle se change dans **Configurer les contrôles**, ligne « Vue RA : couronnes de PAN ».
+
+Le réglage **Touche de la vue RA**, propre à chaque utilisateur, choisit son comportement :
+
+- **Bascule** (par défaut) : un appui affiche les couronnes, un second les masque ;
+- **Maintien** : elles restent affichées tant que la touche est enfoncée.
+
+La touche ne réagit pas quand on écrit dans un champ de texte (chat, fiche, fenêtre).
 
 ## Ce qu'elle dessine
 
@@ -98,7 +119,7 @@ Le menu du MJ porte toujours **Dévoiler à toute la table** ou **Ne plus dévoi
 
 ## Ce que le MJ voit en plus
 
-Un **contour violet** entoure, chez le MJ seulement, les icônes qu'aucun joueur ni aucune joueuse ne voit. Le calcul se fait depuis le personnage assigné de chacun et depuis les jetons de la scène qu'ils possèdent.
+Un **contour jaune** entoure, chez le MJ seulement, les icônes qu'aucun joueur ni aucune joueuse ne voit. Le calcul se fait depuis le personnage assigné de chacun et depuis les jetons de la scène qu'ils possèdent.
 
 ## Les marks de l'observateur
 
@@ -122,13 +143,13 @@ Le bouton ouvre la liste complète du livre, et l'on coche au plus autant d'info
 
 **Toute information obtenue repère l'icône**, même silencieuse _(Livre de base p. 237)_.
 
-Le MJ reçoit la demande dans une fenêtre qui montre les réponses calculées et un champ pour chaque réponse à taper ; pour une carte lancée par un joueur ou une joueuse, cette fenêtre vaut aussi confirmation (**Envoyer** ou **Refuser** ; un refus laisse le bouton en place). Les réponses arrivent dans un **message privé**, lu par l'observateur et le MJ seulement. Sur la couronne de l'observateur, l'icône repérée devient visible ; si la Perception a lu le moniteur, une **barre** s'affiche sous l'icône, et si elle a compté les marks, un **◇ n** à son côté. Rien de cela n'apparaît chez les autres.
+Quand toutes les informations demandées se calculent, **aucune fenêtre ne s'ouvre chez le MJ** : les réponses partent d'elles-mêmes (décision de DjamZ). Le MJ n'a une fenêtre que si une question lui revient (fichiers, « dans ce serveur ») : elle montre les réponses calculées et un champ pour chaque réponse à taper ; pour une carte lancée par un joueur ou une joueuse, elle vaut aussi confirmation (**Envoyer** ou **Refuser** ; un refus laisse le bouton en place). Les réponses arrivent dans un **message privé**, lu par l'observateur et le MJ seulement. Sur la couronne de l'observateur, l'icône repérée devient visible ; si la Perception a lu le moniteur, une **barre** s'affiche sous l'icône, et si elle a compté les marks, un **◇ n** à son côté. Rien de cela n'apparaît chez les autres.
 
 **Le repérage se perd** _(Livre de base p. 236)_ quand l'icône redémarre ou se débranche (pour tous ceux qui l'avaient repérée), quand l'observateur redémarre ou se débranche lui-même (il repart de zéro), et quand l'icône réussit **Se cacher** contre lui.
 
 Le **commcode** se renseigne sur la fiche d'un commlink, d'un cyberdeck ou d'une console de rigger ; vide, la Perception répond « non renseigné ».
 
-**Pour un module** : le hook `sr5.matrixPerceptionInfo` reçoit `{observer, target, choices, answers}` chez le MJ avant sa fenêtre ; un fournisseur (le futur module Matrice v1) remplit `answers.fileEdited`, `answers.fileBomb`, `answers.fileProtection` ou `answers.silentInHost`. Une réponse fournie n'est plus à taper : pour une carte du MJ, la fenêtre ne s'ouvre alors plus.
+**Pour un module** : le hook `sr5.matrixPerceptionInfo` reçoit `{observer, target, choices, answers}` chez le MJ avant sa fenêtre ; un fournisseur (le futur module Matrice v1) remplit `answers.fileEdited`, `answers.fileBomb`, `answers.fileProtection` ou `answers.silentInHost`. Une réponse fournie n'est plus à taper : si toutes le sont, la fenêtre du MJ ne s'ouvre pas.
 
 ## Technomanciens
 
@@ -139,7 +160,7 @@ _(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
 - **Maître et antenne** : le maître de sa couronne est son persona incarné, qui a **sa propre antenne** : un technomancien voit donc les couronnes des autres comme un utilisateur de commlink. Le persona n'existe que tant que le personnage est **éveillé** : inconscient (moniteur Étourdissant ou Physique plein, état « inconscient »), il sort de la Matrice et perd son antenne.
 - **Mode silencieux** : comme pour tout persona, par la case de la fiche ou le menu de la couronne, une **action simple**, −2 dés aux actions matricielles _(Livre de base p. 236)_.
 - **PAN** : le persona incarné **n'est pas un appareil** et n'a pas de PAN _(Livre de base p. 253)_. Exception, le trait **Fusion avec la matrice** _(Kill Code p. 107)_ : à 2 karma, le persona peut être **esclave** du PAN d'un deck ou d'un commlink (il est alors proposé dans la fenêtre d'ajout au PAN) ; à 8 karma, il est **maître** d'un PAN de Résonance × 3 appareils ; à 10 karma, les deux. Le système lit le trait sur la fiche par ses **effets système** (cas spécial « persona esclave », « persona maître ») ; sinon, la fiche du persona porte un choix **Fusion avec la matrice** à régler à la main.
-- **Sous couverture** : un technomancien peut se connecter par un **commlink** ou un deck pour cacher ce qu'il est (RV cold sim, _Livre de base p. 253_ ; il ne peut alors plus se servir de son persona, _Data Trails p. 63_). Il suffit d'équiper le commlink sur la fiche. Les autres voient alors **un utilisateur de commlink ordinaire** : le commlink pour maître, son antenne, rien d'autre. Son persona incarné n'est montré, en gris, qu'au joueur ou à la joueuse et au MJ (avec le contour violet). Débranché (aucun appareil équipé), de même.
+- **Sous couverture** : un technomancien peut se connecter par un **commlink** ou un deck pour cacher ce qu'il est (RV cold sim, _Livre de base p. 253_ ; il ne peut alors plus se servir de son persona, _Data Trails p. 63_). Il suffit d'équiper le commlink sur la fiche. Les autres voient alors **un utilisateur de commlink ordinaire** : le commlink pour maître, son antenne, rien d'autre. Son persona incarné n'est montré, en gris, qu'au joueur ou à la joueuse et au MJ (avec le contour jaune). Débranché (aucun appareil équipé), de même.
 - **Sprites** : un sprite compilé (acteur Sprite dont le créateur est le technomancien) est un **persona à part entière**, avec l'icône « sprite », placé là où se tient le technomancien _(Livre de base p. 256 : pister un sprite mène à son propriétaire)_. Les autres le repèrent selon les règles habituelles (moins de 100 m sans mode silencieux), mais **le trait qui le relie au technomancien n'est montré qu'au joueur ou à la joueuse et au MJ**. Son menu propose les actions visant un persona ; son propriétaire peut le passer en silencieux. Sous couverture ou débranché, ses sprites ne se montrent pas non plus aux autres.
 
 ## Limites connues
