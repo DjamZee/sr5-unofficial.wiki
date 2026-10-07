@@ -259,7 +259,7 @@ Une pose qui dépasse les points restants est **refusée**, pour le joueur ou la
 
 ### Limites connues
 
-- **Points de Modification, lectures à confirmer** : le +1 gratuit compte **une fois par drone** (« un de ses attributs ») ; le Blindage compte **par paliers de 3 points** (+6 de Blindage coûte 1 point, comme +2 ailleurs) ; le plafond au double ne s'applique pas au Blindage, borné par sa pénalité au-delà de 3 × Structure. Le livre ne chiffre pas ces trois points.
+- **Points de Modification, arbitrage de DjamZ (08/10)** : le +1 gratuit compte **une fois par drone** (« un de ses attributs ») ; le Blindage compte **par paliers de 3 points** (+6 de Blindage coûte 1 point, comme +2 ailleurs) ; le plafond au double ne s'applique pas au Blindage, borné par sa pénalité au-delà de 3 × Structure. Le livre ne chiffre pas ces trois points : ce sont des arbitrages.
 - Sous les Points de Modification, l'onglet **Modifications** de la fiche du drone montre encore les six catégories d'emplacements : c'est l'Atelier qui compte les points.
 - Le drone qui ne peut plus se déplacer (Maniabilité sous 1, Vitesse ou Accélération sous 0, _Rigger 5.0 p. 128_) n'est pas signalé : ses attributs l'affichent.- Une modification achetée depuis l'Atelier qui attend son délai de livraison arrive dans l'inventaire du rigger : il la glisse ensuite dans l'Atelier. (Celles du concessionnaire arrivent à bord avec le véhicule.)
 - Le test de **compétence spéciale** (4) se lance à la main depuis la fiche.
