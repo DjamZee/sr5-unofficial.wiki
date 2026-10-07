@@ -66,6 +66,7 @@ Le **Mode création** ci-dessus vaut pour toute la table et ne débite rien. Pou
 Pour ce personnage :
 - la boutique applique les **limites de création** du niveau de jeu (Disponibilité, indice, gammes, pas de gamma), chez les vendeurs du MJ aussi ;
 - chaque achat **est débité** : les nuyens de création se comptent ainsi tout seuls. Si le **Mode création** de la table est coché, il reste gratuit, comme avant ;
+- chaque achat **arrive tout de suite** sur la fiche, même si la table est en **livraison différée** : pas de commande ni de délai de recherche à la création _(arbitrage de DjamZ, 09/10)_. C'est vrai à la boutique, chez les vendeurs du MJ et à la concession, et l'option **Express** n'a pas lieu d'être. Une fois la création terminée, les achats attendent de nouveau leur délai ;
 - retirer un implant ne laisse **pas de faille d'Essence** (comme en mode création) ;
 - le **Prototype de transhumain** offre son bioware ;
 - aucun **pic d'Essence** n'est noté : un implant prend son coût du moment, même si ce coût baisse ensuite (gamme, indice, ou un module qui applique une règle maison). Acheter un implant à la création n'est pas une chirurgie : la cyber-chirurgie vient « après sa création » _(Livre de base p. 454)_, et l'Essence qui « ne revient pas » _(p. 53)_ se perd en jeu. C'est la règle du livre, pas une règle maison. Quand le MJ choisit **Création terminée**, le pic de chaque implant part de son coût à ce moment-là ; ensuite, il joue comme avant (baisser l'indice ou la gamme ne rend rien). _(Après la djamz.12.)_
