@@ -32,6 +32,18 @@ La touche ne réagit pas quand on écrit dans un champ de texte (chat, fiche, fe
 - Au survol : le nom de l'appareil et son mode. L'appareil d'un drone, d'une caméra ou d'un serveur porte le nom de l'acteur.
 - **Une couronne chargée ne se serre pas** : deux icônes gardent toujours entre elles assez de place pour leurs losanges de mark, leur barre de moniteur et le compte des marks. Quand un anneau est plein, un **second anneau** s'ouvre plus loin, légèrement tourné pour que ses traits passent entre les icônes du premier. Les esclaves s'ouvrent en éventail autour du maître, du côté opposé au jeton ; les appareils hors PAN, autour du jeton, du côté opposé au maître.
 
+## Mode des appareils
+
+Chaque appareil sans fil (arme, armure, implant, équipement, appareil, véhicule) a son propre mode : **sans fil actif**, **mode silencieux** ou **hors ligne**. Tout objet de la Matrice peut être passé en mode silencieux par son propriétaire _(Livre de base p. 237)_.
+
+- **Sur la fiche de l'objet**, trois boutons dans l'en-tête : sans fil actif, mode silencieux, hors ligne. Le mode en cours est allumé. Ils n'apparaissent que sur un objet porté par un personnage.
+- **Dans les listes de la fiche du personnage**, une icône de mode silencieux s'ajoute à côté de l'icône sans fil, tant que l'appareil est en ligne : allumée quand l'appareil est en silencieux, grise quand il l'est **par son maître**, éteinte sinon.
+- **Le coût est celui du menu de la couronne** : entrer en mode silencieux ou en sortir est une **action simple** en combat _(Livre de base p. 236)_ ; couper ou rallumer le sans fil coûte ce qu'il coûte sur la fiche. Hors combat, rien n'est décompté.
+- **Héritage du maître** : un esclave passe en silencieux quand son maître l'est _(Kill Code p. 39)_. Sa fiche l'écrit alors : « Silencieux par son maître ». Il peut aussi être mis en silencieux de lui-même. **Hors ligne passe avant tout** : un appareil dont le sans fil est coupé est hors de la Matrice, quel que soit son mode silencieux ou celui de son maître.
+- **L'appareil en usage** (le maître du PAN) passe en silencieux par la case **Mode silencieux** du personnage, que ses boutons cochent eux-mêmes : c'est cette case qui porte les **−2 dés à toutes les actions matricielles** _(Livre de base p. 236)_. Sa mise hors ligne se fait depuis la liste de la fiche, qui gère le choc d'éjection en RV.
+- **Un véhicule dont le drone est déployé** : le mode se règle sur la fiche du drone ; celle du véhicule l'affiche sans permettre de le changer.
+- **Ce que voient les autres** : un appareil passé en silencieux disparaît de la couronne d'un observateur qui ne l'avait pas repéré ; un appareil déjà repéré le reste _(Livre de base p. 236)_.
+
 ## Drones et décor
 
 - **Un drone déployé** n'a pas d'icône en double : la couronne de son rigger trace un trait du maître du PAN jusqu'au **jeton du drone**, où qu'il soit sur la scène. La couronne du drone, elle, montre son propre appareil et un trait qui **remonte vers le jeton de son rigger**. Les traits suivent les deux jetons quand l'un ou l'autre se déplace. Un drone asservi passe en silencieux quand le maître de son rigger l'est _(Kill Code p. 39)_.
@@ -185,7 +197,7 @@ _(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
 - Le moniteur et le nombre de marks dessinés sur l'icône sont ceux du moment de la Perception : ils ne se mettent pas à jour tout seuls.
 - Quand la couronne d'un rigger et celle de son drone sont ouvertes ensemble, deux traits presque parallèles relient les deux jetons (un par couronne) ; de même pour une porte et son serveur.
 - Le rattachement d'un appareil de décor aux zones d'un serveur et au bâtiment vient avec le module Matrice v1.
-- Le mode silencieux d'un appareil, posé depuis le menu, compte pour la couronne (trait pointillé, visibilité) mais ne se voit pas encore sur la fiche de l'objet : cela vient avec le lot du mode par appareil.
+- Dans les listes de la fiche du personnage, l'icône du mode silencieux partage la case de l'icône sans fil : l'aide au survol de cette case parle du sans fil.
 - Le bouton « Poser une mark » d'une défense perdue reste chez le MJ (ou le propriétaire de la cible), comme pour un jet lancé depuis la fiche.
 - Un appareil de décor dont le nom ne dit pas ce qu'il est prend l'icône « autre appareil » ; la fiche d'un acteur Appareil n'a pas encore de champ **Icône du PAN**. L'icône « fichier » attend que les fichiers deviennent des objets du système.
 - Dans une couronne très chargée (au-delà de six esclaves), quelques traits du maître vers le second anneau passent au bord du disque d'une icône du premier : les traits sont droits.
