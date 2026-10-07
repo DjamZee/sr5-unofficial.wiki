@@ -15,6 +15,30 @@ En haut de l'écran, au centre : **mercredi 1 janvier 2070 · 00:00:00**.
 
 Le calendrier est le grégorien, années bissextiles comprises : il y a un 29 février 2072, 2076, 2080…, et le jour de la semaine est juste.
 
+### Afficher, réduire, voir le mois _(À partir de la djamz.13)_
+
+Chacun choisit comment l'horloge s'affiche chez lui (le choix est propre à chaque utilisateur et se garde d'une séance à l'autre) :
+
+- **Masquer le calendrier** (œil barré) : il ne reste qu'une petite icône de calendrier en haut de l'écran ; un clic dessus le rouvre.
+- **Vue réduite** : la date et l'heure (et les boutons du meneur), comme avant.
+- **Vue au mois** : sous l'horloge, la grille du mois, semaine commençant le lundi, le jour de l'horloge encadré et les jours qui portent un événement soulignés. Les flèches changent de mois ; le bouton à droite revient au mois de l'horloge. En dessous, la liste des événements du mois affiché.
+
+## Les événements _(À partir de la djamz.13)_
+
+Le meneur tient une **liste d'événements datés** : un rendez-vous, une échéance de scénario, un délai donné par un Johnson…
+
+- **Créer** : en vue au mois, cliquer sur un jour (ou sur **Ajouter un événement**). La fenêtre demande un **titre**, une **date et une heure** (minuit par défaut), **qui le voit** (**le MJ seul**, par défaut, ou **tout le monde**) et, au choix, un **journal lié** : glisser un journal ou une page de journal dans le champ. Glisser un journal directement sur un jour de la grille ouvre la même fenêtre, déjà remplie avec ce journal.
+- **Modifier** (crayon) et **supprimer** (corbeille, avec confirmation) : dans la liste du mois, pour le meneur seulement.
+- **Ce que voit le joueur ou la joueuse** : seulement les événements « tout le monde », avec leur journal lié (cliquable s'il a le droit de le lire), sans aucun bouton. Un événement « MJ seul » n'apparaît ni dans la grille ni dans la liste.
+
+**Le rappel.** Quand l'horloge franchit la date d'un événement, le meneur reçoit **un message chuchoté par événement franchi**, avec le titre, la date, le journal lié et qui le voit, même quand l'horloge avance de plusieurs jours d'un coup. Les joueurs et joueuses ne reçoivent pas ce rappel, même pour un événement « tout le monde ».
+
+- Un événement n'est rappelé **qu'une fois** : reculer l'horloge puis la ré-avancer ne le rappelle pas une seconde fois.
+- Un événement écrit avec une date déjà passée n'est pas rappelé.
+- Repousser un événement déjà rappelé à une date future le réarme.
+
+Mesuré en jeu avec un compte MJ et un compte joueuse : un événement « tout le monde » le 2 janvier (avec journal lié) et un « MJ seul » le 3 ; la joueuse ne voit que le premier et ouvre son journal ; l'horloge avancée de 3 jours d'un coup donne deux rappels chez le MJ seul ; recul de 3 jours puis nouvelle avance : aucun rappel de plus.
+
 ## Le combat avance l'heure
 
 Chaque nouveau tour de combat ajoute **3 secondes** à l'heure du monde _(Livre de base p. 51)_. Les passes d'initiative à l'intérieur d'un tour n'ajoutent rien. Le réglage **Calendrier : le combat avance l'heure** coupe ce comportement.
