@@ -111,6 +111,8 @@ _(Livre de base p. 236-238)_
 - Un appareil **hors ligne** n'est vu que de son propriétaire et du MJ. **Une mark ne fait pas voir un appareil hors ligne**, et elle ne sert à rien sans antenne allumée.
 - Sans commlink ni deck allumé, le joueur ou la joueuse ne voit que sa propre couronne.
 - Celui qui regarde est le jeton contrôlé, sinon le personnage assigné.
+- Ce qui est vu se recalcule à la **fin d'un mouvement**, quel que soit le jeton qui a bougé : celui qui regarde, ou un jeton observé (un PNJ qui entre dans les 100 m ou qui en sort). Pendant le mouvement, les couronnes suivent seulement les jetons.
+- Un trait vers un jeton **caché par le MJ** (drone, rigger, appareil de décor, serveur) n'est montré à aucun joueur ni aucune joueuse, pas même au propriétaire : Foundry leur cache déjà le jeton. Le MJ le voit toujours.
 
 ### Le MJ décide
 
@@ -204,9 +206,7 @@ _(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
 
 - Les traits **Fusion avec la matrice** du Mégapack ne portent pas encore les effets système : en attendant, régler le choix sur la fiche du persona.
 - Le flux du **Machiniste** _(Kill Code p. 100-101 : le persona incarné sert de console de rigger)_ n'est pas automatisé.
-- Un sprite dont le jeton n'est pas sur la scène se dessine dans la couronne de son technomancien, mais une action lancée depuis son icône demande son jeton.
 - La couronne d'un jeton n'est visible que si le jeton lui-même l'est (vision des jetons, brouillard).
-- Le nombre d'icônes silencieuses à moins de 100 m se compte sur la scène affichée chez le MJ : si le MJ regarde une autre scène que celle de l'observateur, la réponse est « pas de réponse ».
 - La dernière action matricielle n'est connue que pour les actions lancées depuis cette version, et seulement pour un persona (le maître du PAN ou l'acteur lui-même).
 - Le moniteur et le nombre de marks dessinés sur l'icône sont ceux du moment de la Perception : ils ne se mettent pas à jour tout seuls.
 - Quand la couronne d'un rigger et celle de son drone sont ouvertes ensemble, deux traits presque parallèles relient les deux jetons (un par couronne) ; de même pour une porte et son serveur.
