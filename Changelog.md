@@ -91,7 +91,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 - **Bulle d'aide, « Détails de calcul » remontés** — dans la bulle d'aide des fiches (personnage et objet), les détails de calcul suivent directement le titre, sans le grand vide qui les séparait, et leur texte est un peu plus grand. Mesuré en jeu, thèmes clair et sombre : bulle de l'Indice d'initiative physique (le vide de 45 px disparaît) et bulle d'un attribut augmenté, avec message et détails.
 
-- **Atelier et concessionnaire, image de la catégorie** — un véhicule ou un drone sans image à lui affiche au centre de l'Atelier et du concessionnaire l'image générique de sa catégorie (moto, voiture, camion, bateau, giravion, aéronef à poussée vectorielle, avion, et les drones du micro au grand ; le très grand drone reprend celle du grand) _(décision de DjamZ, 08/10 : ses propres images)_. Un sous-marin ou un dirigeable garde l'icône du système. Mesuré en jeu : un drone moyen et une moto sans image, à l'Atelier puis au concessionnaire. Voir [Rigging](Rigging#latelier).
+- **Atelier et concessionnaire, image de la catégorie** — un véhicule ou un drone sans image à lui affiche au centre de l'Atelier et du concessionnaire l'image générique de sa catégorie (moto, voiture, camion, bateau, sous-marin, giravion, aéronef à poussée vectorielle, avion, dirigeable, et les drones du micro au très grand) _(décision de DjamZ, 08/10 : ses propres images, générées avec Midjourney)_. Mesuré en jeu : un drone moyen et une moto sans image à l'Atelier, puis la moto et un sous-marin au concessionnaire. Voir [Rigging](Rigging#latelier).
 
 ### Corrections
 
