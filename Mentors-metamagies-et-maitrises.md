@@ -92,6 +92,21 @@ Une maîtrise est une **qualité**, qui doit être **active** pour s'appliquer, 
 - **Archiviste** (p. 32) et **Spécialiste de la conjuration** (p. 40) : un bonus de Magie qui sert seulement à décider si le Drain est physique ou étourdissant. Pour l'Archiviste, le joueur ou la joueuse saisit comme indice le nombre de paires de connaissances magiques au rang 4 ou plus. Pour le Spécialiste, le +1 ne vaut que pour Invocation, Lien et Bannissement.
 - **Restent en texte** : Électro-mage, Maître du lancement précipité, Gourou, et toutes les maîtrises qui relèvent du jugement du MJ.
 
+## Parangons des technomanciens (Kill Code p. 112-121)
+
+Le pendant des esprits mentors pour un technomancien. _(Prochaine version du Mégapack, après la djamz.12.)_
+
+- **Où** : compendium des objets du Mégapack, dossier **Personnages / Traits (Avantages) / Parangons**. Ce sont des **qualités** nommées « Parangon (…) » : 01 (l'Arbre-Monde), Architecte, Archiviste, Black Hat, Contremesure d'Intrusion, Dédalus, Delphe, Pistolero et Sonde _(Kill Code p. 113-115)_.
+- **Coût** : 0 Karma. Le livre ne demande ni coût ni rituel, seulement une semaine sans autre parangon _(p. 113)_.
+- **Un seul à la fois**, et il ne se voit pas en Perception matricielle. Le membre d'une tribu dont le parrain est un parangon en reçoit les avantages et les inconvénients, sauf s'il a déjà son propre parangon _(p. 121)_ : on lui pose alors la qualité du parangon de la tribu.
+- **Ce qui est automatique**, tant que la qualité est active : les bonus et malus permanents sur les actions matricielles (Éditer un fichier, Fureter, Recherche matricielle, Hacker à la volée, Passer en force, Poser une bombe matricielle), les tests de Cybercombat, le Firewall, le Matériel électronique, le tissage, la compilation, l'initiative et la Précision des armes.
+- **« En cybercombat »** est lu comme les tests de la compétence Cybercombat : Passer en force, Pic de données, Planter un programme, et les actions de Kill Code Déni de service, Détraquer et Pop-up (Cybercombat).
+- **Pistolero** : son +1 en cybercombat et son +1 à la limite des actions d'attaque s'additionnent (lecture littérale). Les actions d'attaque matricielles sont celles dont la limite est l'Attaque ; les attaques physiques reçoivent +1 en Précision.
+- **Ce qui reste à la main** : tout ce qui dépend d'une circonstance (en RA, contre une CI, en plongée, dans la Résonance profonde, en connexion directe à un système isolé, sur plusieurs grilles), la mark supplémentaire de 01, et le ±1 à la limite du tissage et de la compilation (cette limite est le niveau choisi). Chaque qualité le dit dans une phrase « Dans Foundry ».
+- **La faveur** (perdue, regagnée) est un jugement du MJ : il décoche la qualité tant qu'elle est perdue.
+
+Mesuré en jeu sur un technomancien d'essai, objets créés depuis les sources : Architecte, Éditer un fichier 8 → 9 dés et limite 5 → 6, Fureter 4 → 3 et 4 → 3 ; Delphe, tissage 8 → 9, initiatives 8 → 6 ; Pistolero, Pic de données limite 3 → 5, Précision d'un Ares Predator V 5 → 6, compilation 8 → 6.
+
 ## Arbitrages de DjamZ (2026-10-05)
 
 - **Masque + Lancement structuré** : le Drain d'un sort peut descendre jusqu'à 1. Le supplément prime sur le plancher de 2 du Livre de base p. 284.
