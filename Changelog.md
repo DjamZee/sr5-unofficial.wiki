@@ -81,6 +81,8 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ### Modifications
 
+- **Calendrier, vue au mois : cases carrées** — les jours de la grille du mois ne sont plus tassés en hauteur : chaque case est carrée, avec un peu d'air entre les semaines ; le jour courant reste encadré. Mesuré en jeu, thèmes sombre et clair. Voir [Calendrier](Calendrier).
+
 - **Couronne du PAN repliée pendant un déplacement** — la couronne du jeton qui bouge se replie pendant son déplacement et se rouvre là où il s'arrête, en se déployant depuis le jeton ; celles des jetons immobiles restent ouvertes _(arbitrage de DjamZ, 08/10)_. Mesuré en jeu : trois couronnes ouvertes, deux jetons déplacés en même temps, leurs couronnes masquées tout le trajet puis rouvertes environ un quart de seconde après l'arrêt de chacun, à leur place ; la troisième jamais repliée. Voir [Couronne du PAN](Couronne-du-PAN#ouvrir-la-couronne).
 
 - **Bulle d'aide, « Détails de calcul » remontés** — dans la bulle d'aide des fiches (personnage et objet), les détails de calcul suivent directement le titre, sans le grand vide qui les séparait, et leur texte est un peu plus grand. Mesuré en jeu, thèmes clair et sombre : bulle de l'Indice d'initiative physique (le vide de 45 px disparaît) et bulle d'un attribut augmenté, avec message et détails.
