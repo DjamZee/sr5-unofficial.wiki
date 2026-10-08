@@ -73,7 +73,7 @@ Pour ce personnage :
 
 La caisse de la joueuse ou du joueur affiche « Personnage en création (Dispo ≤ 12, indice ≤ 6) » et le bouton reste **Payer**.
 
-**Pour les modules** (le créateur de personnage `createur-sr5`, par exemple) : la marque est le drapeau `flags.sr5.creation = {active: true, by: <id du MJ qui l'a posée>}`. Pour la lire :
+**Pour les modules** (le concepteur de personnage `createur-sr5`, par exemple) : la marque est le drapeau `flags.sr5.creation = {active: true, by: <id du MJ qui l'a posée>}`. Pour la lire :
 
 ```js
 const enCreation = actor.getFlag("sr5", "creation")?.active === true
@@ -92,7 +92,7 @@ _Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) :
 
 ### Ouverte en création par un module _(après la djamz.12)_
 
-Le créateur de personnage ouvre la boutique **en création** pour le personnage qu'il construit. La fenêtre reste alors en mode création pour lui tant qu'elle le montre, d'un rayon à l'autre, même si le MJ ne l'a pas marqué « en création » : limites de création (Disponibilité, indice, gammes), achats **payés** et **livrés tout de suite**. Rien n'y est plus permis qu'avec la marque. Ce personnage reste dans la liste des acheteurs, quelle que soit la règle d'acheteurs du monde. Choisir un autre acheteur dans la fenêtre lui rend ses règles habituelles.
+Le concepteur de personnage ouvre la boutique **en création** pour le personnage qu'il construit. La fenêtre reste alors en mode création pour lui tant qu'elle le montre, d'un rayon à l'autre, même si le MJ ne l'a pas marqué « en création » : limites de création (Disponibilité, indice, gammes), achats **payés** et **livrés tout de suite**. Rien n'y est plus permis qu'avec la marque. Ce personnage reste dans la liste des acheteurs, quelle que soit la règle d'acheteurs du monde. Choisir un autre acheteur dans la fenêtre lui rend ses règles habituelles.
 
 **Pour les modules** : `game.sr5.shop.open({ actor, creation: true })`.
 

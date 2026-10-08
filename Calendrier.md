@@ -102,7 +102,7 @@ Un style de vie **loué** (non acheté) décompte ses **mois payés d'avance** s
 - À la fin des mois payés, la carte propose **Débiter un mois**. Le clic crée une transaction de perte au prix du style de vie, datée du jour du monde, et repousse l'échéance d'un mois.
 - Si le meneur change à la main le nombre de mois payés, ils repartent de la date du jour.
 - Un style de vie acheté n'est pas décompté.
-- Le prix du mois tient compte du **métatype** du personnage : +20 % pour un nain, +100 % pour un troll _(Livre de base p. 68)_. L'ajustement porte sur le style de vie, ses options et ses atouts, mais pas sur les Sorties ni les Services _(Hard Targets p. 141)_. La fiche du style de vie affiche ce **Coût du loyer** dans son résumé, avec le détail au survol. Les métavariantes (gnome, cyclope, etc., errata de Run Faster) ne sont pas connues du système : leur surcoût reste à la main. Le créateur de personnage compte déjà le métatype dans ses propres mois de loyer ; le système ne le compte pas une seconde fois. _(Après la djamz.12.)_
+- Le prix du mois tient compte du **métatype** du personnage : +20 % pour un nain, +100 % pour un troll _(Livre de base p. 68)_. L'ajustement porte sur le style de vie, ses options et ses atouts, mais pas sur les Sorties ni les Services _(Hard Targets p. 141)_. La fiche du style de vie affiche ce **Coût du loyer** dans son résumé, avec le détail au survol. Les métavariantes (gnome, cyclope, etc., errata de Run Faster) ne sont pas connues du système : leur surcoût reste à la main. Le concepteur de personnage compte déjà le métatype dans ses propres mois de loyer ; le système ne le compte pas une seconde fois. _(Après la djamz.12.)_
 
 ### Montrer les échéances aux joueurs
 
