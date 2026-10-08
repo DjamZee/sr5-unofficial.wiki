@@ -23,8 +23,8 @@ Quand un personnage qui possède la métamagie lance un **sort de zone**, une li
 ## Ce que le système ne fait pas (encore)
 
 - **Les bulles ne sont pas automatisées.** Le livre permet d'épargner une sphère d'un mètre de rayon au lieu d'élargir la zone ; le système ne sait pas encore la poser. *À faire :* déclarez les bulles à voix haute au lancement, retirez les points dans la ligne **Façonnage de sort** (ils ajouteront aussi des mètres sur la carte : ignorez-les), et le MJ écarte à la main les personnages épargnés (pas de défense ni de résistance pour eux).
-- **Le cercle posé sur la scène ne compte pas les mètres de façonnage.** Le gabarit prend la Puissance enregistrée dans le sort. *À faire :* agrandissez le cercle à la main, ou fiez-vous au rayon de la carte de chat, qui est celui que le système applique.
-- **Sorts de détection** : leur zone vaut Puissance × Magie mètres (× 10 à portée étendue, _Livre de base p. 287_). Les mètres de façonnage devraient s'ajouter après cette multiplication (un point = un mètre) ; le système les multiplie aussi par la Magie. *À faire :* le MJ retient le rayon du livre.
+- ~~Le cercle posé sur la scène ne compte pas les mètres de façonnage.~~ **Corrigé (après la djamz.12)** : le gabarit posé depuis la carte de chat prend le rayon de la carte, Puissance lancée et mètres de façonnage compris.
+- ~~Sorts de détection : les mètres de façonnage multipliés par la Magie.~~ **Corrigé (après la djamz.12)** : leur zone vaut Puissance × Magie mètres (× 10 à portée étendue), **plus** un mètre par point de façonnage _(Livre de base p. 329)_.
 
 ---
 
