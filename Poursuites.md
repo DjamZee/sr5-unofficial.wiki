@@ -156,4 +156,5 @@ La Vitesse actuelle choisie dans la fenêtre est celle du véhicule : quand sa f
 - Les effets sur la **perception** (Ivan le Fou, filature) et sur les **tirs** (Mitrailler en passant, Rafaler, Contrôle de l'essaim) sont donnés sur la carte, pas appliqués aux jets suivants.
 - Les portées se tiennent paire par paire ; le regroupement de véhicules sous un leader _(Livre de base p. 204)_ n'est pas proposé.
 - La position des jetons sur la scène n'est pas lue : la portée est celle que tient le MJ.
+- _(Après la djamz.12.)_ En thème clair, les listes déroulantes de la fenêtre (environnement, terrain, rôle, action, portée) manquent de contraste ; elles se lisent en thème sombre. Relevé en écrivant le manuel (partie 6).
 - Le système ne connaît pas les places assises : un passager est à bord parce que le MJ l'a embarqué dans la fenêtre.
