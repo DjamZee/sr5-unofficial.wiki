@@ -83,6 +83,8 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 - **Couronne du PAN repliée pendant un déplacement** — la couronne du jeton qui bouge se replie pendant son déplacement et se rouvre là où il s'arrête, en se déployant depuis le jeton ; celles des jetons immobiles restent ouvertes _(arbitrage de DjamZ, 08/10)_. Mesuré en jeu : trois couronnes ouvertes, deux jetons déplacés en même temps, leurs couronnes masquées tout le trajet puis rouvertes environ un quart de seconde après l'arrêt de chacun, à leur place ; la troisième jamais repliée. Voir [Couronne du PAN](Couronne-du-PAN#ouvrir-la-couronne).
 
+- **Bulle d'aide, « Détails de calcul » remontés** — dans la bulle d'aide des fiches (personnage et objet), les détails de calcul suivent directement le titre, sans le grand vide qui les séparait, et leur texte est un peu plus grand. Mesuré en jeu, thèmes clair et sombre : bulle de l'Indice d'initiative physique (le vide de 45 px disparaît) et bulle d'un attribut augmenté, avec message et détails.
+
 ### Corrections
 
 - **Rigging : l'équipement d'origine est gratuit** — une modification cochée **D'origine** ne prend plus ni emplacement ni Point de Modification _(Rigger 5.0 p. 191, arbitrage de DjamZ du 08/10)_ : un Steel Lynx neuf garde ses 6 points. Elle reste sans coût et ses effets sur les attributs imprimés ne s'ajoutent toujours pas. Mesuré en jeu : drone de Structure 6 avec une monture lourde d'origine (6 points) et une monture achetée, 0 point pris par celle d'origine, 6 par l'achetée ; en emplacements, 0 sur 6 pour celle d'origine, 4 pour l'achetée. Voir [Rigging](Rigging).
