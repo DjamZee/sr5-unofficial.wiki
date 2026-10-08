@@ -12,6 +12,8 @@ Chacun choisit pour lui-même, dans les réglages du système (réglage **Ouvert
 
 Dans les trois cas, le bouton **PAN** du HUD et la touche de la vue RA restent disponibles. Une couronne fermée au bouton du HUD reste fermée jusqu'à la prochaine vue RA.
 
+**Pendant un déplacement**, la couronne du jeton qui bouge se **replie**, puis se **rouvre** là où il s'arrête (en se déployant depuis le jeton aux ambiances Sobre et Spectaculaire). Les couronnes des jetons immobiles restent ouvertes, et leurs traits suivent le jeton qui bouge. _(Depuis après la djamz.12.)_
+
 ### Vue RA
 
 Une touche affiche d'un coup les couronnes de **tous les jetons visibles**, chacune montrant ce que celui qui regarde a le droit de voir. Par défaut c'est **M** (libre dans le cœur de Foundry et dans le système) ; elle se change dans **Configurer les contrôles**, ligne « Vue RA : couronnes de PAN ».
