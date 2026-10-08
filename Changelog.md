@@ -144,6 +144,8 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 - **Thème clair : Revendre du matériel, Factions et Configurer la boutique lisibles** — en thème clair, les noms d'objets du comptoir de revente étaient blancs sur fond clair, et les champs et boutons des Factions et de la configuration de la boutique bruns et peu lisibles. Ils sont foncés sur fond clair ; le thème sombre ne change pas. Mesuré en jeu dans les deux thèmes.
 - **Boutique, caisse du MJ : « Réserve » entier** — l'indication du champ de réserve imposée s'affichait tronquée (« Rései ») ; le champ est élargi. Mesuré en jeu.
 - **Réglage Livraison express** — son texte dit « Le joueur ou la joueuse peut cocher… ».
+- **Fiches d'objet : le détail du calcul au survol** — le survol d'une valeur calculée d'une fiche d'objet (prix, disponibilité, coût du loyer d'un style de vie) n'affichait jamais son détail dans l'aide ; il s'affiche, comme sur les fiches de personnage. Mesuré en jeu : style de vie moyen d'un troll, survol du coût du loyer, « Base : 5000, Troll : +5000, Total : 10000 ».
+- **Thème clair : verrous de règles et Partager la vision** — le menu « Préréglage » et le bouton « Enregistrer » des verrous de règles sont foncés sur fond clair ; dans la fenêtre « Partager la vision », la case de chaque joueur ou joueuse n'est plus étirée en longue barre. Mesuré en jeu.
 
 ---
 
