@@ -18,7 +18,8 @@ Le moniteur physique se prolonge par un **surplus** : les cases au-delà du moni
 ## Cocher, décocher, remettre à zéro
 
 - **Clic** sur une case : cocher ou décocher les dégâts.
-- **Clic sur le nom du moniteur** : tout remettre à zéro.
+- **Clic droit sur le nom du moniteur** : tout remettre à zéro.
+- **Clic gauche sur le nom du moniteur** (physique ou étourdissant) : lancer un test de guérison naturelle _(Livre de base p. 207)_.
 
 Le malus de blessure est recalculé aussitôt et s'applique à tous les jets, sans rien avoir à cocher dans le dialogue.
 
