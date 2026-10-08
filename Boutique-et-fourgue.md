@@ -90,12 +90,28 @@ _Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) p
 
 _Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) : marque posée par le menu d'en-tête ; la joueuse achète une Dague à mémoire (Disponibilité 14), refusée en niveau Standard, puis un Bâton étourdissant (Disponibilité 8), débité de 1 000 ¥ ; Armure dermique posée puis retirée par la joueuse, Essence revenue à 6 sans faille (témoin sans la marque : faille de 0,5) ; la joueuse ne peut ni poser ni retirer la marque, son renommage de la fiche passe ; bandeau de la caisse affiché chez elle._
 
+### Ouverte en création par un module _(après la djamz.12)_
+
+Le créateur de personnage ouvre la boutique **en création** pour le personnage qu'il construit. La fenêtre reste alors en mode création pour lui tant qu'elle le montre, d'un rayon à l'autre, même si le MJ ne l'a pas marqué « en création » : limites de création (Disponibilité, indice, gammes), achats **payés** et **livrés tout de suite**. Rien n'y est plus permis qu'avec la marque. Ce personnage reste dans la liste des acheteurs, quelle que soit la règle d'acheteurs du monde. Choisir un autre acheteur dans la fenêtre lui rend ses règles habituelles.
+
+**Pour les modules** : `game.sr5.shop.open({ actor, creation: true })`.
+
+_Mesuré en jeu le 08/10 (instance de test, un compte MJ et un compte joueuse) : personnage non marqué, boutique ouverte en création, bandeau « Personnage en création (Dispo ≤ 12, indice ≤ 6) » sur les rayons Armes, Armures et Cyberware, dix armes refusées, achat payé et livré aussitôt, côté MJ puis côté joueuse ; aucune marque posée sur la fiche._
+
+### Au-delà des limites (règle maison) _(après la djamz.12)_
+
+Le réglage de monde **Boutique : à la création, permettre ce qui dépasse les limites (signalé au MJ)** est **décoché par défaut** : le livre refuse un objet au-delà des limites de création _(Livre de base p. 66 et 420)_. Coché, la ligne n'est plus refusée : la boutique l'annonce (« Disponibilité 13, au-delà des 12 de la création : permis par la table, signalé au MJ dans le résumé de création ») sur la ligne et au panier, et l'objet acheté reste marqué sur la fiche. Même chose chez les vendeurs du MJ.
+
+**Pour les modules** : `game.sr5.creationOverLimitItems(actor)` rend la liste des objets marqués (nom, ce qui dépasse, la valeur et la limite), pour le résumé de création.
+
+_Mesuré en jeu le 08/10 (un compte MJ et un compte joueuse) : réglage coché, la joueuse achète un arc de Disponibilité 13, marqué et listé ; réglage décoché, le même arc est refusé._
+
 ---
 
 ## Ce que la boutique vend _(depuis la djamz.11)_
 
 - **Les compendiums vendus** : le MJ les choisit dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur de compendiums.
-- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
+- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Les **modifications de véhicule** _(après la djamz.12)_ sont au rayon « Drones et véhicules », sous-rayon « Modification de véhicule » : leur prix dépend du véhicule _(Rigger 5.0 p. 156)_, elles s'affichent « Selon le véhicule », sans panier, et s'achètent en les glissant sur l'Atelier du véhicule ou du drone (bouton **Boutique** de l'Atelier). Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
 - **Interdit à la vente / prototype** : dans le menu ⋮ de la fiche d'un objet, le MJ peut le retirer de la vente (le compendium doit être déverrouillé). Les joueurs et joueuses ne le voient plus, ni dans la boutique ni dans le navigateur, et il n'entre dans aucun de leurs comptes ; le MJ le voit, marqué, sans bouton d'achat, et peut toujours le poser en mode Équiper.
 
 ## Qui peut acheter
