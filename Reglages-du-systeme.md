@@ -8,19 +8,21 @@ Dans **Réglages → Configurer les réglages → Shadowrun 5**, il ne reste plu
 
 | Onglet | Ce qu'on y trouve |
 |---|---|
+| **Interface** | apparence, aide, jet masqué des tables, effets portés par les autres, journal de développement |
 | **Verrous de règles** | le bouton **Régler les verrous** (MJ seul) : quelles règles du livre le système fait respecter en refusant une action — voir [Verrous de règles](#verrous-de-règles-monde) |
-| **Combat** | rechargement, attaques ciblées, lutte, course, environnement en mêlée |
+| **Combat** | rechargement, attaques ciblées, lutte, course, environnement en mêlée, soins sous le feu ennemi et médikits avancés (Balles et Pansements) |
 | **Magie** | réactifs, Drain des sorts innés, masque du mentor, laisse des esprits, homoncule, coût d'une bulle de façonnage _(à partir de la djamz.13)_ |
 | **Matrice** | Grilles, Kill Code, IA hors appareil, IND et sans-fil |
-| **Rigging** | actions matricielles de Rigger 5, conduite avancée de Rigger 5.0, compétence Vol |
+| **Rigging** | actions matricielles de Rigger 5, conduite avancée de Rigger 5.0, modifications des drones |
 | **Couronne du PAN** | visibilité et plafond d'ambiance (MJ), ouverture, touche de la vue RA et ambiance (chacun pour soi) — voir [Couronne du PAN](Couronne-du-PAN) |
 | **Perception et vision** | yeux cybernétiques, portées de vision, teinte verte |
-| **Corps, santé et augmentations** | plafond des augmentations, failles d'Essence, lots, Balles et Pansements, maladies, sevrage, mois lunaire des infectés |
-| **Objets et stockage** | vol à la tire, dépouille |
+| **Corps, santé et augmentations** | compétence Vol, plafond des augmentations, failles d'Essence, lots, maladies, sevrage, mois lunaire des infectés |
+| **Pillage et butin** | vol à la tire, dépouille _(l'onglet s'appelait « Objets et stockage » jusqu'à la djamz.12)_ |
 | **Boutique** | le bouton **Configurer la boutique** (rayons et acheteurs), puis l'achat, la création, la livraison et la revente |
 | **Calendrier** | année de départ, temps du combat, échéances montrées aux joueurs et aux joueuses |
 | **Outils du MJ** | registre des factions, réparation de la Négociation, compendiums de référence, effets des objets écrits par le MJ seul |
-| **Interface** | apparence, aide, jet masqué des tables, effets portés par les autres, journal de développement |
+
+_Après la djamz.12_ : l'onglet **Interface** passe en tête ; **Soins sous le feu ennemi** et **Médikits avancés** passent dans Combat, **Compétence Vol** dans Corps, santé et augmentations ; « Objets et stockage » devient **Pillage et butin**. Chaque réglage tient sur sa ligne : un losange devant son titre, sa case en bout de ligne sur une seule colonne, une liste de choix sous sa description. Aucune valeur ne change.
 
 Ce qui change, et ce qui ne change pas :
 
