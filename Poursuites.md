@@ -6,7 +6,9 @@ Le MJ tient la poursuite dans une fenêtre à part : les véhicules engagés, le
 
 ## Deux jeux de règles
 
-Le réglage de monde **Règles de conduite avancées (Rigger 5.0)** (onglet Rigging des réglages) choisit lequel s'applique.
+Le réglage de monde **Règles de conduite avancées (Rigger 5.0)** (onglet Rigging des réglages) choisit lequel s'applique. Le MJ le change aussi d'un clic en haut de la fenêtre de poursuite, sur **Système de poursuite** : **Livre de base** ou **Règles avancées (Rigger 5.0)**. _(Après la djamz.12.)_
+
+**Le terrain** : chaque choix de la liste porte un exemple parlant (Dégagé : route déserte, ville la nuit ; Normal : ville le jour…). Sous la liste, la fenêtre rappelle les exemples du livre pour le terrain choisi _(Livre de base p. 201 ; Rigger 5.0 p. 175)_, puis des exemples « à la table », de notre cru, pour aider le MJ à trancher. **Le journal** de la fenêtre défile dans sa boîte, ligne la plus récente en haut, et garde les 200 dernières lignes. _(Après la djamz.12.)_
 
 | | Décoché (par défaut) : livre de base, p. 204-205 | Coché : Rigger 5.0, p. 175-185 |
 |---|---|---|
@@ -40,7 +42,7 @@ Sous chaque véhicule, la ligne **Action de poursuite** : choisir l'action, le v
 
 **Le déroulé** :
 
-1. La carte du jet dit l'action. Si l'action est opposée, la carte porte un bouton **« … s'oppose »**, que voit seul le joueur ou la joueuse qui possède le véhicule visé (et le MJ) ; il lance le même test, sans seuil.
+1. La carte du jet dit l'action. Si l'action est opposée, la carte porte un bouton **« … s'oppose »**, que voit seul le joueur ou la joueuse qui possède le véhicule visé (et le MJ) ; il lance le même test, sans seuil. Une fois l'opposition lancée, le bouton disparaît de la carte. _(Après la djamz.12.)_
 2. Le MJ clique **Appliquer à la poursuite** sur la dernière carte. Le système reporte le résultat : portée de la paire, rôles, contrôle, Vitesse, Maniabilité, terrain. Une carte s'applique une seule fois.
 3. Quand l'action demande un test de plus (rester à portée Extrême, éviter l'accident, suivre sur le nouveau terrain…), la carte du MJ porte un bouton par véhicule concerné, pour son propriétaire. Son résultat s'applique de la même façon.
 
