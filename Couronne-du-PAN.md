@@ -6,17 +6,21 @@ La couronne montre le PAN d'un jeton sur la carte : ses appareils sous forme d'i
 
 Chacun choisit pour lui-même, dans les réglages du système (réglage **Ouverture des couronnes de PAN**, propre à chaque utilisateur) :
 
-- **Bouton du HUD seulement** (par défaut) : le bouton **PAN** du HUD d'un jeton ouvre et ferme sa couronne.
-- **Au survol** : la couronne d'un jeton s'ouvre quand le pointeur passe dessus et se ferme peu après qu'il en est sorti. Elle reste ouverte tant que le pointeur va du jeton à ses icônes.
+- **Bouton du HUD seulement** : le bouton **PAN** du HUD d'un jeton ouvre et ferme sa couronne.
+- **Au survol** (par défaut depuis après la djamz.12) : la couronne d'un jeton s'ouvre quand le pointeur passe dessus et se ferme peu après qu'il en est sorti. Elle reste ouverte tant que le pointeur va du jeton à ses icônes. Le bouton **PAN** du HUD la verrouille ouverte.
 - **Toujours visible** : les couronnes de tous les jetons visibles restent ouvertes.
 
 Dans les trois cas, le bouton **PAN** du HUD et la touche de la vue RA restent disponibles. Une couronne fermée au bouton du HUD reste fermée jusqu'à la prochaine vue RA.
+
+**Le PAN d'un autre jeton** : un joueur ou une joueuse dont le personnage porte un **commlink, un cyberdeck ou une console de rigger** ouvre d'un clic droit le HUD d'un jeton qu'il ou elle voit sans le posséder ; ce HUD ne porte que le bouton **PAN**, et son propre jeton reste sélectionné. Ce que la couronne montre suit la [visibilité des couronnes](#qui-voit-quoi). _(Depuis après la djamz.12.)_
 
 **Pendant un déplacement**, la couronne du jeton qui bouge se **replie**, puis se **rouvre** là où il s'arrête (en se déployant depuis le jeton aux ambiances Sobre et Spectaculaire). Les couronnes des jetons immobiles restent ouvertes, et leurs traits suivent le jeton qui bouge. _(Depuis après la djamz.12.)_
 
 ### Vue RA
 
 Une touche affiche d'un coup les couronnes de **tous les jetons visibles**, chacune montrant ce que celui qui regarde a le droit de voir. Par défaut c'est **M** (libre dans le cœur de Foundry et dans le système) ; elle se change dans **Configurer les contrôles**, ligne « Vue RA : couronnes de PAN ».
+
+Le MJ a aussi un **bouton** dans les outils des jetons, à gauche : **Afficher tous les PAN de la carte (vue RA)**. Il s'allume et s'éteint avec la touche. _(Depuis après la djamz.12.)_
 
 Le réglage **Touche de la vue RA**, propre à chaque utilisateur, choisit son comportement :
 
@@ -42,6 +46,7 @@ Les icônes, les marks, le moniteur et le contour jaune du MJ sont les mêmes à
 ## Ce qu'elle dessine
 
 - Le **maître du PAN** (commlink, cyberdeck, console de rigger) est relié au jeton ; ses **esclaves** sont reliés au maître _(Livre de base p. 233-234)_. Le maître porte un second anneau fin.
+- Les traits partent du bord de l'image du jeton ; ceux d'un **petit jeton** (image plus petite qu'une case) partent du **centre de sa case**, pour ne pas s'arrêter avant lui.
 - Un appareil **allumé et utilisé hors de tout PAN** (une arme dégainée, un équipement actif) est une icône à lui seul, reliée directement au jeton. Un appareil éteint qui n'appartient à aucun PAN n'est pas une icône.
 - **Trait plein** : sans fil actif. **Pointillé** : mode silencieux. **Gris** : hors ligne.
 - Un esclave passe en silencieux quand son maître l'est _(Kill Code p. 39)_. Un **maître hors ligne ne transmet rien à ses esclaves** : chacun garde son propre mode.
@@ -84,7 +89,9 @@ Comment la catégorie est choisie :
 - **Appareil** : commlink, cyberdeck, console de rigger selon son type ; persona incarné et headcase : persona.
 - **Implant** : oculaire, auditif, de réflexes (celui qui touche aux dés d'initiative ou à la Réaction), arme implantée = **arme**, le reste = autre implant. **Le bioware, la génétique et les symbiotes ne sont jamais des icônes** : ils n'ont pas de fonction sans fil _(Livre de base p. 462)_.
 - **Véhicule** : drone ou véhicule selon son type.
-- **Équipement** : caméra, senseur ou maglock quand son nom le dit (« Micro-caméra », « Senseur (…) », « Maglock ») ; sinon autre appareil.
+- **Équipement** : un accessoire de vision (compensation anti-flash, vision nocturne, vision thermographique) prend l'**implant oculaire** ; caméra, senseur ou maglock quand son nom le dit (« Micro-caméra », « Senseur (…) », « Maglock ») ; sinon autre appareil.
+
+**Les pastilles de vision** _(choix de DjamZ, après la djamz.12)_ : une pièce de vision porte en bas à gauche une petite pastille verte qui dit ce qu'elle fait — **éclair** pour la compensation anti-flash, **lune** pour la vision nocturne, **vagues de chaleur** pour la vision thermographique (lu dans ses effets, sinon dans son nom). Un **implant oculaire** porte en plus, en haut à droite, un **rouage chromé** ; un accessoire n'en porte pas. Ni le fond ni les anneaux ne changent : ils gardent le mode, le maître et le contour jaune du MJ.
 - **Acteur** (sa propre couronne, ou dans celle de son maître) : drone ou véhicule, sprite, agent ; un acteur Appareil de type serveur, CI ou maglock prend cette icône. **Un appareil de décor se reconnaît à son nom**, ou à celui de son appareil, en français comme en anglais : caméra, porte, capteur / senseur / détecteur, tourelle, ascenseur, éclairage / lampe, terminal / ordinateur, maglock / serrure. « Porte à maglock » donne le maglock, « Tourelle caméra » la tourelle. Un nom qui ne dit rien donne l'icône « autre appareil » : le MJ lui en choisit une autre (voir ci-dessous).
 
 ### Une icône à soi
@@ -125,7 +132,9 @@ Le joueur ou la joueuse ne voit que **sa propre couronne** et les appareils que 
 
 Un clic sur une icône ouvre autour d'elle un **menu radial**. Ce qu'il propose dépend de qui regarde (le jeton contrôlé, sinon le personnage assigné). On le ferme avec Échap ou d'un clic ailleurs.
 
-Les entrées se rangent en deux colonnes arrondies, une ligne chacune, sans jamais se chevaucher : **à droite les actions matricielles**, **à gauche celles du propriétaire** (mode, PAN) puis, un peu à l'écart et bordée de violet, celle **du MJ**. Près d'un bord de l'écran, le menu se décale pour rester entier.
+Les entrées se rangent en deux colonnes arrondies, une ligne chacune, sans jamais se chevaucher : **à droite les actions matricielles**, par **ordre alphabétique**, **à gauche celles du propriétaire** (mode, PAN) puis, un peu à l'écart et bordée de violet, celle **du MJ**. Près d'un bord de l'écran, le menu se décale pour rester entier.
+
+**Le moniteur matriciel** de l'appareil s'affiche sous son nom, au centre du menu, sans ouvrir sa fiche : cases de dommages en rouge et cases restantes (« 7/10 »). Le propriétaire et le MJ voient le vrai moniteur ; les autres, celui que leur Perception matricielle a rapporté, et rien sans elle. _(Depuis après la djamz.12.)_
 
 ### Les actions matricielles (attaquant)
 
@@ -148,7 +157,7 @@ Un clic sur une action lance **le test habituel du système**, avec sa fenêtre 
 
 Sur ses propres appareils, le propriétaire trouve :
 
-- **Passer en sans fil actif / en mode silencieux / hors ligne**. Entrer en mode silencieux ou en sortir coûte une **action simple** en combat _(Livre de base p. 236)_ ; couper ou rallumer le sans fil coûte ce qu'il coûte sur la fiche. Le mode silencieux posé ici est celui de l'appareil seul. Sur le maître du PAN, le mode silencieux est celui du personnage (la case de la fiche), et la mise hors ligne se fait depuis la fiche, qui gère le choc d'éjection en RV.
+- **Passer en sans fil actif / en mode silencieux / hors ligne**. Entrer en mode silencieux ou en sortir coûte une **action simple** en combat _(Livre de base p. 236)_ ; couper ou rallumer le sans fil coûte ce qu'il coûte sur la fiche. Le mode silencieux posé ici est celui de l'appareil seul. Chaque mode dit au survol ce qu'il fait ; celui en cours est grisé et le précise. Sur le maître du PAN, le mode silencieux est celui du personnage (la case de la fiche), et la mise hors ligne se fait depuis la fiche, qui gère le choc d'éjection en RV.
 - **Libérer du PAN** sur un esclave, ou **Asservir à** son commlink ou son deck sur un appareil libre, dans la limite d'Indice × 3 _(Livre de base p. 233)_.
 
 Hors combat, rien n'est décompté.
