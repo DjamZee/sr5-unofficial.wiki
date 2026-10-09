@@ -20,7 +20,7 @@ Dans **Réglages → Configurer les réglages → Shadowrun 5**, il ne reste plu
 | **Pillage et butin** | vol à la tire, dépouille _(l'onglet s'appelait « Objets et stockage » jusqu'à la djamz.12)_ |
 | **Boutique** | le bouton **Configurer la boutique** (rayons et acheteurs), puis l'achat, la création, la livraison et la revente |
 | **Calendrier** | année de départ, temps du combat, échéances montrées aux joueurs et aux joueuses |
-| **Outils du MJ** | registre des factions, réparation de la Négociation, compendiums de référence, effets des objets écrits par le MJ seul |
+| **Outils du MJ** | registre des factions, réparation de la Négociation, jetons créés en cours de partie, compendiums de référence (et leurs compendiums supplémentaires), effets des objets écrits par le MJ seul |
 
 _Après la djamz.12_ : l'onglet **Interface** passe en tête ; **Soins sous le feu ennemi** et **Médikits avancés** passent dans Combat, **Compétence Vol** dans Corps, santé et augmentations ; « Objets et stockage » devient **Pillage et butin**. Chaque réglage tient sur sa ligne : un losange devant son titre, sa case en bout de ligne sur une seule colonne, une liste de choix sous sa description. Aucune valeur ne change.
 
@@ -177,6 +177,20 @@ La valeur par défaut, **Automatique**, lit **d'abord le Mégapack**, puis, en s
 > Le système reconnaît ces objets à leurs **effets système** (`baseOwnItem`, `spiritPower`…), **pas à leur nom**. Un compendium maison doit donc reproduire ces effets, pas seulement les intitulés. Voir [Créer un module de contenu](Creer-un-module-de-contenu).
 >
 > Si un compendium choisi disparaît (module désactivé), le réglage l'affiche comme _(introuvable)_ et le système avertit dans la console plutôt que d'échouer en silence.
+
+### Compendiums supplémentaires (le « + ») _(après la djamz.12)_
+
+Sous chacun des trois réglages, un réglage **« + Compendiums … supplémentaires »** ajoute **vos propres compendiums** à ceux du dessus, sans les remplacer : choisissez-les dans la liste, chacun s'affiche en étiquette (la croix le retire). Ils sont lus **après** le compendium principal (ou après le Mégapack et le module officiel en _Automatique_) : un pouvoir déjà trouvé dans le compendium principal n'est pas donné une seconde fois, un pouvoir ou une arme qui n'y figure pas est ajouté. Les objets y sont reconnus de la même façon, par leurs effets système. Un compendium créé pendant la séance se choisit aussitôt. Par défaut : aucun, rien ne change.
+
+---
+
+## Jetons créés en cours de partie (monde) _(après la djamz.12)_
+
+Bouton **Configurer les jetons**, onglet **Outils du MJ**. Pour chaque famille d'acteurs que le système crée lui-même — **esprits**, **sprites**, **CI**, **appareils et hôtes**, **drones et véhicules**, **agents** —, le MJ choisit le jeton qu'ils reçoivent à leur création : **taille** (en cases, de 0,5 à 10), **disposition**, **nom affiché**, **barres affichées**, **barre 1** et **barre 2**, **vision** et sa **portée** (en mètres).
+
+Un champ laissé sur **« — »** garde ce que le système donne aujourd'hui : par défaut, rien ne change. Le réglage s'applique **à la création** de l'acteur (invocation, compilation, CI posée, drone ou agent sorti d'une fiche) ; un jeton déjà posé ne change pas, et le jeton gardé au renvoi d'un esprit ou d'un sprite reste prioritaire. Les personnages, les grunts et les stockages gardent leur jeton habituel.
+
+> Pour les modules (Matrice v1 pose des CI) : `game.sr5.tokenDefaults.tokenChanges("ice")` donne les champs réglés pour une famille, à fusionner dans les données d'un jeton fabriqué à la main ; un acteur créé normalement les reçoit tout seul.
 
 ---
 

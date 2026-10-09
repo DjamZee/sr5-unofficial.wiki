@@ -6,6 +6,12 @@ Les compendiums de Foundry sont des listes brutes : pour trouver un pistolet à 
 
 Onglet **Compendiums** de la barre latérale → bouton **🔍 Navigateur de compendiums**, en haut de la liste.
 
+## La fenêtre _(après la djamz.12)_
+
+- **À gauche**, de haut en bas : la recherche, la liste des **types** sur toute la hauteur, les filtres du type choisi, puis trois boutons — **Ouvrir la boutique**, **Tirer au hasard**, **Créer une table pondérée** — et enfin **Effacer** et l'actualisation.
+- **À droite**, la liste ; **Nom** et **Type** sont au-dessus de leurs colonnes et la trient d'un clic. Le nombre de résultats est **en bas**, près de **Charger plus**.
+- La fenêtre s'ouvre **tout de suite** : la liste vient de l'index que Foundry a déjà en mémoire. Les sous-types (armes à distance, cyberware…) arrivent un instant après, le temps de les lire (« Lecture des sous-types… ») ; la ligne d'information sous chaque nom aussi. Rouverte, la fenêtre ne relit rien, sauf si un compendium a changé entre-temps ou si vous cliquez sur l'actualisation. Pour un joueur ou une joueuse, la liste attend d'avoir lu ce qui doit lui rester caché.
+
 ## Chercher
 
 Trois moyens, qui se combinent :
