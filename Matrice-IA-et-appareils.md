@@ -93,6 +93,16 @@ Dans le Mégapack, les 18 modèles par type (indices 3, 6, 9) et le serveur du G
 
 Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** quand le personnage a créé l'appareil ou le drone visé. Pour tout autre personnage, un avertissement s'affiche et le meneur arbitre ; rien n'est bloqué.
 
+## Serveurs asservis à d'autres serveurs (« nodes »)
+
+**Règle maison**, hors livre : le Livre de base p. 234 asservit des appareils à un maître, jamais un serveur à un serveur. Le réglage de monde **« Serveurs asservis à d'autres serveurs (« nodes ») »** (onglet Matrice des Réglages Shadowrun) est **décoché par défaut**. Coché :
+
+- la fiche d'un serveur propose, dans **« Maître du PAN »**, les autres serveurs du monde ; ni lui-même, ni un serveur qui remonte déjà jusqu'à lui (pas de boucle) ;
+- le serveur asservi s'accroche à la couronne de son maître, comme un appareil de son WAN ;
+- en défense matricielle, il se défend avec son maître quand celui-ci est le plus fort, sauf connexion directe, comme tout appareil asservi.
+
+Décoché, rien ne change : un serveur n'a pas de maître. _(Après la djamz.12.)_
+
 ## Véhicules et drones asservis
 
 - **Indice d'appareil = indice d'Autopilote**, pour tous les véhicules et pas seulement les drones : « les autopilotes ont un indice indiqué par l'Indice d'appareil » _(SR5 p. 271)_. Une voiture asservie ne se défend donc plus avec un indice fixe de 2.
