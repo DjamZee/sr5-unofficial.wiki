@@ -51,6 +51,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 - [Tracker d'initiative](Tracker-d-initiative)
 - [Portées, couvert et environnement](Portees-couvert-environnement)
 - [Arts martiaux](Arts-martiaux)
+- [Manœuvres d'escouade et explosifs](Manoeuvres-et-explosifs)
 - [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils)
 
 ### 6. Magie et Résonance
