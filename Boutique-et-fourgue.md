@@ -36,6 +36,7 @@ Le **solde** est celui des comptes : total des gains moins total des dépenses. 
 ### Rechercher et filtrer
 
 - **Recherche** par le nom, sans tenir compte des accents ni des majuscules.
+- **Par le nom anglais (VO)** aussi, quand l'objet en porte un : « imaging scope » trouve la Lunette de visée, « lock » la Serrure mécanique. Survoler le nom affiche son nom VO. Dans le Mégapack, 1 709 objets ont un nom VO, dont 384 des 3 052 que la boutique vend (surtout les accessoires d'arme, les implants, les programmes et les modifications de véhicule) ; les armes, armures et l'équipement courant n'en ont pas encore. Les objets du module officiel des compendiums n'en ont pas. _(Après la djamz.12.)_
 - **Prix max** et **Dispo max**.
 - **Légalité** : trois puces **Légal**, **Restreint (R)**, **Prohibé (P)**, toutes allumées au départ ; on éteint ce qu'on ne veut pas voir.
 - **Seulement ce que je peux acheter** : ce que couvre le solde **moins le panier déjà rempli**, et, en mode création, ce que la limite autorise.
@@ -396,6 +397,8 @@ Le type d'un contact étant du texte libre, cette liste de mots-clés est modifi
 Un achat crée **deux documents** : l'objet, et une **transaction** de type dépense. Le paiement sort des **comptes** du personnage, pas du liquide qu'il porte sur lui ([Argent et créditubes](Argent-et-creditubes)). Le solde du personnage est toujours la somme de ses transactions ; le système n'écrit jamais directement dans le total de nuyens. Vous pouvez donc relire l'historique des dépenses dans l'onglet Équipement, et corriger une ligne sans casser le compte.
 
 Les objets qui portent une quantité (munitions, drogues, équipement, armes) sont achetés **en pile**, pas un par un.
+
+**La trace de l'achat** _(après la djamz.12)_ : la dépense et chaque objet qu'elle paie portent le même **identifiant d'achat**, avec qui a payé, quel utilisateur a acheté, où (boutique, vendeur du MJ, création, mode Équiper), le vendeur s'il y en a un, la date, l'heure du monde et le prix payé. C'est la même trace qu'on achète en jeu ou à la création, à la boutique, à la concession ou chez un vendeur ; une commande livrée plus tard la pose sur ce qu'elle apporte, et une pièce achetée pour un véhicule la porte à bord. Un objet revendu à un vendeur la perd. Le concepteur de personnage s'en sert pour retrouver ce qu'un achat a apporté et le rembourser, et le MJ y lit, sous chaque ligne de l'équipement acheté, « Acheté par … — boutique, le … ».
 
 > **Limite acceptée** _(décision de DjamZ, depuis la djamz.11)_ : une personne qui joue peut toujours ajouter elle-même une transaction de gain, ou un objet, sur la fiche de son propre personnage. C'est le principe de Foundry : le ou la propriétaire d'une fiche peut tout y écrire. Le système empêche seulement qu'**on** la crédite à sa place à partir de ce qu'elle a écrit : remboursements, reventes et versements passent par le MJ et sont plafonnés. La fiche garde l'historique : une ligne ajoutée à la main s'y voit.
 >
