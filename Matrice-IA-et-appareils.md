@@ -91,7 +91,30 @@ Dans le Mégapack, les 18 modèles par type (indices 3, 6, 9) et le serveur du G
 
 ### Actions de propriétaire
 
-Les actions réservées au propriétaire _(SR5 p. 238)_ passent **sans mark** quand le personnage a créé l'appareil ou le drone visé. Pour tout autre personnage, un avertissement s'affiche et le meneur arbitre ; rien n'est bloqué.
+_(Après la djamz.12, lot 19.)_ Posséder une icône vaut quatre marks _(Livre de base p. 238)_ : une action qui en demande quatre (Remonter un rétrolien, Changer son icône, Inviter au markage, Changer de mode d'interface) est réservée au propriétaire, et le propriétaire passe aussi, sans mark, toute action qui en demande moins.
+
+Le système reconnaît comme propriétaire :
+
+- d'un personnage ou d'un PNJ : lui-même, et il possède les appareils qu'il porte ;
+- d'un drone, d'un agent ou d'un sprite : le personnage qui l'a déployé, lancé ou compilé ;
+- d'un appareil asservi au PAN d'un personnage : ce personnage ;
+- d'un serveur, de ses CI et des appareils asservis au serveur : ses **spiders**, que le module Matrice nomme sur le serveur _(Kill Code p. 51 : les spiders sont considérés comme propriétaires du système et commandent ses appareils sans mark)_. Dans la couronne, le spider compte quatre marks sur ces appareils.
+
+Pour tout autre personnage, l'action est **refusée au nom du livre** ; si le MJ a levé la famille Matrice des verrous de règles, elle part et le MJ est prévenu. Quand le système **ne connaît pas** le propriétaire (un appareil sans maître, un drone sans créateur, un serveur dont aucun spider n'est nommé), rien n'est refusé : l'action part et le MJ reçoit un mot pour arbitrer.
+
+Les trois actions sans jet (Changer son icône, Inviter au markage, Changer de mode d'interface) et **Sauter vers une grille** se trouvent dans la liste dépliée des actions matricielles de la fiche : un clic vise la cible unique de l'utilisateur, ou sa propre icône sans cible, compte l'action en combat et l'écrit au chat.
+
+### Sauter vers une grille
+
+_(Après la djamz.12, lot 19.)_ Action complexe sans test, vers une grille à laquelle le personnage a accès _(Livre de base p. 235, 244)_ : la fenêtre demande la grille, puis la fiche passe sur elle. Pas de saut depuis un serveur (il faut d'abord le quitter). Sans accès, le saut est illégal : Hacker à la volée ou Passer en force contre la grille, que le MJ oppose ; la fenêtre le rappelle et rien n'est dépensé.
+
+### Recherche matricielle dans un serveur
+
+_(Après la djamz.12, lot 19.)_ Le type d'information **Protégée ou secrète, cherchée dans son serveur** prend un temps de base d'une minute, quelle que soit l'information _(Livre de base p. 244)_. Le livre ne donne pas de seuil pour ce cas : le système prend 3, celui des données privées (arbitrage à dire comme tel ; le MJ peut l'ignorer).
+
+### Marks des CI lancées dans deux serveurs
+
+_(Après la djamz.12, lot 19.)_ Deux copies d'une même CI lancées dans deux serveurs ne mettent plus leurs marks en commun : chaque mark retient le serveur de la copie qui l'a posée, et la CI Détective ne donne ses dés qu'à l'utilisateur légitime de ce serveur _(Kill Code p. 74)_. Les marks posées avant cette version se lisent comme avant.
 
 ## Serveurs asservis à d'autres serveurs (« nodes »)
 

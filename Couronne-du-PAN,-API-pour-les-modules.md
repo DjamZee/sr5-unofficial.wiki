@@ -19,7 +19,7 @@ Sans module, aucun hook n'a d'abonné et la couronne suit le livre.
 | `open(jeton)`, `close(jeton)`, `toggle(jeton)`, `isOpen(jeton)` | Ouvrir, fermer, savoir si c'est ouvert. |
 | `refresh(jeton?)` | Redessiner une couronne, ou toutes les couronnes ouvertes. À appeler quand l'état du module change. |
 | `registerIcon(catégorie, chemin)` | Une icône générique : une catégorie neuve (lettres, chiffres, `-`, `_`), ou une image à la place de celle du système. Rend `false` si la clé ou le chemin ne conviennent pas. |
-| `rollMatrixActionOn(acteur, action, {targetTokenId, targetUuid})` | Lancer une action matricielle du système contre un appareil précis ; `targetUuid` seul vise un appareil sans jeton sur la scène affichée ([A1](#viser-un-appareil-par-son-uuid-a1)). |
+| `rollMatrixActionOn(acteur, action, {targetTokenId, targetUuid, offered})` | Lancer une action matricielle du système contre un appareil précis ; `targetUuid` seul vise un appareil sans jeton sur la scène affichée ([A1](#viser-un-appareil-par-son-uuid-a1)). _(Après la djamz.12.)_ `offered: true` lance une **action offerte** par un module (l'action enchaînée du module Matrice) : aucune action n'est comptée, le titre du jet le dit ; tous les autres contrôles du test restent. |
 
 ## Les hooks
 
@@ -33,6 +33,7 @@ Tous sont appelés par `Hooks.callAll` : chaque abonné a son tour.
 | `sr5.panCrownRendered` | `(token, decor, graph)` | Dessin libre dans `decor`, un conteneur PIXI sous les traits, vidé à chaque redessin et agrandi avec la couronne quand elle se déploie. |
 | `sr5.panCrownClosed` | `(token)` | Prévenu qu'une couronne se ferme. |
 | `sr5.matrixActionResolved` | `({actor, key, target, …})` | Prévenu qu'une action matricielle est résolue, en lecture seule ([A5](#après-une-action-matricielle-a5)). |
+| `sr5.matrixAdministrator` | `(verdict)` | _(Après la djamz.12.)_ `verdict` vaut `{actor, target, host, administrator: null}`. Demandé avant une action de propriétaire sur un serveur, ses CI ou ses appareils asservis : mettre `administrator = true` pour un spider du serveur _(Kill Code p. 51)_, `false` pour dire qu'il n'en est pas un ; laissé à `null`, le système ne sait pas et laisse le MJ arbitrer. Voir [Actions de propriétaire](Matrice-IA-et-appareils#actions-de-propriétaire). |
 
 `viewer` vaut `{actor, token, isGM, ids}`. Les clés des entrées du système : l'action matricielle (`hackOnTheFly`, `bruteForce`…), `mode-active`, `mode-silent`, `mode-offline`, `pan-slave`, `pan-free`, `reveal`. `onClick` reçoit `{token, node, viewer, graph}`.
 
