@@ -36,9 +36,14 @@ Sous l'effet, une liste dit **qui est touché** :
 
 Le champ **Quand ?** reste disponible pour préciser la situation.
 
+**Case « Circonstanciel »** _(après la djamz.12, lot 42)_ : cochée, l'effet arrive **décoché** dans la fenêtre de jet des
+autres, avec le texte du champ **Quand ?** dans son libellé ; chacun le coche quand la condition est remplie. Utile quand
+seuls certains jets sont touchés et que le système ne peut pas le savoir (voir l'exemple des subacoustiques plus bas).
+Un tel effet n'est jamais masqué par le réglage « Rien » : masqué et décoché, il ne pourrait plus être coché.
+
 ## Dans la fenêtre de jet
 
-L'effet arrive en **ligne déjà cochée** dans la liste des cases, par exemple
+L'effet arrive en **ligne déjà cochée** (décochée s'il est « Circonstanciel ») dans la liste des cases, par exemple
 « Rascal (cible : Kiko) » ou « Bannière (zone : Chef) ». Elle est déjà comptée dans la réserve ou la Limite ;
 **la décocher la retire**. Le MJ arbitre : si l'effet ne doit pas jouer, on décoche. La carte de chat garde
 l'état de la case.
@@ -153,6 +158,22 @@ Un effet « Qui me cible » porté par un objet actif (équipement, armure, modi
 drone s'applique déjà à qui vise son porteur. Quand on vise un véhicule, ce sont **ses** effets qui
 comptent, pas ceux de ses occupants.
 
+## Exemple : subacoustiques subliminales (Cutting Aces p. 146)
+
+Dans la zone de diffusion, chacun fait un test **Logique + Volonté (2)** ; raté, il subit **−2 dés aux actions contraires à
+l'émotion induite** (rage : pas de malus au combat, malus en négociation). L'objet **Logiciel Subacoustiques Subliminaux**
+du Mégapack porte l'effet tout prêt : Jets des autres, Tous les jets, −2 dés, Zone autour de moi, tout le monde,
+Circonstanciel, « Logique + Volonté (2) raté, action contraire à l'émotion induite ».
+
+1. Le MJ donne l'objet au personnage ou à l'acteur qui diffuse (un PNJ, un haut-parleur posé sur la scène) et l'**équipe** :
+   non équipé, il ne diffuse rien. Il règle le **rayon** (vide = toute la scène).
+2. Chaque personnage dans la zone lance un **Test d'attribut** : Logique, attribut secondaire Volonté ; moins de 2 succès = raté.
+3. Ensuite, la ligne du logiciel apparaît **décochée** dans chaque fenêtre de jet de la zone : le joueur ou la joueuse qui a
+   raté la coche quand son action va contre l'émotion, sur l'arbitrage du MJ.
+
+Mesuré en jeu : Étiquette d'un personnage dans la zone, ligne décochée (7 dés), cochée (−2), carte à 4 dés avec Cynique ;
+test Logique + Volonté à 8 dés ; objet déséquipé = plus de ligne.
+
 ## Ce qui n'est pas couvert
 
 - En matrice, l'appareil précis qui défend n'est choisi qu'**après** le jet de l'attaquant : les effets
@@ -161,3 +182,6 @@ comptent, pas ceux de ses occupants.
   voit pas davantage sur la carte, seul son malus disparaît.
 - Les pouvoirs qui sont des actions (Peur, Confusion, Influence) : ce sont des tests opposés, pas des effets passifs.
 - Le brouillage de signal reste géré par son propre mécanisme.
+- Subacoustiques subliminales : le système ne sait ni qui a raté le test Logique + Volonté, ni quelle action va contre
+  l'émotion induite : c'est la case décochée, cochée à la main. Pas de gabarit posé : la zone est le rayon autour du jeton
+  qui porte le logiciel.

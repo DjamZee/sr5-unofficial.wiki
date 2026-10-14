@@ -68,8 +68,37 @@ Le menu d'attribut du jet reste ouvert (Livre de base p. 130), et un attribut ga
 
 > Limite connue : l'attribut de remplacement n'est proposé que sur un test lancé, pas sur un test d'opposition.
 
+### Les traits sociaux du Mégapack (lot 42, après la djamz.12)
+
+Les traits de Cutting Aces p. 149-152 du Mégapack portent désormais leurs effets, **actifs par défaut** :
+
+| Trait | Ce que fait le système |
+|---|---|
+| Il a la classe et il le sait | +1 en Rumeur, et l'effet système ci-dessus (2 points de malus sociaux ignorés) |
+| Oreille compatissante, Maître débatteur | leurs effets système ci-dessus |
+| Cynique | −1 dé aux tests sociaux de qui le désigne comme cible ([Jets des autres](Effets-sur-les-jets-des-autres)) |
+| Alibi | case « preuves plausibles » +2 en Escroquerie (et non plus +2 en Crédibilité) |
+| Apparence anodine | case « se dissimuler dans une foule » +2 en Discrétion |
+| Trouble d'anxiété sociale | case « pas propre, bien coiffé… » −1 par niveau aux huit compétences sociales ; le niveau est l'indice du trait |
+| Palais mental, Sous pression, Oméga désigné, Acteur méthodique | inchangés (leurs effets existaient déjà) |
+
+Restent en texte (« Effet en jeu ») : Coffre mnémonique, Visage d'ange, Grand naïf et le bonus de résistance à
+l'Intimidation du Palais mental (la résistance sociale n'a pas de cible d'effet), Bouc émissaire (c'est l'attitude
+« Suspicieuse » de la fenêtre de jet), Favoritisme, Débraillé, Accro au pouvoir, Fais gaffe au costume !, Moche et fière
+de l'être (création de personnage), Pensée collective.
+
+> Limites connues :
+> - **Pensée collective** reste en texte : le système n'a pas de test d'équipe social.
+> - Les **abonnements des softs sociaux** (250 ¥ par mois, Cutting Aces p. 144) restent à la comptabilité du MJ.
+> - « Il a la classe » ne rend des dés que sur les malus sociaux de la fenêtre (attitude, résultat, tenue…), pas sur les
+>   lignes « Jets des autres » (Cynique d'une cible, subacoustiques).
+
 ---
 
 ## Mesuré en jeu
 
 Instance de test, deux clients (MJ et joueuse), thèmes sombre et clair : faveur d'indice 4 demandée avec Loyauté 2 (Négociation ouverte, +2 dés de Loyauté cochés, dépensés au jet) ; faveur obtenue (−4), service rendu, remboursement par des faveurs d'indice 4 (2 jetons), correction, Loyauté portée de 2 à 3 pour 3 jetons ; relation « Famille » ; pastille dans la liste des contacts. Courtier : vendeur créé depuis le modèle, bouton de la boutique côté MJ et côté joueuse ; adresse commandée, chiffrée à 600 ¥, payée (débit sur les comptes), livrée en Fichier ; un fichier vendu 500 ¥. Trait « Oreille compatissante » + « Il a la classe » : Étiquette + Intuition proposée d'office, malus −1 et −2 cochés, 2 dés rendus, ligne sur la carte.
+
+Lot 42 (traits du Mégapack, instance de test) : Étiquette + Intuition proposée d'office (7 dés), Cynique de la cible −1
+coché ; Négociation + Logique proposée d'office (8 dés), attitude Hostile −3, +2 rendus par Il a la classe, carte à 6 dés ;
+Escroquerie avec la case Alibi cochée (+2, carte à 6 dés) ; Discrétion avec la case Apparence anodine ; Rumeur à 1.
