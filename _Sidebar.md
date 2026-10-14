@@ -51,6 +51,7 @@
 - [Types d'esprit](Types-d-esprit-personnalises)
 - [Mentors, métamagies, maîtrises](Mentors-metamagies-et-maitrises)
 - [Esprits : laisse et réputation](Esprits-laisse-et-reputation)
+- [Magie des suppléments](Magie-des-supplements)
 - [Monde astral](Monde-astral)
 - [Réactifs](Reactifs)
 - [Rituels](Rituels)

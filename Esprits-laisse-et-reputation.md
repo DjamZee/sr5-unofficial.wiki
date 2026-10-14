@@ -25,7 +25,8 @@ Si votre fiche a une disposition personnalisée, ajoutez-y le bloc par la config
 Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
 
 - **Réputation sauvage** = indice ÷ 25, arrondi à l'inférieur. L'indice peut être négatif, la réputation jamais.
-- **Pas automatisé** : le bonus aux appels et aux interactions sociales avec les esprits sauvages, et l'échange de 2 points de Réputation sauvage contre 1 point de Réputation astrale. Le MJ ajoute le bonus à la main.
+- **Bonus** _(après la djamz.12)_ : un test d'**Invocation** ou d'une **compétence sociale** (Escroquerie, Étiquette, Imposture, Enseignement, Intimidation, Leadership, Négociation, Représentation) qui **cible** un esprit sauvage reçoit la Réputation sauvage en dés, nommée dans la fenêtre de jet. Sans cible, rien n'est ajouté.
+- **Pas automatisé** : l'échange de 2 points de Réputation sauvage contre 1 point de Réputation astrale.
 
 ## Trait Élémentaire et élémentaliste hermétique (Arcanes Interdites p. 175)
 
@@ -58,7 +59,8 @@ Cases **Sauvage** et **Domaine** dans l'en-tête de la fiche d'esprit, réservé
   - Le MJ voit les chiffres recomptés à côté de ceux de la carte, puis confirme. Un même jet de Bannissement ne compte qu'une fois.
   - Le **Drain** vaut les succès de l'esprit (minimum 2), et non le double. Il est physique si la Puissance dépasse la Magie.
 - **Trait Domaine** : sur les pouvoirs **Accident**, **Garde** et **Recherche**, la Magie de l'esprit compte une seconde fois (Magie × 2). Le pouvoir est reconnu à son nom, en français ou en anglais.
-- **Pas automatisé** : l'appel d'un esprit sauvage (Invocation + Magie [Puissance] contre la Puissance, seuil 1 + Réputation astrale, ou appel social), les marqueurs spirituels et la négociation, et les traits de bête. Pour les traits de bête, le MJ les saisit en effets sur l'esprit.
+- **Appeler un esprit sauvage** (p. 170) : test d'Invocation en ciblant l'esprit (la Réputation sauvage s'y ajoute, voir plus haut), opposé à la Puissance de l'esprit ; il faut (1 + Réputation astrale) succès, et l'esprit apparaît sans devoir de service. L'opposition et le seuil restent au MJ. L'appel social (Escroquerie, Étiquette, Négociation, Représentation) demande autant de succès que la Puissance ; sacrifier 1 Karma attire toujours l'esprit.
+- **Pas automatisé** : les marqueurs spirituels et la négociation (p. 171 : un marqueur de 1 à 6, en général Réputation sauvage + 1 ; une offrande de Karma égale à la Puissance vaut d'ordinaire un marqueur 1 ou 2), et les traits de bête. Pour les traits de bête, le MJ les saisit en effets sur l'esprit.
 
 ## La laisse (Arcanes Interdites p. 176)
 
