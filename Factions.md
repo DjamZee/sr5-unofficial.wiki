@@ -35,6 +35,7 @@ Choisissez la faction, cochez un ou plusieurs personnages, puis un motif. Les po
 - **En attente** (coché par défaut) : le livre applique ces mouvements **en fin de mission, avec le Karma**. Le bouton **Fin de mission : appliquer les mouvements en attente** les verse tous d'un coup.
 - **Avancer les objectifs : −2 chez ses ennemies** (coché par défaut) : le même geste inscrit « Compromettre les objectifs » chez chaque faction ennemie. Décochez si ce n'est pas le cas.
 - Rien n'est automatique : ni une négociation, ni une blessure ne déplacent la réputation d'elles-mêmes. C'est au MJ de juger si le fait est connu (« les morts ne parlent pas »).
+- _Après la djamz.12_ : une arnaque finie dans le [suivi des arnaques](Social-de-Cutting-Aces#réputation-de-faction-p-158) propose son mouvement (arnaque détectée ou non) d'un clic, en attente comme ici.
 
 ### Dépenses (p. 159-160)
 
