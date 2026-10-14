@@ -25,6 +25,16 @@ Au passage à la passe suivante, le système :
 
 Au round suivant, tout est relancé et les dépenses de Chance du round précédent sont oubliées.
 
+### RG4 : initiative alternative _(après la djamz.12)_
+
+Avec le réglage **RG4 : règle alternative d'initiative** (onglet Combat, décoché par défaut, _Run & Gun p. 123_), il n'y a plus de passes :
+
+- le score le plus élevé agit ; à la fin de son tour, il perd **10 tout de suite** et, s'il lui reste plus de 0, retrouve ses actions pour sa prochaine phase ;
+- le suivant est le plus haut score restant au-dessus de 0, qui peut être **le même personnage** (35 joue, passe à 25, rejoue avant un 12) ;
+- le tour de combat finit quand tous les scores sont à 0, et le round suivant relance tout.
+
+Le tracker affiche « Initiative alternative (RG4) » à la place du numéro de passe. Les effets qui durent « une passe » perdent une unité à chaque phase du personnage qui les porte. Un joueur ou une joueuse qui termine son tour passe la main au MJ, qui fait l'avance, comme d'ordinaire. Un personnage qui entre en cours de tour n'a pas de malus de passe : il n'y en a pas (le livre signale cet effet, _p. 123_).
+
 ---
 
 ## Les actions

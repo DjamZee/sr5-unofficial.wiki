@@ -8,7 +8,7 @@ Tout se tient dans un **registre du MJ** : seul le MJ actif l'écrit, les joueur
 
 ## La fenêtre Factions (MJ)
 
-On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par l'icône de groupe de l'encart « Réputation de faction » de la fiche d'un personnage (onglet Social, visible du MJ seul).
+On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par l'icône de groupe de l'encart « Réputation de faction » de la fiche d'un personnage (onglet Social, visible du MJ seul). _Après la djamz.12_ : aussi par le bouton **Factions** (icône de groupe) des contrôles de jeton, à gauche de la scène, à côté de la poursuite ; le MJ seul le voit, et il répond dès qu'une scène est affichée.
 
 - **Créer une faction** : un nom et un type (table des factions types, p. 156).
 - **Crayon** : renommer, changer le type, écrire une note, et cocher les **factions ennemies** (l'inimitié vaut dans les deux sens).
