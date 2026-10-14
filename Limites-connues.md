@@ -26,6 +26,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Armes laser : le trait doit être posé** _(depuis la djamz.12)_. La baisse de VD avec la portée et la visibilité _(Run & Gun p. 64)_ ne joue que sur une arme qui porte le trait « Arme laser » ; les armes laser du Mégapack 2.0.17 le portent, une arme d'une autre source peut ne pas l'avoir. Le trait se choisit dans la liste des accessoires d'une arme du monde, avant de la donner à un personnage. *À faire :* poser le trait, ou retirer la VD à la main.
 - **Accessoires d'arme reconnus par leur nom** _(depuis la djamz.12)_. Le viseur point rouge, la visée laser, le viseur holographique, la lunette et les systèmes de recul du Mégapack sont reconnus par leur nom (français ou anglais), comme la lampe d'arme. Renommés, ils ne règlent plus la portée du viseur ni les incompatibilités de recul. *À faire :* garder leur nom d'origine.
 - **Smartlink monté dans une lunette** _(depuis la djamz.12)_. Une lunette accueille désormais ses améliorations de vision (voir le [Changelog](Changelog), « Capacité des accessoires d'arme »), mais un système smartlink [1] monté dedans _(SR5 p. 447)_ ne fait pas jouer le smartgun de l'arme, et l'amplification visuelle ne sert pas au tir. *À faire :* le MJ applique le smartlink à la main.
+- **VD de départ de l'acide** _(après la djamz.12)_. Le livre fait ronger l'acide à « sa VD » réduite de 1 chaque tour _(SR5 p. 172)_ ; le système part du nombre de cases subies après la résistance, pas de la VD de l'attaque. *À faire :* si vous lisez la VD de l'attaque, corriger la valeur de l'effet « Dommages élémentaires (Acide) » sur la fiche de la cible.
 
 ## Magie
 
@@ -64,7 +65,6 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Premiers soins à travers une armure complète.** La carte annonce le nombre entier de cases ; la moitié n'est appliquée qu'au clic, avec une notification. *À faire :* se fier à la notification, pas au chiffre de la carte.
 - **Matériel improvisé.** Le malus est appliqué, mais un nouvel essai au double du délai n'est pas suivi. *À faire :* compter le délai vous-même.
 - **Contrôle surrénal.** Son effet se retire à la main. *À faire :* le désactiver sur la fiche quand il prend fin.
-- **Premiers soins sur une IA** _(depuis la djamz.11, vérifié en jeu)_. Le jet est proposé et, une fois confirmé par le MJ, il retire des cases du cœur de l'IA. Or le cœur est un dommage matriciel : il se répare avec le programme Médic ou la guérison dans un appareil (Data Trails), pas avec les premiers soins (p. 208). *À faire :* que le MJ réponde « Non » à la demande de premiers soins sur une IA.
 - **Deux ossatures déjà actives** _(depuis la djamz.12)_. Le refus d'une seconde Ossature renforcée vaut à la pose et à l'activation ; deux ossatures déjà actives sur une fiche le restent, et leurs bonus s'additionnent. *À faire :* désactiver ou retirer l'ancienne.
 - **Implant livré inactif** *(choix, arbitrage de DjamZ du 06/10)*. Un implant acheté arrive inactif ; l'Essence ne baisse qu'une fois sa case cochée sur la fiche. *À faire :* cocher la case à l'installation.
 
