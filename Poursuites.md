@@ -77,7 +77,7 @@ Le seuil part du **terrain** (celui du tour pour ce véhicule, voir Semer le cha
 | Semer le chaos _(p. 179)_ | terrain | terrain +1 pour les poursuivants à moins de 100 m (portée Moyenne ou plus près) jusqu'à la fin du tour ; une fois par tour |
 | Ouvrir la voie _(terrestre, Vitesse optimale 4, p. 180-181)_ | terrain + écart | terrain −1 par succès excédentaire jusqu'à la fin du tour pour les véhicules du même camp à moins de 100 m ; la carte donne les dommages de l'initiateur |
 | Drifter _(terrestre, Vitesse optimale 2, p. 180)_ | terrain + écart | +1 dé à Rattraper ce tour |
-| Feuille morte _(aéronef, Vitesse optimale 2, p. 181)_ | terrain + écart | réussi : chaque succès excédentaire l'éloigne d'une portée de chacun de ses poursuivants, puis Vitesse 0 et l'aéronef quitte la poursuite ; complication : hors de contrôle et test seuil Maniabilité, chaque succès manquant ôte 1 en Maniabilité |
+| Feuille morte _(aéronef, Vitesse optimale 2, p. 181)_ | terrain + écart | réussi : chaque succès excédentaire l'éloigne d'une portée de chacun de ses poursuivants (sans poursuivant, la carte le dit), puis Vitesse 0 et l'aéronef quitte la poursuite ; complication : hors de contrôle et test seuil Maniabilité, chaque succès manquant ôte 1 en Maniabilité |
 | Rafaler _(aéronef, Courte ou Moyenne, p. 181)_ | terrain + écart | la carte donne le bonus aux tirs ; plus de Rattraper ce tour |
 
 Les autres actions de Rigger 5.0 ont leur jet préréglé et leur résultat sur la carte, sans rien changer à la poursuite : Manœuvre d'Ivan le Fou, Prendre en filature (seuil terrain + distance), Mitrailler en passant, Embarquer à l'arrache, Collision (dommages selon l'angle choisi au lancer), Sortie contrôlée, Contrôle de l'essaim.
@@ -154,7 +154,9 @@ La Vitesse actuelle choisie dans la fenêtre est celle du véhicule : quand sa f
 - Les actions des passagers (Éjection, Aborder) ne sont pas proposées.
 - Une cascade de Rigger 5.0 n'est proposée que dans les actions de la fenêtre : une cascade jointe à une attaque de mêlée ou à un tir _(exemple p. 185)_ se règle à la main.
 - Les dommages d'**Ouvrir la voie** sont donnés sur la carte, sans bouton : le MJ les applique avec les outils habituels.
-- Le point de Chance de la **cascade folle** part au lancer : si le joueur ou la joueuse ferme la fenêtre de jet sans lancer, il est perdu, comme pour les autres actions qui coûtent un point de Chance.
+- _(Corrigé après la djamz.12.)_ Le point de Chance de la **cascade folle**, ou d'une autre action de poursuite qui en coûte un, est rendu au pilote si le joueur ou la joueuse ferme la fenêtre de jet sans lancer.
+- _(Corrigé après la djamz.12.)_ Un véhicule de la poursuite **sans acteur** (ou sans Vitesse sur sa fiche) n'est plus tenu à Vitesse 0 : la Vitesse qu'une cascade lui a prise lui revient en fin de tour, comme aux autres.
+- _(Corrigé après la djamz.12.)_ La carte d'un **test de suite** (éviter l'accident après la cascade, suivre la cascade…) dit lequel : « Cascade : éviter l'accident après la cascade », « X réussit le test de suite : … ». En terrain Ouvert (seuil 0), ce test réussit toujours : la carte ne laisse plus croire que la cascade a réussi.
 - Les effets sur la **perception** (Ivan le Fou, filature) et sur les **tirs** (Mitrailler en passant, Rafaler, Contrôle de l'essaim) sont donnés sur la carte, pas appliqués aux jets suivants.
 - Les portées se tiennent paire par paire ; le regroupement de véhicules sous un leader _(Livre de base p. 204)_ n'est pas proposé.
 - La position des jetons sur la scène n'est pas lue : la portée est celle que tient le MJ.

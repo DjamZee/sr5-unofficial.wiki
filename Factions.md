@@ -90,3 +90,7 @@ L'interface ne montre jamais à un joueur ou une joueuse à quelle faction appar
 ## Plusieurs MJ
 
 Seul le **MJ actif** écrit le registre. Un autre MJ (ou un MJ assistant) ouvre la fenêtre en lecture : ses boutons et ses champs sont désactivés, et toute action est refusée avant d'avoir le moindre effet.
+
+## Pour un module _(après la djamz.12)_
+
+La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.factions.open()` l'ouvre, avec les mêmes droits que le bouton (le module `topologie-sr5` la lit en premier). Rien d'autre n'est offert : le registre s'écrit toujours par la fenêtre, par le MJ actif. Mesuré en jeu : `game.sr5.factions.open` est présent.
