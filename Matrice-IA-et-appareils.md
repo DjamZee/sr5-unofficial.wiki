@@ -233,6 +233,22 @@ _(Après la djamz.12.)_ Le commcode d'un commlink, d'un cyberdeck ou d'une conso
 
 Mesuré en jeu avec deux clients (MJ et joueuse) : message et réponse, fenêtre ouverte d'elle-même à la réception, message en attente remis au rallumage de l'appareil, appel injoignable, envoi refusé sous brouillage, appel décroché avec répliques, appel coupé par l'extinction de l'appareil, appel manqué, interception refusée sans mark puis accordée, levée quand la mark disparaît, localisation, échange avec un commcode sans fiche, répertoire, entrée de la couronne absente sur l'appareil d'un autre, thèmes sombre et clair. Non mesuré en jeu : le bouton de la carte de Fureter et de Traquer une icône au bout d'un vrai jet (couvert par les tests), la touche des contrôles.
 
+### Messages chiffrés (règle maison)
+
+_(Après la djamz.12.)_ Le livre ne connaît pas de chiffrement à clé des messages _(Livre de base p. 241)_ : c'est une **règle maison**, le réglage de monde **« Cryptage des messages commcode (règle maison) »**, **décoché par défaut**. Coché :
+
+- **Chiffrer** : dans une conversation, une rangée **clé** (avec un bouton pour la garder au répertoire, pour ce correspondant) et un **cadenas** à côté du message. Cadenas coché, le message part chiffré à clé tournante (type Vigenère : chaque lettre décalée de la lettre de la clé sous elle, la clé répétée) ; les accents tombent, chiffres et signes restent. Le cadenas est coché d'office quand une clé est gardée pour ce correspondant. Chiffrer, c'est **protéger le message comme un fichier** _(Éditer un fichier, p. 240)_ : le MJ actif lance Informatique + Logique [Traitement de données] de l'expéditeur ou de l'expéditrice, et les succès sont l'**indice** du chiffrement (carte privée pour lui ou elle et le MJ). Le registre ne garde que le texte chiffré.
+- **Lire** : l'expéditeur ou l'expéditrice lit son message en clair. Le destinataire voit le chiffré, et le clair dès que sa clé pour ce correspondant est la bonne (casse et accents ignorés) ; une mauvaise clé laisse le chiffré, avec « votre clé ne l'ouvre pas ».
+- **Intercepter** : qui Furète la cible voit le chiffré, avec un bouton **Pirater** : comme **Pirater un fichier** _(action complexe, p. 242)_, Hacking + Logique [Attaque] contre indice × 2, les deux jets faits par le MJ actif ; un succès excédentaire montre le clair **à ce pirate seul**. Les succès du chiffrement montent son Score de Surveillance _(p. 233)_.
+- **Le MJ** lit toujours le clair, avec la mention « chiffré », la clé, l'indice et qui l'a piraté. Pour un commcode sans fiche, il donne lui-même la clé et l'indice.
+- **Énigme de table** : le bouton **Chiffrer un texte** de la fenêtre Trafic commcode (ou `game.sr5.commcode.cipherTool()`) chiffre ou déchiffre n'importe quel texte avec une clé, et peut publier le chiffré dans le chat, sans la clé, pour que les joueurs et joueuses le cassent à la main. Cet outil n'est pas soumis au réglage.
+
+Décocher le réglage retire la clé et le cadenas ; un message déjà chiffré reste lisible par qui en garde la clé. Le même chiffrement se pose sur un [fichier](Fichiers#fichier-chiffré-à-clé-règle-maison).
+
+**Limites connues** : seuls les messages écrits se chiffrent, pas les répliques d'un appel ; la complication du jet de chiffrement ou de piratage n'a pas d'effet ; la Chance ne s'y dépense pas (les jets sont faits par le MJ) ; une limite d'Attaque à 0 (un commlink) est traitée comme « sans limite », comme ailleurs dans le système.
+
+Mesuré en jeu avec deux clients (MJ et joueuse), sur une instance de test : réglage décoché par défaut ; message chiffré envoyé (registre chiffré, clair pour l'expéditrice, carte de l'indice), lu sans clé, avec une mauvaise clé, avec la bonne ; réponse chiffrée envoyée par la joueuse ; interception puis piratage réussi (clair pour le pirate seul, Score de Surveillance 0 → 1) ; vue du MJ ; énigme chiffrée, déchiffrée et publiée ; fichier chiffré lu sans puis avec la clé ; réglage décoché. Non mesuré en jeu : un piratage raté (couvert par les tests), Pirater un fichier sur un fichier chiffré par la carte du test (couvert par les tests).
+
 ## Voir aussi
 
 - [Configuration de scène](Configuration-de-scene) — bruit matriciel

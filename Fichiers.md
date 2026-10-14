@@ -62,6 +62,10 @@ Le propriétaire d'un fichier l'édite sans défense, ou le **protège** : ses s
 
 Elle inflige (indice)D6 dommages matriciels à l'icône qui l'a déclenchée, qui y résiste normalement (bouton **Encaisser les dommages matriciels** sur la carte du résultat), puis s'efface, et efface le fichier si elle était réglée ainsi _(Livre de base p. 243)_.
 
+### Fichier chiffré à clé (règle maison)
+
+_(Après la djamz.12.)_ Avec le réglage de monde **« Cryptage des messages commcode (règle maison) »** coché (décoché par défaut : le livre protège un fichier sans clé, _p. 240_), un fichier porte une **clé de chiffrement** (champ de sa fiche, chiffre à clé tournante de type Vigenère, comme les [messages chiffrés](Matrice-IA-et-appareils#messages-chiffrés-règle-maison)). Le joueur ou la joueuse qui détient le fichier voit son **contenu chiffré** dans le résumé de la fiche (le texte, pas la mise en forme) ; en tapant la bonne clé dans **Votre clé**, il le lit en clair. Le champ de la clé elle-même ne s'affiche qu'au MJ, ou à qui la connaît déjà ; un joueur ou une joueuse qui chiffre son propre fichier en connaît la clé. Le MJ lit toujours le clair. Un fichier chiffré **compte comme protégé** : l'édition est refusée, et **Pirater un fichier** réussi retire le chiffrement avec la protection (le contenu redevient lisible pour tous, comme le livre retire la protection, _p. 242_). Sans le réglage, la clé est ignorée.
+
 ## Arbitrages (le livre ne tranche pas)
 
 - **Le mot de passe** d'une bombe est connu de qui l'a posée et du propriétaire du fichier (l'acteur qui le porte).
