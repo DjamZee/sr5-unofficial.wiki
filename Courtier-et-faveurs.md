@@ -60,7 +60,7 @@ Les traits sont des données (Mégapack). Pour que le système les applique, un 
 
 | Effet système | Trait | Effet |
 |---|---|---|
-| Ignorer 2 points de modificateurs sociaux négatifs | Il a la classe et il le sait | La fenêtre de jet rend jusqu'à 2 dés de malus sociaux cochés (attitude, tenue…), ligne visible sur la carte. Le −4 d'une manœuvre n'en fait pas partie. |
+| Ignorer 2 points de modificateurs sociaux négatifs | Il a la classe et il le sait | La fenêtre de jet rend jusqu'à 2 dés de malus sociaux cochés (attitude, tenue…, et depuis le lot 42 les lignes [Jets des autres](Effets-sur-les-jets-des-autres) : Cynique d'une cible, subacoustiques), ligne visible sur la carte. Le −4 d'une manœuvre n'en fait pas partie. |
 | Intuition au lieu du Charisme en Étiquette | Oreille compatissante | La fenêtre de jet propose d'office l'Intuition si elle est plus haute que le Charisme. |
 | Logique au lieu du Charisme en Intimidation, Leadership, Négociation | Maître débatteur | Idem avec la Logique. |
 
@@ -90,8 +90,6 @@ de l'être (création de personnage), Pensée collective.
 > Limites connues :
 > - **Pensée collective** reste en texte : le système n'a pas de test d'équipe social.
 > - Les **abonnements des softs sociaux** (250 ¥ par mois, Cutting Aces p. 144) restent à la comptabilité du MJ.
-> - « Il a la classe » ne rend des dés que sur les malus sociaux de la fenêtre (attitude, résultat, tenue…), pas sur les
->   lignes « Jets des autres » (Cynique d'une cible, subacoustiques).
 
 ---
 
