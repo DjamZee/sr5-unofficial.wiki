@@ -186,6 +186,30 @@ Le technodrain réduit se voit sur la fiche de la forme complexe et dans la fen�
 - Cyberadepte : seuls les implants de type Cyberware comptent (pas le nanocyber).
 - Hypertissage (Sourcier) se résout à la main : un seul jet pour plusieurs formes.
 
+## Messagerie et appels par commcode
+
+_(Après la djamz.12.)_ Le commcode d'un commlink, d'un cyberdeck ou d'une console de rigger (champ de sa fiche) sert désormais à **écrire et appeler** : « Envoyer un message » permet d'envoyer une phrase, une image ou un fichier à quelqu'un dont on connaît le commcode, un paragraphe par IND, et d'ouvrir un canal en temps réel _(Livre de base p. 241)_. Le commcode est l'identifiant de quelqu'un dans ses communications _(p. 215)_.
+
+**Ouvrir la messagerie** : l'icône de bulle à droite du champ Commcode, sur la fiche de l'appareil, ou l'entrée **Messagerie (commcode)** du menu de l'appareil dans la [couronne du PAN](Couronne-du-PAN). Seuls son propriétaire et le MJ la voient. Une touche « Ouvrir la messagerie commcode » existe dans les contrôles de Foundry, **sans touche par défaut** : à chacun et chacune de la choisir.
+
+**La fenêtre** (thème sombre ou clair, selon Foundry) :
+
+- **Messages** : une conversation par correspondant, le plus récent en haut, un compteur de non-lus ; on écrit un commcode (ou un contact du répertoire) pour en ouvrir une. Entrée envoie, Maj+Entrée va à la ligne. Le bouton combiné appelle.
+- **Appels** : chez la personne appelée, la fenêtre s'ouvre et sonne ; **Décrocher** ou **Refuser**. Pendant l'appel, on peut taper les répliques du personnage (pour une table à distance, ou pour garder une conversation secrète) ; **Raccrocher** de part et d'autre. Un appel raccroché avant réponse est « manqué ».
+- **Répertoire** : les commcodes que le personnage connaît, avec un nom ; un correspondant inconnu s'ajoute depuis sa conversation. Le répertoire est écrit sur le personnage.
+- **Interceptions** : voir plus bas.
+
+**Ce qui empêche de communiquer** : un appareil **hors ligne** (sans-fil coupé, _p. 424_), **brouillé** (un brouilleur « bloque les communications sans fil », _p. 443_, ou l'action Brouiller des signaux) ou **hors service** (moniteur matriciel rempli, _p. 229_) n'envoie rien et ne reçoit rien ; la fenêtre le dit et grise la saisie. Un appareil en mode silencieux communique normalement. Le livre ne dit pas ce que devient un message adressé à un appareil injoignable : le système le **garde en attente** et le remet quand l'appareil revient (l'expéditeur voit « En attente »). Un appel vers un appareil injoignable ne sonne pas ; un appel en cours est **coupé** si l'un des deux appareils sort de la Matrice.
+
+**Le MJ voit tout** : chaque message et chaque appel lui est signalé, et la fenêtre **Trafic commcode** (sa touche, ou `game.sr5.commcode.open()`) liste tout le trafic. Il y parle au nom d'un **commcode qu'aucune fiche ne porte** (un M. Johnson sans fiche) : message, appel, réponse aux appels qui lui arrivent. Pour un appareil porté par une fiche, il ouvre la messagerie de cet appareil. Tout passe par le MJ actif, comme les autres registres du système : sans MJ connecté, rien ne part.
+
+**Intercepter et tracer** :
+
+- **Fureter** réussi _(p. 241)_ : la carte de défense porte, pour la hackeuse ou le hacker, le bouton **Intercepter les communications de …**. Le MJ vérifie la mark ; l'onglet **Interceptions** de sa messagerie montre alors les messages et appels envoyés depuis ou vers la cible, avec les commcodes et les appareils des deux bouts, **tant que sa mark reste** sur elle. La mark effacée, l'interception cesse ; une nouvelle mark demande un nouveau Fureter. Pour retrouver un correspondant, Perception matricielle _(p. 241-242)_.
+- **Traquer une icône** réussi _(p. 246)_ : la carte de défense porte le bouton **Localiser …**, qui dit en message privé (au hacker ou à la hackeuse et au MJ) sur quelle scène se trouve la cible et la montre sur la carte si c'est la scène affichée.
+
+Mesuré en jeu avec deux clients (MJ et joueuse) : message et réponse, fenêtre ouverte d'elle-même à la réception, message en attente remis au rallumage de l'appareil, appel injoignable, envoi refusé sous brouillage, appel décroché avec répliques, appel coupé par l'extinction de l'appareil, appel manqué, interception refusée sans mark puis accordée, levée quand la mark disparaît, localisation, échange avec un commcode sans fiche, répertoire, entrée de la couronne absente sur l'appareil d'un autre, thèmes sombre et clair. Non mesuré en jeu : le bouton de la carte de Fureter et de Traquer une icône au bout d'un vrai jet (couvert par les tests), la touche des contrôles.
+
 ## Voir aussi
 
 - [Configuration de scène](Configuration-de-scene) — bruit matriciel
