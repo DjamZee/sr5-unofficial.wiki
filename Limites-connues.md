@@ -99,6 +99,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Poids de la boutique.** La boutique charge environ 35 Mo ; en cas de plantage, la recherche peut perdre le focus. *À faire :* recliquer dans le champ de recherche (voir [Boutique et fourgue](Boutique-et-fourgue)).
 - **Petites fenêtres.** Sous environ 1 100 pixels de large, la colonne des noms de la grille disparaît. *À faire :* agrandir la fenêtre.
 - **Tables de réponse.** Elles ne donnent rien au-dessus de AAA ni en dessous de Z. *À faire :* choisir la ligne la plus proche.
+- **Première ouverture.** La première ouverture de la boutique dans une session lit tout le catalogue : environ 6 secondes pour le MJ, 8 pour le joueur ou la joueuse, avec le Mégapack (4 704 objets) ; les suivantes prennent 0,2 seconde. *À faire :* patienter à la première ouverture. _(Après la djamz.12.)_
 
 ## Interface
 
