@@ -98,6 +98,40 @@ Une maîtrise est une **qualité**, qui doit être **active** pour s'appliquer, 
 - **Gourou** (p. 37) _(après la djamz.12)_ : la fenêtre du rituel du meneur a une ligne **Gourou : participants ordinaires** ; chaque tranche de (60 ÷ Charisme) participants donne +1 dé et +1 à la limite, au plus le rang de Magie rituelle.
 - **Restent en texte** : toutes les maîtrises qui relèvent du jugement du MJ.
 
+## Magie du sang (Grimoire des Ombres p. 89-91, Arcanes Interdites p. 122-130)
+
+_(Après la djamz.12.)_ Rien ne paraît pour un personnage qui ne connaît ni **Sacrifice** ni **Cannibalisme**. Ces deux métamagies sont reconnues par leur nom : il suffit que l'objet soit sur la fiche, même copié dans le monde avant cette version.
+
+**Gagner des points de magie du sang.** Quand un magicien du sang inflige des dommages physiques avec une **arme de mêlée**, une carte s'ouvre dans le chat, pour son joueur ou sa joueuse et le MJ. Elle propose deux choix :
+- **victime consciente et non volontaire** : 1 point par case ;
+- **victime volontaire ou sans Conscience** : 1 point par tranche de 3 cases.
+
+Le taux de la victime non volontaire manque dans le livre français : il est lu dans la VO (_Street Grimoire_ p. 90). Le joueur ou la joueuse choisit ; le MJ reçoit une fenêtre et **accorde ou refuse**. Une blessure ne donne ses points qu'une fois. Les esprits ne sont jamais des victimes. Les points se perdent **après le tour de combat suivant**. Hors combat, ils durent deux tours de combat à l'horloge du monde (6 secondes). La fiche montre les points disponibles, dans le bloc Métamagies.
+
+**Les dépenser au lancement d'un sort.** La fenêtre du sort a une section **Points de magie du sang** :
+- **Puissance + (sans Drain)** : la Puissance monte sans hausser le Drain, et peut dépasser le double de la Magie ;
+- **Magie + pour le type de Drain** : pour décider si le Drain est physique ;
+- **Drain −** : jusqu'à 0, sous le plancher habituel ;
+- **Cases que vous vous infligez (magie martyre)** : 3 cases = 1 point, sans test d'addiction. Vos malus de blessures sont ignorés pour ce sort. Les cases sont infligées au lancer. Pour Crachat cramoisi, Feu pyro-hématique et Fouet de sang, la première case donne le point.
+
+La fenêtre ne laisse pas dépenser plus que les points disponibles. Un **sort de Sang** (les 17 d'Arcanes Interdites, au Mégapack) ne se lance pas sans au moins un point dépensé.
+
+**Addiction** _(Arcanes Interdites p. 130)_. Quand des points de sacrifice (ou d'athamé) ont été dépensés, la carte du sort propose un **test d'addiction**. Il est psychologique, d'indice la Magie, de seuil 2, ou 3 si un seul usage a reçu plus de points que la Magie. L'entrée « Magie du sang » s'ajoute aux addictions de la fiche.
+
+**Athamé.** C'est un nouveau type de focus. Le Mégapack en donne un ; le livre ne donne ni prix ni disponibilité. Actif, il ajoute sur la fiche une ligne **Points stockés dans l'athamé** et un bouton **Stocker dans l'athamé**, à utiliser pendant un Rite du sang mené par le MJ.
+- Il stocke au plus sa Puissance.
+- La moitié des points est perdue 1 semaine, 1 mois et 3 mois après, selon l'horloge du monde (arrondi en faveur de la perte).
+- Ses points se dépensent dans la fenêtre du sort comme les autres.
+
+**Cannibalisme** (adeptes). Le bouton de la fiche dépense 3 points par point d'attribut physique. L'effet dure Magie × grade d'initié tours de combat. Si le joueur ou la joueuse coche la dépense de Karma, il dure autant de jours ; il reste alors sur la fiche jusqu'à ce que le MJ le retire, et une dépense de Karma est notée.
+
+**Reste à la table** :
+- l'action simple du Cannibalisme ;
+- la Saignée de pouvoir, le Festin du prédateur, l'Asservissement de l'âme ;
+- les rituels de sang (Rite du sang, Bain de sang, Serments) ;
+- l'esprit du Sang ;
+- les effets propres à chaque sort de Sang (table de l'Embolie, etc.).
+
 ## Parangons des technomanciens (Kill Code p. 112-121)
 
 Le pendant des esprits mentors pour un technomancien. _(Prochaine version du Mégapack, après la djamz.12.)_

@@ -47,6 +47,16 @@ Le govi et les composés magiques de l'alchimie avancée (perte par semaine ou p
 
 > ⚠️ **Pas de migration pour les gabarits d'avant cette alpha.** Un acteur déjà dans un gabarit garde son ancien bruit (au signe faux) tant que le gabarit existe, et les effets orphelins laissés par d'anciens aperçus restent. Supprimez le gabarit et reposez-le ; retirez les orphelins à la main.
 
+## Augmentation et Diminution du bruit
+
+_(Après la djamz.12 ; Grimoire des Ombres p. 113-114.)_
+
+- La fenêtre du sort a une ligne **Grille affectée** : publique (seuil 2), locale (seuil 4) ou globale (seuil 6). Le seuil s'affiche à côté.
+- La carte du sort dit le résultat : **Bruit +N dans la zone** (ou −N), ou « Bruit inchangé » quand le seuil n'est pas dépassé. Au-delà de 4 succès excédentaires, elle rappelle aussi la hausse du **Score de Surveillance** des hackers affectés (+1D6 par minute et par succès au-delà de 4), que le MJ applique.
+- Le **gabarit du sort** pose ce bruit sur chaque jeton de la zone, et le retire quand le gabarit est supprimé. Le bruit ne compte que pour un personnage qui a un appareil actif (commlink, deck…), comme tout bruit.
+- Le lancer d'un joueur ou d'une joueuse est recompté sur sa carte, comme tout effet qui lit les succès. Un lancer fait par le MJ, même pour le personnage d'un joueur ou d'une joueuse, est pris tel quel.
+- **Un bruit diminué ne donne jamais de dés en plus** : il annule seulement le bruit de la distance et de la scène _(Livre de base p. 232)_.
+
 ## Résister à un sort de zone
 
 Un jeton qui entre dans la zone d'un sort résisté est invité à résister **une seule fois par lancer**. Ses déplacements dans la zone ne rouvrent plus la demande ; elle revient s'il sort de tous les gabarits du sort puis rentre.
