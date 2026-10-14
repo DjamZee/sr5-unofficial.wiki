@@ -1,6 +1,6 @@
 # Navigateur de compendiums
 
-Les compendiums de Foundry sont des listes brutes : pour trouver un pistolet à silencieux à moins de 1 000 ¥, il faudrait les ouvrir un par un. Le **navigateur de compendiums** cherche dans tous à la fois, avec les filtres propres à Shadowrun — et sert aussi de **boutique**.
+Les compendiums de Foundry sont des listes brutes : pour trouver un pistolet à silencieux à moins de 1 000 ¥, il faudrait les ouvrir un par un. Le **navigateur de compendiums** cherche dans tous à la fois, avec les filtres propres à Shadowrun. Il ne vend rien : l'achat se fait dans la fenêtre de la **boutique**, qu'il ouvre d'un bouton.
 
 ## L'ouvrir
 
@@ -24,26 +24,19 @@ Le nombre d'entrées de chaque sous-type est affiché : c'est une façon rapide 
 
 > Le navigateur ne lit que les compendiums **débloqués pour votre rôle**. Un joueur ou une joueuse ne voit pas ce que le MJ garde pour lui.
 
-## Poser le résultat sur une fiche
+## Utiliser le résultat
 
-Glissez-déposez l'entrée sur une fiche, ou sur la scène pour un acteur. C'est le comportement Foundry habituel.
+- Un **clic** sur une entrée ouvre sa fiche.
+- **Glissez-déposez** l'entrée sur une fiche, ou sur la scène pour un acteur : elle y est posée **sans rien débiter**. C'est le comportement Foundry habituel.
 
-## Acheter
+## Les trois boutons sous les types
 
-C'est la partie « boutique ». Le navigateur peut **vendre** un objet à un personnage : il vérifie l'argent disponible, fait le test de Disponibilité, et enregistre la dépense.
-
-Tout le détail est sur la page [Boutique et fourgue](Boutique-et-fourgue).
-
-## Le mode création
-
-Un interrupteur **mode création** ajoute l'équipement **sans le débiter** ni faire de test. C'est le mode à utiliser :
-
-- pendant la création d'un personnage, où l'équipement est déjà payé par le budget de départ ;
-- pour corriger une fiche — remplacer un objet qu'un joueur ou une joueuse a déjà payé.
-
-Le réglage est mémorisé pour vous, séparément de celui des autres joueurs et joueuses. **Pensez à le rebasculer en fin de création**, sinon les achats en jeu resteront gratuits.
+- **Ouvrir la boutique** ouvre la fenêtre de la [boutique](Boutique-et-fourgue) : c'est là, et seulement là, que l'on achète (solde, test de Disponibilité, dépense enregistrée). Le **mode création**, qui ajoute sans débiter ni tester, est une case de la boutique réservée au MJ, pour toute la table.
+- **Tirer au hasard** tire une entrée parmi tout ce que les filtres laissent voir, toutes pages comprises.
+- **Créer une table pondérée** crée une table du monde avec tout ce que les filtres laissent voir, chaque entrée avec un poids réglable. Voir [Tables aléatoires](Tables-aleatoires).
 
 ## Voir aussi
 
 - [Boutique et fourgue](Boutique-et-fourgue)
+- [Tables aléatoires](Tables-aleatoires)
 - [Réglages du système](Reglages-du-systeme#compendiums-de-référence-monde)
