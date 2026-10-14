@@ -36,7 +36,7 @@ Le **solde** est celui des comptes : total des gains moins total des dépenses. 
 ### Rechercher et filtrer
 
 - **Recherche** par le nom, sans tenir compte des accents ni des majuscules.
-- **Par le nom anglais (VO)** aussi, quand l'objet en porte un : « imaging scope » trouve la Lunette de visée, « lock » la Serrure mécanique. Survoler le nom affiche son nom VO. Dans le Mégapack, 1 709 objets ont un nom VO, dont 384 des 3 052 que la boutique vend (surtout les accessoires d'arme, les implants, les programmes et les modifications de véhicule) ; les armes, armures et l'équipement courant n'en ont pas encore. Les objets du module officiel des compendiums n'en ont pas. _(Après la djamz.12.)_
+- **Par le nom anglais (VO)** aussi, quand l'objet en porte un : « imaging scope » trouve la Lunette de visée, « lock » la Serrure mécanique. Survoler le nom affiche son nom VO. Dans le Mégapack, 2 666 objets ont un nom VO, dont 1 339 des 3 064 que la boutique vend : armes, armures, munitions et équipement du livre de base, de Run & Gun, de Street Lethal et de Hard Targets, accessoires d'arme, implants, programmes, modifications de véhicule. Les objets que la VO n'imprime pas n'en ont pas. Les objets du module officiel des compendiums n'en ont pas. _(Après la djamz.12.)_
 - **Prix max** et **Dispo max**.
 - **Légalité** : trois puces **Légal**, **Restreint (R)**, **Prohibé (P)**, toutes allumées au départ ; on éteint ce qu'on ne veut pas voir.
 - **Seulement ce que je peux acheter** : ce que couvre le solde **moins le panier déjà rempli**, et, en mode création, ce que la limite autorise.
