@@ -38,6 +38,7 @@
 - [Toxines](Toxines)
 - [Concepteur de drogue](Concepteur-de-drogue)
 - [Infectés](Infectes)
+- [Esprit insecte libre](Esprit-insecte-libre)
 - [Traitement du SFC](Traitement-du-SFC)
 - [Vol à la tire](Vol-a-la-tire)
 
