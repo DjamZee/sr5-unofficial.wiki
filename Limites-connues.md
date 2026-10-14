@@ -110,6 +110,8 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Liste du drone.** Contre le bord droit de l'écran, « VÉHICULE » est coupé. *À faire :* déplacer la fenêtre.
 - **Modificateurs d'environnement.** Ils sont dans une section repliée de la fenêtre de jet. *À faire :* la déplier pour les voir.
 - **Verrou d'un contenant.** Si le MJ ferme son navigateur pendant qu'une demande attend, son choix est perdu. *À faire :* refaire la demande (voir [Verrou des contenants](Verrou-des-contenants)).
+- **Cryptage des messages commcode.** Ce réglage (règle maison) est rangé dans un onglet « Autres » des Réglages Shadowrun, et les préréglages « Règles maison » et « Mélange » ne le cochent pas. *À faire :* le cocher à la main dans l'onglet « Autres ». _(Après la djamz.12, vu à la préparation de la relecture finale.)_
+- **Personnaliser l'affichage.** Le bloc « Background » garde son nom anglais. *À faire :* rien, il fonctionne. _(Après la djamz.12.)_
 
 ## Sécurité et confiance
 
