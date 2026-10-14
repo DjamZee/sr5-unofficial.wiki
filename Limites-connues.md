@@ -107,6 +107,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 - **Liste du drone.** Contre le bord droit de l'écran, « VÉHICULE » est coupé. *À faire :* déplacer la fenêtre.
 - **Modificateurs d'environnement.** Ils sont dans une section repliée de la fenêtre de jet. *À faire :* la déplier pour les voir.
 - **Verrou d'un contenant.** Si le MJ ferme son navigateur pendant qu'une demande attend, son choix est perdu. *À faire :* refaire la demande (voir [Verrou des contenants](Verrou-des-contenants)).
+- **Noms de la disposition par défaut.** Dans **Personnaliser l'affichage**, les panneaux et onglets de la disposition par défaut portent des noms anglais (SIDEBAR, MAIN, Core, Derived…). *À faire :* les renommer dans la fenêtre ; le nom choisi est gardé.
 
 ## Sécurité et confiance
 
