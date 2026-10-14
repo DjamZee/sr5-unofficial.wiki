@@ -64,6 +64,7 @@
 - [Boutique et fourgue](Boutique-et-fourgue)
 - [Factions](Factions)
 - [Arnaques, manœuvres et marchandage](Social-de-Cutting-Aces)
+- [Courtier, faveurs et traits sociaux](Courtier-et-faveurs)
 - [Tables aléatoires](Tables-aleatoires)
 - [Scènes](Configuration-de-scene)
 - [Types de vision](Types-de-vision)
