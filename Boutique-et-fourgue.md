@@ -408,6 +408,42 @@ Les objets qui portent une quantité (munitions, drogues, équipement, armes) so
 
 ---
 
+## Les ateliers des objets _(après la djamz.12)_
+
+Une arme, une armure, un implant ou un objet qui reçoit des pièces a, sur sa fiche, un onglet à lui, avec un nom et une icône par famille :
+
+| Famille | Onglet | Ce qu'il compte |
+|---|---|---|
+| Arme à distance | **Armurerie** (pistolet) | les emplacements de l'arme _(Run & Gun p. 67)_ |
+| Armure à Capacité | **Personnalisation** (chemise) | la Capacité _(Livre de base p. 418)_ |
+| Implant à Capacité (cybermembre, cyberyeux…) | **Clinique** (médecin) | la Capacité |
+| Objet à Capacité (lunettes, casque, senseurs) | **Établi** (tournevis) | la Capacité |
+| Véhicule ou drone | **Atelier** (inchangé) | voir [Rigging](Rigging) |
+
+L'onglet n'apparaît que sur un objet qui prend des pièces : pas sur une arme de mêlée, une grenade, un accessoire lui-même, ni sur un objet sans Capacité. Les appareils (commlinks, decks) n'en ont pas : ils n'ont ni emplacement ni Capacité dans le système.
+
+**Ce qu'on y voit.** Les emplacements de l'arme (un cadre par emplacement : la pièce posée, « libre », ou « absent sur ce type d'arme ») ou la jauge de Capacité ; le prix de l'objet, celui des pièces et le total ; la Disponibilité du tout, la plus haute de l'objet et de ses pièces _(Run & Gun p. 99)_ ; les pièces posées (cliquer un nom ouvre sa fiche, la corbeille la retire et la rend à l'inventaire) ; les pièces de l'inventaire prêtes à poser, avec une clé pour les poser. Le bouton de boutique ouvre la boutique sur le bon rayon. Quand le Mégapack est actif, une bannière de ses vendeurs coiffe l'onglet (atelier d'armurerie, marchand d'armures, charcudoc, électronique grand public) ; sans le Mégapack, pas de bannière.
+
+**Poser une pièce.** On glisse la pièce sur l'onglet :
+
+- depuis l'**inventaire** du personnage : elle est posée tout de suite ;
+- depuis un **compendium** ou la **boutique** : une fenêtre donne son prix sur cet objet, sa Disponibilité, son emplacement ou sa Capacité, puis **Acheter et poser**. L'achat passe par la caisse de la boutique, avec ses contrôles ordinaires (acheteur, solde, mode création, livraison différée). Une modification dont le prix est un multiple de celui de l'arme est facturée sur cette arme : un canon allongé sur un pistolet à 250 ¥ coûte 250 ¥. Une pièce qui part en commande arrive dans l'inventaire : on la pose depuis l'onglet à sa livraison ;
+- **le MJ** a aussi **Poser directement** : ni paiement ni test.
+
+Une pièce est refusée avant tout paiement : un **trait** (une caractéristique d'origine de l'arme, qui ne s'ajoute jamais après coup), un emplacement **déjà pris** (un seul accessoire par emplacement), un emplacement **absent** sur ce type d'arme, ou une pièce qui dépasse la **Capacité** restante. Les trois derniers refus suivent le verrou de règle « Objets » : levé, la pose passe et le MJ est prévenu.
+
+**Les emplacements des armes** _(Run & Gun p. 67, table « Emplacements »)_ : aucun sur un pistolet de poche ; au-dessus, crosse et interne sur un taser ; au-dessus, canon, crosse et interne sur un pistolet léger, un pistolet mitrailleur et une mitraillette ; les mêmes plus sous le canon sur un pistolet lourd ; tous sur un fusil d'assaut et plus gros. Armes spéciales, arcs et arbalètes : à la discrétion du MJ (tout est permis, l'onglet le rappelle). Un accessoire intégré à l'arme sans emplacement nommé n'en prend pas _(Livre de base p. 419)_.
+
+**Le test d'installation (en jeu seulement)** _(Run & Gun p. 67)_. Au-dessus, sur le côté ou sous le canon : un kit, cinq minutes, sans test, la pièce marche tout de suite. Crosse, canon, interne, ou une modification : un atelier et un **test étendu Armurerie + Logique [Mentale]** ; la pièce est posée **à installer** et ne fonctionne qu'à la fin du test. Le dé de la ligne ouvre une fenêtre : seuil et intervalle (4 et 1 heure par défaut, les chiffres du smartgun externe, _Livre de base p. 435_ ; Run & Gun renvoie aux règles générales, _p. 50_), outils du personnage (outils inadaptés −2 dés, aucun −4, _p. 148_). Le seuil atteint, la carte propose **Installer**. Un échec critique fait échouer l'installation ; le MJ dit ce qu'il en coûte.
+
+**À la création**, le test n'est jamais exigé : la pièce est posée tout de suite, et la fenêtre dit seulement ce qui serait demandé en jeu. Pour une armure, un implant ou un objet, le livre ne donne pas de test pour poser une pièce dans une Capacité : la pose est directe, le MJ peut demander un jet s'il le veut.
+
+Mesuré en jeu avec un compte MJ et un compte joueuse : refus d'un emplacement pris et d'un emplacement absent, achat et pose d'un viseur, canon allongé en attente puis installé par le test (deux jets, carte, bouton), refus de Capacité sur une armure, pose depuis l'inventaire après livraison, retrait, pose directe du MJ dans un cyberbras, mode création.
+
+**Limites connues.** Beaucoup d'accessoires d'armes des compendiums n'ont pas d'emplacement renseigné (14 sur 88 dans `sr5-compendiums`) : ceux-là se posent sans contrôle d'emplacement. La table VF des emplacements donne au pistolet léger la crosse et l'interne, que le texte VO de la même page ne cite pas : la table est suivie.
+
+---
+
 ## Revendre (fourguer)
 
 Bouton **Revendre du matériel** de la caisse. La fenêtre liste tout ce que le personnage possède **qui a un prix** — les transactions, contacts et autres lignes sans prix n'y figurent pas.
