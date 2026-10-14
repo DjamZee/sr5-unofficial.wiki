@@ -298,6 +298,16 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 
 **Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Le Mégapack en fournit 147 (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) : _(depuis la djamz.11)_ réglage vide et Mégapack actif, la boutique les prend d'office ; réglez un autre dossier pour utiliser les vôtres. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
 
+### Pour les modules : `game.sr5.vendors` _(après la djamz.12)_
+
+Un module peut lister les modèles et créer un vendeur sans passer par le bouton de la boutique :
+
+- `game.sr5.vendors.templates` : les modèles (clé, famille, rayons, légalité, marge, plafond de Disponibilité) ; leur libellé est `SR5.ShopTemplate_<clé>` ;
+- `game.sr5.vendors.families` : les familles, dans l'ordre du menu ;
+- `game.sr5.vendors.create({ templateKey, name, banner, linked, restock })` : crée la brute, sa boutique, sa caisse et le premier réassort, comme le bouton du MJ ; rend `{ actor, storage }`, ou rien pour qui n'est pas MJ.
+
+Le générateur de PNJ du Concepteur de personnage s'en sert pour ses vendeurs.
+
 ### Le contact du vendeur
 
 Sur le bloc Boutique, **Contact** : un contact posé sur le vendeur (glissez un `itemContact` sur sa fiche). Il cherche ce qui est **sur commande** avec sa réserve (sa Connexion, _Run Faster p. 174_) : plus de Grunt à 0 dé. Aucun contact des livres n'est fourni : chaque MJ lie les siens.
