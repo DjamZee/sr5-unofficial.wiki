@@ -20,7 +20,7 @@ La fenêtre suit le réglage **Style** de chaque joueur ou joueuse : fond gris n
 
 | Colonne | Contenu |
 |---|---|
-| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Drones et véhicules, Drogues et toxines, Magie (foci), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
+| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Véhicules, Drones _(après la djamz.12 : séparés, chacun avec ses modifications)_, Drogues et toxines, Magie (foci), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
 | **Les objets** (centre) | Une ligne par objet : nom entier, résumé (dégâts, PA, Essence d'un implant…), **Disponibilité** avec sa lettre, **pastille**, **délai**, **gamme** des implants, **prix**, puis quantité, 🎲 tester la Disponibilité et ＋🛒 ajouter au panier. Un clic sur la ligne ouvre la fiche de l'objet ; on peut aussi la glisser sur une fiche. |
 | **La caisse** (droite) | L'acheteur et son **solde**, **qui cherche** (soi-même ou un contact) avec le **surcoût** et la réserve ou la limite imposées, le **panier**, puis **Tester la Disponibilité du panier**, **Payer**, **Revendre du matériel**. Pour le MJ, les cases **Mode création** et **Équiper**. |
 
@@ -112,7 +112,7 @@ _Mesuré en jeu le 08/10 (un compte MJ et un compte joueuse) : réglage coché, 
 ## Ce que la boutique vend _(depuis la djamz.11)_
 
 - **Les compendiums vendus** : le MJ les choisit dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur de compendiums.
-- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Les **modifications de véhicule** _(après la djamz.12)_ sont au rayon « Drones et véhicules », sous-rayon « Modification de véhicule » : leur prix dépend du véhicule _(Rigger 5.0 p. 156)_, elles s'affichent « Selon le véhicule », sans panier, et s'achètent en les glissant sur l'Atelier du véhicule ou du drone (bouton **Boutique** de l'Atelier). De même, les **accessoires d'arme au prix de l'arme** _(après la djamz.12)_ — canon long (le prix de l'arme), composants en céramique / plastacier (prix de l'arme × indice) _(Hard Targets p. 180-183)_, smartgun interne (le prix de l'arme, qu'il double) _(Livre de base p. 435)_, emplacement de chargeur supplémentaire _(Street Lethal p. 48)_ — s'affichent « Prix de l'arme × n », étiquetés « Sur une arme », sans panier : on les glisse sur l'**Armurerie** de l'arme (onglet de sa fiche), qui les chiffre sur cette arme et les achète ; sur une arme vintage, le prix est doublé _(Run & Gun p. 73)_. Le multiple se règle sur la fiche de l'accessoire (« Prix : multiple de l'arme », 0 = prix propre). Les traits (vintage, adaptation pour troll, chargement à capsule détonante, poids réduit) ne s'achètent pas : ce sont des caractéristiques d'origine de l'arme _(Run & Gun p. 67)_. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
+- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Les **modifications de véhicule** _(après la djamz.12)_ sont au rayon « Véhicules », sous-rayon « Modification de véhicule », et les **modifications de drone** _(Rigger 5.0 p. 126-132)_ au rayon « Drones », sous-rayon « Modification de drone » _(après la djamz.12)_. Une modification chiffrée sur un attribut affiche « prix × Structure » (ou l'attribut qu'elle nomme) : leur prix dépend du véhicule _(Rigger 5.0 p. 156)_, elles s'affichent « Selon le véhicule », sans panier, et s'achètent en les glissant sur l'Atelier du véhicule ou du drone (bouton **Boutique** de l'Atelier). De même, les **accessoires d'arme au prix de l'arme** _(après la djamz.12)_ — canon long (le prix de l'arme), composants en céramique / plastacier (prix de l'arme × indice) _(Hard Targets p. 180-183)_, smartgun interne (le prix de l'arme, qu'il double) _(Livre de base p. 435)_, emplacement de chargeur supplémentaire _(Street Lethal p. 48)_ — s'affichent « Prix de l'arme × n », étiquetés « Sur une arme », sans panier : on les glisse sur l'**Armurerie** de l'arme (onglet de sa fiche), qui les chiffre sur cette arme et les achète ; sur une arme vintage, le prix est doublé _(Run & Gun p. 73)_. Le multiple se règle sur la fiche de l'accessoire (« Prix : multiple de l'arme », 0 = prix propre). Les traits (vintage, adaptation pour troll, chargement à capsule détonante, poids réduit) ne s'achètent pas : ce sont des caractéristiques d'origine de l'arme _(Run & Gun p. 67)_. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
 - **Interdit à la vente / prototype** : dans le menu ⋮ de la fiche d'un objet, le MJ peut le retirer de la vente (le compendium doit être déverrouillé). Les joueurs et joueuses ne le voient plus, ni dans la boutique ni dans le navigateur, et il n'entre dans aucun de leurs comptes ; le MJ le voit, marqué, sans bouton d'achat, et peut toujours le poser en mode Équiper.
 
 ## Qui peut acheter
@@ -234,8 +234,8 @@ Un Grunt **non lié** est une boutique par jeton : chaque jeton a son stock et s
 
 ### Côté joueur
 
-- **Double-clic sur le jeton** d'un vendeur ouvert : la fenêtre de la boutique, sur son stock (jamais sa fiche).
-- Dans la fenêtre, le menu **Où acheter** passe du marché (les rayons du monde) aux boutiques ouvertes.
+- **Double-clic** ou **clic droit** _(après la djamz.12)_ **sur le jeton** d'un vendeur ouvert : la fenêtre de la boutique, sur son stock (jamais sa fiche). Le MJ, dont le double-clic ouvre la fiche, a un bouton **Boutique** dans le HUD du jeton.
+- Dans la fenêtre, **Où acheter** a deux onglets _(après la djamz.12)_ : **Rayons** (le marché du monde) et **Vendeurs** (les boutiques ouvertes, avec leur nombre), puis le choix du vendeur.
 - L'enseigne en haut : bannière, portrait, nom, marge. Chaque ligne en stock porte « **N en rayon** » ; son prix est celui du vendeur.
 - **En rayon = déjà trouvé** : pas de test de Disponibilité, délai immédiat _(SR5 p. 420 : le test sert à trouver ; lecture annoncée, et réglage pour le réimposer)_. Un implant en rayon a sa gamme, on n'en choisit pas d'autre.
 - **Payer avec** : ses comptes (une transaction de dépense) ou un **créditube porté** (le liquide passe d'un créditube à l'autre, _SR5 p. 445_).
@@ -266,10 +266,10 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 | Armes | Marchand d'armures | Armures | légal + R | 0 % | 12 |
 | Véhicules et drones | Concessionnaire de luxe | Véhicules | légal | +10 % | 12 |
 | Véhicules et drones | Concessionnaire de véhicules ordinaires | Véhicules | légal | 0 % | 8 |
-| Véhicules et drones | Revendeur de véhicules MilSpec | Véhicules, Armes | légal + R + P | +30 % | 20 |
+| Véhicules et drones | Revendeur de véhicules MilSpec | Véhicules, Drones, Armes | légal + R + P | +30 % | 20 |
 | Véhicules et drones | Préparateur de bolides | Véhicules | légal + R | +10 % | 12 |
-| Véhicules et drones | Boutique de rigger | Véhicules, Électronique | légal + R | 0 % | 12 |
-| Véhicules et drones | Vendeur de drones | Véhicules | légal + R | 0 % | 12 |
+| Véhicules et drones | Boutique de rigger | Véhicules, Drones, Électronique | légal + R | 0 % | 12 |
+| Véhicules et drones | Vendeur de drones | Drones | légal + R | 0 % | 12 |
 | Implants et soins | Charcudoc | Cyberware, Bioware, Autres augm. | légal + R + P | +20 % | 12 |
 | Implants et soins | Clinique delta | Cyberware, Bioware, Autres augm. | légal + R | +50 % | 20 |
 | Implants et soins | Hôpital d'urgence | Matériel, Drogues | légal | 0 % | 8 |

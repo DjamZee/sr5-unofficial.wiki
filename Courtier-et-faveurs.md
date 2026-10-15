@@ -24,6 +24,10 @@ Le livre donne quinze types de données et une fourchette de prix pour chacun (c
 
 La fiabilité et les notes du MJ ne se voient que du MJ. Chaque étape laisse un message au MJ et au propriétaire.
 
+### Suivre une demande _(après la djamz.12)_
+
+Chaque demande dit qui achète et qui vend (« Zinc ACHÈTE à Gerv », « Zinc VEND au courtier ») et montre ses étapes : Demandée → Prix proposé → Payée → Livrée, ou Proposée → Offre reçue → Vendue ; une issue manquée (introuvable, refusée, annulée) s'affiche en rouge. Les demandes sont rangées par qui a la main : **À traiter par le MJ**, **En attente du joueur ou de la joueuse**, **Closes** (repliées). Le joueur ou la joueuse voit d'abord **À vous de répondre**, dans l'onglet **Mes demandes** ; un prix ou une offre s'y affiche en grand, avec le solde du personnage (en rouge s'il ne suffit pas). Pour le MJ, les onglets s'appellent **Le courtier vend** et **Le courtier achète**. Chaque carte du courtier dans le chat porte le statut et un bouton **Voir ma demande**.
+
 ### Vendre
 
 Le personnage propose au courtier un **fichier** de son inventaire (onglet **Vendre** : le fichier, son type, un prix demandé). Aucun livre ne chiffre ce que paie un courtier : le MJ fait une **offre**, le personnage **vend** ou refuse. Il garde sa copie.

@@ -19,6 +19,8 @@ On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par
 
 Choisissez la faction, cochez un ou plusieurs personnages, puis un motif. Les points se remplissent avec la valeur du livre et restent modifiables.
 
+_(Après la djamz.12.)_ Au-dessus de la liste des personnages : une **recherche** (sans accents ni majuscules) et un **tri** (personnages des joueurs et joueuses d'abord, par nom, ou cochés d'abord), avec le compte des personnages affichés et cochés. La liste défile ; les cases déjà cochées le restent quand on cherche ou trie.
+
 | Motif | Points |
 |---|---|
 | Négociation respectée | +1 |
