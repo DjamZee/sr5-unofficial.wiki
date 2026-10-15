@@ -4,15 +4,15 @@ _(Après la djamz.12.)_ Les règles avancées des compétences sociales de _Cutt
 
 Le système automatise les jets, les seuils, les modificateurs et la tenue des étapes. **Le MJ garde la main sur tout ce qui est jugement** : chaque chiffre se corrige à la main, rien ne s'inscrit sans un clic du MJ.
 
-**Réglage de monde** : **Règles sociales de Cutting Aces** (onglet MJ de la fenêtre des réglages, **coché par défaut**). Il ne fait qu'**offrir** les manœuvres et les étapes d'arnaque dans la fenêtre de jet : rien ne s'applique sans être choisi. Décoché, les tests sociaux restent ceux du livre de base ; le suivi des arnaques reste ouvert au MJ.
+**Réglage de monde** : **Règles sociales de Cutting Aces** (onglet MJ de la fenêtre des réglages, **coché par défaut**). Il ne fait qu'**offrir** les manœuvres et les étapes d'arnaque dans la fenêtre de jet : rien ne s'applique sans être choisi. Décoché, les tests sociaux restent ceux du livre de base ; la fenêtre des arnaques reste ouverte au MJ.
 
 ---
 
 ## L'escroquerie en trois phases (p. 162-164)
 
-### La fenêtre « Suivi des arnaques » (MJ)
+### La fenêtre « Arnaques » (MJ)
 
-On l'ouvre par le bouton **masques** des contrôles de jeton (MJ seul) ou par **Réglages du système → Suivi des arnaques**.
+On l'ouvre par le bouton **masques** des contrôles de jeton (MJ seul) ou par **Réglages du système → Arnaques**. _(Elle s'appelait « Suivi des arnaques » jusqu'à la djamz.12.)_
 
 - **Nouvelle arnaque** : un nom, **longue** ou **courte**, la cible (un acteur du monde, ou le jeton ciblé), et les escrocs à cocher.
 - En tête, deux jauges : le **Niveau de Renseignement** (boutons − / + pour l'ingéniosité de la table, que le livre laisse au MJ) et l'**Indice d'Accessoire** (la somme des accessoires ; la croix en retire un).

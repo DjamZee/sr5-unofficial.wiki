@@ -6,8 +6,10 @@ Règle appliquée : _Chrome Flesh, p. 194-196_ (gammes, drogues customisées, ta
 
 ## Qui s'en sert
 
-- **Le meneur de jeu** : bouton **Concepteur de drogue** en haut de l'onglet **Objets** (la drogue va dans les objets du monde), ou icône de **fiole** dans l'en-tête de l'équipement d'une fiche (la drogue va sur ce personnage). Sa drogue est créée tout de suite.
-- **Le joueur ou la joueuse** dont le personnage a la compétence **Chimie** : même icône de fiole sur sa fiche. Sa drogue est **soumise au MJ** : elle apparaît sur la fiche, mais ne peut pas être prise tant que le MJ ne l'a pas validée.
+Le concepteur s'ouvre par le bouton **Concepteur de drogue** en haut de l'onglet **Objets** ; une liste en tête de la fenêtre choisit pour qui est la drogue. _(Après la djamz.12 : l'icône de fiole de la fiche a disparu.)_
+
+- **Le meneur de jeu** : la liste propose **les objets du monde** (en tête) puis les personnages. Sa drogue est créée tout de suite.
+- **Le joueur ou la joueuse** dont un personnage a la compétence **Chimie** (ou tout personnage à soi quand le verrou « objets » est levé) : le bouton apparaît aussi, et la liste ne propose que ses personnages permis. Sa drogue est **soumise au MJ** : elle apparaît sur la fiche, mais ne peut pas être prise tant que le MJ ne l'a pas validée.
 
 ## Concevoir
 
