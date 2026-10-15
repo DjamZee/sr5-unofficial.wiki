@@ -288,6 +288,7 @@ Distance, en mètres, à laquelle chaque vision porte dans le noir complet. Voir
 |---|---|---|
 | **Apparence** ↻ | Thème Shadowrun 5 | Bascule entre l'habillage graphique SR5 et un habillage SR6. Voir [Thèmes et apparence](Themes-et-apparence). |
 | **Activer la fenêtre d'aide** ↻ | activé | Affiche l'aide contextuelle dans l'interface. Voir [L'aide en jeu](Aide-en-jeu). |
+| **Rappel des règles** ↻ | activé | Réglage de monde. Coché, les cartes, fenêtres de jet, notifications et la bulle d'aide renvoient aux pages des livres, et la bulle d'aide rappelle les plafonds d'augmentation qui ne retirent rien. Décoché, ces renvois et ces rappels disparaissent, les règles restent les mêmes. _Après la djamz.12._ |
 
 Deux autres préférences d'affichage ne figurent pas dans cette fenêtre : elles se règlent là où elles servent et sont mémorisées pour vous.
 

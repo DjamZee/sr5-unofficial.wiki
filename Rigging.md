@@ -94,6 +94,8 @@ _Livre de base p. 269-272 ; Rigger 5.0 p. 131._
 
 **Dans la couronne du PAN** _(après la djamz.12)_. Le maître du rigger, qu'il soit commlink, cyberdeck ou console, est dessiné en maître des drones cochés « Asservi », même s'ils ne figurent pas dans la liste de son PAN : un trait va du maître à chacun, ils passent en silencieux avec lui et comptent dans ses Indice × 3 places _(Livre de base p. 234, 269)_. C'est la case que lit déjà la défense matricielle du drone. Le persona d'un Machiniste fait de même. Les fonctions propres de la console (réduction de bruit, partage des autosofts) restent réservées à la console.
 
+**Une seule manipulation pour asservir** _(après la djamz.12)_. Ajouter le drone au PAN depuis la fiche du rigger coche sa case « Appareil asservi » (drone déployé) ; cocher la case sur le drone l'ajoute à la liste du PAN du maître, tant qu'il y reste de la place. Retirer le drone de la liste ou décocher la case défait les deux.
+
 **Un drone qui fait tourner ses propres autosofts n'utilise aucun de ceux de la console**, y compris l'Acquisition de ses armes. Sur la fiche du drone, chaque autosoft de la console est marqué : utilisé (icône pleine), partagé mais écarté (croix : le drone a le sien, n'est pas en autopilote ou n'est pas asservi), ou non partagé.
 
 **Plafond de l'Autopilote.** Un autosoft installé sur le drone tourne au plus à l'indice de son Autopilote (un Acuité 6 sur un Autopilote 3 compte 3, signalé sur la fiche). Un autopilote remplacé (modification **Remplacement de l'Autopilote**, installée et non d'usine) fait plafond à son nouvel indice _(Rigger 5.0 p. 131)_. Partagé par la console, un autosoft garde son indice.
