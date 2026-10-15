@@ -92,6 +92,8 @@ La première ligne, **Vision naturelle**, est toujours là : elle éteint tout e
 
 Basculer vers ou depuis la Perception astrale coûte une **action simple** (changement de perception).
 
+**Perception astrale dans le bloc Vision** _(après la djamz.12)_ : un magicien, un magicien spécialisé ou un adepte mystique y trouve aussi la ligne **Perception astrale**, la même épingle que dans le bloc **Plan astral** ; un adepte la trouve une fois son pouvoir de perception astrale actif. Un esprit, lui, perçoit toujours l'astral, matérialisé ou non _(Livre de base p. 304)_ : la ligne est toujours allumée, sans épingle à cliquer, et son jeton voit en vision astrale. Avant, le bloc d'un esprit ou d'un mage en perception astrale n'affichait que « Vision naturelle », épingle éteinte, ce qui laissait croire que la vision astrale manquait alors que le jeton l'avait.
+
 > **Depuis la djamz.8.** Un jeton déjà réglé à la main sur _Perception astrale_ gardait une portée de **0** et ne détectait rien d'astral quand on allumait la perception depuis la fiche. Il reçoit désormais la portée du réglage de monde (300 m par défaut) et son mode de détection.
 
 > **Depuis la djamz.8.** **Tous les jetons** d'un personnage lié suivent désormais, **sur toutes les scènes**, y compris celles qui ne sont pas affichées. Avant cela, seul le premier jeton de la scène affichée changeait : un second jeton du même personnage restait en vue ordinaire, portée 0, aveugle dans le noir, et un jeton posé sur une autre scène ne bougeait pas. Un jeton **non lié** ne suit que sa propre fiche.

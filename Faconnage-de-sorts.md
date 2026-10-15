@@ -30,7 +30,7 @@ Une bulle fait **1 mètre de rayon** : moins d'un cinquième de case à 1,5 m, e
 2. La carte de chat porte un bouton **Épargner les jetons ciblés ou sélectionnés (0/N)**. Une fois la zone posée, on **cible** (touche T) les jetons à épargner, ou on les sélectionne, puis on clique le bouton. La carte affiche leurs noms ; le bouton disparaît quand toutes les bulles sont utilisées.
 3. Un personnage épargné n'a **ni défense, ni résistance, ni effet** du sort : quand le MJ clique pour lui, le système le dit (« … est dans une bulle du Façonnage de sorts ») et ne lance rien.
 
-Cible et sélection se contredisent ? Le système refuse de deviner et demande d'en retirer une : les cibles restent posées d'un jet à l'autre, et celui ou celle qui vient de lancer le sort a souvent encore la victime ciblée.
+Cible et sélection se contredisent ? C'est le cas ordinaire : le joueur ou la joueuse a presque toujours son propre jeton sélectionné, et les cibles restent posées d'un jet à l'autre. Une petite fenêtre liste alors les jetons ciblés et sélectionnés, avec le nombre de bulles restantes : on coche ceux à épargner, puis **Épargner**. Fermer la fenêtre n'épargne personne. _(Après la djamz.12 ; avant, le système refusait et demandait de retirer la cible ou la sélection.)_
 
 Mesuré en jeu avec deux clients (MJ et joueuse) : Boule mana à 1 m de façonnage et deux bulles (réserve 11 → 8, rayon 7 m sur la carte et sur le gabarit), deux cibles épargnées sans test de résistance, la troisième résiste normalement ; Boule de feu à une bulle, la cible épargnée n'a pas de test de défense, les autres oui ; sept bulles demandées pour une Magie de 6 sont ramenées à six, avec l'avertissement.
 

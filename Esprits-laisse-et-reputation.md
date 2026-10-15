@@ -30,7 +30,7 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
 
 ## Trait Élémentaire et élémentaliste hermétique (Arcanes Interdites p. 175)
 
-- La case **Élémentaire** se trouve dans l'en-tête de la fiche d'esprit. Seul le MJ la voit et l'écrit.
+- La case **Élémentaire** se trouve dans le bloc **Traits** de la fiche d'esprit (onglet Magie ; dans l'en-tête jusqu'à la djamz.12, où elle cachait le nom). Seul le MJ la voit et l'écrit.
 - **Effets** :
   - Logique, Intuition, Charisme et Volonté baissent de Puissance ÷ 2 (arrondi à l'inférieur), sans descendre sous 1. Un élémentaire de Puissance 6 perd 3 points.
   - Une invocation ou un lien qui donne au moins 1 service en donne 1 de plus.
@@ -43,13 +43,13 @@ Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
 _(Depuis la djamz.12.)_
 
 - **Esprit invoqué ou lié** : il n'a pas de Chance propre. Son invocateur ou son invocatrice peut dépenser **sa propre Chance** pour les tests de l'esprit (Repousser les limites, Seconde chance) _(SR5 p. 306, « Esprits et Chance »)_ : la fenêtre de jet de l'esprit le propose tant qu'il lui reste un point. C'est l'exception que le livre pose à la règle générale de la p. 58. L'invocateur ou l'invocatrice est celui que le MJ actif enregistre au moment où l'esprit est invoqué depuis sa fiche ; il faut pouvoir écrire sur sa fiche pour dépenser sa Chance.
-- **Esprit libre** : case **Esprit libre** dans l'en-tête de la fiche d'esprit, réservée au MJ comme les autres traits. Cochée, l'esprit a sa propre Chance et son moniteur de Chance apparaît en pied de fiche. Elle vaut par défaut **Puissance / 2, arrondie au supérieur** (tableaux _p. 306-307_ ; arrondi, _p. 50_). Un esprit fraîchement libéré débute à 1 et sa Chance grandit en jeu _(Grimoire des Ombres p. 203)_ : le MJ ajuste la valeur dans la case **Chance** à côté. Vide, elle reprend le défaut.
+- **Esprit libre** : case **Esprit libre** dans le bloc **Traits** de la fiche d'esprit, réservée au MJ comme les autres traits. Cochée, l'esprit a sa propre Chance et son moniteur de Chance apparaît en pied de fiche. Elle vaut par défaut **Puissance / 2, arrondie au supérieur** (tableaux _p. 306-307_ ; arrondi, _p. 50_). Un esprit fraîchement libéré débute à 1 et sa Chance grandit en jeu _(Grimoire des Ombres p. 203)_ : le MJ ajuste la valeur dans la case **Chance** à côté. Vide, elle reprend le défaut.
 - Un esprit libre dépense sa propre Chance ; il ne dépense celle de son ancien invocateur ou de son ancienne invocatrice que sous un **Pacte de magie**, case du MJ _(Grimoire des Ombres p. 133)_, une fois la sienne épuisée.
 - Comme les autres traits, la case et la valeur vivent dans le registre du MJ : la fiche ne les écrit pas.
 
 ## Esprits sauvages (Arcanes Interdites p. 170-172)
 
-Cases **Sauvage** et **Domaine** dans l'en-tête de la fiche d'esprit, réservées au MJ.
+Cases **Sauvage** et **Domaine** dans le bloc **Traits** de la fiche d'esprit, réservées au MJ.
 
 - **Jetons non liés** : cochés sur l'esprit du monde, les traits valent pour tous ses jetons, déjà posés ou posés ensuite. Cochés sur la fiche d'un jeton, ils l'emportent pour ce jeton seul. Le cumul du bannissement est propre à chaque jeton.
 
