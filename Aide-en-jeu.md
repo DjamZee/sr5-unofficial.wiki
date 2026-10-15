@@ -12,6 +12,10 @@ C'est un réglage **personnel** : chacun décide pour soi, et le désactiver ne 
 
 Le changement recharge la page.
 
+## Les infobulles passent dans la fenêtre d'aide
+
+_(Après la djamz.12.)_ Quand la fenêtre d'aide est active, les petites infobulles des fiches (personnages, PNJ, esprits, objets) s'affichent **dans la fenêtre d'aide** au lieu de flotter près de la souris : une seule explication, toujours au même endroit. Un élément qui a déjà son texte d'aide le garde, avec son infobulle. Fenêtre d'aide coupée, les infobulles reviennent comme avant.
+
 ## Voir aussi
 
 - [Réglages du système](Reglages-du-systeme#affichage-utilisateur)
