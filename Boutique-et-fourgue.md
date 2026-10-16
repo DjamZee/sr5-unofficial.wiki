@@ -305,7 +305,7 @@ Un module peut lister les modèles et créer un vendeur sans passer par le bouto
 - `game.sr5.vendors.templates` : les modèles (clé, famille, rayons, légalité, marge, plafond de Disponibilité) ; leur libellé est `SR5.ShopTemplate_<clé>` ;
 - `game.sr5.vendors.families` : les familles, dans l'ordre du menu ;
 - `game.sr5.vendors.create({ templateKey, name, banner, linked, restock })` : crée la brute, sa boutique, sa caisse et le premier réassort, comme le bouton du MJ ; rend `{ actor, storage }`, ou rien pour qui n'est pas MJ ;
-- `game.sr5.vendors.open(actorUuid, storageId)` _(après la djamz.13)_ : ouvre la boutique de ce vendeur, la même fenêtre que le double-clic sur son jeton, avec les mêmes droits : le MJ entre dans toute boutique, le joueur ou la joueuse dans une boutique ouverte seulement. Rend la fenêtre, ou `null` si la boutique est fermée pour cet utilisateur ou si le vendeur ou sa boutique n'existent pas.
+- `game.sr5.vendors.open(actorUuid, storageId)` _(depuis la djamz.14)_ : ouvre la boutique de ce vendeur, la même fenêtre que le double-clic sur son jeton, avec les mêmes droits : le MJ entre dans toute boutique, le joueur ou la joueuse dans une boutique ouverte seulement. Rend la fenêtre, ou `null` si la boutique est fermée pour cet utilisateur ou si le vendeur ou sa boutique n'existent pas.
 
 Le générateur de PNJ du Concepteur de personnage s'en sert pour ses vendeurs ; le deck du module Landing Page, pour ouvrir une boutique.
 

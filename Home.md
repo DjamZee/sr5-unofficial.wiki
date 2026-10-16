@@ -4,8 +4,8 @@ Bienvenue sur le wiki du système **sr5**, l'implémentation de _Shadowrun 5e é
 
 Ce wiki est la documentation de référence du système : il explique comment installer le système, remplir une fiche, lancer les dés, mener un combat, gérer la Matrice, et personnaliser le tout.
 
-> **Version documentée : 13.0.0-djamz.13**, publiée le 16/10/2026, compatible Foundry VTT v13, et ce qui l'a suivie dans l'alpha (section « Après la djamz.13 » du Changelog).
-> Manifeste à coller dans Foundry : `https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.13/system.json` (voir [Installation et mise à jour](Installation-et-mise-a-jour)).
+> **Version documentée : 13.0.0-djamz.14**, publiée le 17/10/2026, compatible Foundry VTT v13, et ce qui l'a suivie dans l'alpha (section « Après la djamz.14 » du Changelog).
+> Manifeste à coller dans Foundry : `https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.14/system.json` (voir [Installation et mise à jour](Installation-et-mise-a-jour)).
 > Manuel utilisateur : [PDF](https://www.dropbox.com/scl/fi/xnwcn5p2z3fi9fxcotgw8/Manuel-SR5.pdf?rlkey=1vcxquh5g4z8cr9pukdc5asmq&dl=0), aussi livré dans le système en compendium.
 > Les nouveautés de chaque version sont listées dans le **[Changelog](Changelog)**.
 

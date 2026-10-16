@@ -1,6 +1,6 @@
 # Limites connues
 
-Cette page recense ce que le système **ne fait pas**, ou fait seulement en partie, dans la version alpha en cours (djamz.13 et ce qui l'a suivie, voir « Après la djamz.13 » dans le [Changelog](Changelog)). Aucune de ces limites n'empêche de jouer : pour chacune, la page dit ce que le MJ peut faire à la main.
+Cette page recense ce que le système **ne fait pas**, ou fait seulement en partie, dans la version alpha en cours (djamz.14 et ce qui l'a suivie, voir « Après la djamz.14 » dans le [Changelog](Changelog)). Aucune de ces limites n'empêche de jouer : pour chacune, la page dit ce que le MJ peut faire à la main.
 
 Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décision au MJ, ou une automatisation complète coûterait plus qu'elle ne rapporterait. Elles sont signalées comme telles.
 

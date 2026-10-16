@@ -11,9 +11,9 @@ Ce que le système fait des esprits mentors (Livre de base p. 76, 323-327 ; Arca
 - Dans la fiche de la qualité, le champ **Mentor lié** désigne l'objet. On le choisit dans la liste, ou on y glisse l'objet mentor depuis la fiche du personnage.
 - Les **bonus, le désavantage et le Masque viennent de l'objet**, jamais de la qualité.
 
-**Dans le Mégapack** _(après la djamz.13)_ : il n'y a plus qu'**une** qualité « Esprit mentor », dans Traits > Avantages. Les 54 mentors sont des objets, rangés dans **Magie > Esprits mentors**. Chacun porte les blocs Tous, Magicien et Adepte, son désavantage et le seuil de son test. Les anciennes qualités « Esprit mentor (X) [Magicien] » et « [Adepte] » ont disparu. Les personnages du Mégapack qui suivaient un mentor portent maintenant la qualité et l'objet, reliés. Pour un adepte mystique, la voie est déjà choisie.
+**Dans le Mégapack** _(depuis la djamz.14)_ : il n'y a plus qu'**une** qualité « Esprit mentor », dans Traits > Avantages. Les 54 mentors sont des objets, rangés dans **Magie > Esprits mentors**. Chacun porte les blocs Tous, Magicien et Adepte, son désavantage et le seuil de son test. Les anciennes qualités « Esprit mentor (X) [Magicien] » et « [Adepte] » ont disparu. Les personnages du Mégapack qui suivaient un mentor portent maintenant la qualité et l'objet, reliés. Pour un adepte mystique, la voie est déjà choisie.
 
-**Au Concepteur de personnage** _(après la djamz.13)_ : à l'étape Qualités, on ajoute « Esprit mentor… » (5 Karma), puis on choisit le **mentor suivi** dans la liste des objets. L'adepte mystique choisit aussi sa **voie** : Magicien par défaut, ou Adepte (Livre de base p. 324). La fiche reçoit la qualité et l'objet, déjà reliés.
+**Au Concepteur de personnage** _(depuis la djamz.14)_ : à l'étape Qualités, on ajoute « Esprit mentor… » (5 Karma), puis on choisit le **mentor suivi** dans la liste des objets. L'adepte mystique choisit aussi sa **voie** : Magicien par défaut, ou Adepte (Livre de base p. 324). La fiche reçoit la qualité et l'objet, déjà reliés.
 
 Dans l'onglet Effets de l'objet, chaque effet a un **bloc** :
 
@@ -40,7 +40,7 @@ Les bonus « +2 si… » (en extérieur, sorts de transformation, esprits de l'A
 
 ### Vos anciens mentors en qualité sont convertis au chargement
 
-_(Après la djamz.13.)_ Quand le MJ ouvre le monde, le système convertit tout seul les personnages qui portent encore une ancienne qualité « Esprit mentor (X) [Magicien] » ou « [Adepte] » avec ses effets :
+_(Depuis la djamz.14.)_ Quand le MJ ouvre le monde, le système convertit tout seul les personnages qui portent encore une ancienne qualité « Esprit mentor (X) [Magicien] » ou « [Adepte] » avec ses effets :
 
 - la qualité garde sa place sur la fiche. Elle prend le nom « Esprit mentor », perd ses effets et se relie à l'objet mentor X ;
 - l'objet est copié depuis le Mégapack actif, complet ou Lite. S'il y a déjà sur la fiche un objet mentor du même nom, c'est lui qui est relié ;

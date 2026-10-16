@@ -248,7 +248,7 @@ Sur un personnage en création, le système ne note **aucun pic d'Essence** : l'
 
 ## Types de sprite et attribut de Technodrain
 
-_(Après la djamz.13.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
+_(Depuis la djamz.14.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
 
 **`game.sr5.spriteTypes`** : le registre des types de sprite. Les sept types du livre (Coursier, Cracker, Données, Erreur, Machine, Compagnon, Généraliste) en sont les premières entrées, avec leurs valeurs _(Livre de base p. 261, Kill Code p. 110)_ ; ils ne peuvent pas être remplacés. Un module ajoute les siens pendant son `init` ou son `setup` :
 
@@ -275,7 +275,7 @@ Hooks.on("sr5.fadingResistance", data => {
 })
 ```
 
-Premier module qui s'en sert : *Technomancers+* (traduction non officielle du supplément de fans d'AngryDonkey123), 0.1.0 préparée, pas encore publiée.
+Premier module qui s'en sert : *Technomancers+* (traduction non officielle du supplément de fans d'AngryDonkey123), 0.1.0, publiée avec la djamz.14.
 
 ## Mesuré en jeu
 
@@ -285,7 +285,7 @@ API pour Matrice v1, avec des abonnés posés en console sur une instance de tes
 
 _(Depuis la djamz.13.)_ A11, A12 et A5 sur une instance de test, un compte MJ et un compte joueuse, appels depuis la console : `placeMarks(serveur, decker, 2)` puis `(…, 5)` : 3 marks sur le deck et la trace 3 sur le serveur, `0` refusé, un acteur sans appareil refusé ; la même pose demandée par la joueuse sur son decker, écrite par le MJ sans question ; son decker posant une mark sur le serveur, écrite après le « Appliquer ? » du MJ. `converge(decker, {host})` : 3 marks du serveur, Score de Surveillance resté à 40, alerte au MJ. `converge(decker)` en RV hot sim : carte « Encaisser les dommages matriciels (12) », marks effacées des deux côtés, Score à 0, choc d'éjection ouvert chez la joueuse ; 2 succès, 10 cases, deck grillé, sans second choc d'éjection. Le crochet : vu chez le MJ sur la défense d'un serveur contre Hacker à la volée (égalité : `netHits` 0, `defenderMarks` 1 ; puis réussite : `netHits` 2, `marksPlaced` 1), et chez la joueuse sur une Recherche matricielle sans succès.
 
-_(Après la djamz.13.)_ Types de sprite et Technodrain, sur une instance de test, avec un compte MJ et un compte joueuse :
+_(Depuis la djamz.14.)_ Types de sprite et Technodrain, sur une instance de test, avec un compte MJ et un compte joueuse :
 - 22 types enregistrés par un module ;
 - un sprite Nova de Niveau 4 à Attaque 7, Corruption 3, Traitement de données 5, Firewall 2, initiative 13 et 5D6 ;
 - les pouvoirs donnés à la création, ceux du module puis les officiels du Mégapack ;
