@@ -24,5 +24,45 @@ Chaque release **publiée** du fork `DjamZee/sr5` est annoncée sur le serveur D
 - GitHub lit l'Action dans le **commit de la release** : elle doit donc être présente dans la version publiée.
 - Un lancement manuel (onglet Actions → Annonce Discord → Run workflow) annonce une release déjà publiée à partir
   de son tag ; l'option **À blanc**, cochée par défaut, montre le message sans l'envoyer.
-- Les modules peuvent réutiliser la même annonce (action `DjamZee/sr5/.github/actions/annonce-discord`, avec
-  `manifest: module.json`).
+
+## Les modules
+
+Chaque module de DjamZ annonce ses releases **dans son propre salon**. Leurs dépôts sont privés : l'annonce ne
+donne **aucun lien GitHub**, seulement ce qu'il faut pour installer depuis Foundry.
+
+| Dépôt (DjamZee/…) | Module | Salon Discord |
+|---|---|---|
+| `createur-sr5` | Concepteur de personnage | #concepteur-de-personnage |
+| `djamz-journal-tabs` | Onglets de journal | #onglet-de-journal |
+| `bibliotheque-sr5-foundry` | Bibliothèque SR5 | #bibliothèque-sr5 |
+| `megapack-sr5-foundry-vtt` | Mégapack | #megapack-sr5 |
+| `megapack-sr5-lite` | Mégapack Lite | #megapack-sr5-lite |
+| `matrice-sr5` | Matrice | #matrice-révisée |
+| `arts-martiaux-sr5` | Arts martiaux révisés | #arts-martiaux-révisés |
+| `sfx-sr5` | Effets visuels (SFX) | #sfx-sr5 |
+| `topologie-sr5` | Topologie corporatiste | #topologie-corporatiste |
+| `vertige-sr5` | Vertige | #vertige |
+
+L'annonce d'un module contient :
+
+- le **titre du module et sa version** ;
+- une accroche de shadowtalk et les **notes de la release** (coupées proprement si elles sont trop longues) ;
+- **Installation** : l'adresse du manifeste (Dropbox), lue dans le `module.json` de la version annoncée, à coller dans
+  Foundry ;
+- **Système requis** (avec sa version minimale quand le module en fixe une) et **Dépendances** (modules requis et
+  recommandés) ;
+- la mention **à tester avant une vraie partie** seulement pour une release marquée « pre-release » : une version
+  stable ne parle jamais d'alpha.
+
+Comment c'est branché :
+
+- Chaque dépôt de module porte `.github/workflows/annonce-discord.yml`, qui appelle l'action du système
+  **`DjamZee/sr5/.github/actions/annonce-discord@dev`** avec `type: module`. Un dépôt privé peut appeler l'action
+  d'un dépôt public. La référence est **la branche `dev` du fork**, sa branche par défaut : elle ne bouge que sur une
+  poussée volontaire, et une correction de l'action y profite d'un coup aux dix modules.
+- Chaque dépôt a son propre secret **`DISCORD_WEBHOOK`** : l'adresse du webhook de son salon.
+- Un lancement manuel (onglet Actions du dépôt → Annonce Discord → Run workflow) annonce une version à partir de son
+  tag ; **À blanc**, cochée par défaut, montre le message sans l'envoyer, même sans secret et même si le tag n'a pas
+  encore de release (l'aperçu est alors sans notes).
+- Comme pour le système, GitHub lit le workflow dans le commit étiqueté : une release posée sur une étiquette plus
+  ancienne que le workflow n'envoie rien toute seule, on l'annonce à la main.
