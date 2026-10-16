@@ -36,7 +36,7 @@ Sous l'effet, une liste dit **qui est touché** :
 
 Le champ **Quand ?** reste disponible pour préciser la situation.
 
-**Case « Circonstanciel »** _(après la djamz.12, lot 42)_ : cochée, l'effet arrive **décoché** dans la fenêtre de jet des
+**Case « Circonstanciel »** _(depuis la djamz.13, lot 42)_ : cochée, l'effet arrive **décoché** dans la fenêtre de jet des
 autres, avec le texte du champ **Quand ?** dans son libellé ; chacun le coche quand la condition est remplie. Utile quand
 seuls certains jets sont touchés et que le système ne peut pas le savoir (voir l'exemple des subacoustiques plus bas).
 Un tel effet n'est jamais masqué par le réglage « Rien » : masqué et décoché, il ne pourrait plus être coché.

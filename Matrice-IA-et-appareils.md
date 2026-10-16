@@ -25,7 +25,7 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
 
 ### Hors appareil
 
-- **Défense** : la Volonté ou l'Intuition, selon le réglage de monde **IA hors appareil : attribut de défense** (par défaut, la plus haute des deux) — y compris contre une CI _(DT p. 157)_. _(Après la djamz.12.)_ Le bouton de défense d'une attaque de CI fait défendre l'IA visée, même quand le joueur ou la joueuse possède aussi un autre personnage.
+- **Défense** : la Volonté ou l'Intuition, selon le réglage de monde **IA hors appareil : attribut de défense** (par défaut, la plus haute des deux) — y compris contre une CI _(DT p. 157)_. _(Depuis la djamz.13.)_ Le bouton de défense d'une attaque de CI fait défendre l'IA visée, même quand le joueur ou la joueuse possède aussi un autre personnage.
 - **Pas de verrouillage de connexion** _(DT p. 157)_ : le programme Verrouillage ne propose pas de bouton contre elle, et aucune CI ne la verrouille. _(Depuis la djamz.11.)_
 - **Pas de redémarrage** : il n'y a rien à redémarrer. Le bouton disparaît ; l'IA doit d'abord se charger sur un appareil _(DT p. 157)_.
 - **Actions matricielles : toujours par Émuler** _(DT p. 157 et 159)_. Sans appareil, l'IA n'a ni Attaque, ni Corruption, ni Traitement de données, ni Firewall. L'onglet Matrice liste pourtant ses actions comme celles d'un decker ; la limite s'y lit « Émul. ≤ X » (X = Profondeur).
@@ -68,7 +68,7 @@ Seul le meneur actif peut résoudre la carte, et une fois seulement : le bouton 
 
 ### Type de serveur
 
-Sur la fiche d'un acteur « Appareil » de type serveur, le champ **Type de serveur** _(Kill Code p. 48-52)_ choisit : données, industriel, destination, obsolète, hors ligne ou renégat. **Aucun** (par défaut) garde la saisie manuelle, comme avant. Un serveur sans type que le MJ n'a jamais arrangé (aucune valeur posée) ne reste plus à quatre attributs à 0 : il reçoit l'ordre par défaut du livre, Attaque I, Corruption I+1, Traitement de données I+2, Firewall I+3 _(Livre de base p. 248)_, avec une ligne dans la bulle de chaque attribut. Échanger deux attributs sur la fiche enregistre cet ordre, qui devient celui du MJ ; un serveur déjà arrangé, même en partie, garde sa saisie. _(Après la djamz.12.)_
+Sur la fiche d'un acteur « Appareil » de type serveur, le champ **Type de serveur** _(Kill Code p. 48-52)_ choisit : données, industriel, destination, obsolète, hors ligne ou renégat. **Aucun** (par défaut) garde la saisie manuelle, comme avant. Un serveur sans type que le MJ n'a jamais arrangé (aucune valeur posée) ne reste plus à quatre attributs à 0 : il reçoit l'ordre par défaut du livre, Attaque I, Corruption I+1, Traitement de données I+2, Firewall I+3 _(Livre de base p. 248)_, avec une ligne dans la bulle de chaque attribut. Échanger deux attributs sur la fiche enregistre cet ordre, qui devient celui du MJ ; un serveur déjà arrangé, même en partie, garde sa saisie. _(Depuis la djamz.13.)_
 
 Un type choisi **remplace** la collection habituelle (indice, +1, +2, +3) par la sienne (arbitrage de DjamZ) ; un attribut que le livre mettrait à 0 passe à 1 :
 
@@ -85,13 +85,13 @@ Limite connue : le transfert de points du serveur renégat ne se saisit pas sur 
 
 ### Les CI d'un serveur
 
-_(Après la djamz.12.)_ Une CI rattachée à un serveur sur sa fiche prend l'**Attaque**, la **Corruption**, le **Traitement de données** et le **Firewall** de ce serveur _(Livre de base p. 249 : « Les CI utilisent les attributs matriciels de leur serveur »)_. Sa limite d'attaque et ses dommages suivent donc l'Attaque du serveur, et la bulle de chaque attribut porte une ligne « Attribut du serveur … ». Quand le serveur change (indice, type, arrangement), ses CI suivent. Une CI sans serveur garde ses propres attributs, comme avant. L'indice de la CI, qui donne sa réserve d'attaque (indice × 2), reste celui de sa fiche : le MJ lui donne l'indice du serveur.
+_(Depuis la djamz.13.)_ Une CI rattachée à un serveur sur sa fiche prend l'**Attaque**, la **Corruption**, le **Traitement de données** et le **Firewall** de ce serveur _(Livre de base p. 249 : « Les CI utilisent les attributs matriciels de leur serveur »)_. Sa limite d'attaque et ses dommages suivent donc l'Attaque du serveur, et la bulle de chaque attribut porte une ligne « Attribut du serveur … ». Quand le serveur change (indice, type, arrangement), ses CI suivent. Une CI sans serveur garde ses propres attributs, comme avant. L'indice de la CI, qui donne sa réserve d'attaque (indice × 2), reste celui de sa fiche : le MJ lui donne l'indice du serveur.
 
 Dans le Mégapack, les 18 modèles par type (indices 3, 6, 9) et le serveur du Grid Guide portent leur type.
 
 ### Actions de propriétaire
 
-_(Après la djamz.12, lot 19.)_ Posséder une icône vaut quatre marks _(Livre de base p. 238)_ : une action qui en demande quatre (Remonter un rétrolien, Changer son icône, Inviter au markage, Changer de mode d'interface) est réservée au propriétaire, et le propriétaire passe aussi, sans mark, toute action qui en demande moins.
+_(Depuis la djamz.13, lot 19.)_ Posséder une icône vaut quatre marks _(Livre de base p. 238)_ : une action qui en demande quatre (Remonter un rétrolien, Changer son icône, Inviter au markage, Changer de mode d'interface) est réservée au propriétaire, et le propriétaire passe aussi, sans mark, toute action qui en demande moins.
 
 Le système reconnaît comme propriétaire :
 
@@ -106,15 +106,15 @@ Les trois actions sans jet (Changer son icône, Inviter au markage, Changer de m
 
 ### Sauter vers une grille
 
-_(Après la djamz.12, lot 19.)_ Action complexe sans test, vers une grille à laquelle le personnage a accès _(Livre de base p. 235, 244)_ : la fenêtre demande la grille, puis la fiche passe sur elle. Pas de saut depuis un serveur (il faut d'abord le quitter). Sans accès, le saut est illégal : Hacker à la volée ou Passer en force contre la grille, que le MJ oppose ; la fenêtre le rappelle et rien n'est dépensé.
+_(Depuis la djamz.13, lot 19.)_ Action complexe sans test, vers une grille à laquelle le personnage a accès _(Livre de base p. 235, 244)_ : la fenêtre demande la grille, puis la fiche passe sur elle. Pas de saut depuis un serveur (il faut d'abord le quitter). Sans accès, le saut est illégal : Hacker à la volée ou Passer en force contre la grille, que le MJ oppose ; la fenêtre le rappelle et rien n'est dépensé.
 
 ### Recherche matricielle dans un serveur
 
-_(Après la djamz.12, lot 19.)_ Le type d'information **Protégée ou secrète, cherchée dans son serveur** prend un temps de base d'une minute, quelle que soit l'information _(Livre de base p. 244)_. Le livre ne donne pas de seuil pour ce cas : le système prend 3, celui des données privées (arbitrage à dire comme tel ; le MJ peut l'ignorer).
+_(Depuis la djamz.13, lot 19.)_ Le type d'information **Protégée ou secrète, cherchée dans son serveur** prend un temps de base d'une minute, quelle que soit l'information _(Livre de base p. 244)_. Le livre ne donne pas de seuil pour ce cas : le système prend 3, celui des données privées (arbitrage à dire comme tel ; le MJ peut l'ignorer).
 
 ### Marks des CI lancées dans deux serveurs
 
-_(Après la djamz.12, lot 19.)_ Deux copies d'une même CI lancées dans deux serveurs ne mettent plus leurs marks en commun : chaque mark retient le serveur de la copie qui l'a posée, et la CI Détective ne donne ses dés qu'à l'utilisateur légitime de ce serveur _(Kill Code p. 74)_. Les marks posées avant cette version se lisent comme avant.
+_(Depuis la djamz.13, lot 19.)_ Deux copies d'une même CI lancées dans deux serveurs ne mettent plus leurs marks en commun : chaque mark retient le serveur de la copie qui l'a posée, et la CI Détective ne donne ses dés qu'à l'utilisateur légitime de ce serveur _(Kill Code p. 74)_. Les marks posées avant cette version se lisent comme avant.
 
 ## Serveurs asservis à d'autres serveurs (« nodes »)
 
@@ -124,7 +124,7 @@ _(Après la djamz.12, lot 19.)_ Deux copies d'une même CI lancées dans deux se
 - le serveur asservi s'accroche à la couronne de son maître, comme un appareil de son WAN ;
 - en défense matricielle, il se défend avec son maître quand celui-ci est le plus fort, sauf connexion directe, comme tout appareil asservi.
 
-Décoché, rien ne change : un serveur n'a pas de maître. _(Après la djamz.12.)_
+Décoché, rien ne change : un serveur n'a pas de maître. _(Depuis la djamz.13.)_
 
 ## Véhicules et drones asservis
 
@@ -133,7 +133,7 @@ Décoché, rien ne change : un serveur n'a pas de maître. _(Après la djamz.12.
 - **Bascule du sans-fil d'un véhicule** _(SR5 p. 165 et 167)_ : dans l'onglet Équipement, chaque ligne du bloc « Véhicules & drones » porte l'icône sans-fil, comme les armes et les armures (pleine = allumé, grisée = éteint). Un clic l'allume ou l'éteint et décompte l'action. **Couper** le sans-fil est toujours une action gratuite _(p. 424)_. **Allumer** est gratuit avec une IND, simple sans IND si le réglage « Exiger une IND pour basculer le wifi en action gratuite » est coché _(p. 165 et 167)_ ; toujours gratuit s'il ne l'est pas. Éteint, le véhicule disparaît de la défense matricielle ; rallumé, il y revient.
 - **Véhicule briqué** _(SR5 p. 229)_ : quand le moniteur matriciel d'un véhicule est plein, un triangle d'alerte remplace l'icône sans-fil sur sa ligne, comme pour les armures, et son sans-fil est coupé. Il revient quand on retire des cases de dommages.
 - **Sans-fil du drone déployé** _(SR5 p. 265-270 : un drone est un seul appareil)_ : au déploiement, le drone reprend l'état sans-fil de son objet véhicule ; au rappel, l'objet reprend celui du drone. Tant que le drone est déployé, c'est lui qui décide : la ligne du véhicule affiche son état, grisé et sans bascule, avec l'info-bulle « Sans-fil géré par le drone déployé ». La fiche du drone porte cet interrupteur dans son bloc Appareil (voir ci-dessous).
-- **Drone au sans-fil coupé** _(SR5 p. 424)_ : l'icône sans-fil du bloc Appareil, sur la fiche du drone, le coupe ou le rallume. L'action est décomptée sur le drone : couper est toujours gratuit ; allumer est gratuit si son propriétaire a une IND, simple sinon, quand le réglage IND est coché. Un drone coupé « ne peut plus être hacké par connexion sans fil » : il sort des objets connectés de son propriétaire et de la boîte de défense matricielle, et **aucune action matricielle sans fil** ne peut le viser — action matricielle, attaque de CI (y compris l'explosion de Blue Goo), forme complexe ou action de résonance. Le jet est refusé, avec un message. Seule une **connexion directe** l'atteint encore _(p. 234)_ ; le système ne la simule pas : pour la jouer, le meneur rallume le sans-fil du drone le temps de l'action. _(Après la djamz.12, arbitrage de DjamZ du 08/10.)_ Le **propriétaire du drone** le rallume aussi depuis la fiche, au même coût d'action : le drone peut le faire lui-même _(p. 424)_ et son rigger le joint par connexion directe _(p. 234)_. Les autres joueurs et joueuses ne le peuvent pas. Un drone déployé avant cette version compte comme allumé. _Depuis la djamz.10._
+- **Drone au sans-fil coupé** _(SR5 p. 424)_ : l'icône sans-fil du bloc Appareil, sur la fiche du drone, le coupe ou le rallume. L'action est décomptée sur le drone : couper est toujours gratuit ; allumer est gratuit si son propriétaire a une IND, simple sinon, quand le réglage IND est coché. Un drone coupé « ne peut plus être hacké par connexion sans fil » : il sort des objets connectés de son propriétaire et de la boîte de défense matricielle, et **aucune action matricielle sans fil** ne peut le viser — action matricielle, attaque de CI (y compris l'explosion de Blue Goo), forme complexe ou action de résonance. Le jet est refusé, avec un message. Seule une **connexion directe** l'atteint encore _(p. 234)_ ; le système ne la simule pas : pour la jouer, le meneur rallume le sans-fil du drone le temps de l'action. _(Depuis la djamz.13, arbitrage de DjamZ du 08/10.)_ Le **propriétaire du drone** le rallume aussi depuis la fiche, au même coût d'action : le drone peut le faire lui-même _(p. 424)_ et son rigger le joint par connexion directe _(p. 234)_. Les autres joueurs et joueuses ne le peuvent pas. Un drone déployé avant cette version compte comme allumé. _Depuis la djamz.10._
 - **Électricité** : un drone court-circuite et encaisse la moitié des dommages physiques en dommages matriciels ; un véhicule, non _(SR5 p. 173)_.
 
 ## Brouillage
@@ -197,9 +197,9 @@ Un flux est un **trait** (20 karma, jamais doublé après la création). Pour le
 | Apophénien | un appareil | Donnée, Généraliste | moitié du grade de submersion (arrondi au supérieur) ajoutée à la Corruption du persona incarné |
 | Érisien | un persona | Cracker, Généraliste | moitié du grade de submersion (arrondi au supérieur) ajoutée au Firewall du persona incarné |
 
-Le technodrain réduit se voit sur la fiche de la forme complexe et dans la fenêtre de jet (ligne « Flux »). Tout technodrain a un plancher de 2 _(Livre de base p. 254)_ ; quand un flux le baisse, il descend jusqu'à 1, comme dans l'exemple du livre où un Machiniste résiste à 1 au lieu de 3 _(arbitrage de DjamZ, d'après l'exemple de Kill Code p. 101)_. Cela vaut aussi pour la compilation et la décompilation du Technochaman. _(Après la djamz.12.)_ Les +2 dés apparaissent dans la fenêtre de compilation dès que le type de sprite est choisi, et dans celle de décompilation quand le sprite visé est du bon type. Le bruit ignoré par les Morphinae s'ajoute à la ligne Réduction de bruit de la fenêtre de jet. Le grade de submersion est celui de l'onglet Matrice.
+Le technodrain réduit se voit sur la fiche de la forme complexe et dans la fenêtre de jet (ligne « Flux »). Tout technodrain a un plancher de 2 _(Livre de base p. 254)_ ; quand un flux le baisse, il descend jusqu'à 1, comme dans l'exemple du livre où un Machiniste résiste à 1 au lieu de 3 _(arbitrage de DjamZ, d'après l'exemple de Kill Code p. 101)_. Cela vaut aussi pour la compilation et la décompilation du Technochaman. _(Depuis la djamz.13.)_ Les +2 dés apparaissent dans la fenêtre de compilation dès que le type de sprite est choisi, et dans celle de décompilation quand le sprite visé est du bon type. Le bruit ignoré par les Morphinae s'ajoute à la ligne Réduction de bruit de la fenêtre de jet. Le grade de submersion est celui de l'onglet Matrice.
 
-**Sprites de forme majeure (démon du Technochaman)** _(Kill Code p. 102-103)_ : la fenêtre de compilation d'un Technochaman, et de lui seul, propose une case **Forme majeure**. Cochée, le technodrain de la compilation est doublé : celui du flux (succès du sprite × 2, −2, jusqu'à 1), puis × 2 (arbitrage : le livre double « la valeur de technodrain à laquelle le technochaman doit résister »). Le sprite compilé porte « Forme majeure » dans son nom et, dans sa description, le pouvoir de son type : Coursier → Freenet, Cracker → Gardien des portes (le tableau du livre l'appelle Sentinelle), Donnée → Supercalculateur, Erreur → Annihilation, Machine → Overdrive, Compagnon → Sacrifice, Généraliste → Co-routine, avec le rappel que l'utiliser consomme toutes ses tâches restantes et le décompile. Mesuré en jeu : Technochaman de Résonance 6, sprite Erreur de niveau 6, technodrain 8 pour 3 succès du sprite (4 sans la forme majeure), 2 pour 1 succès ; sprite créé « Sprite compilé (Erreur, 6, Forme majeure) » avec Annihilation dans sa description. _(Après la djamz.12.)_
+**Sprites de forme majeure (démon du Technochaman)** _(Kill Code p. 102-103)_ : la fenêtre de compilation d'un Technochaman, et de lui seul, propose une case **Forme majeure**. Cochée, le technodrain de la compilation est doublé : celui du flux (succès du sprite × 2, −2, jusqu'à 1), puis × 2 (arbitrage : le livre double « la valeur de technodrain à laquelle le technochaman doit résister »). Le sprite compilé porte « Forme majeure » dans son nom et, dans sa description, le pouvoir de son type : Coursier → Freenet, Cracker → Gardien des portes (le tableau du livre l'appelle Sentinelle), Donnée → Supercalculateur, Erreur → Annihilation, Machine → Overdrive, Compagnon → Sacrifice, Généraliste → Co-routine, avec le rappel que l'utiliser consomme toutes ses tâches restantes et le décompile. Mesuré en jeu : Technochaman de Résonance 6, sprite Erreur de niveau 6, technodrain 8 pour 3 succès du sprite (4 sans la forme majeure), 2 pour 1 succès ; sprite créé « Sprite compilé (Erreur, 6, Forme majeure) » avec Annihilation dans sa description. _(Depuis la djamz.13.)_
 
 ### Limites connues
 
@@ -211,7 +211,7 @@ Le technodrain réduit se voit sur la fiche de la forme complexe et dans la fen�
 
 ## Messagerie et appels par commcode
 
-_(Après la djamz.12.)_ Le commcode d'un commlink, d'un cyberdeck ou d'une console de rigger (champ de sa fiche) sert désormais à **écrire et appeler** : « Envoyer un message » permet d'envoyer une phrase, une image ou un fichier à quelqu'un dont on connaît le commcode, un paragraphe par IND, et d'ouvrir un canal en temps réel _(Livre de base p. 241)_. Le commcode est l'identifiant de quelqu'un dans ses communications _(p. 215)_.
+_(Depuis la djamz.13.)_ Le commcode d'un commlink, d'un cyberdeck ou d'une console de rigger (champ de sa fiche) sert désormais à **écrire et appeler** : « Envoyer un message » permet d'envoyer une phrase, une image ou un fichier à quelqu'un dont on connaît le commcode, un paragraphe par IND, et d'ouvrir un canal en temps réel _(Livre de base p. 241)_. Le commcode est l'identifiant de quelqu'un dans ses communications _(p. 215)_.
 
 **Ouvrir la messagerie** : l'icône de bulle à droite du champ Commcode, sur la fiche de l'appareil, ou l'entrée **Messagerie (commcode)** du menu de l'appareil dans la [couronne du PAN](Couronne-du-PAN). Seuls son propriétaire et le MJ la voient. Une touche « Ouvrir la messagerie commcode » existe dans les contrôles de Foundry, **sans touche par défaut** : à chacun et chacune de la choisir.
 
@@ -235,7 +235,7 @@ Mesuré en jeu avec deux clients (MJ et joueuse) : message et réponse, fenêtre
 
 ### Messages chiffrés (règle maison)
 
-_(Après la djamz.12.)_ Le livre ne connaît pas de chiffrement à clé des messages _(Livre de base p. 241)_ : c'est une **règle maison**, le réglage de monde **« Cryptage des messages commcode (règle maison) »**, **décoché par défaut**. Coché :
+_(Depuis la djamz.13.)_ Le livre ne connaît pas de chiffrement à clé des messages _(Livre de base p. 241)_ : c'est une **règle maison**, le réglage de monde **« Cryptage des messages commcode (règle maison) »**, **décoché par défaut**. Coché :
 
 - **Chiffrer** : dans une conversation, une rangée **clé** (avec un bouton pour la garder au répertoire, pour ce correspondant) et un **cadenas** à côté du message. Cadenas coché, le message part chiffré à clé tournante (type Vigenère : chaque lettre décalée de la lettre de la clé sous elle, la clé répétée) ; les accents tombent, chiffres et signes restent. Le cadenas est coché d'office quand une clé est gardée pour ce correspondant. Chiffrer, c'est **protéger le message comme un fichier** _(Éditer un fichier, p. 240)_ : le MJ actif lance Informatique + Logique [Traitement de données] de l'expéditeur ou de l'expéditrice, et les succès sont l'**indice** du chiffrement (carte privée pour lui ou elle et le MJ). Le registre ne garde que le texte chiffré.
 - **Lire** : l'expéditeur ou l'expéditrice lit son message en clair. Le destinataire voit le chiffré, et le clair dès que sa clé pour ce correspondant est la bonne (casse et accents ignorés) ; une mauvaise clé laisse le chiffré, avec « votre clé ne l'ouvre pas ».

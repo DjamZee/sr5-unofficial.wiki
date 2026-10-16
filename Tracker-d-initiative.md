@@ -25,7 +25,7 @@ Au passage à la passe suivante, le système :
 
 Au round suivant, tout est relancé et les dépenses de Chance du round précédent sont oubliées.
 
-### RG4 : initiative alternative _(après la djamz.12)_
+### RG4 : initiative alternative _(depuis la djamz.13)_
 
 Avec le réglage **RG4 : règle alternative d'initiative** (onglet Combat, décoché par défaut, _Run & Gun p. 123_), il n'y a plus de passes :
 

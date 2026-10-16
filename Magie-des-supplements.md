@@ -1,6 +1,6 @@
 # Magie des suppléments : insectes, infectés, adeptes et métaplans
 
-_(Après la djamz.12.)_ Ce qui vient de Dark Terrors, Better Than Bad, Aetherologie, Shadow Spells et Arcanes Interdites, en plus des [mentors, métamagies et maîtrises](Mentors-metamagies-et-maitrises) et des [esprits sauvages](Esprits-laisse-et-reputation). Les objets sont dans le Mégapack.
+_(Depuis la djamz.13.)_ Ce qui vient de Dark Terrors, Better Than Bad, Aetherologie, Shadow Spells et Arcanes Interdites, en plus des [mentors, métamagies et maîtrises](Mentors-metamagies-et-maitrises) et des [esprits sauvages](Esprits-laisse-et-reputation). Les objets sont dans le Mégapack.
 
 ## Races d'esprits insectes (Dark Terrors p. 22-34)
 

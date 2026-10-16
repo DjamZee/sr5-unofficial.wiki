@@ -10,11 +10,11 @@ Il apparaît sous la réserve de base dans la fenêtre :
 
 - du jet **compétence + attribut** (l'icône de dés à droite de la compétence active) ;
 - du jet d'une **compétence de connaissance** ;
-- _(après la djamz.12)_ des tests de compétence que le système compose lui-même : **attaque d'arme**, **test de véhicule** et **éperonnage**, **escamotage** et **objet dissimulé**, **furtivité contre un capteur** et **perception d'un capteur**, **saisie** et **dégagement** de lutte, **mouvement** (course, saut, nage…). La réparation d'un véhicule et l'installation d'une modification l'avaient déjà. Le livre change lui-même l'attribut sur ces tests : Natation + Volonté pour l'endurance _(Livre de base, p. 138)_, Combat à mains nues + Agilité « et non pas Force » pour sortir d'un filet _(Run & Gun)_.
+- _(depuis la djamz.13)_ des tests de compétence que le système compose lui-même : **attaque d'arme**, **test de véhicule** et **éperonnage**, **escamotage** et **objet dissimulé**, **furtivité contre un capteur** et **perception d'un capteur**, **saisie** et **dégagement** de lutte, **mouvement** (course, saut, nage…). La réparation d'un véhicule et l'installation d'une modification l'avaient déjà. Le livre change lui-même l'attribut sur ces tests : Natation + Volonté pour l'endurance _(Livre de base, p. 138)_, Combat à mains nues + Agilité « et non pas Force » pour sortir d'un filet _(Run & Gun)_.
 
 Les tests dont une table du livre fixe la paire (actions matricielles, sorts, rituels, formes complexes, pouvoirs) et ceux que le livre fige (défenses, résistances, drain, attributs dérivés) n'ont pas ce menu.
 
-**Véhicule piloté** _(après la djamz.12)_ : quand un personnage pilote (en manuel, à distance ou plongé), la réserve du véhicule contient sa compétence de véhicule + sa Réaction _(Rigger 5.0)_. Le menu change l'attribut **du pilote**, et le choix se garde sur la fiche du pilote. L'autopilote n'a pas de menu.
+**Véhicule piloté** _(depuis la djamz.13)_ : quand un personnage pilote (en manuel, à distance ou plongé), la réserve du véhicule contient sa compétence de véhicule + sa Réaction _(Rigger 5.0)_. Le menu change l'attribut **du pilote**, et le choix se garde sur la fiche du pilote. L'autopilote n'a pas de menu.
 
 Il est réglé d'office sur l'attribut associé. Il propose les huit attributs physiques et mentaux, plus Magie, Résonance ou Profondeur si le personnage en a ; jamais la Chance.
 
@@ -30,7 +30,7 @@ La Limite suit l'**action**, pas l'attribut : Perception + Charisme garde la Lim
 
 _Arbitrage de DjamZ._ Cochée, la case retient l'attribut choisi pour **cette compétence de ce personnage** : il est présélectionné aux jets suivants, jusqu'à ce qu'on décoche la case. Garder l'attribut associé ne retient rien.
 
-Sur les tests ajoutés après la djamz.12, la case s'appelle **Garder cet attribut pour ce jet** : le choix est retenu pour ce test seulement (l'attaque, par type d'arme ; le mouvement, par mouvement), pas pour la compétence. Il n'apparaît pas à côté de la compétence sur la fiche.
+Sur les tests ajoutés dans la djamz.13, la case s'appelle **Garder cet attribut pour ce jet** : le choix est retenu pour ce test seulement (l'attaque, par type d'arme ; le mouvement, par mouvement), pas pour la compétence. Il n'apparaît pas à côté de la compétence sur la fiche.
 
 Sur la fiche, une compétence qui a un attribut retenu porte une petite abréviation grisée, par exemple **(FOR)**, à côté de son nom (compétence active) ou de sa réserve (connaissance). La bulle rappelle que **la réserve affichée sur la fiche reste celle de l'attribut associé** : seul le jet emploie l'attribut retenu.
 

@@ -6,7 +6,7 @@ Les compendiums de Foundry sont des listes brutes : pour trouver un pistolet à 
 
 Onglet **Compendiums** de la barre latérale → bouton **🔍 Navigateur de compendiums**, en haut de la liste.
 
-## La fenêtre _(après la djamz.12)_
+## La fenêtre _(depuis la djamz.13)_
 
 - **À gauche**, de haut en bas : la recherche, la liste des **types** sur toute la hauteur, les filtres du type choisi, puis trois boutons — **Ouvrir la boutique**, **Tirer au hasard**, **Créer une table pondérée** — et enfin **Effacer** et l'actualisation.
 - **À droite**, la liste ; **Nom** et **Type** sont au-dessus de leurs colonnes et la trient d'un clic. Le nombre de résultats est **en bas**, près de **Charger plus**.

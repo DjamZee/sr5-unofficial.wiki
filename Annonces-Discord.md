@@ -1,5 +1,7 @@
 # Annonces Discord
 
+_Après la djamz.13._
+
 Chaque release **publiée** du fork `DjamZee/sr5` est annoncée sur le serveur Discord, en français, par un message
 « shadowtalk » posté par l'Action GitHub **Annonce Discord** (`.github/workflows/annonce-discord.yml`).
 

@@ -8,7 +8,7 @@ Tout se tient dans un **registre du MJ** : seul le MJ actif l'écrit, les joueur
 
 ## La fenêtre Factions (MJ)
 
-On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par l'icône de groupe de l'encart « Réputation de faction » de la fiche d'un personnage (onglet Social, visible du MJ seul). _Après la djamz.12_ : aussi par le bouton **Factions** (icône de groupe) des contrôles de jeton, à gauche de la scène, à côté de la poursuite ; le MJ seul le voit, et il répond dès qu'une scène est affichée.
+On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par l'icône de groupe de l'encart « Réputation de faction » de la fiche d'un personnage (onglet Social, visible du MJ seul). _Depuis la djamz.13_ : aussi par le bouton **Factions** (icône de groupe) des contrôles de jeton, à gauche de la scène, à côté de la poursuite ; le MJ seul le voit, et il répond dès qu'une scène est affichée.
 
 - **Créer une faction** : un nom et un type (table des factions types, p. 156).
 - **Crayon** : renommer, changer le type, écrire une note, et cocher les **factions ennemies** (l'inimitié vaut dans les deux sens).
@@ -19,7 +19,7 @@ On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par
 
 Choisissez la faction, cochez un ou plusieurs personnages, puis un motif. Les points se remplissent avec la valeur du livre et restent modifiables.
 
-_(Après la djamz.12.)_ Au-dessus de la liste des personnages : une **recherche** (sans accents ni majuscules) et un **tri** (personnages des joueurs et joueuses d'abord, par nom, ou cochés d'abord), avec le compte des personnages affichés et cochés. La liste défile ; les cases déjà cochées le restent quand on cherche ou trie.
+_(Depuis la djamz.13.)_ Au-dessus de la liste des personnages : une **recherche** (sans accents ni majuscules) et un **tri** (personnages des joueurs et joueuses d'abord, par nom, ou cochés d'abord), avec le compte des personnages affichés et cochés. La liste défile ; les cases déjà cochées le restent quand on cherche ou trie.
 
 | Motif | Points |
 |---|---|
@@ -37,7 +37,7 @@ _(Après la djamz.12.)_ Au-dessus de la liste des personnages : une **recherche*
 - **En attente** (coché par défaut) : le livre applique ces mouvements **en fin de mission, avec le Karma**. Le bouton **Fin de mission : appliquer les mouvements en attente** les verse tous d'un coup.
 - **Avancer les objectifs : −2 chez ses ennemies** (coché par défaut) : le même geste inscrit « Compromettre les objectifs » chez chaque faction ennemie. Décochez si ce n'est pas le cas.
 - Rien n'est automatique : ni une négociation, ni une blessure ne déplacent la réputation d'elles-mêmes. C'est au MJ de juger si le fait est connu (« les morts ne parlent pas »).
-- _Après la djamz.12_ : une arnaque finie dans la fenêtre [Arnaques](Social-de-Cutting-Aces#réputation-de-faction-p-158) propose son mouvement (arnaque détectée ou non) d'un clic, en attente comme ici.
+- _Depuis la djamz.13_ : une arnaque finie dans la fenêtre [Arnaques](Social-de-Cutting-Aces#réputation-de-faction-p-158) propose son mouvement (arnaque détectée ou non) d'un clic, en attente comme ici.
 
 ### Dépenses (p. 159-160)
 
@@ -94,6 +94,6 @@ L'interface ne montre jamais à un joueur ou une joueuse à quelle faction appar
 
 Seul le **MJ actif** écrit le registre. Un autre MJ (ou un MJ assistant) ouvre la fenêtre en lecture : ses boutons et ses champs sont désactivés, et toute action est refusée avant d'avoir le moindre effet.
 
-## Pour un module _(après la djamz.12)_
+## Pour un module _(depuis la djamz.13)_
 
 La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.factions.open()` l'ouvre, avec les mêmes droits que le bouton (le module `topologie-sr5` la lit en premier). Rien d'autre n'est offert : le registre s'écrit toujours par la fenêtre, par le MJ actif. Mesuré en jeu : `game.sr5.factions.open` est présent.

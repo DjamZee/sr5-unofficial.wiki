@@ -1,6 +1,6 @@
 # Le social de Cutting Aces
 
-_(Après la djamz.12.)_ Les règles avancées des compétences sociales de _Cutting Aces_ : l'**escroquerie en trois phases** (p. 162-164), les **manœuvres sociales** (p. 153-154), la **négociation** et l'**intimidation** avancées (p. 160-162 et 164). Les [Factions](Factions) (p. 156-160) ont leur propre page ; les deux se parlent. Le courtier en informations (p. 148-149), les jetons de faveur des contacts et trois traits sociaux (p. 150) sont sur la page [Courtier, faveurs et traits sociaux](Courtier-et-faveurs).
+_(Depuis la djamz.13.)_ Les règles avancées des compétences sociales de _Cutting Aces_ : l'**escroquerie en trois phases** (p. 162-164), les **manœuvres sociales** (p. 153-154), la **négociation** et l'**intimidation** avancées (p. 160-162 et 164). Les [Factions](Factions) (p. 156-160) ont leur propre page ; les deux se parlent. Le courtier en informations (p. 148-149), les jetons de faveur des contacts et trois traits sociaux (p. 150) sont sur la page [Courtier, faveurs et traits sociaux](Courtier-et-faveurs).
 
 Le système automatise les jets, les seuils, les modificateurs et la tenue des étapes. **Le MJ garde la main sur tout ce qui est jugement** : chaque chiffre se corrige à la main, rien ne s'inscrit sans un clic du MJ.
 

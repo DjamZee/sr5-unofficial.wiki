@@ -1,6 +1,6 @@
 # Courtier en informations, faveurs des contacts, traits sociaux
 
-_(Après la djamz.12.)_ Trois outils de l'ingénierie sociale : acheter et vendre des informations à un **courtier** (_Cutting Aces_ p. 148-149), tenir les **jetons de faveur** entre un personnage et ses contacts (_Run Faster_ p. 170-172, Livre de base p. 388-391), et trois **traits sociaux** de _Cutting Aces_ (p. 150) que le système sait maintenant appliquer. Ils complètent les [arnaques, manœuvres et marchandage](Social-de-Cutting-Aces) du même livre.
+_(Depuis la djamz.13.)_ Trois outils de l'ingénierie sociale : acheter et vendre des informations à un **courtier** (_Cutting Aces_ p. 148-149), tenir les **jetons de faveur** entre un personnage et ses contacts (_Run Faster_ p. 170-172, Livre de base p. 388-391), et trois **traits sociaux** de _Cutting Aces_ (p. 150) que le système sait maintenant appliquer. Ils complètent les [arnaques, manœuvres et marchandage](Social-de-Cutting-Aces) du même livre.
 
 Le système automatise les prix, les jetons, les dés et la tenue des étapes. **Le MJ garde la main sur le jugement** : le prix exact, si l'information se trouve, si elle est juste, ce qu'un courtier paie.
 
@@ -24,7 +24,7 @@ Le livre donne quinze types de données et une fourchette de prix pour chacun (c
 
 La fiabilité et les notes du MJ ne se voient que du MJ. Chaque étape laisse un message au MJ et au propriétaire.
 
-### Suivre une demande _(après la djamz.12)_
+### Suivre une demande _(depuis la djamz.13)_
 
 Chaque demande dit qui achète et qui vend (« Zinc ACHÈTE à Gerv », « Zinc VEND au courtier ») et montre ses étapes : Demandée → Prix proposé → Payée → Livrée, ou Proposée → Offre reçue → Vendue ; une issue manquée (introuvable, refusée, annulée) s'affiche en rouge. Les demandes sont rangées par qui a la main : **À traiter par le MJ**, **En attente du joueur ou de la joueuse**, **Closes** (repliées). Le joueur ou la joueuse voit d'abord **À vous de répondre**, dans l'onglet **Mes demandes** ; un prix ou une offre s'y affiche en grand, avec le solde du personnage (en rouge s'il ne suffit pas). Pour le MJ, les onglets s'appellent **Le courtier vend** et **Le courtier achète**. Chaque carte du courtier dans le chat porte le statut et un bouton **Voir ma demande**.
 
@@ -72,7 +72,7 @@ Le menu d'attribut du jet reste ouvert (Livre de base p. 130), et un attribut ga
 
 > Limite connue : l'attribut de remplacement n'est proposé que sur un test lancé, pas sur un test d'opposition.
 
-### Les traits sociaux du Mégapack (lot 42, après la djamz.12)
+### Les traits sociaux du Mégapack (lot 42, depuis la djamz.13)
 
 Les traits de Cutting Aces p. 149-152 du Mégapack portent désormais leurs effets, **actifs par défaut** :
 

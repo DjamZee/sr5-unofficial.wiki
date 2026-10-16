@@ -29,10 +29,10 @@ Ce wiki décrit **l'alpha du fork** ([DjamZee/sr5](https://github.com/DjamZee/sr
 - Dans le [Changelog](Changelog) : chaque section `13.0.0-djamz.N` correspond à une publication.
 - Pour savoir quelle version est **installée** : onglet **Systèmes** de l'écran d'accueil, le numéro s'affiche à côté de « Shadowrun 5 ».
 
-Exemple, pour la djamz.12 :
+Exemple, pour la djamz.13 :
 
 ```
-https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.12/system.json
+https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.13/system.json
 ```
 
 ## Installer le système
@@ -53,7 +53,7 @@ Sans ce module, le système fonctionne, mais certaines créations automatiques (
 
 > ⚠️ **Avant toute mise à jour, sauvegardez votre monde.** Le dossier à copier est `Data/worlds/<nom-du-monde>` dans votre dossier de données Foundry.
 
-**Pour l'alpha du fork, Foundry ne propose pas la mise à jour tout seul.** Le manifeste d'une préversion du fork renvoie à sa propre version (celui de la djamz.12 renvoie à la djamz.12) : la vérification des mises à jour de Foundry ne trouve donc jamais rien de plus récent. Pour passer à la version suivante :
+**Pour l'alpha du fork, Foundry ne propose pas la mise à jour tout seul.** Le manifeste d'une préversion du fork renvoie à sa propre version (celui de la djamz.13 renvoie à la djamz.13) : la vérification des mises à jour de Foundry ne trouve donc jamais rien de plus récent. Pour passer à la version suivante :
 
 1. Repérez le numéro de la nouvelle version (voir [Où trouver le numéro de version](#où-trouver-le-numéro-de-version)).
 2. Installez-la par **son** lien de manifeste, comme une première installation : elle remplace la version en place.

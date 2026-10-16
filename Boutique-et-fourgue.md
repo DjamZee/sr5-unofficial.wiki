@@ -20,7 +20,7 @@ La fenêtre suit le réglage **Style** de chaque joueur ou joueuse : fond gris n
 
 | Colonne | Contenu |
 |---|---|
-| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Véhicules, Drones _(après la djamz.12 : séparés, chacun avec ses modifications)_, Drogues et toxines, Magie (foci), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
+| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Véhicules, Drones _(depuis la djamz.13 : séparés, chacun avec ses modifications)_, Drogues et toxines, Magie (foci), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
 | **Les objets** (centre) | Une ligne par objet : nom entier, résumé (dégâts, PA, Essence d'un implant…), **Disponibilité** avec sa lettre, **pastille**, **délai**, **gamme** des implants, **prix**, puis quantité, 🎲 tester la Disponibilité et ＋🛒 ajouter au panier. Un clic sur la ligne ouvre la fiche de l'objet ; on peut aussi la glisser sur une fiche. |
 | **La caisse** (droite) | L'acheteur et son **solde**, **qui cherche** (soi-même ou un contact) avec le **surcoût** et la réserve ou la limite imposées, le **panier**, puis **Tester la Disponibilité du panier**, **Payer**, **Revendre du matériel**. Pour le MJ, les cases **Mode création** et **Équiper**. |
 
@@ -36,7 +36,7 @@ Le **solde** est celui des comptes : total des gains moins total des dépenses. 
 ### Rechercher et filtrer
 
 - **Recherche** par le nom, sans tenir compte des accents ni des majuscules.
-- **Par le nom anglais (VO)** aussi, quand l'objet en porte un : « imaging scope » trouve la Lunette de visée, « lock » la Serrure mécanique. Survoler le nom affiche son nom VO. Dans le Mégapack, 2 666 objets ont un nom VO, dont 1 339 des 3 064 que la boutique vend : armes, armures, munitions et équipement du livre de base, de Run & Gun, de Street Lethal et de Hard Targets, accessoires d'arme, implants, programmes, modifications de véhicule. Les objets que la VO n'imprime pas n'en ont pas. Les objets du module officiel des compendiums n'en ont pas. _(Après la djamz.12.)_
+- **Par le nom anglais (VO)** aussi, quand l'objet en porte un : « imaging scope » trouve la Lunette de visée, « lock » la Serrure mécanique. Survoler le nom affiche son nom VO. Dans le Mégapack, 2 666 objets ont un nom VO, dont 1 339 des 3 064 que la boutique vend : armes, armures, munitions et équipement du livre de base, de Run & Gun, de Street Lethal et de Hard Targets, accessoires d'arme, implants, programmes, modifications de véhicule. Les objets que la VO n'imprime pas n'en ont pas. Les objets du module officiel des compendiums n'en ont pas. _(Depuis la djamz.13.)_
 - **Prix max** et **Dispo max**.
 - **Légalité** : trois puces **Légal**, **Restreint (R)**, **Prohibé (P)**, toutes allumées au départ ; on éteint ce qu'on ne veut pas voir.
 - **Seulement ce que je peux acheter** : ce que couvre le solde **moins le panier déjà rempli**, et, en mode création, ce que la limite autorise.
@@ -60,7 +60,7 @@ La case **Mode création** (MJ seul, pour toute la table) ajoute sans débiter n
 
 L'indice compté est l'**indice ou l'Indice d'appareil**, le plus haut des deux _(p. 420)_. Une ligne au-delà est grisée, avec la page citée, et **la caisse la refuse** aussi. Le MJ passe outre avec **Équiper**. En création, seules les gammes occasion, standard et alphaware sont proposées.
 
-### Un personnage « en création » _(après la djamz.12)_
+### Un personnage « en création » _(depuis la djamz.13)_
 
 Le **Mode création** ci-dessus vaut pour toute la table et ne débite rien. Pour un seul personnage, le MJ ouvre sa fiche (PJ) et choisit **En création** dans le menu d'en-tête (les trois points) ; **Création terminée** le retire. Ce geste est réservé au MJ : le joueur ou la joueuse ne voit pas l'entrée, et une tentative de poser ou de retirer la marque est refusée (« Seul le MJ met un personnage en création ou y met fin »).
 
@@ -70,7 +70,7 @@ Pour ce personnage :
 - chaque achat **arrive tout de suite** sur la fiche, même si la table est en **livraison différée** : pas de commande ni de délai de recherche à la création _(arbitrage de DjamZ, 09/10)_. C'est vrai à la boutique, chez les vendeurs du MJ et à la concession, et l'option **Express** n'a pas lieu d'être. Une fois la création terminée, les achats attendent de nouveau leur délai ;
 - retirer un implant ne laisse **pas de faille d'Essence** (comme en mode création) ;
 - le **Prototype de transhumain** offre son bioware ;
-- aucun **pic d'Essence** n'est noté : un implant prend son coût du moment, même si ce coût baisse ensuite (gamme, indice, ou un module qui applique une règle maison). Acheter un implant à la création n'est pas une chirurgie : la cyber-chirurgie vient « après sa création » _(Livre de base p. 454)_, et l'Essence qui « ne revient pas » _(p. 53)_ se perd en jeu. C'est la règle du livre, pas une règle maison. Quand le MJ choisit **Création terminée**, le pic de chaque implant part de son coût à ce moment-là ; ensuite, il joue comme avant (baisser l'indice ou la gamme ne rend rien). _(Après la djamz.12.)_
+- aucun **pic d'Essence** n'est noté : un implant prend son coût du moment, même si ce coût baisse ensuite (gamme, indice, ou un module qui applique une règle maison). Acheter un implant à la création n'est pas une chirurgie : la cyber-chirurgie vient « après sa création » _(Livre de base p. 454)_, et l'Essence qui « ne revient pas » _(p. 53)_ se perd en jeu. C'est la règle du livre, pas une règle maison. Quand le MJ choisit **Création terminée**, le pic de chaque implant part de son coût à ce moment-là ; ensuite, il joue comme avant (baisser l'indice ou la gamme ne rend rien). _(Depuis la djamz.13.)_
 
 La caisse de la joueuse ou du joueur affiche « Personnage en création (Dispo ≤ 12, indice ≤ 6) » et le bouton reste **Payer**.
 
@@ -85,13 +85,13 @@ creationModeFor(actor)
 
 Pour la poser ou la retirer depuis un module, côté MJ : `setActorCreation(actor, true | false)`, du même fichier (sans effet si l'utilisateur n'est pas MJ). Un module ne doit pas écrire le drapeau depuis le poste d'une joueuse ou d'un joueur : la mise à jour entière serait refusée.
 
-**Coût d'Essence d'une règle maison** _(après la djamz.12)_ : la caisse compte le coût du livre avant de refuser un achat qui ferait tomber l'Essence à 0. Un module qui change ce coût (par exemple la règle 7 des Règles Maison, Essence à moitié prix pour un personnage non Éveillé) le dit à la caisse par le crochet `sr5.essenceCostFor` ; la règle elle-même reste dans le module. Voir [Couronne du PAN, API pour les modules](Couronne-du-PAN,-API-pour-les-modules#coût-dessence-à-lachat).
+**Coût d'Essence d'une règle maison** _(depuis la djamz.13)_ : la caisse compte le coût du livre avant de refuser un achat qui ferait tomber l'Essence à 0. Un module qui change ce coût (par exemple la règle 7 des Règles Maison, Essence à moitié prix pour un personnage non Éveillé) le dit à la caisse par le crochet `sr5.essenceCostFor` ; la règle elle-même reste dans le module. Voir [Couronne du PAN, API pour les modules](Couronne-du-PAN,-API-pour-les-modules#coût-dessence-à-lachat).
 
 _Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) pour le pic et le crochet : la joueuse achète des Réflexes câblés (2) (Essence 3) pour un personnage en création, livrés par le MJ : aucun pic noté ; coût ramené à 1,5 par le MJ, Essence 4,5 ; **Création terminée** : pic de 1,5 ; implant retiré : 1,5 d'Essence perdue (et non 3). Témoin hors création : le pic de 3 reste après la baisse à 1,5. Chez la joueuse, Réflexes câblés (1) (Essence 2) refusés pour une Essence de 1,5, acceptés avec un abonné au crochet qui divise le coût par deux._
 
 _Mesuré en jeu le 07/10 (instance de test, un compte MJ et un compte joueuse) : marque posée par le menu d'en-tête ; la joueuse achète une Dague à mémoire (Disponibilité 14), refusée en niveau Standard, puis un Bâton étourdissant (Disponibilité 8), débité de 1 000 ¥ ; Armure dermique posée puis retirée par la joueuse, Essence revenue à 6 sans faille (témoin sans la marque : faille de 0,5) ; la joueuse ne peut ni poser ni retirer la marque, son renommage de la fiche passe ; bandeau de la caisse affiché chez elle._
 
-### Ouverte en création par un module _(après la djamz.12)_
+### Ouverte en création par un module _(depuis la djamz.13)_
 
 Le concepteur de personnage ouvre la boutique **en création** pour le personnage qu'il construit. La fenêtre reste alors en mode création pour lui tant qu'elle le montre, d'un rayon à l'autre, même si le MJ ne l'a pas marqué « en création » : limites de création (Disponibilité, indice, gammes), achats **payés** et **livrés tout de suite**. Rien n'y est plus permis qu'avec la marque. Ce personnage reste dans la liste des acheteurs, quelle que soit la règle d'acheteurs du monde. Choisir un autre acheteur dans la fenêtre lui rend ses règles habituelles.
 
@@ -99,7 +99,7 @@ Le concepteur de personnage ouvre la boutique **en création** pour le personnag
 
 _Mesuré en jeu le 08/10 (instance de test, un compte MJ et un compte joueuse) : personnage non marqué, boutique ouverte en création, bandeau « Personnage en création (Dispo ≤ 12, indice ≤ 6) » sur les rayons Armes, Armures et Cyberware, dix armes refusées, achat payé et livré aussitôt, côté MJ puis côté joueuse ; aucune marque posée sur la fiche._
 
-### Au-delà des limites (règle maison) _(après la djamz.12)_
+### Au-delà des limites (règle maison) _(depuis la djamz.13)_
 
 Le réglage de monde **Boutique : à la création, permettre ce qui dépasse les limites (signalé au MJ)** est **décoché par défaut** : le livre refuse un objet au-delà des limites de création _(Livre de base p. 66 et 420)_. Coché, la ligne n'est plus refusée : la boutique l'annonce (« Disponibilité 13, au-delà des 12 de la création : permis par la table, signalé au MJ dans le résumé de création ») sur la ligne et au panier, et l'objet acheté reste marqué sur la fiche. Même chose chez les vendeurs du MJ.
 
@@ -112,7 +112,7 @@ _Mesuré en jeu le 08/10 (un compte MJ et un compte joueuse) : réglage coché, 
 ## Ce que la boutique vend _(depuis la djamz.11)_
 
 - **Les compendiums vendus** : le MJ les choisit dans _Paramètres › Shadowrun 5 › Configurer la boutique_. Les autres restent consultables dans le navigateur de compendiums.
-- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Les **modifications de véhicule** _(après la djamz.12)_ sont au rayon « Véhicules », sous-rayon « Modification de véhicule », et les **modifications de drone** _(Rigger 5.0 p. 126-132)_ au rayon « Drones », sous-rayon « Modification de drone » _(après la djamz.12)_. Une modification chiffrée sur un attribut affiche « prix × Structure » (ou l'attribut qu'elle nomme) : leur prix dépend du véhicule _(Rigger 5.0 p. 156)_, elles s'affichent « Selon le véhicule », sans panier, et s'achètent en les glissant sur l'Atelier du véhicule ou du drone (bouton **Boutique** de l'Atelier). De même, les **accessoires d'arme au prix de l'arme** _(après la djamz.12)_ — canon long (le prix de l'arme), composants en céramique / plastacier (prix de l'arme × indice) _(Hard Targets p. 180-183)_, smartgun interne (le prix de l'arme, qu'il double) _(Livre de base p. 435)_, emplacement de chargeur supplémentaire _(Street Lethal p. 48)_ — s'affichent « Prix de l'arme × n », étiquetés « Sur une arme », sans panier : on les glisse sur l'**Armurerie** de l'arme (onglet de sa fiche), qui les chiffre sur cette arme et les achète ; sur une arme vintage, le prix est doublé _(Run & Gun p. 73)_. Le multiple se règle sur la fiche de l'accessoire (« Prix : multiple de l'arme », 0 = prix propre). Les traits (vintage, adaptation pour troll, chargement à capsule détonante, poids réduit) ne s'achètent pas : ce sont des caractéristiques d'origine de l'arme _(Run & Gun p. 67)_. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
+- **Les marchandises seulement** : armes, armures, implants, équipement, munitions, drogues, focus, programmes, appareils, véhicules et leurs modifications, stockages, SIN et licences. Les **modifications de véhicule** _(depuis la djamz.13)_ sont au rayon « Véhicules », sous-rayon « Modification de véhicule », et les **modifications de drone** _(Rigger 5.0 p. 126-132)_ au rayon « Drones », sous-rayon « Modification de drone » _(depuis la djamz.13)_. Une modification chiffrée sur un attribut affiche « prix × Structure » (ou l'attribut qu'elle nomme) : leur prix dépend du véhicule _(Rigger 5.0 p. 156)_, elles s'affichent « Selon le véhicule », sans panier, et s'achètent en les glissant sur l'Atelier du véhicule ou du drone (bouton **Boutique** de l'Atelier). De même, les **accessoires d'arme au prix de l'arme** _(depuis la djamz.13)_ — canon long (le prix de l'arme), composants en céramique / plastacier (prix de l'arme × indice) _(Hard Targets p. 180-183)_, smartgun interne (le prix de l'arme, qu'il double) _(Livre de base p. 435)_, emplacement de chargeur supplémentaire _(Street Lethal p. 48)_ — s'affichent « Prix de l'arme × n », étiquetés « Sur une arme », sans panier : on les glisse sur l'**Armurerie** de l'arme (onglet de sa fiche), qui les chiffre sur cette arme et les achète ; sur une arme vintage, le prix est doublé _(Run & Gun p. 73)_. Le multiple se règle sur la fiche de l'accessoire (« Prix : multiple de l'arme », 0 = prix propre). Les traits (vintage, adaptation pour troll, chargement à capsule détonante, poids réduit) ne s'achètent pas : ce sont des caractéristiques d'origine de l'arme _(Run & Gun p. 67)_. Qualités, sorts, pouvoirs, arts martiaux, types d'esprit et autres ne sont jamais vendus.
 - **Interdit à la vente / prototype** : dans le menu ⋮ de la fiche d'un objet, le MJ peut le retirer de la vente (le compendium doit être déverrouillé). Les joueurs et joueuses ne le voient plus, ni dans la boutique ni dans le navigateur, et il n'entre dans aucun de leurs comptes ; le MJ le voit, marqué, sans bouton d'achat, et peut toujours le poser en mode Équiper.
 
 ## Qui peut acheter
@@ -234,8 +234,8 @@ Un Grunt **non lié** est une boutique par jeton : chaque jeton a son stock et s
 
 ### Côté joueur
 
-- **Double-clic** ou **clic droit** _(après la djamz.12)_ **sur le jeton** d'un vendeur ouvert : la fenêtre de la boutique, sur son stock (jamais sa fiche). Le MJ, dont le double-clic ouvre la fiche, a un bouton **Boutique** dans le HUD du jeton.
-- Dans la fenêtre, **Où acheter** a deux onglets _(après la djamz.12)_ : **Rayons** (le marché du monde) et **Vendeurs** (les boutiques ouvertes, avec leur nombre), puis le choix du vendeur.
+- **Double-clic** ou **clic droit** _(depuis la djamz.13)_ **sur le jeton** d'un vendeur ouvert : la fenêtre de la boutique, sur son stock (jamais sa fiche). Le MJ, dont le double-clic ouvre la fiche, a un bouton **Boutique** dans le HUD du jeton.
+- Dans la fenêtre, **Où acheter** a deux onglets _(depuis la djamz.13)_ : **Rayons** (le marché du monde) et **Vendeurs** (les boutiques ouvertes, avec leur nombre), puis le choix du vendeur.
 - L'enseigne en haut : bannière, portrait, nom, marge. Chaque ligne en stock porte « **N en rayon** » ; son prix est celui du vendeur.
 - **En rayon = déjà trouvé** : pas de test de Disponibilité, délai immédiat _(SR5 p. 420 : le test sert à trouver ; lecture annoncée, et réglage pour le réimposer)_. Un implant en rayon a sa gamme, on n'en choisit pas d'autre.
 - **Payer avec** : ses comptes (une transaction de dépense) ou un **créditube porté** (le liquide passe d'un créditube à l'autre, _SR5 p. 445_).
@@ -298,14 +298,14 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 
 **Les bannières** ne sont pas fournies par le système : réglage de monde **« Boutique : dossier des bannières »** (vide par défaut). Le Mégapack en fournit 147 (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`) : _(depuis la djamz.11)_ réglage vide et Mégapack actif, la boutique les prend d'office ; réglez un autre dossier pour utiliser les vôtres. Les fichiers sont cherchés par leur nom (`Armurier-des-ombres-1.webp`…), le WebP en priorité.
 
-### Pour les modules : `game.sr5.vendors` _(après la djamz.12)_
+### Pour les modules : `game.sr5.vendors` _(depuis la djamz.13)_
 
 Un module peut lister les modèles et créer un vendeur sans passer par le bouton de la boutique :
 
 - `game.sr5.vendors.templates` : les modèles (clé, famille, rayons, légalité, marge, plafond de Disponibilité) ; leur libellé est `SR5.ShopTemplate_<clé>` ;
 - `game.sr5.vendors.families` : les familles, dans l'ordre du menu ;
 - `game.sr5.vendors.create({ templateKey, name, banner, linked, restock })` : crée la brute, sa boutique, sa caisse et le premier réassort, comme le bouton du MJ ; rend `{ actor, storage }`, ou rien pour qui n'est pas MJ ;
-- `game.sr5.vendors.open(actorUuid, storageId)` : ouvre la boutique de ce vendeur, la même fenêtre que le double-clic sur son jeton, avec les mêmes droits : le MJ entre dans toute boutique, le joueur ou la joueuse dans une boutique ouverte seulement. Rend la fenêtre, ou `null` si la boutique est fermée pour cet utilisateur ou si le vendeur ou sa boutique n'existent pas.
+- `game.sr5.vendors.open(actorUuid, storageId)` _(après la djamz.13)_ : ouvre la boutique de ce vendeur, la même fenêtre que le double-clic sur son jeton, avec les mêmes droits : le MJ entre dans toute boutique, le joueur ou la joueuse dans une boutique ouverte seulement. Rend la fenêtre, ou `null` si la boutique est fermée pour cet utilisateur ou si le vendeur ou sa boutique n'existent pas.
 
 Le générateur de PNJ du Concepteur de personnage s'en sert pour ses vendeurs ; le deck du module Landing Page, pour ouvrir une boutique.
 
@@ -409,7 +409,7 @@ Un achat crée **deux documents** : l'objet, et une **transaction** de type dép
 
 Les objets qui portent une quantité (munitions, drogues, équipement, armes) sont achetés **en pile**, pas un par un.
 
-**La trace de l'achat** _(après la djamz.12)_ : la dépense et chaque objet qu'elle paie portent le même **identifiant d'achat**, avec qui a payé, quel utilisateur a acheté, où (boutique, vendeur du MJ, création, mode Équiper), le vendeur s'il y en a un, la date, l'heure du monde et le prix payé. C'est la même trace qu'on achète en jeu ou à la création, à la boutique, à la concession ou chez un vendeur ; une commande livrée plus tard la pose sur ce qu'elle apporte, et une pièce achetée pour un véhicule la porte à bord. Un objet revendu à un vendeur la perd. Le concepteur de personnage s'en sert pour retrouver ce qu'un achat a apporté et le rembourser, et le MJ y lit, sous chaque ligne de l'équipement acheté, « Acheté par … — boutique, le … ».
+**La trace de l'achat** _(depuis la djamz.13)_ : la dépense et chaque objet qu'elle paie portent le même **identifiant d'achat**, avec qui a payé, quel utilisateur a acheté, où (boutique, vendeur du MJ, création, mode Équiper), le vendeur s'il y en a un, la date, l'heure du monde et le prix payé. C'est la même trace qu'on achète en jeu ou à la création, à la boutique, à la concession ou chez un vendeur ; une commande livrée plus tard la pose sur ce qu'elle apporte, et une pièce achetée pour un véhicule la porte à bord. Un objet revendu à un vendeur la perd. Le concepteur de personnage s'en sert pour retrouver ce qu'un achat a apporté et le rembourser, et le MJ y lit, sous chaque ligne de l'équipement acheté, « Acheté par … — boutique, le … ».
 
 > **Limite acceptée** _(décision de DjamZ, depuis la djamz.11)_ : une personne qui joue peut toujours ajouter elle-même une transaction de gain, ou un objet, sur la fiche de son propre personnage. C'est le principe de Foundry : le ou la propriétaire d'une fiche peut tout y écrire. Le système empêche seulement qu'**on** la crédite à sa place à partir de ce qu'elle a écrit : remboursements, reventes et versements passent par le MJ et sont plafonnés. La fiche garde l'historique : une ligne ajoutée à la main s'y voit.
 >
@@ -419,7 +419,7 @@ Les objets qui portent une quantité (munitions, drogues, équipement, armes) so
 
 ---
 
-## Les ateliers des objets _(après la djamz.12)_
+## Les ateliers des objets _(depuis la djamz.13)_
 
 Une arme, une armure, un implant ou un objet qui reçoit des pièces a, sur sa fiche, un onglet à lui, avec un nom et une icône par famille :
 

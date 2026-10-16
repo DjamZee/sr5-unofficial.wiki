@@ -25,7 +25,7 @@ Si votre fiche a une disposition personnalisée, ajoutez-y le bloc par la config
 Le même bloc les porte, avec les mêmes règles d'accès (le MJ seul).
 
 - **Réputation sauvage** = indice ÷ 25, arrondi à l'inférieur. L'indice peut être négatif, la réputation jamais.
-- **Bonus** _(après la djamz.12)_ : un test d'**Invocation** ou d'une **compétence sociale** (Escroquerie, Étiquette, Imposture, Enseignement, Intimidation, Leadership, Négociation, Représentation) qui **cible** un esprit sauvage reçoit la Réputation sauvage en dés, nommée dans la fenêtre de jet. Sans cible, rien n'est ajouté.
+- **Bonus** _(depuis la djamz.13)_ : un test d'**Invocation** ou d'une **compétence sociale** (Escroquerie, Étiquette, Imposture, Enseignement, Intimidation, Leadership, Négociation, Représentation) qui **cible** un esprit sauvage reçoit la Réputation sauvage en dés, nommée dans la fenêtre de jet. Sans cible, rien n'est ajouté.
 - **Pas automatisé** : l'échange de 2 points de Réputation sauvage contre 1 point de Réputation astrale.
 
 ## Trait Élémentaire et élémentaliste hermétique (Arcanes Interdites p. 175)

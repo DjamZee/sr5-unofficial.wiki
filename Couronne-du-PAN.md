@@ -7,20 +7,20 @@ La couronne montre le PAN d'un jeton sur la carte : ses appareils sous forme d'i
 Chacun choisit pour lui-même, dans les réglages du système (réglage **Ouverture des couronnes de PAN**, propre à chaque utilisateur) :
 
 - **Bouton du HUD seulement** : le bouton **PAN** du HUD d'un jeton ouvre et ferme sa couronne.
-- **Au survol** (par défaut depuis après la djamz.12) : la couronne d'un jeton s'ouvre quand le pointeur passe dessus et se ferme peu après qu'il en est sorti. Elle reste ouverte tant que le pointeur va du jeton à ses icônes. Le bouton **PAN** du HUD la verrouille ouverte.
+- **Au survol** (par défaut depuis la djamz.13) : la couronne d'un jeton s'ouvre quand le pointeur passe dessus et se ferme peu après qu'il en est sorti. Elle reste ouverte tant que le pointeur va du jeton à ses icônes. Le bouton **PAN** du HUD la verrouille ouverte.
 - **Toujours visible** : les couronnes de tous les jetons visibles restent ouvertes.
 
 Dans les trois cas, le bouton **PAN** du HUD et la touche de la vue RA restent disponibles. Une couronne fermée au bouton du HUD reste fermée jusqu'à la prochaine vue RA.
 
-**Le PAN d'un autre jeton** : un joueur ou une joueuse dont le personnage porte un **commlink, un cyberdeck ou une console de rigger** ouvre d'un clic droit le HUD d'un jeton qu'il ou elle voit sans le posséder ; ce HUD ne porte que le bouton **PAN**, et son propre jeton reste sélectionné. Ce que la couronne montre suit la [visibilité des couronnes](#qui-voit-quoi). _(Depuis après la djamz.12.)_
+**Le PAN d'un autre jeton** : un joueur ou une joueuse dont le personnage porte un **commlink, un cyberdeck ou une console de rigger** ouvre d'un clic droit le HUD d'un jeton qu'il ou elle voit sans le posséder ; ce HUD ne porte que le bouton **PAN**, et son propre jeton reste sélectionné. Ce que la couronne montre suit la [visibilité des couronnes](#qui-voit-quoi). _(Depuis la djamz.13.)_
 
-**Pendant un déplacement**, la couronne du jeton qui bouge se **replie**, puis se **rouvre** là où il s'arrête (en se déployant depuis le jeton aux ambiances Sobre et Spectaculaire). Les couronnes des jetons immobiles restent ouvertes, et leurs traits suivent le jeton qui bouge. _(Depuis après la djamz.12.)_
+**Pendant un déplacement**, la couronne du jeton qui bouge se **replie**, puis se **rouvre** là où il s'arrête (en se déployant depuis le jeton aux ambiances Sobre et Spectaculaire). Les couronnes des jetons immobiles restent ouvertes, et leurs traits suivent le jeton qui bouge. _(Depuis la djamz.13.)_
 
 ### Vue RA
 
 Une touche affiche d'un coup les couronnes de **tous les jetons visibles**, chacune montrant ce que celui qui regarde a le droit de voir. Par défaut c'est **M** (libre dans le cœur de Foundry et dans le système) ; elle se change dans **Configurer les contrôles**, ligne « Vue RA : couronnes de PAN ».
 
-Le MJ a aussi un **bouton** dans les outils des jetons, à gauche : **Afficher tous les PAN de la carte (vue RA)**. Il s'allume et s'éteint avec la touche. _(Depuis après la djamz.12.)_
+Le MJ a aussi un **bouton** dans les outils des jetons, à gauche : **Afficher tous les PAN de la carte (vue RA)**. Il s'allume et s'éteint avec la touche. _(Depuis la djamz.13.)_
 
 Le réglage **Touche de la vue RA**, propre à chaque utilisateur, choisit son comportement :
 
@@ -91,7 +91,7 @@ Comment la catégorie est choisie :
 - **Véhicule** : drone ou véhicule selon son type.
 - **Équipement** : un accessoire de vision (compensation anti-flash, vision nocturne, vision thermographique) prend l'**implant oculaire** ; caméra, senseur ou maglock quand son nom le dit (« Micro-caméra », « Senseur (…) », « Maglock ») ; sinon autre appareil.
 
-**Les pastilles de vision** _(choix de DjamZ, après la djamz.12)_ : une pièce de vision porte en bas à gauche une petite pastille verte qui dit ce qu'elle fait — **éclair** pour la compensation anti-flash, **lune** pour la vision nocturne, **vagues de chaleur** pour la vision thermographique (lu dans ses effets, sinon dans son nom). Un **implant oculaire** porte en plus, en haut à droite, un **rouage chromé** ; un accessoire n'en porte pas. Ni le fond ni les anneaux ne changent : ils gardent le mode, le maître et le contour jaune du MJ.
+**Les pastilles de vision** _(choix de DjamZ, depuis la djamz.13)_ : une pièce de vision porte en bas à gauche une petite pastille verte qui dit ce qu'elle fait — **éclair** pour la compensation anti-flash, **lune** pour la vision nocturne, **vagues de chaleur** pour la vision thermographique (lu dans ses effets, sinon dans son nom). Un **implant oculaire** porte en plus, en haut à droite, un **rouage chromé** ; un accessoire n'en porte pas. Ni le fond ni les anneaux ne changent : ils gardent le mode, le maître et le contour jaune du MJ.
 - **Acteur** (sa propre couronne, ou dans celle de son maître) : drone ou véhicule, sprite, agent ; un acteur Appareil de type serveur, CI ou maglock prend cette icône. **Un appareil de décor se reconnaît à son nom**, ou à celui de son appareil, en français comme en anglais : caméra, porte, capteur / senseur / détecteur, tourelle, ascenseur, éclairage / lampe, terminal / ordinateur, maglock / serrure. « Porte à maglock » donne le maglock, « Tourelle caméra » la tourelle. Un nom qui ne dit rien donne l'icône « autre appareil » : le MJ lui en choisit une autre (voir ci-dessous).
 
 ### Une icône à soi
@@ -122,7 +122,7 @@ _(Livre de base p. 236-238)_
 - Sans commlink ni deck allumé, le joueur ou la joueuse ne voit que sa propre couronne.
 - Celui qui regarde est le jeton contrôlé, sinon le personnage assigné.
 - Ce qui est vu se recalcule à la **fin d'un mouvement**, quel que soit le jeton qui a bougé : celui qui regarde, ou un jeton observé (un PNJ qui entre dans les 100 m ou qui en sort). Pendant le mouvement, les couronnes suivent seulement les jetons.
-- Un trait vers un jeton **caché par le MJ** (drone, rigger, appareil de décor, serveur) n'est montré à aucun autre joueur ni aucune autre joueuse : Foundry leur cache déjà le jeton. Le MJ le voit toujours, et le **propriétaire** aussi : un rigger dont le MJ cache le jeton du drone garde l'icône de ce drone dans sa couronne _(après la djamz.12)_.
+- Un trait vers un jeton **caché par le MJ** (drone, rigger, appareil de décor, serveur) n'est montré à aucun autre joueur ni aucune autre joueuse : Foundry leur cache déjà le jeton. Le MJ le voit toujours, et le **propriétaire** aussi : un rigger dont le MJ cache le jeton du drone garde l'icône de ce drone dans sa couronne _(depuis la djamz.13)_.
 
 ### Le MJ décide
 
@@ -134,7 +134,7 @@ Un clic sur une icône ouvre autour d'elle un **menu radial**. Ce qu'il propose 
 
 Les entrées se rangent en deux colonnes arrondies, une ligne chacune, sans jamais se chevaucher : **à droite les actions matricielles**, par **ordre alphabétique**, **à gauche celles du propriétaire** (mode, PAN) puis, un peu à l'écart et bordée de violet, celle **du MJ**. Près d'un bord de l'écran, le menu se décale pour rester entier.
 
-**Le moniteur matriciel** de l'appareil s'affiche sous son nom, au centre du menu, sans ouvrir sa fiche : cases de dommages en rouge et cases restantes (« 7/10 »). Le propriétaire et le MJ voient le vrai moniteur ; les autres, celui que leur Perception matricielle a rapporté, et rien sans elle. _(Depuis après la djamz.12.)_
+**Le moniteur matriciel** de l'appareil s'affiche sous son nom, au centre du menu, sans ouvrir sa fiche : cases de dommages en rouge et cases restantes (« 7/10 »). Le propriétaire et le MJ voient le vrai moniteur ; les autres, celui que leur Perception matricielle a rapporté, et rien sans elle. _(Depuis la djamz.13.)_
 
 ### Les actions matricielles (attaquant)
 
@@ -166,7 +166,7 @@ Hors combat, rien n'est décompté.
 
 Le menu du MJ porte toujours **Dévoiler à toute la table** ou **Ne plus dévoiler**, avec au survol l'état du moment (vu ou non par au moins un joueur ou une joueuse). Un appareil dévoilé est visible de toute la table, dans les deux réglages, même hors ligne ou loin.
 
-**Joueur par joueur** _(après la djamz.12)_ : avec le réglage de monde **Dévoilement d'un appareil par le MJ** sur « Joueur par joueur » (onglet Couronne du PAN ; « À toute la table » par défaut), l'entrée devient **Dévoiler à…** : une fenêtre liste les personnages des joueurs et joueuses (personnage attribué, et ceux qu'ils possèdent sur la scène), et le MJ coche ceux à qui il dévoile l'appareil. Les autres ne le voient que par les règles de visibilité du réglage. Un appareil déjà dévoilé à toute la table garde **Ne plus dévoiler**. Revenir à « À toute la table » ignore les coches (elles restent enregistrées sur l'appareil). Mesuré en jeu avec deux clients (MJ et joueuse, réglage « le MJ décide ») : le personnage coché voit l'appareil, le non coché ne le voit pas. Seul le MJ peut dévoiler. Sans jeton contrôlé, le MJ n'a que cette entrée ; s'il contrôle un jeton, il a aussi les actions ou les entrées de propriétaire de ce jeton.
+**Joueur par joueur** _(depuis la djamz.13)_ : avec le réglage de monde **Dévoilement d'un appareil par le MJ** sur « Joueur par joueur » (onglet Couronne du PAN ; « À toute la table » par défaut), l'entrée devient **Dévoiler à…** : une fenêtre liste les personnages des joueurs et joueuses (personnage attribué, et ceux qu'ils possèdent sur la scène), et le MJ coche ceux à qui il dévoile l'appareil. Les autres ne le voient que par les règles de visibilité du réglage. Un appareil déjà dévoilé à toute la table garde **Ne plus dévoiler**. Revenir à « À toute la table » ignore les coches (elles restent enregistrées sur l'appareil). Mesuré en jeu avec deux clients (MJ et joueuse, réglage « le MJ décide ») : le personnage coché voit l'appareil, le non coché ne le voit pas. Seul le MJ peut dévoiler. Sans jeton contrôlé, le MJ n'a que cette entrée ; s'il contrôle un jeton, il a aussi les actions ou les entrées de propriétaire de ce jeton.
 
 ### Pour un module
 
@@ -231,4 +231,4 @@ _(Livre de base p. 236, 253, 256 ; Data Trails p. 63 ; Kill Code p. 39 et 107)_
 - Le bouton « Poser une mark » d'une défense perdue reste chez le MJ (ou le propriétaire de la cible), comme pour un jet lancé depuis la fiche.
 - Un appareil de décor dont le nom ne dit pas ce qu'il est prend l'icône « autre appareil » ; la fiche d'un acteur Appareil n'a pas encore de champ **Icône du PAN**. L'icône « fichier » est celle des [fichiers](Fichiers), dessinés dans la couronne de leur porteur.
 - Dans une couronne très chargée (au-delà de six esclaves), quelques traits du maître vers le second anneau passent au bord du disque d'une icône du premier : les traits sont droits.
-- Les actions matricielles du menu ne regardent pas le sans-fil de la cible : elles sont proposées aussi sur un appareil hors ligne ou sur le persona d'un technomancien. C'est au MJ de refuser celles que le livre ne permet pas. **Cibler un appareil** fait exception _(après la djamz.12)_ : il n'est plus proposé sur un appareil hors ligne ni sur un persona inactif _(Rigger 5.0 p. 34, « un appareil fonctionnant en sans-fil »)_.
+- Les actions matricielles du menu ne regardent pas le sans-fil de la cible : elles sont proposées aussi sur un appareil hors ligne ou sur le persona d'un technomancien. C'est au MJ de refuser celles que le livre ne permet pas. **Cibler un appareil** fait exception _(depuis la djamz.13)_ : il n'est plus proposé sur un appareil hors ligne ni sur un persona inactif _(Rigger 5.0 p. 34, « un appareil fonctionnant en sans-fil »)_.

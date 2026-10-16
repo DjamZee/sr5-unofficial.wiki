@@ -1,6 +1,6 @@
 # Manœuvres d'escouade et explosifs
 
-_(Après la djamz.12.)_ Deux outils de combat tirés de Run & Gun : les **manœuvres de combat** d'une petite équipe, et les **charges explosives** posées et déclenchées depuis l'inventaire.
+_(Depuis la djamz.13.)_ Deux outils de combat tirés de Run & Gun : les **manœuvres de combat** d'une petite équipe, et les **charges explosives** posées et déclenchées depuis l'inventaire.
 
 ## Manœuvres de combat (Run & Gun p. 112-116, Street Lethal p. 180-181)
 

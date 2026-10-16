@@ -1,6 +1,6 @@
 # Esprit insecte libre
 
-_Après la djamz.12 — données du Mégapack (prochaine version)._
+_Depuis la djamz.13 — données du Mégapack (prochaine version)._
 
 _Dark Terrors p. 35_ propose une règle optionnelle : jouer un **esprit insecte libre** en forme de chair, un corps métahumain récemment possédé. Le livre la réserve aux groupes de niveau **Runner d'élite** et à l'**accord explicite du MJ**. Le système ne la bloque ni ne l'impose : le Mégapack fournit l'avantage, le MJ monte la fiche.
 

@@ -49,7 +49,7 @@ Le govi et les composés magiques de l'alchimie avancée (perte par semaine ou p
 
 ## Augmentation et Diminution du bruit
 
-_(Après la djamz.12 ; Grimoire des Ombres p. 113-114.)_
+_(Depuis la djamz.13 ; Grimoire des Ombres p. 113-114.)_
 
 - La fenêtre du sort a une ligne **Grille affectée** : publique (seuil 2), locale (seuil 4) ou globale (seuil 6). Le seuil s'affiche à côté.
 - La carte du sort dit le résultat : **Bruit +N dans la zone** (ou −N), ou « Bruit inchangé » quand le seuil n'est pas dépassé. Au-delà de 4 succès excédentaires, elle rappelle aussi la hausse du **Score de Surveillance** des hackers affectés (+1D6 par minute et par succès au-delà de 4), que le MJ applique.

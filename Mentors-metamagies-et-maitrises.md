@@ -93,9 +93,9 @@ Elles se posent comme les autres : un objet Métamagie actif, dont l'effet vise 
   - la Chance ne lève plus la limite, ni au lancer ni après coup ;
   - en échange, le Drain des sorts est réduit de 1, avec un minimum de 1 et non de 2.
 - **Défense harmonieuse** (p. 45) : une réserve de défense contre les sorts égale à Volonté + Magie + grade d'initié. Elle se voit dans le bloc Astral de la fiche (« actuel / max »). **Approximation acceptée** : la réserve est permanente, sans action gratuite pour la déclarer et sans passage en perception astrale.
-- **Forme astrale améliorée** et **Astralnaute** (p. 43) _(après la djamz.12)_ : le bloc Astral de la fiche d'un magicien affiche la **durée maximale de projection** : (Magie × 2) heures _(Livre de base p. 317)_, plus le grade d'initié avec Forme astrale améliorée (réveil du corps en 1 minute), en **jours** avec Astralnaute (réveil en 24 heures). Le système ne décompte pas le temps passé en projection : la durée est un repère pour la table.
-- **Invocation nécrotique précipitée** (p. 44) _(après la djamz.12)_ : le Drain d'une invocation vaut toujours deux fois les succès de l'esprit, mais **au moins 4** au lieu de 2, pour un magicien de tradition nécromantique qui connaît la métamagie. L'hôte de l'esprit reste au MJ.
-- **Métamagies des infectés** (Dark Terrors p. 169) _(après la djamz.12)_ : **Expansion d'Essence** et **Forme de brume améliorée** sont reconnues par la fiche, sans automatisme : le système ne suit ni le plafond d'Essence stockée ni la vitesse en forme de brume.
+- **Forme astrale améliorée** et **Astralnaute** (p. 43) _(depuis la djamz.13)_ : le bloc Astral de la fiche d'un magicien affiche la **durée maximale de projection** : (Magie × 2) heures _(Livre de base p. 317)_, plus le grade d'initié avec Forme astrale améliorée (réveil du corps en 1 minute), en **jours** avec Astralnaute (réveil en 24 heures). Le système ne décompte pas le temps passé en projection : la durée est un repère pour la table.
+- **Invocation nécrotique précipitée** (p. 44) _(depuis la djamz.13)_ : le Drain d'une invocation vaut toujours deux fois les succès de l'esprit, mais **au moins 4** au lieu de 2, pour un magicien de tradition nécromantique qui connaît la métamagie. L'hôte de l'esprit reste au MJ.
+- **Métamagies des infectés** (Dark Terrors p. 169) _(depuis la djamz.13)_ : **Expansion d'Essence** et **Forme de brume améliorée** sont reconnues par la fiche, sans automatisme : le système ne suit ni le plafond d'Essence stockée ni la vitesse en forme de brume.
 - **Restent en texte**, faute de quoi les accrocher dans le système : Noble sacrifice, Déflexion harmonieuse, Expansion de l'esprit, Changement de paradigme, Invocation du Tarot.
 
 ## Maîtrises magiques (Arcanes Interdites p. 30-41)
@@ -108,14 +108,14 @@ Une maîtrise est une **qualité**, qui doit être **active** pour s'appliquer, 
 - **Maître manipulateur** (p. 38) : un sort de Manipulation mentale maintenu sans malus par niveau. **Arbitrage de DjamZ** : dès qu'un sort maintenu, quel qu'il soit, a une Puissance supérieure à la Magie, la maîtrise ne dispense plus aucun sort.
 - **Garde du corps arcanique** (p. 36) : la réserve de défense contre les sorts est doublée. La limite « au plus un tiers pour soi » reste à appliquer à la main.
 - **Archiviste** (p. 32) et **Spécialiste de la conjuration** (p. 40) : un bonus de Magie qui sert seulement à décider si le Drain est physique ou étourdissant. Pour l'Archiviste, le joueur ou la joueuse saisit comme indice le nombre de paires de connaissances magiques au rang 4 ou plus. Pour le Spécialiste, le +1 ne vaut que pour Invocation, Lien et Bannissement.
-- **Maître du lancement de sorts précipité** (p. 38) _(après la djamz.12)_ : dans la fenêtre du sort, une case sous **Lancement de sort précipité** le fait **sans majoration du Drain**, une fois par jour et par niveau ; la ligne dit combien d'usages restent (« 1/2 aujourd'hui »). Les usages reviennent un jour de temps de jeu après le premier ; quand il n'en reste plus, la case devient **repos de huit heures pris** : cochée, les usages reviennent et celui-ci compte. L'usage n'est compté que si le sort part en lancement précipité.
-- **Électro mage** (p. 35) _(après la djamz.12)_ : quand un sort de Combat de ce magicien blesse, la cible perd, après son test de résistance, (succès excédentaires ÷ 2, arrondi au supérieur) points d'Initiative ; la carte de résistance l'indique. Succès excédentaires : au-delà de la résistance pour un sort direct, au-delà de la défense pour un sort indirect.
-- **Gourou** (p. 37) _(après la djamz.12)_ : la fenêtre du rituel du meneur a une ligne **Gourou : participants ordinaires** ; chaque tranche de (60 ÷ Charisme) participants donne +1 dé et +1 à la limite, au plus le rang de Magie rituelle.
+- **Maître du lancement de sorts précipité** (p. 38) _(depuis la djamz.13)_ : dans la fenêtre du sort, une case sous **Lancement de sort précipité** le fait **sans majoration du Drain**, une fois par jour et par niveau ; la ligne dit combien d'usages restent (« 1/2 aujourd'hui »). Les usages reviennent un jour de temps de jeu après le premier ; quand il n'en reste plus, la case devient **repos de huit heures pris** : cochée, les usages reviennent et celui-ci compte. L'usage n'est compté que si le sort part en lancement précipité.
+- **Électro mage** (p. 35) _(depuis la djamz.13)_ : quand un sort de Combat de ce magicien blesse, la cible perd, après son test de résistance, (succès excédentaires ÷ 2, arrondi au supérieur) points d'Initiative ; la carte de résistance l'indique. Succès excédentaires : au-delà de la résistance pour un sort direct, au-delà de la défense pour un sort indirect.
+- **Gourou** (p. 37) _(depuis la djamz.13)_ : la fenêtre du rituel du meneur a une ligne **Gourou : participants ordinaires** ; chaque tranche de (60 ÷ Charisme) participants donne +1 dé et +1 à la limite, au plus le rang de Magie rituelle.
 - **Restent en texte** : toutes les maîtrises qui relèvent du jugement du MJ.
 
 ## Magie du sang (Grimoire des Ombres p. 89-91, Arcanes Interdites p. 122-130)
 
-_(Après la djamz.12.)_ Rien ne paraît pour un personnage qui ne connaît ni **Sacrifice** ni **Cannibalisme**. Ces deux métamagies sont reconnues par leur nom : il suffit que l'objet soit sur la fiche, même copié dans le monde avant cette version.
+_(Depuis la djamz.13.)_ Rien ne paraît pour un personnage qui ne connaît ni **Sacrifice** ni **Cannibalisme**. Ces deux métamagies sont reconnues par leur nom : il suffit que l'objet soit sur la fiche, même copié dans le monde avant cette version.
 
 **Gagner des points de magie du sang.** Quand un magicien du sang inflige des dommages physiques avec une **arme de mêlée**, une carte s'ouvre dans le chat, pour son joueur ou sa joueuse et le MJ. Elle propose deux choix :
 - **victime consciente et non volontaire** : 1 point par case ;
@@ -149,7 +149,7 @@ La fenêtre ne laisse pas dépenser plus que les points disponibles. Un **sort d
 
 ## Parangons des technomanciens (Kill Code p. 112-121)
 
-Le pendant des esprits mentors pour un technomancien. _(Prochaine version du Mégapack, après la djamz.12.)_
+Le pendant des esprits mentors pour un technomancien. _(Prochaine version du Mégapack, depuis la djamz.13.)_
 
 - **Où** : compendium des objets du Mégapack, dossier **Personnages / Traits (Avantages) / Parangons**. Ce sont des **qualités** nommées « Parangon (…) » : 01 (l'Arbre-Monde), Architecte, Archiviste, Black Hat, Contremesure d'Intrusion, Dédalus, Delphe, Pistolero et Sonde _(Kill Code p. 113-115)_.
 - **Coût** : 0 Karma. Le livre ne demande ni coût ni rituel, seulement une semaine sans autre parangon _(p. 113)_.

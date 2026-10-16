@@ -1,14 +1,14 @@
 # Poursuites
 
-_(Après la djamz.12.)_ _Livre de base p. 199-205 ; Rigger 5.0 p. 175-185._
+_(Depuis la djamz.13.)_ _Livre de base p. 199-205 ; Rigger 5.0 p. 175-185._
 
 Le MJ tient la poursuite dans une fenêtre à part : les véhicules engagés, leur Vitesse actuelle, la portée d'engagement entre chaque paire, le terrain, et qui est hors de contrôle. Le système applique de lui-même ce que le livre fait découler de la fin d'un tour. Chaque action de poursuite est un bouton de la fenêtre qui prépare le jet du pilote et reporte son résultat dans la poursuite (voir [Actions de poursuite](#actions-de-poursuite)). Les cascades et la Chance aussi (voir [Cascades et Chance](#cascades-et-chance)).
 
 ## Deux jeux de règles
 
-Le réglage de monde **Règles de conduite avancées (Rigger 5.0)** (onglet Rigging des réglages) choisit lequel s'applique. Le MJ le change aussi d'un clic en haut de la fenêtre de poursuite, sur **Système de poursuite** : **Livre de base** ou **Règles avancées (Rigger 5.0)**. _(Après la djamz.12.)_
+Le réglage de monde **Règles de conduite avancées (Rigger 5.0)** (onglet Rigging des réglages) choisit lequel s'applique. Le MJ le change aussi d'un clic en haut de la fenêtre de poursuite, sur **Système de poursuite** : **Livre de base** ou **Règles avancées (Rigger 5.0)**. _(Depuis la djamz.13.)_
 
-**Le terrain** : chaque choix de la liste porte un exemple parlant (Dégagé : route déserte, ville la nuit ; Normal : ville le jour…). Sous la liste, la fenêtre rappelle les exemples du livre pour le terrain choisi _(Livre de base p. 201 ; Rigger 5.0 p. 175)_, puis des exemples « à la table », de notre cru, pour aider le MJ à trancher. **Le journal** de la fenêtre défile dans sa boîte, ligne la plus récente en haut, et garde les 200 dernières lignes. _(Après la djamz.12.)_
+**Le terrain** : chaque choix de la liste porte un exemple parlant (Dégagé : route déserte, ville la nuit ; Normal : ville le jour…). Sous la liste, la fenêtre rappelle les exemples du livre pour le terrain choisi _(Livre de base p. 201 ; Rigger 5.0 p. 175)_, puis des exemples « à la table », de notre cru, pour aider le MJ à trancher. **Le journal** de la fenêtre défile dans sa boîte, ligne la plus récente en haut, et garde les 200 dernières lignes. _(Depuis la djamz.13.)_
 
 | | Décoché (par défaut) : livre de base, p. 204-205 | Coché : Rigger 5.0, p. 175-185 |
 |---|---|---|
@@ -34,7 +34,7 @@ Le **journal** de la fenêtre et un message dans le chat disent ce qui s'est pas
 
 ## Actions de poursuite
 
-_(Après la djamz.12.)_ _Livre de base p. 203-205 ; Rigger 5.0 p. 176-181._
+_(Depuis la djamz.13.)_ _Livre de base p. 203-205 ; Rigger 5.0 p. 176-181._
 
 Sous chaque véhicule, la ligne **Action de poursuite** : choisir l'action, le véhicule visé (**Contre**) quand elle en demande un, puis **Lancer**. Le MJ peut lancer pour tous les véhicules ; le joueur ou la joueuse qui possède un véhicule lance pour le sien, depuis sa propre fenêtre. La liste ne propose que les actions du jeu de règles en vigueur et du type du véhicule ; une action impossible (mauvaise portée, déjà tentée ce tour, véhicule semé) est refusée avec sa raison.
 
@@ -42,13 +42,13 @@ Sous chaque véhicule, la ligne **Action de poursuite** : choisir l'action, le v
 
 **Le déroulé** :
 
-1. La carte du jet dit l'action. Si l'action est opposée, la carte porte un bouton **« … s'oppose »**, que voit seul le joueur ou la joueuse qui possède le véhicule visé (et le MJ) ; il lance le même test, sans seuil. Une fois l'opposition lancée, le bouton disparaît de la carte. _(Après la djamz.12.)_
+1. La carte du jet dit l'action. Si l'action est opposée, la carte porte un bouton **« … s'oppose »**, que voit seul le joueur ou la joueuse qui possède le véhicule visé (et le MJ) ; il lance le même test, sans seuil. Une fois l'opposition lancée, le bouton disparaît de la carte. _(Depuis la djamz.13.)_
 2. Le MJ clique **Appliquer à la poursuite** sur la dernière carte. Le système reporte le résultat : portée de la paire, rôles, contrôle, Vitesse, Maniabilité, terrain. Une carte s'applique une seule fois.
 3. Quand l'action demande un test de plus (rester à portée Extrême, éviter l'accident, suivre sur le nouveau terrain…), la carte du MJ porte un bouton par véhicule concerné, pour son propriétaire. Son résultat s'applique de la même façon.
 
 Chaque résultat va aussi dans le journal de la fenêtre.
 
-**Ce qui coûte une action** _(Livre de base p. 205, arbitrage de DjamZ)_ : l'action que l'on lance (Contrôler un véhicule, une action de poursuite, une cascade choisie) compte son action complexe. **S'opposer** à l'action d'un autre et les **tests de suite** (suivre une cascade, éviter l'accident, rester à Extrême, suivre sur le nouveau terrain…) sont gratuits, comme une défense : ni action ni initiative, même quand le véhicule n'a plus d'action ce tour. _(Après la djamz.12.)_ Hors poursuite aussi : après un **éperonnage** réussi, le test de pilotage de chaque pilote pour garder le contrôle (seuil 2 pour celui qui percute, 3 pour celui qui est percuté, _Livre de base p. 204_) ne coûte plus d'action.
+**Ce qui coûte une action** _(Livre de base p. 205, arbitrage de DjamZ)_ : l'action que l'on lance (Contrôler un véhicule, une action de poursuite, une cascade choisie) compte son action complexe. **S'opposer** à l'action d'un autre et les **tests de suite** (suivre une cascade, éviter l'accident, rester à Extrême, suivre sur le nouveau terrain…) sont gratuits, comme une défense : ni action ni initiative, même quand le véhicule n'a plus d'action ce tour. _(Depuis la djamz.13.)_ Hors poursuite aussi : après un **éperonnage** réussi, le test de pilotage de chaque pilote pour garder le contrôle (seuil 2 pour celui qui percute, 3 pour celui qui est percuté, _Livre de base p. 204_) ne coûte plus d'action.
 
 **Les dommages** : quand une action en inflige (Percuter, Collision, Comme un chef raté), la carte du MJ porte un bouton **Appliquer les dommages** par véhicule touché, que voient son propriétaire et le MJ. Il ouvre la résistance habituelle du véhicule : Structure + Blindage, PA −6 _(Livre de base p. 204-205)_ ; le bouton disparaît une fois la résistance jetée, et la carte de résistance applique les dommages comme d'habitude. Pour un **accident** (cascade ratée, test d'accident raté), le MJ clique **Accident : …, fixer les dommages** : le livre lit la VD sur la table des collisions avec la Vitesse du véhicule et la Structure de ce qu'il percute, que le système ne connaît pas ; une valeur est proposée (un choc latéral contre un obstacle aussi solide que le véhicule), modifiable. Une nouvelle carte donne alors un bouton au véhicule et à chacun de ceux qui sont à bord (pilote à la main, passagers embarqués) : Constitution + Armure − PA 6 pour une personne, des dommages étourdissants si la VD est sous son Armure _(p. 202)_.
 
@@ -86,7 +86,7 @@ Les autres actions de Rigger 5.0 ont leur jet préréglé et leur résultat sur 
 
 ## Cascades et Chance
 
-_(Après la djamz.12.)_ _Livre de base p. 205 ; Rigger 5.0 p. 176-183._
+_(Depuis la djamz.13.)_ _Livre de base p. 205 ; Rigger 5.0 p. 176-183._
 
 ### Cascade, livre de base (réglage décoché)
 
@@ -154,9 +154,9 @@ La Vitesse actuelle choisie dans la fenêtre est celle du véhicule : quand sa f
 - Les actions des passagers (Éjection, Aborder) ne sont pas proposées.
 - Une cascade de Rigger 5.0 n'est proposée que dans les actions de la fenêtre : une cascade jointe à une attaque de mêlée ou à un tir _(exemple p. 185)_ se règle à la main.
 - Les dommages d'**Ouvrir la voie** sont donnés sur la carte, sans bouton : le MJ les applique avec les outils habituels.
-- _(Corrigé après la djamz.12.)_ Le point de Chance de la **cascade folle**, ou d'une autre action de poursuite qui en coûte un, est rendu au pilote si le joueur ou la joueuse ferme la fenêtre de jet sans lancer.
-- _(Corrigé après la djamz.12.)_ Un véhicule de la poursuite **sans acteur** (ou sans Vitesse sur sa fiche) n'est plus tenu à Vitesse 0 : la Vitesse qu'une cascade lui a prise lui revient en fin de tour, comme aux autres.
-- _(Corrigé après la djamz.12.)_ La carte d'un **test de suite** (éviter l'accident après la cascade, suivre la cascade…) dit lequel : « Cascade : éviter l'accident après la cascade », « X réussit le test de suite : … ». En terrain Ouvert (seuil 0), ce test réussit toujours : la carte ne laisse plus croire que la cascade a réussi.
+- _(Corrigé dans la djamz.13.)_ Le point de Chance de la **cascade folle**, ou d'une autre action de poursuite qui en coûte un, est rendu au pilote si le joueur ou la joueuse ferme la fenêtre de jet sans lancer.
+- _(Corrigé dans la djamz.13.)_ Un véhicule de la poursuite **sans acteur** (ou sans Vitesse sur sa fiche) n'est plus tenu à Vitesse 0 : la Vitesse qu'une cascade lui a prise lui revient en fin de tour, comme aux autres.
+- _(Corrigé dans la djamz.13.)_ La carte d'un **test de suite** (éviter l'accident après la cascade, suivre la cascade…) dit lequel : « Cascade : éviter l'accident après la cascade », « X réussit le test de suite : … ». En terrain Ouvert (seuil 0), ce test réussit toujours : la carte ne laisse plus croire que la cascade a réussi.
 - Les effets sur la **perception** (Ivan le Fou, filature) et sur les **tirs** (Mitrailler en passant, Rafaler, Contrôle de l'essaim) sont donnés sur la carte, pas appliqués aux jets suivants.
 - Les portées se tiennent paire par paire ; le regroupement de véhicules sous un leader _(Livre de base p. 204)_ n'est pas proposé.
 - La position des jetons sur la scène n'est pas lue : la portée est celle que tient le MJ.
