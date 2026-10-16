@@ -81,6 +81,7 @@
 
 **Projet**
 - [Changelog](Changelog)
+- [Annonces Discord](Annonces-Discord)
 - [Feuille de route](Feuille-de-route)
 - [Contribuer](Contribuer)
 - [Crédits](Credits-et-licences)
