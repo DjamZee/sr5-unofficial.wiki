@@ -11,6 +11,10 @@ Ce que le système fait des esprits mentors (Livre de base p. 76, 323-327 ; Arca
 - Dans la fiche de la qualité, le champ **Mentor lié** désigne l'objet. On le choisit dans la liste, ou on y glisse l'objet mentor depuis la fiche du personnage.
 - Les **bonus, le désavantage et le Masque viennent de l'objet**, jamais de la qualité.
 
+**Dans le Mégapack** _(après la djamz.13)_ : il n'y a plus qu'**une** qualité « Esprit mentor », dans Traits > Avantages. Les 54 mentors sont des objets, rangés dans **Magie > Esprits mentors**. Chacun porte les blocs Tous, Magicien et Adepte, son désavantage et le seuil de son test. Les anciennes qualités « Esprit mentor (X) [Magicien] » et « [Adepte] » ont disparu. Les personnages du Mégapack qui suivaient un mentor portent maintenant la qualité et l'objet, reliés. Pour un adepte mystique, la voie est déjà choisie.
+
+**Au Concepteur de personnage** _(après la djamz.13)_ : à l'étape Qualités, on ajoute « Esprit mentor… » (5 Karma), puis on choisit le **mentor suivi** dans la liste des objets. L'adepte mystique choisit aussi sa **voie** : Magicien par défaut, ou Adepte (Livre de base p. 324). La fiche reçoit la qualité et l'objet, déjà reliés.
+
 Dans l'onglet Effets de l'objet, chaque effet a un **bloc** :
 
 - **Tous** : s'applique à tout Éveillé qui suit ce mentor.
@@ -34,9 +38,20 @@ Les bonus « +2 si… » (en extérieur, sorts de transformation, esprits de l'A
 - **Choisir un mentor** : une qualité Esprit mentor qui ne désigne aucun objet.
 - **Bonus comptés deux fois** : une ancienne qualité mentor qui porte encore ses effets, à côté d'un objet mentor.
 
-### Vos anciens mentors en qualité restent valides
+### Vos anciens mentors en qualité sont convertis au chargement
 
-Une qualité « Esprit mentor (Aigle) [Magicien] » qui porte ses propres effets fonctionne toujours, sans avertissement tant qu'il n'y a pas d'objet mentor. Pour passer au nouveau modèle, le MJ lance une macro de script :
+_(Après la djamz.13.)_ Quand le MJ ouvre le monde, le système convertit tout seul les personnages qui portent encore une ancienne qualité « Esprit mentor (X) [Magicien] » ou « [Adepte] » avec ses effets :
+
+- la qualité garde sa place sur la fiche. Elle prend le nom « Esprit mentor », perd ses effets et se relie à l'objet mentor X ;
+- l'objet est copié depuis le Mégapack actif, complet ou Lite. S'il y a déjà sur la fiche un objet mentor du même nom, c'est lui qui est relié ;
+- un adepte mystique reçoit la voie de sa variante, Magicien ou Adepte ;
+- le MJ reçoit **une fois** un message chuchoté qui liste les personnages convertis.
+
+Il n'y a aucun bouton à cliquer. Relancer le monde ne refait rien. Une qualité qui ne trouve pas son objet reste telle quelle et fonctionne comme avant : c'est le cas sans Mégapack, ou pour un mentor que le Mégapack n'a pas. Le même message la signale une fois, et la console en garde une ligne à chaque chargement.
+
+L'objet suit le texte du livre. Une ancienne copie de qualité qui portait un effet faux le perd donc à la conversion. C'était le cas d'Andy « Burner » Wu : sa copie de Loup donnait +2 aux sorts de Manipulation, alors que le Loup donne +2 aux sorts de Combat.
+
+On peut toujours convertir ou revenir en arrière à la main. Le MJ lance une macro de script :
 
 ```js
 game.sr5.convertMentorQualities()
@@ -55,7 +70,7 @@ Relancée, elle ne crée rien en double. Pour revenir en arrière :
 game.sr5.revertMentorConversion()
 ```
 
-Cette commande rend à la qualité son nom et ses effets, et supprime les objets que la conversion avait créés.
+Cette commande rend à la qualité son nom et ses effets, et supprime les objets que la conversion avait créés. La qualité ainsi rendue n'est plus convertie au chargement : le choix du MJ est respecté.
 
 Les deux commandes existent toutes faites dans le Mégapack : compendium **SR5 - Macros**, dossier **Outils du MJ**, macros **Convertir les esprits mentors** et **Annuler la conversion**. Glissez-les dans votre barre de macros : plus besoin de taper la commande dans la console. Elles sont réservées au MJ : le compendium n'est pas visible du joueur ou de la joueuse, et la commande refuse de toute façon un autre utilisateur. _(Depuis la djamz.12.)_
 
