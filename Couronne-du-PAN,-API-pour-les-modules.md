@@ -246,6 +246,37 @@ Hooks.on("sr5.essenceCostFor", data => {
 
 Sur un personnage en création, le système ne note **aucun pic d'Essence** : l'implant prend son coût du moment, et le pic part de ce coût quand le MJ termine la création _(Livre de base p. 53, p. 454)_. Voir [Boutique et fourgue](Boutique-et-fourgue), « Un personnage en création ».
 
+## Types de sprite et attribut de Technodrain
+
+_(Après la djamz.13.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
+
+**`game.sr5.spriteTypes`** : le registre des types de sprite. Les sept types du livre (Coursier, Cracker, Données, Erreur, Machine, Compagnon, Généraliste) en sont les premières entrées, avec leurs valeurs _(Livre de base p. 261, Kill Code p. 110)_ ; ils ne peuvent pas être remplacés. Un module ajoute les siens pendant son `init` ou son `setup` :
+
+```js
+game.sr5.spriteTypes.register("tpNova", {
+  label: "TECHNOPLUS.Sprite.Nova",              // clé de traduction ou texte
+  description: "TECHNOPLUS.SpriteDescription.Nova",
+  skills: ["cybercombat", "computer"],          // au Niveau du sprite
+  matrix: { attack: 3, sleaze: -1, dataProcessing: 1, firewall: -2, initiative: 0 }, // ajoutés au Niveau
+  initiativePerLevel: 1,                        // le Niveau une fois de plus : score (N × 3) + x
+  initiativeDice: 5,                            // 4 par défaut
+  powers: ["Compendium.mon-module.pouvoirs.Item.…"] // pouvoirs donnés à la création
+})
+```
+
+Le type apparaît alors dans la fenêtre de compilation et sur la fiche. Le sprite reçoit ses compétences, ses attributs matriciels, son initiative (Niveau + Traitement de données + le bonus du type) et ses pouvoirs : ceux que le type nomme, plus ceux des compendiums de référence. `get(clé)`, `keys()` et `isBuiltIn(clé)` lisent le registre.
+
+**`sr5.fadingResistance`** : l'attribut ajouté à la Résonance contre le Technodrain, Volonté par le livre _(Livre de base p. 254)_. Son unique argument, `{actor, persona, attribute}` : `persona` vaut `"resonance"` (persona incarné) ou `"nanite"` (headcase), et l'abonné remplace `attribute` par une clé d'attribut (`"charisma"`, `"logic"`…). Une valeur qui n'est pas un attribut, ou un abonné en erreur, laisse la Volonté.
+
+```js
+// Les flux d'un supplément de fans : Charisme + Résonance pour les technochamans
+Hooks.on("sr5.fadingResistance", data => {
+  if (estTechnochaman(data.actor)) data.attribute = "charisma"
+})
+```
+
+Premier module qui s'en sert : *Technomancers+* (traduction non officielle du supplément de fans d'AngryDonkey123), 0.1.0 préparée, pas encore publiée.
+
 ## Mesuré en jeu
 
 Avec un module d'essai sur une instance de test : un nœud et un trait ajoutés et dessinés, une icône de catégorie neuve, une entrée de menu cliquée, un appareil masqué à la vue d'un joueur ou d'une joueuse et toujours visible du MJ, les dévoilements tentés par l'abonné sans effet, l'ouverture et la fermeture notifiées, et un abonné qui lève une erreur à chaque appel sans que la couronne en souffre.
@@ -253,3 +284,10 @@ Avec un module d'essai sur une instance de test : un nœud et un trait ajoutés 
 API pour Matrice v1, avec des abonnés posés en console sur une instance de test, un compte MJ et un compte joueuse : un decker sur la scène du serveur vise par uuid une caméra posée sur la scène du site (Fureter refusé faute de marks, Perception lancée avec la caméra et son appareil sur la carte) ; une porte à 150 m invisible (`outOfRange`), puis vue à 0 m une fois la scène marquée ; une action simple comptée sur l'acteur et le combattant, une interruption refusée ; une CI reliée à son serveur, son trait recoloré en orange, `kind` inchangé ; défense d'une caméra d'indice 2 asservie à un serveur d'indice 5 : 5 dés, 4 en connexion directe (case de la fiche ou crochet pour ce decker), 5 quand le crochet ne vise qu'un autre attaquant, 4 sans maître ; Score de Surveillance monté chez la joueuse sans chiffre, puis « Score de surveillance actuel : 3 » une fois le réglage décoché.
 
 _(Depuis la djamz.13.)_ A11, A12 et A5 sur une instance de test, un compte MJ et un compte joueuse, appels depuis la console : `placeMarks(serveur, decker, 2)` puis `(…, 5)` : 3 marks sur le deck et la trace 3 sur le serveur, `0` refusé, un acteur sans appareil refusé ; la même pose demandée par la joueuse sur son decker, écrite par le MJ sans question ; son decker posant une mark sur le serveur, écrite après le « Appliquer ? » du MJ. `converge(decker, {host})` : 3 marks du serveur, Score de Surveillance resté à 40, alerte au MJ. `converge(decker)` en RV hot sim : carte « Encaisser les dommages matriciels (12) », marks effacées des deux côtés, Score à 0, choc d'éjection ouvert chez la joueuse ; 2 succès, 10 cases, deck grillé, sans second choc d'éjection. Le crochet : vu chez le MJ sur la défense d'un serveur contre Hacker à la volée (égalité : `netHits` 0, `defenderMarks` 1 ; puis réussite : `netHits` 2, `marksPlaced` 1), et chez la joueuse sur une Recherche matricielle sans succès.
+
+_(Après la djamz.13.)_ Types de sprite et Technodrain, sur une instance de test, avec un compte MJ et un compte joueuse :
+- 22 types enregistrés par un module ;
+- un sprite Nova de Niveau 4 à Attaque 7, Corruption 3, Traitement de données 5, Firewall 2, initiative 13 et 5D6 ;
+- les pouvoirs donnés à la création, ceux du module puis les officiels du Mégapack ;
+- le Coursier du livre inchangé ;
+- la réserve de Technodrain passée de Résonance + Volonté à Résonance + Charisme avec l'abonné, et revenue à la Volonté sans lui.
