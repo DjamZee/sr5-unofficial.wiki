@@ -31,6 +31,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ### Corrections
 
+- **Améliorations de Cybermembre (Mégapack) et langues des prétirés (La Nuit sans aube 0.2.2)** — les améliorations d'Agilité et de Force portaient le prix et la Disponibilité de l'amélioration d'Armure ; les trois suivent maintenant le livre (SR5 p. 460) : Agilité et Force à 6 500 ¥ et (indice × 3)R par indice, Armure à 3 000 ¥ et indice × 5, Capacité égale à l'indice, modèles et PNJ compris, à la prochaine compilation des compendiums. Les cinq prétirés de La Nuit sans aube retrouvent l'indice de leurs langues et leur langue maternelle cochée. Mesuré en jeu (MJ).
 - **Modification de véhicule sur un personnage ou une brute** — un acteur importé qui portait une modification de véhicule (déjà refusée au dépôt sur ces fiches) faisait planter la préparation de toute la fiche. L'objet est désormais ignoré hors d'un drone ou d'un véhicule, sans message. Mesuré à deux clients (MJ et joueuse).
 - **Couronne du PAN : le nom de l'exemplaire** — deux jetons d'un même serveur posés sur la table (« Serveur — Siège », « Serveur — Entrepôt ») portaient tous deux, au survol de leur couronne, le nom de l'acteur du répertoire ; chacun affiche maintenant le nom de son jeton. Mesuré en jeu.
 - **Fenêtre « Effet défini par la fiche d'un joueur ou d'une joueuse »** — elle pouvait s'ouvrir sous le tchat déplié, et le MJ croyait que le bouton n'avait rien fait ; elle passe maintenant au-dessus de toutes les fenêtres. Mesuré en jeu.
