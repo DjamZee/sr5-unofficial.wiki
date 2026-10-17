@@ -71,3 +71,13 @@ Comment c'est branché :
   encore de release (l'aperçu est alors sans notes).
 - Comme pour le système, GitHub lit le workflow dans le commit étiqueté : une release posée sur une étiquette plus
   ancienne que le workflow n'envoie rien toute seule, on l'annonce à la main.
+
+## La bibliothèque des PDF
+
+_Après la djamz.14._ Tous les PDF (manuel du système, rapport de l'alpha, guides des modules, scénarios dans
+« Campagnes & Scenarii », traductions) sont réunis dans un dossier Dropbox, **« Shadowrun 5 - PDF »**, une version
+courante par document sous un nom stable, avec un `SOMMAIRE.md` (titre, version, date, taille). Le dépôt privé
+`DjamZee/pdf-sr5` en garde l'historique ; à chaque publication, son Action poste dans le salon des PDF (réservé par un
+rôle Discord) la liste des documents nouveaux ou mis à jour avec leur version, et **le lien du dossier Dropbox** : le
+joueur ou la joueuse n'a besoin d'aucun accès à GitHub. Un PDF au style Nuit n'entre dans la bibliothèque que s'il passe
+le contrôle de mise en page sans erreur.
