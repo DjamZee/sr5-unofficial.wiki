@@ -32,6 +32,7 @@ Se charger ne redémarre rien ; pour remettre sa Surveillance à 0, l'IA redéma
   - Au clic, la fenêtre de jet impose Émuler, avec un indice proposé à la Profondeur et réglable de 1 à la Profondeur.
   - L'indice devient la limite. La réserve perd (indice / 2, arrondi au supérieur) dés.
   - La Surveillance monte de l'indice, une fois par jet.
+  - **Règle Maison** : le réglage de monde « Émulation des IA : moitié de l'indice au Score de Surveillance », onglet Matrice, décoché par défaut, réduit cette hausse de moitié, arrondie au supérieur (aussi les succès quand la Chance repousse les limites). _(Après la djamz.14, arbitrage de DjamZ du 18/10.)_
   - La case **Action légale**, décochée par défaut, annule cette hausse : émuler pour une action légale ne fait pas monter la Surveillance _(DT p. 157)_.
 - **Pas d'action de Profondeur** : « Redéfinir la propriété » n'apparaît pas, car il faut être chargée sur l'appareil visé _(DT p. 159)_.
 - **Pas d'Effacer une signature matricielle** : ce test demande la Résonance _(SR5 p. 240)_. La ligne n'apparaît pas pour une IA ni pour un décker, sur un appareil ou non, et Émuler ne la rend pas possible (arbitrage de DjamZ). _(Depuis la djamz.11.)_
