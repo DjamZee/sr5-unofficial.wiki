@@ -19,6 +19,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 ### Modifications
 
 - **Terminologie VF, fin de la passe** — les bulles d'aide de la fiche sont relues au vocabulaire du livre VF : « clic » et « Maj+clic » partout, « Renvoyer l'esprit / le sprite » (SR5 p. 168), recharge « autant de munitions que l'Agilité », fautes et accords. Six drones et véhicules de Rigger 5.0 perdent leur descriptif anglais dans les compendiums (Ferret RPD-5X, Knight Errant P5, Renraku LEBD-2, MCT Tourelle armée, Aéroglisseur Minnesota, Aéroglisseur d'assaut Vodyanoy), à la prochaine compilation des compendiums. Les marques et noms que la VF garde en anglais (Ares Predator V, Stim patch, Shotgun…) ne changent pas ; « Activation » (Quickening) est bien le terme du livre (SR5 p. 328).
+- **Le manuel en PDF prend le style de l'aventure _La Nuit sans aube_** — deux colonnes, un bandeau par chapitre, encadrés et tableaux aux couleurs de l'aventure, numéro de page et chapitre en cours au pied de chaque page. Le texte et les captures ne changent pas ; une capture plus large qu'une colonne occupe toute la largeur pour rester lisible. Le PDF passe de 337 à 261 pages et de 27 à 19 Mo. Le manuel du compendium, dans Foundry, ne change pas. Les guides des modules prendront le même style.
 
 ### Corrections
 
