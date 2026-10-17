@@ -11,6 +11,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 ### Ajouts
 
 - **Images par défaut des esprits** : un esprit créé à la main, invoqué depuis la fiche d'un personnage ou importé d'un compendium reçoit un portrait et un jeton de son type (air, eau, feu, terre, homme, bêtes, plantes, gardien, guide, ouvrier), à la taille de sa Puissance : petit (1 à 3), moyen (4 à 6), grand (7 à 9), colossal (10 et plus). Ils suivent les changements de type et de Puissance, jetons déjà posés compris, que le changement vienne du MJ ou du joueur ou de la joueuse qui possède l'esprit. Une image choisie par le MJ n'est jamais remplacée. Un type d'esprit personnalisé prend les images de son type de base ; les autres types (insectes, ombres, toxiques…) gardent l'icône du système. Réglage de monde « Esprits : images par défaut », onglet Magie, coché par défaut. Les images sont des créations de DjamZ.
+- **Bouton Manuel** : en haut de l'onglet Journaux, un bouton « Manuel » ouvre le sommaire du manuel utilisateur (« 0. Démarrer ») depuis son compendium, pour le MJ comme pour le joueur ou la joueuse, sans rien importer dans le monde.
 
 ---
 

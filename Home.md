@@ -6,7 +6,7 @@ Ce wiki est la documentation de référence du système : il explique comment in
 
 > **Version documentée : 13.0.0-djamz.14**, publiée le 17/10/2026, compatible Foundry VTT v13, et ce qui l'a suivie dans l'alpha (section « Après la djamz.14 » du Changelog).
 > Manifeste à coller dans Foundry : `https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.14/system.json` (voir [Installation et mise à jour](Installation-et-mise-a-jour)).
-> Manuel utilisateur : [PDF](https://www.dropbox.com/scl/fi/xnwcn5p2z3fi9fxcotgw8/Manuel-SR5.pdf?rlkey=1vcxquh5g4z8cr9pukdc5asmq&dl=0), aussi livré dans le système en compendium.
+> Manuel utilisateur : [PDF joint à la djamz.14](https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.14/Manuel-SR5.pdf) (aussi sur [Dropbox](https://www.dropbox.com/scl/fi/xnwcn5p2z3fi9fxcotgw8/Manuel-SR5.pdf?rlkey=1vcxquh5g4z8cr9pukdc5asmq&dl=0)). Dans Foundry : bouton **Manuel** en haut de l'onglet Journaux, pour le MJ comme pour le joueur ou la joueuse.
 > Les nouveautés de chaque version sont listées dans le **[Changelog](Changelog)**.
 
 > ℹ️ **Wiki en cours de rédaction.** Les pages de règles détaillées (combat, magie, Matrice, rigging, catalogue des objets) ne sont pas encore écrites. Le sommaire ne renvoie qu'aux pages qui existent ; la liste des pages prévues est dans la [Feuille de route](Feuille-de-route).
