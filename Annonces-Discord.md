@@ -31,7 +31,7 @@ Chaque release **publiée** du fork `DjamZee/sr5` est annoncée sur le serveur D
 
 Chaque module de DjamZ annonce ses releases **dans son propre salon**. Leurs dépôts sont presque tous privés :
 l'annonce ne donne **aucun lien GitHub**, seulement ce qu'il faut pour installer depuis Foundry. Technomancers+
-n'annonce que son édition Lite (dépôt public) ; l'édition complète, privée, n'a pas d'annonce.
+a deux salons : l'édition Lite (dépôt public) et l'édition complète (dépôt privé, salon réservé par un rôle Discord).
 
 | Dépôt (DjamZee/…) | Module | Salon Discord |
 |---|---|---|
@@ -45,7 +45,8 @@ n'annonce que son édition Lite (dépôt public) ; l'édition complète, privée
 | `sfx-sr5` | Effets visuels (SFX) | #sfx-sr5 |
 | `topologie-sr5` | Topologie corporatiste | #topologie-corporatiste |
 | `vertige-sr5` | Vertige | #vertige |
-| `technomancers-plus-sr5-lite` | Technomancers+ Lite | #technomancers-plus |
+| `technomancers-plus-sr5-lite` | Technomancers+ Lite | #technomancer-plus-lite |
+| `technomancers-plus-sr5` | Technomancers+ (édition complète) | #technomancer-plus |
 
 L'annonce d'un module contient :
 
