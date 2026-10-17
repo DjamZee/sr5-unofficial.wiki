@@ -29,8 +29,9 @@ Chaque release **publiée** du fork `DjamZee/sr5` est annoncée sur le serveur D
 
 ## Les modules
 
-Chaque module de DjamZ annonce ses releases **dans son propre salon**. Leurs dépôts sont privés : l'annonce ne
-donne **aucun lien GitHub**, seulement ce qu'il faut pour installer depuis Foundry.
+Chaque module de DjamZ annonce ses releases **dans son propre salon**. Leurs dépôts sont presque tous privés :
+l'annonce ne donne **aucun lien GitHub**, seulement ce qu'il faut pour installer depuis Foundry. Technomancers+
+n'annonce que son édition Lite (dépôt public) ; l'édition complète, privée, n'a pas d'annonce.
 
 | Dépôt (DjamZee/…) | Module | Salon Discord |
 |---|---|---|
@@ -44,6 +45,7 @@ donne **aucun lien GitHub**, seulement ce qu'il faut pour installer depuis Found
 | `sfx-sr5` | Effets visuels (SFX) | #sfx-sr5 |
 | `topologie-sr5` | Topologie corporatiste | #topologie-corporatiste |
 | `vertige-sr5` | Vertige | #vertige |
+| `technomancers-plus-sr5-lite` | Technomancers+ Lite | #technomancers-plus |
 
 L'annonce d'un module contient :
 
@@ -61,7 +63,7 @@ Comment c'est branché :
 - Chaque dépôt de module porte `.github/workflows/annonce-discord.yml`, qui appelle l'action du système
   **`DjamZee/sr5/.github/actions/annonce-discord@dev`** avec `type: module`. Un dépôt privé peut appeler l'action
   d'un dépôt public. La référence est **la branche `dev` du fork**, sa branche par défaut : elle ne bouge que sur une
-  poussée volontaire, et une correction de l'action y profite d'un coup aux dix modules.
+  poussée volontaire, et une correction de l'action y profite d'un coup aux onze modules.
 - Chaque dépôt a son propre secret **`DISCORD_WEBHOOK`** : l'adresse du webhook de son salon.
 - Un lancement manuel (onglet Actions du dépôt → Annonce Discord → Run workflow) annonce une version à partir de son
   tag ; **À blanc**, cochée par défaut, montre le message sans l'envoyer, même sans secret et même si le tag n'a pas
