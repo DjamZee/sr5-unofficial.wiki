@@ -13,6 +13,15 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 - **Images par défaut des esprits** : un esprit créé à la main, invoqué depuis la fiche d'un personnage ou importé d'un compendium reçoit un portrait et un jeton de son type (air, eau, feu, terre, homme, bêtes, plantes, gardien, guide, ouvrier), à la taille de sa Puissance : petit (1 à 3), moyen (4 à 6), grand (7 à 9), colossal (10 et plus). Ils suivent les changements de type et de Puissance, jetons déjà posés compris, que le changement vienne du MJ ou du joueur ou de la joueuse qui possède l'esprit. Une image choisie par le MJ n'est jamais remplacée. Un type d'esprit personnalisé prend les images de son type de base ; les autres types (insectes, ombres, toxiques…) gardent l'icône du système. Réglage de monde « Esprits : images par défaut », onglet Magie, coché par défaut. Les images sont des créations de DjamZ.
 - **Bouton Manuel** : en haut de l'onglet Journaux, un bouton « Manuel » ouvre le sommaire du manuel utilisateur (« 0. Démarrer ») depuis son compendium, pour le MJ comme pour le joueur ou la joueuse, sans rien importer dans le monde.
 
+### Corrections
+
+- **Modification de véhicule sur un personnage ou une brute** — un acteur importé qui portait une modification de véhicule (déjà refusée au dépôt sur ces fiches) faisait planter la préparation de toute la fiche. L'objet est désormais ignoré hors d'un drone ou d'un véhicule, sans message. Mesuré à deux clients (MJ et joueuse).
+- **Couronne du PAN : le nom de l'exemplaire** — deux jetons d'un même serveur posés sur la table (« Serveur — Siège », « Serveur — Entrepôt ») portaient tous deux, au survol de leur couronne, le nom de l'acteur du répertoire ; chacun affiche maintenant le nom de son jeton. Mesuré en jeu.
+- **Fenêtre « Effet défini par la fiche d'un joueur ou d'une joueuse »** — elle pouvait s'ouvrir sous le tchat déplié, et le MJ croyait que le bouton n'avait rien fait ; elle passe maintenant au-dessus de toutes les fenêtres. Mesuré en jeu.
+- **Fenêtre des Arnaques** — la grande zone vide sous le formulaire disparaît : la fenêtre épouse son contenu, et s'arrête au bord de l'écran (avec un ascenseur) quand une arnaque est affichée. Mesuré en jeu.
+- **Image d'un acteur changée pendant que sa fiche est ouverte** — une image changée ailleurs (par exemple les images par défaut des esprits) pouvait être annulée par la modification suivante d'un champ de la fiche. La fiche ne renvoie plus l'image tant qu'on ne l'a pas changée sur la fiche même. Mesuré à deux clients (MJ et joueuse).
+- **Drogue sans addiction** — une drogue sans addiction (Cryo, _Balles et pansements_) ne crée plus d'entrée d'indice 0 dans la liste « Addiction » ; une drogue addictive (Jazz) en crée toujours une, et une drogue dont les doses comptent (Soothsayer, _Chrome Flesh_ p. 186) garde la sienne. Mesuré à deux clients (MJ et joueuse).
+
 ---
 
 ## 13.0.0-djamz.14
