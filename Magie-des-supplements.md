@@ -25,21 +25,29 @@ L'option du **PJ esprit insecte libre** a sa page : [Esprit insecte libre](Espri
 
 - **Aptitude mystique** : activé, le pouvoir remplace **un** attribut physique par Magie + niveau du pouvoir ; les focus de pouvoir ne comptent pas dans cette Magie. Le remplacement vaut pour les réserves de dés, les limites, les VD fondées sur la Force et l'Initiative, pas pour les moniteurs. **Choisir l'attribut** : dans l'onglet des effets du pouvoir, la cible « Aptitude mystique (Constitution / Agilité / Réaction / Force) », Constitution par défaut. La durée (Magie tours de combat), le Drain de fin (niveau × 2) et le délai entre deux usages restent à gérer à la main.
 - **État de pureté** : activé, l'attaque à mains nues fait **(Magie + Force) Physique**, PA −(Magie ÷ 2) arrondi au supérieur _(Livre de base p. 50)_, et aucune autre VD ne s'y ajoute (ni augmentation osseuse, ni autre bonus). Pour des dommages étourdissants, ajoutez à l'objet l'effet « État de pureté : dommages étourdissants ». La durée et le Drain à la désactivation restent à gérer à la main.
-- **Harmonie élémentaire** (maîtrise, p. 145) : en texte ; le Drain du Corps élémentaire (1 case au début de chaque tour, physique ou étourdissante au choix) se coche à la main.
+- **Harmonie élémentaire** (maîtrise, p. 145) : tant que le pouvoir **Corps élémentaire** reste actif, le MJ reçoit au début de chaque Tour de Combat une carte « 1 case de Drain non résisté » avec deux boutons, **Physique** et **Étourdissant** : il clique selon le choix du joueur ou de la joueuse, la case est posée et la carte passe à « Fait ». Le joueur ou la joueuse voit la carte sans les boutons. Pouvoir coupé, plus de carte. Il faut la maîtrise sur la fiche (qualité du Mégapack) et l'effet système « Corps élémentaire » sur le pouvoir (posé dans le Mégapack). Le Drain ordinaire de Corps élémentaire, sans la maîtrise, reste à gérer à la main.
 
 ## Pouvoirs d'adepte de Shadow Spells et Cutting Aces
 
 Dans le Mégapack. Ceux qui ont un bonus chiffré sur un test le portent ; **Apnée surnaturelle** (+1 dé par niveau contre la fatigue de la course) et **Enracinement** (+1 à la limite physique par niveau pour ne pas être renversé) sont des **cases en situation** dans la fenêtre de jet. Les autres (Amnésie temporaire, Focus vivant, Demara, Volonté de fer…) sont en texte.
 
+Cutting Aces p. 152-153 : **Détecteur de mensonge** donne +1 par niveau à Jauger les intentions (lu par la fiche et les tests sociaux) ; le +1 à l'Observation astrale des émotions reste au MJ. **Osmose** (copie biométrique, Magie minutes) et **Ventriloque** (voix portée à Magie mètres) n'ont rien à calculer : ils restent en texte.
+
 ## Pouvoirs d'esprit d'Aetherologie (p. 39)
 
 - **Compétence** : le pouvoir a un champ **Compétence accordée** ; l'esprit a cette compétence à sa Puissance. Les compétences matricielles et celles des groupes Conjuration, Enchantement et Résonance ne sont pas proposées.
-- **Transmutation** : c'est le pouvoir **Transformation** du Mégapack (Run Faster p. 75), même règle ; en texte.
+- **Transmutation** : c'est le pouvoir **Transformation** du Mégapack (Run Faster p. 75), même règle. Quand la créature l'active, le MJ reçoit une carte qui liste les implants rejetés (tout sauf le deltaware) et les dommages physiques (Essence de ces implants × 10, arrondi à l'inférieur). Son bouton demande confirmation, retire les implants (l'Essence perdue ne revient pas : elle reste en « Essence perdue (implants retirés) ») et inflige les dommages. Le livre ne garde que le deltaware **purement interne** : un implant deltaware externe se retire à la main.
 - **Transfert d'énergie** : nouveau pouvoir, en texte ; le MJ pose à la main un effet de 24 heures sur l'attribut du sujet.
 
-## Pétrification (Shadow Spells p. 25)
+## Pétrification (Grimoire des Ombres p. 117, Shadow Spells p. 25)
 
-Le sort est dans le Mégapack, résisté par la Constitution. La condition (Puissance au moins égale à la Constitution), l'inconscience du sujet et son armure de barrière (Constitution + succès excédentaires) restent au MJ.
+Le sort est dans le Mégapack, résisté par la Constitution. Quand le MJ applique l'effet après la résistance :
+
+- si la Puissance est **inférieure** à la Constitution de la cible, rien n'est posé et un message le dit ;
+- sinon la cible prend l'état **« Pétrifié »** (inconscient) et une **armure de barrière** égale à sa Constitution + les succès excédentaires, portée comme armure durcie contre les armes : une attaque qui ne la dépasse pas ne fait rien, et elle s'ajoute à la résistance aux dommages ;
+- quand le lanceur ou la lanceuse cesse de maintenir le sort, l'état et l'armure disparaissent. Les soins ne réveillent pas un sujet pétrifié.
+
+Le pouvoir de créature Pétrification (SR5 p. 401) est un autre effet (Réaction et Agilité réduites) : la statue à 0 et sa barrière (Magie × 2) restent au MJ.
 
 ## Traditions hybrides (Arcanes Interdites p. 98)
 
@@ -54,3 +62,5 @@ Seule la **Mort miroitante** a des règles chiffrées _(p. 184)_ ; à appliquer 
 - extraction des éclats : test étendu Médecine + Agilité [la plus basse entre mentale et physique] (dernière VD, 30 minutes) ; ôter des vêtements couverts d'éclats : Agilité (dernière VD), sinon résistance contre (dernière VD − succès).
 
 Les autres métaplans (Ciel noir, Royaume des Chasseurs, Mort splendide, Plan de la folie, Id, Vallée d'Hudson) sont des lieux à décrire, sans règle à automatiser.
+
+Le Mégapack porte un journal **« Métaplans »** (compendium « SR5 - Journaux du MJ », réservé au MJ) : une fiche pratique par lieu, avec où le lire, les réglages de scène conseillés (champ magique, lumière, visibilité, bruit) et les tests que le livre chiffre, plus les métaplans d'Aetherologie et les phénomènes astraux (la Brume, les fovéas…). Le système n'a pas de « mode métaplan » : on se sert des réglages ordinaires de la scène.
