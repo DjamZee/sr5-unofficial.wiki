@@ -289,6 +289,7 @@ Distance, en mètres, à laquelle chaque vision porte dans le noir complet. Voir
 | **Apparence** ↻ | Thème Shadowrun 5 | Bascule entre l'habillage graphique SR5 et un habillage SR6. Voir [Thèmes et apparence](Themes-et-apparence). |
 | **Activer la fenêtre d'aide** ↻ | activé | Affiche l'aide contextuelle dans l'interface. Voir [L'aide en jeu](Aide-en-jeu). |
 | **Rappel des règles** ↻ | activé | Réglage de monde. Coché, les cartes, fenêtres de jet, notifications et la bulle d'aide renvoient aux pages des livres, et la bulle d'aide rappelle les plafonds d'augmentation qui ne retirent rien. Décoché, ces renvois et ces rappels disparaissent, les règles restent les mêmes. _Depuis la djamz.13._ |
+| **Habiller les fenêtres des modules au thème SR5** | activé | Réglage de monde. Coché, les fenêtres des modules (Dice So Nice, FXMaster, Quick Insert, modules de contenu…) prennent les couleurs, la barre de titre et les marges intérieures du thème SR5, en clair ou en sombre comme Foundry. Décoché, elles reprennent l'aspect de Foundry, sans rechargement. Matrice et Topologie gardent leur propre style. _Après la djamz.15._ |
 
 Deux autres préférences d'affichage ne figurent pas dans cette fenêtre : elles se règlent là où elles servent et sont mémorisées pour vous.
 

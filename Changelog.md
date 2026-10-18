@@ -11,10 +11,12 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 ### Ajouts
 
 - **Avertissement sur les effets actifs de Foundry.** Le système ignore les modifications d'un effet créé avec la fenêtre « Effets » standard de Foundry (ou posé par un module générique ou une macro). Désormais, le joueur ou la joueuse (ou le MJ) qui en crée ou en modifie un est averti par une notification, une fois par effet, et la fenêtre de configuration de l'effet porte un bandeau d'avertissement. Les états des jetons et les objets de type « Effet » ne sont pas concernés. Voir [Limites connues](Limites-connues).
+- **Les fenêtres des modules au thème SR5.** Les fenêtres des modules, ceux de DjamZ comme les modules tiers (Dice So Nice, FXMaster, Quick Insert, BBMM, Sequencer, Scene Transitions…), prennent d'office les couleurs du thème SR5 : barre de titre, fond, champs, cases, boutons, onglets, et surtout des **marges intérieures** (le texte ne touche plus le cadre). Elles suivent le thème clair ou sombre choisi dans Foundry. Ce qu'un module dessine lui-même ne change pas, et aucune taille ni mise en page n'est imposée. Les fenêtres de Matrice et de Topologie gardent leur propre style. Un réglage de monde, **Habiller les fenêtres des modules au thème SR5** (coché par défaut), rend aux fenêtres des modules l'aspect de Foundry quand on le décoche, aussitôt et chez tout le monde. Les fenêtres du système, la barre latérale et les panneaux de droite ne changent pas. Voir [Réglages du système](Reglages-du-systeme).
 
 ### Corrections
 
 - **Barre latérale de droite : le thème SR5 tient.** Depuis la djamz.15, les onglets Acteurs, Objets, Journaux, Compendiums, etc. étaient pris à tort pour des fenêtres de modules à chaque rendu : leurs boutons et leur champ de recherche repassaient au style de base de Foundry, et ne reprenaient les couleurs qu'après certaines actions (créer un acteur), pour les reperdre à la suivante (le modifier). Ils gardent désormais le thème, côté MJ comme côté joueur ou joueuse.
+- **Fenêtres des modules : la marque tient au second affichage.** Une fenêtre de module redessinée (changement d'onglet, mise à jour) pouvait être prise pour une fenêtre du système et perdre son habillage jusqu'à l'affichage suivant.
 
 ---
 
