@@ -110,6 +110,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 
 ## Interface
 
+- **Manuel absent de la djamz.14** _(djamz.14 seulement ; corrigé après la djamz.14)_. Le zip publié de la djamz.14 ne contient pas le compendium du manuel ni ses captures : le compendium « Manuel Shadowrun 5 » est vide. *À faire :* lire le [PDF joint à la djamz.14](https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.14/Manuel-SR5.pdf), ou installer la version suivante, qui le contient de nouveau.
 - **Monde sans canevas.** Sans canevas, ou avec un canevas sans taille, le HUD de jeton est absent. *À faire :* activer le canevas.
 - **Liste du drone.** Contre le bord droit de l'écran, « VÉHICULE » est coupé. *À faire :* déplacer la fenêtre.
 - **Modificateurs d'environnement.** Ils sont dans une section repliée de la fenêtre de jet. *À faire :* la déplier pour les voir.
