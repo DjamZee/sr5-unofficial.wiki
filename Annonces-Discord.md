@@ -74,7 +74,7 @@ Comment c'est branché :
 
 ## La bibliothèque des PDF
 
-_Après la djamz.14._ Tous les PDF (manuel du système, rapport de l'alpha, guides des modules, scénarios dans
+_Depuis la djamz.15._ Tous les PDF (manuel du système, rapport de l'alpha, guides des modules, scénarios dans
 « Campagnes & Scenarii », traductions) sont réunis dans un dossier Dropbox, **« Shadowrun 5 - PDF »**, une version
 courante par document sous un nom stable, avec un `SOMMAIRE.md` (titre, version, date, taille). Le dépôt privé
 `DjamZee/pdf-sr5` en garde l'historique ; à chaque publication, son Action poste dans le salon des PDF (réservé par un
