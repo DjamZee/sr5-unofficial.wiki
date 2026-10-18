@@ -8,6 +8,10 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la djamz.16
 
+### Ajouts
+
+- **Mégapack : facultés et défauts de la monade jouable (Règle Maison).** Pour les tables qui ouvrent les monades au Concepteur (réglage « Monades jouables »), le Mégapack range quatorze qualités : dans _Traits (Avantages) > Facultés de monade_, les trois facultés offertes (Augmentation d'attribut, Résistance aux toxines, Contrôle surrénal, _Âmes volées_ p. 201) et les huit achetables avec leur coût en Karma (Remodelage 6, Guérison accélérée 8, Guérison rapide 10, Décharge technique 10, Infestation technique 8, Surrégime 10, Nuage d'obsidienne 15, Résistance aux dommages 20) ; dans _Traits (Défauts) > Défauts de monade_, les trois défauts imposés à 0 Karma, hors du plafond des défauts (Personnalité d'origine, Traquée, Électricité et IEM). Automatique : le Volume de nanites s'ajoute aux résistances aux toxines et aux maladies, et Remodelage donne +2 dés en Déguisement, dès l'ajout sur la fiche. Les facultés qui demandent un jet renvoient, par un lien, aux pouvoirs de défracté du Mégapack (_Créature > Pouvoirs de défractés_) qui portent ce jet ; le reste est décrit, au joueur ou à la joueuse et au MJ de l'appliquer. Sources seulement, pas encore dans un Mégapack publié ; mesuré en jeu sur une monade créée au Concepteur 0.9.0.
+
 ### Corrections
 
 - **Bandeau d'avertissement des effets de Foundry lisible.** Le bandeau en tête de la fenêtre d'un effet actif de Foundry était pâle (texte clair sur orange) et sa troisième ligne passait sous l'icône de l'effet. Il est désormais en texte sombre sur fond ambre, avec une icône d'avertissement, au même rendu en thème clair et sombre, et ne chevauche plus rien.
