@@ -8,7 +8,10 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la djamz.16
 
-_Rien de nouveau dans l'alpha pour l'instant._
+### Corrections
+
+- **Bandeau d'avertissement des effets de Foundry lisible.** Le bandeau en tête de la fenêtre d'un effet actif de Foundry était pâle (texte clair sur orange) et sa troisième ligne passait sous l'icône de l'effet. Il est désormais en texte sombre sur fond ambre, avec une icône d'avertissement, au même rendu en thème clair et sombre, et ne chevauche plus rien.
+- **Fenêtre « Effet défini par la fiche… » : libellé des soins.** Quand le MJ confirme un sort de soins (Soins…) lancé depuis la fiche d'un joueur ou d'une joueuse, la ligne de l'effet commençait par « : Succès = 3 », sans dire ce qui était soigné. Elle nomme maintenant la cible comme la fiche de l'objet (« Physique [Soins] : Succès = 3 ») ; il en va de même pour les dommages non résistés.
 
 ---
 
