@@ -8,7 +8,9 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la djamz.15
 
-_Rien de nouveau dans l'alpha pour l'instant._
+### Ajouts
+
+- **Avertissement sur les effets actifs de Foundry.** Le système ignore les modifications d'un effet créé avec la fenêtre « Effets » standard de Foundry (ou posé par un module générique ou une macro). Désormais, le joueur ou la joueuse (ou le MJ) qui en crée ou en modifie un est averti par une notification, une fois par effet, et la fenêtre de configuration de l'effet porte un bandeau d'avertissement. Les états des jetons et les objets de type « Effet » ne sont pas concernés. Voir [Limites connues](Limites-connues).
 
 ---
 
