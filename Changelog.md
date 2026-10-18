@@ -6,7 +6,17 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la djamz.15
+## Après la djamz.16
+
+_Rien de nouveau dans l'alpha pour l'instant._
+
+---
+
+## 13.0.0-djamz.16
+
+_Alpha de test du fork, publiée le 18/10/2026. Aucune conversion au premier chargement : un monde de la djamz.15 s'ouvre tel quel. Version de finition : les fenêtres des modules au thème SR5 (nouveau réglage de monde « Habiller les fenêtres des modules au thème SR5 », coché par défaut), un avertissement pour les effets de Foundry, la barre latérale qui garde son thème, et un nettoyage du code sans changement de règle._
+
+_Aucun module ne sort avec cette version : ceux de la djamz.15 restent les bons (Mégapack et Mégapack Lite 2.0.20, Concepteur de personnage 0.9.0, Matrice 1.2.1, Vertige 0.3.2, Effets visuels (SFX) 1.0.7, Technomancers+ 0.2.0, Technologie prototype 0.2.0, Augmented siblings 0.3.0)._
 
 ### Ajouts
 
