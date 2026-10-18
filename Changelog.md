@@ -12,6 +12,10 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 - **Avertissement sur les effets actifs de Foundry.** Le système ignore les modifications d'un effet créé avec la fenêtre « Effets » standard de Foundry (ou posé par un module générique ou une macro). Désormais, le joueur ou la joueuse (ou le MJ) qui en crée ou en modifie un est averti par une notification, une fois par effet, et la fenêtre de configuration de l'effet porte un bandeau d'avertissement. Les états des jetons et les objets de type « Effet » ne sont pas concernés. Voir [Limites connues](Limites-connues).
 
+### Corrections
+
+- **Barre latérale de droite : le thème SR5 tient.** Depuis la djamz.15, les onglets Acteurs, Objets, Journaux, Compendiums, etc. étaient pris à tort pour des fenêtres de modules à chaque rendu : leurs boutons et leur champ de recherche repassaient au style de base de Foundry, et ne reprenaient les couleurs qu'après certaines actions (créer un acteur), pour les reperdre à la suivante (le modifier). Ils gardent désormais le thème, côté MJ comme côté joueur ou joueuse.
+
 ---
 
 ## 13.0.0-djamz.15
