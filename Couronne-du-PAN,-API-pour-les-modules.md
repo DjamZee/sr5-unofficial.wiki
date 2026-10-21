@@ -248,6 +248,40 @@ Hooks.on("sr5.essenceCostFor", data => {
 
 Sur un personnage en création, le système ne note **aucun pic d'Essence** : l'implant prend son coût du moment, et le pic part de ce coût quand le MJ termine la création _(Livre de base p. 53, p. 454)_. Voir [Boutique et fourgue](Boutique-et-fourgue), « Un personnage en création ».
 
+## Crochets des règles maison : rappels de jet, prix d'un vendeur, achat à découvert
+
+_(Après la djamz.16.)_ Trois crochets pour un module de règles maison (le pack « Câblage Maison » en sera le premier), au patron de `sr5.essenceCostFor` : le système joue le livre ; l'abonné change ce que le crochet lui donne ; une valeur d'une autre sorte, ou un abonné en erreur (inscrit dans la console), laisse le livre. Sans module, rien ne change.
+
+**`sr5.rollReminders`** (information), appelé à l'ouverture de la fenêtre de jet, chez le client qui lance. Son unique argument : `{actor, rollData, reminders}`, où `rollData` est une **copie** du test et `reminders` un tableau vide. L'abonné y pousse des lignes `{label, source, dice}` :
+
+| Champ | Ce qu'il porte |
+|---|---|
+| `label` | le texte du rappel (obligatoire ; 200 caractères au plus) |
+| `source` | d'où il vient, par exemple « Trait — Vindicatif » (facultatif) |
+| `dice` | un entier de −6 à +6 ajouté à la réserve **si la case « S'applique » est cochée** ; 0 ou absent : un simple rappel |
+
+La fenêtre montre les lignes (dix au plus) sous les modificateurs, chacune avec sa case **décochée** : le joueur ou la joueuse coche celles qui s'appliquent. La carte du jet les reprend toutes, avec « appliqué » ou « non appliqué ». Le texte est affiché tel quel, jamais comme du HTML.
+
+```js
+Hooks.on("sr5.rollReminders", ({ actor, rollData, reminders }) => {
+  if (aLeTrait(actor, "vindicatif") && rollData.test.type === "attack")
+    reminders.push({ source: "Trait — Vindicatif", label: "si la cible l'a blessé dans la scène", dice: 1 })
+})
+```
+
+**`sr5.vendorPrice`** (verdict), appelé pour chaque ligne achetée chez un vendeur du MJ : dans le panier de la fenêtre du vendeur (chez l'acheteur) et à la caisse (chez le MJ actif). Son unique argument : `{vendor, storage, buyer, item, price, quantity, notes}` — `vendor` l'acteur du vendeur, `storage` sa boutique, `item` une **copie** de la ligne `{type, name, system, grade, uuid}`, `price` le **prix unitaire** du livre (surcoût de la carte et remise de concessionnaire compris), `notes` un tableau vide. L'abonné remplace `price` (nombre fini ≥ 0, arrondi au nuyen) et peut pousser de courts textes dans `notes`, écrits sur la carte de la vente. Il doit répondre la même chose chez tous les clients : le panier annonce ce que la caisse prendra. La boutique du monde (sans vendeur) n'appelle pas ce crochet.
+
+**`sr5.purchaseFunds`** (verdict), appelé quand un achat coûte plus que ce que les comptes de l'acheteur contiennent, juste avant le refus « pas assez de nuyens » : boutique du monde (chez le client qui achète) et vendeurs du MJ (à la caisse, chez le MJ actif). Jamais pour un créditube, qui ne paie que ce qu'il porte, ni pour un achat gratuit (création, mode Équiper). Son unique argument : `{buyer, total, balance, shortfall, vendor, storage, allow, flags}` — `vendor` et `storage` valent `null` dans la boutique du monde, `allow` vaut `false`, `flags` un objet vide. L'abonné met `allow` à `true` pour laisser passer l'achat (les comptes passent alors sous zéro) et peut écrire `flags["<id de son module>"]` (un objet simple) : le système le recopie sur la ligne de débit de l'achat, où le module retrouve sa dette. Toute autre valeur que `true` refuse, comme le livre ; `flags.sr5` n'est jamais écrit.
+
+```js
+Hooks.on("sr5.purchaseFunds", data => {
+  const creancier = creancierPour(data.vendor, data.buyer)
+  if (!creancier) return
+  data.allow = true
+  data.flags["cablage-maison-sr5"] = { debt: { creditorId: creancier.id, amount: data.shortfall } }
+})
+```
+
 ## Types de sprite et attribut de Technodrain
 
 _(Depuis la djamz.14.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
