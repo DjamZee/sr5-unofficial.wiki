@@ -25,6 +25,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ### Modifications
 
+- **Installation par Dropbox, à partir de la djamz.17.** Le système ne se distribuera plus par les releases d'un dépôt GitHub public, mais comme les modules : un manifeste et un zip dans un dossier Dropbox, à une adresse **fixe**. Le MJ qui a installé une djamz précédente par le lien GitHub réinstalle **une dernière fois** par la nouvelle adresse (annoncée sur Discord avec la djamz.17) ; ensuite, Foundry propose lui-même les mises à jour, et l'ancien lien GitHub cesse de fonctionner. Les mondes ne sont pas touchés. Préparé et essayé à blanc (zip construit avec des liens d'essai, système et modules chargés ensemble sur une instance de test) ; pas encore publié.
 - **Fenêtre des réglages : étiquettes « Règle maison » revues.** La portée de la vision thermographique et la vision nocturne teintée de vert perdent l'étiquette : la première comble un vide du livre comme les autres portées, la seconde n'est qu'un affichage. Le plafond des augmentations la gagne : le plafond du livre reste le défaut, les deux autres choix sont des choix de table. Le préréglage « Règles maison » ne coche donc plus la teinte verte ; il ne touche toujours pas aux portées ni au plafond, qui ne sont pas des cases à cocher. Tous les réglages « Règle maison » restent dans le système, au livre par défaut, et voyagent dans le fichier de préréglage du monde.
 
 ### Corrections
