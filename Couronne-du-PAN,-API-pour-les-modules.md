@@ -179,14 +179,16 @@ await game.sr5.matrix.placeMarks(serveur, decker, 3, { source: "convergence" })
 
 ### La convergence (A12)
 
-_(Depuis la djamz.13.)_ `await game.sr5.matrix.converge(persona, {host})` applique la convergence quand le module décide que le Score de Surveillance l'atteint. Le système ne la déclenche pas de lui-même.
+_(Depuis la djamz.13.)_ `await game.sr5.matrix.converge(persona, {host})` applique la convergence quand le module décide que le Score de Surveillance l'atteint. Le système ne l'applique jamais de lui-même. _(Après la djamz.16.)_ Sans le module Matrice, il envoie au MJ, au passage du seuil, une carte privée avec le bouton « Appliquer la convergence », qui appelle cette fonction ; avec le module Matrice actif, il se tait et laisse le module l'annoncer.
+
+`game.sr5.matrix.convergenceThreshold(persona)` _(après la djamz.16)_ rend le seuil de ce persona : le réglage de monde « Seuil de la convergence » (40 au livre, _Livre de base p. 233_), moins 10 avec la qualité Recherché par DIEU (_Data Trails p. 53_), jamais sous 1.
 
 - **Sur la grille** _(Livre de base p. 233)_ : une carte du MJ « Convergence de la grille » porte le bouton **Encaisser les dommages matriciels (12)**, que le joueur ou la joueuse lance comme toute résistance (VD 12, Indice d'appareil + Firewall) ; puis le persona reboote de force (marks posées et reçues effacées, Score de Surveillance remis à 0, **choc d'éjection** en RV hot sim ou RV cold sim). Si les dommages grillent le deck, il n'y a **pas de second choc d'éjection** : le personnage n'est éjecté qu'une fois. Le MJ reçoit en aparté le rappel de la position physique signalée au propriétaire de la grille, sauf si le programme **Discrétion** tourne _(p. 247)_ ; pour un sprite, qu'il disparaît _(p. 256)_.
 - **Dans un serveur** (`host` : l'acteur, le jeton ou l'uuid du serveur) _(Livre de base p. 249)_ : ni dommages ni reboot ni éjection. Le serveur pose 3 marks sur le persona (par `placeMarks`) et le MJ est alerté qu'il déploie ses CI. Le Score de Surveillance n'est pas remis à 0 : s'il quitte le serveur, le module appelle `converge` sans `host`. Un persona **sans appareil actif** (appareil éteint, persona hors ligne) ne peut porter aucune mark : `placeMarks` n'en pose pas, et l'aparté du MJ le dit (aucune mark posée, à tenir à la main) au lieu d'annoncer les 3 marks. Un sprite a son propre appareil actif et reçoit les marks. Mesuré en jeu avec un compte MJ : un sprite dans un serveur reçoit 3 marks et le message d'origine ; le même sprite, appareil éteint, n'en reçoit aucune et le nouveau message le dit. _(Depuis la djamz.13.)_
 - Rend `false` sans persona, avec un serveur introuvable, ou sans MJ connecté ; `true` une fois faite ; `"relayed"` chez un joueur ou une joueuse, avec la même règle que pour les marks (le MJ confirme pour un persona que l'expéditeur ne possède pas).
 
 ```js
-if (decker.system.matrix.overwatchScore >= 40) await game.sr5.matrix.converge(decker, { host: serveurOuNull })
+if (decker.system.matrix.overwatchScore >= game.sr5.matrix.convergenceThreshold(decker)) await game.sr5.matrix.converge(decker, { host: serveurOuNull })
 ```
 
 ### Après une action matricielle (A5)

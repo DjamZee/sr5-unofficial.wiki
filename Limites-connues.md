@@ -58,7 +58,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 ## Matrice
 
 - **Plafond de programmes d'une IA** *(choix, arbitrage de DjamZ du 05/10)*. Le plafond vaut le plus petit de Profondeur × 2 et des emplacements de l'appareil, 0 sans appareil ; au-delà, un avertissement s'affiche sans bloquer. *À faire :* trancher vous-même si un programme de trop doit être retiré (voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils)).
-- **Convergence non automatisée.** Quand le Score de Surveillance atteint 40, rien ne se déclenche. *À faire :* appliquer la convergence à la main.
+- **Convergence : le MJ clique** _(après la djamz.16)_. Au seuil (40 par défaut, réglage « Seuil de la convergence »), le système envoie au MJ une carte avec le bouton **Appliquer la convergence** ; il ne l'applique pas seul, car un score monté par erreur ne se redescend pas. Les suites hors de la Matrice (forces de sécurité, escadron de Recherché par DIEU, sort d'une IA selon son SIN) restent des rappels sur la carte. Un persona sans appareil actif qui franchit le seuil ne reçoit pas de carte ; elle arrive quand il revient en ligne. *À faire :* cliquer le bouton, puis jouer les suites.
 - **Brouillages lancés avant la mise à jour.** Un brouillage posé avec une ancienne version peut encore donner des dés. *À faire :* le relancer.
 - **Spam modifié.** Changer la valeur d'un Spam ne change pas l'effet déjà posé. *À faire :* retirer l'effet et le poser à nouveau.
 - **CI qui verrouille.** Sur une cible déjà verrouillée, le bouton de verrou de la CI est caché, et poser un second verrou est malaisé. *À faire :* poser le second verrou à la main.
