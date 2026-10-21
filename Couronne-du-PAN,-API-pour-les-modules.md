@@ -278,6 +278,8 @@ Hooks.on("sr5.rollReminders", ({ actor, rollData, reminders }) => {
 
 **`sr5.purchaseFunds`** (verdict), appelé quand un achat coûte plus que ce que les comptes de l'acheteur contiennent, juste avant le refus « pas assez de nuyens » : boutique du monde (chez le client qui achète) et vendeurs du MJ (à la caisse, chez le MJ actif). Jamais pour un créditube, qui ne paie que ce qu'il porte, ni pour un achat gratuit (création, mode Équiper). Son unique argument : `{buyer, total, balance, shortfall, vendor, storage, allow, flags}` — `vendor` et `storage` valent `null` dans la boutique du monde, `allow` vaut `false`, `flags` un objet vide. L'abonné met `allow` à `true` pour laisser passer l'achat (les comptes passent alors sous zéro) et peut écrire `flags["<id de son module>"]` (un objet simple) : le système le recopie sur la ligne de débit de l'achat, où le module retrouve sa dette. Toute autre valeur que `true` refuse, comme le livre ; `flags.sr5` n'est jamais écrit.
 
+L'abonné peut aussi écrire `warning`, un texte de 500 caractères au plus. Le système le montre alors à l'acheteur dans une fenêtre « Achat au-delà du solde », sur son propre poste, et attend sa confirmation : à la boutique du monde, juste avant de payer ; chez un vendeur du MJ, avant d'envoyer la demande (la caisse, qui tourne chez le MJ, ne le redemande pas). « Non » n'achète rien. Sans texte, rien n'est demandé. Le texte est affiché tel quel, jamais comme du HTML. Câblage Maison s'en sert pour avertir avant de contracter une dette. Mesuré en jeu à la boutique du monde (instance de test, MJ).
+
 ```js
 Hooks.on("sr5.purchaseFunds", data => {
   const creancier = creancierPour(data.vendor, data.buyer)
