@@ -96,4 +96,6 @@ Seul le **MJ actif** écrit le registre. Un autre MJ (ou un MJ assistant) ouvre 
 
 ## Pour un module _(depuis la djamz.13)_
 
-La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.factions.open()` l'ouvre, avec les mêmes droits que le bouton (le module `topologie-sr5` la lit en premier). Rien d'autre n'est offert : le registre s'écrit toujours par la fenêtre, par le MJ actif. Mesuré en jeu : `game.sr5.factions.open` est présent.
+La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.factions.open()` l'ouvre, avec les mêmes droits que le bouton (le module `topologie-sr5` la lit en premier). Mesuré en jeu : `game.sr5.factions.open` est présent.
+
+**Après la djamz.16**, le registre lui-même est offert en `game.sr5.factionRegistry` : `data` (toutes les factions et le journal), `faction(id)`, `factionOfActor(actorId)`, `factionOfContact(uuid)`, `score(factionId, actorId)`, `standing(actorId)`, `attitudeFor(actorId, cible)`, `canWrite`, et `update(mutation)`. Chaque lecture rend une **copie** : la modifier ne change rien au registre. `update` reste au **MJ actif** seul (refusé avec un avertissement pour tout autre utilisateur) et passe dans le même tour que la fenêtre, sur l'état le plus récent. Le module `topologie-sr5` s'en sert pour créer la faction d'une organisation de la pègre et la relier. Mesuré en jeu (instance de test, MJ).
