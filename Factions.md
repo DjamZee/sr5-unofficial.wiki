@@ -99,3 +99,29 @@ Seul le **MJ actif** écrit le registre. Un autre MJ (ou un MJ assistant) ouvre 
 La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.factions.open()` l'ouvre, avec les mêmes droits que le bouton (le module `topologie-sr5` la lit en premier). Mesuré en jeu : `game.sr5.factions.open` est présent.
 
 **Après la djamz.16**, le registre lui-même est offert en `game.sr5.factionRegistry` : `data` (toutes les factions et le journal), `faction(id)`, `factionOfActor(actorId)`, `factionOfContact(uuid)`, `score(factionId, actorId)`, `standing(actorId)`, `attitudeFor(actorId, cible)`, `canWrite`, et `update(mutation)`. Chaque lecture rend une **copie** : la modifier ne change rien au registre. `update` reste au **MJ actif** seul (refusé avec un avertissement pour tout autre utilisateur) et passe dans le même tour que la fenêtre, sur l'état le plus récent. Le module `topologie-sr5` s'en sert pour créer la faction d'une organisation de la pègre et la relier. Mesuré en jeu (instance de test, MJ).
+
+## Augur : les convictions suivent le registre
+
+Avec le module **Augur — VF (Shadowrun 5)** 0.2.0 _(après la djamz.16)_, les opinions d'Augur entre PNJ et
+organisations (−100 à +100) tiennent compte de ce registre. Dans le dossier d'une organisation d'Augur, **« Relier à une
+faction du système »** la rattache à une faction de cette fenêtre (ou la crée). Les organisations de Topologie, déjà
+reliées à leurs factions, passent par elles.
+
+Le registre reste **la source** : le module ne fait que lire, et ajoute à l'opinion d'Augur une part « Factions du
+système », visible dans son détail, en plus de ce que le MJ y a réglé.
+
+| Situation dans le registre | Effet sur l'opinion d'Augur |
+|---|---|
+| Deux factions ennemies | −40 entre elles |
+| PNJ (son acteur relié) membre d'une faction | +25 avec elle, −25 avec ses ennemies |
+| Réputation d'un personnage joueur (son acteur relié) | cran d'attitude _(Cutting Aces p. 160, −4 à +4)_ × 20 vu par la faction, × 10 vu par un de ses membres |
+
+Ces valeurs sont un choix de table, pas une règle du livre. Un mouvement **en attente** ne compte pas, comme pour le
+score.
+
+**Retournement de veste** (MJ, dans le dossier d'une organisation reliée) : un PNJ membre trahit sa faction, par
+**défection** (il passe dans une autre faction du registre) ou **double jeu** (il reste membre et la faction l'ignore).
+Le risque part de 10 % et suit ses traits (Fourbe, Mercenaire, Cupide, Inconstant, Ambitieux, Lâche le montent ; Loyal,
+Honnête, Juste, Zélé le baissent), jusqu'à 90 %. Le MJ tire ce risque ou applique directement ; **rien ne se fait sans
+sa confirmation**. Le traître perd 60 d'opinion envers la faction trahie (et elle envers lui s'il a fait défection), et
+le journal de la faction reçoit une ligne « Retournement de veste » sans effet sur les scores.
