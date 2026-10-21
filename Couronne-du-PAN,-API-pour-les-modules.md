@@ -228,23 +228,28 @@ Hooks.on("sr5.matrixActionResolved", ({ actor, key, netHits, marksPlaced, refres
 
 _(Depuis la djamz.13.)_ Avant de refuser un achat qui ferait tomber l'Essence de l'acheteur à 0 (`SR5Shop.essenceAllows`, boutique et vendeurs du MJ), la caisse appelle le crochet `sr5.essenceCostFor` **pour chaque ligne d'implant**, chez le client qui tient la caisse (le joueur, la joueuse ou le MJ). Il sert à une règle maison du monde, qui reste dans le module : le système compte toujours le coût du livre.
 
-Son unique argument : `{actor, item, cost, creation}`.
+Son unique argument : `{actor, item, cost, creation, context}`.
 
 | Champ | Ce qu'il porte |
 |---|---|
-| `actor` | l'acheteur |
-| `item` | une **copie** de la ligne : `{type, name, system, grade, quantity}` |
+| `actor` | l'acheteur, ou le personnage qui porte l'implant |
+| `item` | une **copie** de la ligne : `{type, name, system, grade, quantity}` ; sur la fiche, aussi `uuid`, `flags` et `_stats` de l'implant |
 | `cost` | le coût d'Essence de toute la ligne (quantité comprise), gamme, Adapsine et effets du corps appliqués ; **l'abonné le remplace** |
-| `creation` | `true` si l'acheteur est en création (réglage de la table ou drapeau `flags.sr5.creation`) |
+| `creation` | `true` si l'acheteur est en création (réglage de la table ou drapeau `flags.sr5.creation`) ; toujours `false` sur la fiche |
+| `context` | _(après la djamz.16)_ qui demande : `"shop"` (la caisse et le panier) ou `"sheet"` (la fiche) |
 
-Un `cost` qui n'est pas un nombre fini ≥ 0, ou un abonné en erreur, laisse le coût du livre. Le bioware offert du Prototype de transhumain et la faille d'Essence se décomptent ensuite, sur le coût retenu. Le crochet ne change que le contrôle de la caisse : le coût posé sur la fiche reste celui de l'implant (`system.essenceCost.base`, champ réservé au MJ, que le module écrit depuis le client du MJ actif).
+Un `cost` qui n'est pas un nombre fini ≥ 0, ou un abonné en erreur, laisse le coût du livre. Le bioware offert du Prototype de transhumain et la faille d'Essence se décomptent ensuite, sur le coût retenu.
+
+**Sur la fiche** _(après la djamz.16)_ : la fiche pose le même crochet pour chaque implant installé (pas pour un accessoire, qui ne coûte pas d'Essence), avec `context: "sheet"`, juste avant l'arrondi final. Une règle maison compte ainsi une seule fois et partout : la fiche, la caisse et le **pic d'Essence** que le MJ note (le plus haut coût qu'un implant ait pris, _Livre de base p. 53_). Le module n'a plus besoin d'écrire le coût de l'implant. Sans abonné, la fiche donne exactement les mêmes coûts qu'avant. Un abonné qui écrit lui-même le coût sur la fiche (`system.essenceCost.base`, champ réservé au MJ) doit ignorer le contexte `"sheet"`, sinon il diviserait deux fois.
 
 ```js
 // Règles Maison, règle 7 : Essence à moitié prix pour un personnage non Éveillé
 Hooks.on("sr5.essenceCostFor", data => {
-  if (data.creation && !estEveille(data.actor)) data.cost = data.cost / 2
+  if (data.actor?.type === "actorPc" && !estEveille(data.actor)) data.cost = data.cost / 2
 })
 ```
+
+Le pack **Câblage Maison** (volet « Essence des non-Éveillés ») est l'abonné de référence. Attention au pic : une règle cochée en cours de campagne ne rend pas l'Essence aux implants dont le MJ a déjà vu le coût plein, et décochée elle fait remonter les coûts, que le pic garde.
 
 Sur un personnage en création, le système ne note **aucun pic d'Essence** : l'implant prend son coût du moment, et le pic part de ce coût quand le MJ termine la création _(Livre de base p. 53, p. 454)_. Voir [Boutique et fourgue](Boutique-et-fourgue), « Un personnage en création ».
 
