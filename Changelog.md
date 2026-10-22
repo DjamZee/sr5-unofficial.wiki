@@ -8,6 +8,16 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
+## Après la 1.0
+
+_Ce qui est prêt et partira dans la prochaine version._
+
+### Ajouts
+
+- **Contrôle automatique sur GitHub** : chaque pull request et chaque poussée sur le dépôt public passe le contrôle complet du système (lint, tests, styles, compendiums, fichiers de langue, manifeste, versions). Le Mégapack Lite, construit hors du dépôt, n'y est pas vérifié.
+
+---
+
 ## 1.0 (13.1.0)
 
 _Première version publique, **Shadowrun 5 (unofficial) 1.0** (numéro technique 13.1.0), publiée le 22/10/2026 sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial) sous licence GPL-3.0. Aucune réinstallation : un monde de la djamz.17 s'ouvre tel quel, et une installation faite par l'adresse Dropbox de la djamz.17 reçoit la mise à jour comme d'habitude (voir [Installation et mise à jour](Installation-et-mise-a-jour)). Au programme : la Lite du Mégapack et le manuel anglais livrés avec le système, plus aucun texte des livres, polices et images libres._
