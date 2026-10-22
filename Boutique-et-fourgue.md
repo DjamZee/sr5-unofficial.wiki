@@ -14,7 +14,7 @@ Acheter et revendre du matériel, avec les règles du Livre de base (p. 420-421)
 
 La première ouverture de la séance lit les rayons (« Lecture des rayons… x / y ») : quelques secondes avec le Mégapack, puis la boutique répond tout de suite. Les prix affichés sont calculés par le système exactement comme à la caisse (indice, accessoires, quantité d'une boîte de munitions, véhicule…). **Relire les compendiums** (🔄) relit les rayons après une modification.
 
-La fenêtre suit le réglage **Style** de chaque joueur ou joueuse : fond gris neutre, accent **rouge** en SR5, **violet** en SR6. Elle se redimensionne.
+La fenêtre prend les couleurs du Concepteur. Elle se redimensionne.
 
 ### Trois colonnes
 
