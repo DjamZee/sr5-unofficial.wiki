@@ -10,7 +10,9 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la djamz.17
 
-_Rien de nouveau dans l'alpha pour l'instant._
+### Corrections
+
+- **Câblage Maison : un implant allégé par le Concepteur reprend son coût du livre hors de la règle 7.** _(À partir de la djamz.18, avec la version suivante de Câblage Maison.)_ Quand le Concepteur de personnage a divisé l'Essence d'un implant à la création (règle 7 des Règles Maison), cet implant restait à moitié prix si le MJ décochait ensuite le volet « Essence des non-Éveillés », ou si le personnage s'éveillait. Il reprend désormais son coût du livre dans ces deux cas, comme les autres implants _(Règles Maison p. 4)_. Rappel : le système garde le plus haut coût qu'un implant ait pris _(Livre de base p. 53)_, recocher le volet ne rend donc pas l'Essence déjà comptée pleine.
 
 ---
 
