@@ -289,6 +289,34 @@ Hooks.on("sr5.purchaseFunds", data => {
 })
 ```
 
+## Armure de situation au test de résistance
+
+_(À partir de la djamz.18.)_ **`sr5.situationalArmor`** (score), appelé au test de résistance aux dommages d'un personnage ou d'un grunt (dommages physiques, élémentaires ou non), chez le client qui lance le test, **avant** le plafond de la PA (la PA ne retire jamais plus que l'Armure, _Livre de base p. 171_) et **avant** la comparaison VD / Armure modifiée par la PA qui fait passer les dommages en étourdissants (_Livre de base p. 170_). Il laisse un module ajouter de l'Armure contre **cette attaque seulement**. Même patron que les crochets ci-dessus : chaque abonné est appelé à son tour, un abonné en erreur (inscrit dans la console) est ignoré et les autres gardés ; sans abonné, le livre.
+
+Son unique argument : `{actor, attack, card, armor, bonuses}`.
+
+| Champ | Ce qu'il porte |
+|---|---|
+| `actor` | le personnage qui résiste |
+| `attack` | ce que la carte dit de l'attaque : `testType` (le type de la carte encaissée : `"defense"` après un test de défense, `"attack"` ou `"spell"` sans défense), `category` (`"rangedWeapon"`, `"meleeWeapon"`, `"grenade"`…), `weaponType` (`"heavyPistol"`, `"assaultRifle"`, `"bow"`…), `ammoType`, `firingMode`, `isGrenade`, `element` (`"fire"`, `"electricity"`… ou `""`), `magical`, `damageType`, `damageValue` (VD modifiée), `armorPenetration` |
+| `card` | une **copie** de toute la carte, pour ce que `attack` ne dit pas |
+| `armor` | l'Armure du personnage avant le crochet (armure élémentaire comprise contre un élément) |
+| `bonuses` | un tableau vide ; l'abonné y pousse des lignes `{label, source, value}` |
+
+`label` est obligatoire (200 caractères au plus), `source` facultatif, `value` un entier de 1 à 20 ; une ligne hors de ces bornes est écartée, dix lignes au plus. Le système ajoute leur total à l'Armure : des dés au test (une ligne « Armure de situation » par bonus dans la fenêtre de jet), le plafond de la PA, la conversion en étourdissants, et aussi la comparaison des dommages fractionnés. Le crochet n'est pas appelé quand la règle « Armure en malus de l'attaque » de _Run & Gun_ (réglage de monde) a déjà mis l'Armure dans le test d'attaque, ni contre une toxine, un drone ou un esprit.
+
+```js
+// Technologie prototype : le Générateur de champ cinétique, contre les armes à feu seulement
+Hooks.on("sr5.situationalArmor", ({ actor, attack, bonuses }) => {
+  if (attack.category !== "rangedWeapon" || attack.magical || attack.element) return
+  if (!estUneArmeAFeu(attack.weaponType)) return
+  const champ = champCinetiqueActif(actor)
+  if (champ) bonuses.push({ source: "Générateur de champ cinétique", label: "Champ cinétique", value: champ.armure })
+})
+```
+
+Mesuré en jeu (instance de test, MJ et joueuse) : pistolet lourd (VD 8, PA −1) contre une cible d'Armure 12 et de Constitution 3 ; VD 11 après la défense. Sans abonné, 14 dés et dommages physiques (11 n'est pas inférieur à 11). Avec un abonné d'essai à +4 contre les armes à distance, 18 dés, l'avis « Armure (15) supérieure à la VD modifiée (11) », et la carte propose 6 dommages étourdissants.
+
 ## Types de sprite et attribut de Technodrain
 
 _(Depuis la djamz.14.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
