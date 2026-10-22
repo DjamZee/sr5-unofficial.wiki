@@ -14,6 +14,7 @@ _Ce qui est prêt et partira dans la prochaine version._
 
 ### Ajouts
 
+- **API pour les modules : marks sur un serveur et courtier en informations.** `game.sr5.matrix.marksOn(persona, serveur)` et `game.sr5.matrix.markedHosts(persona)` lisent les marks d'un persona sur un serveur, sans attente ; `game.sr5.infoBroker.open({vendor, buyer, tab})` ouvre la fenêtre du courtier en informations. NETWORKS (Landing Page et Metroplexes) n'aura plus à charger ces fichiers du système par leur chemin. Voir [API pour les modules](Couronne-du-PAN,-API-pour-les-modules#marks-sur-un-serveur-et-courtier-en-informations). Mesuré en jeu par le MJ et par une joueuse.
 - **Contrôle automatique sur GitHub** : chaque pull request et chaque poussée sur le dépôt public passe le contrôle complet du système (lint, tests, styles, compendiums, fichiers de langue, manifeste, versions). Le Mégapack Lite, construit hors du dépôt, n'y est pas vérifié.
 
 ### Corrections

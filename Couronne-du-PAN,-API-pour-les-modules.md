@@ -355,6 +355,24 @@ await game.sr5.commcode.call({ deviceUuid: appareil.uuid, to: code, text: "J'ai 
 
 Mesuré en jeu (instance de test, MJ et joueuse) : un contact créé avec le drapeau du module reçoit son commcode ; un contact dont seul le drapeau portait le commcode le reçoit au rechargement du MJ ; la joueuse appelle par l'API, le contact entre dans son annuaire, le MJ voit « Johnson (contact de …) » dans sa messagerie et dans `unanswered()`, décroche, répond une réplique, la joueuse répond et raccroche ; un second appel, que la joueuse tente de décrocher elle-même (refusé), est refusé par le MJ ; une faveur d'indice 2 demandée par l'API est obtenue (−2 faveurs).
 
+## Marks sur un serveur et courtier en informations
+
+_(Après la 1.0.)_ Deux lectures et une fenêtre pour un module qui montre les accès matriciels d'une équipe ou vend des informations (premier client : NETWORKS de Landing Page et Metroplexes). Comme plus haut, un module les appelle **au lieu d'importer les fichiers du système par leur chemin**. Elles existent dès l'`init`.
+
+| Fonction | Ce qu'elle fait |
+|---|---|
+| `game.sr5.matrix.marksOn(persona, serveur)` | les marks du persona sur le serveur, de 0 à 3 _(Livre de base p. 237, 240)_ : celles que porte l'appareil du serveur au nom du persona (au nom de son jeton pour un jeton non lié), sinon celles que garde la fiche du persona. Persona et serveur : un acteur, un jeton ou un uuid. **Réponse immédiate, sans `await`** : on peut l'appeler en dessinant une fenêtre. Rend 0 pour ce qui n'est pas un serveur ou ne se trouve pas |
+| `game.sr5.matrix.markedHosts(persona)` | les serveurs où le persona a au moins une mark, `[{host, uuid, name, marks}]`, le plus de marks d'abord ; les serveurs du monde et ceux des jetons non liés de toutes les scènes. Réponse immédiate aussi |
+| `await game.sr5.infoBroker.open({vendor, buyer, tab})` | la fenêtre du courtier en informations _(Cutting Aces p. 148-149)_ chez un vendeur, pour un acheteur ; acteurs, jetons ou uuid. Chez un joueur ou une joueuse, un acheteur qui ne lui appartient pas est ignoré : la fenêtre prend son premier personnage. `tab` : `"buy"`, `"sell"` ou `"requests"` (`game.sr5.infoBroker.tabs`) ; un autre onglet est ignoré. Chaque demande passe ensuite par le MJ connecté, comme depuis la boutique |
+
+```js
+// La colonne Marks d'un accès, puis le bouton « Informations à vendre »
+const n = game.sr5.matrix.marksOn(pj, serveur)
+await game.sr5.infoBroker.open({ vendor: courtier, buyer: pj })
+```
+
+Mesuré en jeu (instance de test, MJ et joueuse) : un decker de la joueuse sans mark lit 0 sur un serveur, 2 après deux marks posées par `placeMarks`, par l'acteur comme par l'uuid, et le serveur apparaît dans `markedHosts` ; un acteur qui n'est pas un serveur rend 0. Le MJ ouvre la fenêtre du courtier chez un vendeur, sur l'onglet de vente ; la joueuse l'ouvre pour son decker, et pour un personnage qui ne lui appartient pas la fenêtre prend le sien.
+
 ## Types de sprite et attribut de Technodrain
 
 _(Depuis la djamz.14.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
