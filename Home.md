@@ -2,13 +2,13 @@
 
 > 🇬🇧 **English speakers:** start at the [English entry page](EN-Home) (installation, getting started, FAQ, bug reports, credits).
 
-Bienvenue sur le wiki du système **sr5**, l'implémentation de _Shadowrun 5e édition_ pour Foundry Virtual Tabletop.
+Bienvenue sur le wiki de **Shadowrun 5 (unofficial)**, l'implémentation non officielle de _Shadowrun 5e édition_ pour Foundry Virtual Tabletop, dérivée du système `sr5` de shadowfoundry.
 
 Ce wiki est la documentation de référence du système : il explique comment installer le système, remplir une fiche, lancer les dés, mener un combat, gérer la Matrice, et personnaliser le tout.
 
-> **Version documentée : 13.0.0-djamz.17**, publiée le 22/10/2026, compatible Foundry VTT v13, et ce qui l'a suivie dans l'alpha (section « Après la djamz.17 » du Changelog).
-> Manifeste à coller dans Foundry (adresse fixe depuis la djamz.17) : `https://www.dropbox.com/scl/fi/us0jzx5owvqqf7y7br8vi/system.json?rlkey=oqspo998u4yvhpy6lr7g1zoas&dl=1` (voir [Installation et mise à jour](Installation-et-mise-a-jour)). ⚠️ Installé par un ancien lien GitHub ? Réinstallez une fois par cette adresse : l'ancien lien va cesser de fonctionner.
-> Manuel utilisateur : [PDF sur Dropbox](https://www.dropbox.com/scl/fi/xnwcn5p2z3fi9fxcotgw8/Manuel-SR5.pdf?rlkey=1vcxquh5g4z8cr9pukdc5asmq&dl=0). Dans Foundry : bouton **Manuel** en haut de l'onglet Journaux, pour le MJ comme pour le joueur ou la joueuse.
+> **Version documentée : 1.0 (13.1.0)**, publiée le 22/10/2026 sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial), compatible Foundry VTT v13.
+> Manifeste à coller dans Foundry (adresse fixe, toujours la dernière version) : `https://github.com/DjamZee/sr5-unofficial/releases/latest/download/system.json` (voir [Installation et mise à jour](Installation-et-mise-a-jour)). Installé par l'adresse Dropbox de la djamz.17 ? Rien à faire, la mise à jour arrive d'elle-même. Installé par un ancien lien GitHub (djamz.16 ou avant) ? Réinstallez une fois par cette adresse.
+> Manuel utilisateur : [PDF de la dernière version](https://github.com/DjamZee/sr5-unofficial/releases/latest/download/Manuel-SR5.pdf) (en anglais : [Manual-SR5.pdf](https://github.com/DjamZee/sr5-unofficial/releases/latest/download/Manual-SR5.pdf)). Dans Foundry : bouton **Manuel** en haut de l'onglet Journaux, pour le MJ comme pour le joueur ou la joueuse.
 > Les nouveautés de chaque version sont listées dans le **[Changelog](Changelog)**.
 
 > ℹ️ **Wiki en cours de rédaction.** Les pages de règles détaillées (combat, magie, Matrice, rigging, catalogue des objets) ne sont pas encore écrites. Le sommaire ne renvoie qu'aux pages qui existent ; la liste des pages prévues est dans la [Feuille de route](Feuille-de-route).
@@ -91,8 +91,10 @@ Ce wiki est la documentation de référence du système : il explique comment in
 
 ## Liens utiles
 
-- [Dépôt du système](https://github.com/shadowfoundry/sr5)
-- [Signaler un bug ou proposer une idée](https://github.com/shadowfoundry/sr5/issues)
-- [Licence](https://github.com/shadowfoundry/sr5/blob/feat/v13/LICENCE.md)
+- [Dépôt du système](https://github.com/DjamZee/sr5-unofficial)
+- [Publications (manifeste, archive, manuels PDF)](https://github.com/DjamZee/sr5-unofficial/releases)
+- [Signaler un bug ou proposer une idée](https://github.com/DjamZee/sr5-unofficial/issues/new/choose)
+- [Licence (GPL-3.0)](https://github.com/DjamZee/sr5-unofficial/blob/main/LICENSE)
+- [Système d'origine (shadowfoundry)](https://github.com/shadowfoundry/sr5)
 
 Shadowrun est une marque déposée de The Topps Company, Inc. Ce système est un projet communautaire non officiel, sans contenu sous droit d'auteur.

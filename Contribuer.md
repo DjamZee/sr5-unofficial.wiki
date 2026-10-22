@@ -6,7 +6,7 @@ Le système est un projet communautaire. Toute aide est bienvenue — et signale
 
 ## Signaler un bug
 
-Sur le [suivi des issues](https://github.com/shadowfoundry/sr5/issues).
+Sur les [tickets du dépôt public](https://github.com/DjamZee/sr5-unofficial/issues/new/choose) : choisissez le modèle **Rapport de bug** (ou **Correction de données** pour une valeur fausse dans un compendium). Les tickets vides sont désactivés ; chaque modèle existe en français et en anglais. Cherchez d'abord parmi les [tickets existants](https://github.com/DjamZee/sr5-unofficial/issues?q=is%3Aissue).
 
 Un bon rapport contient :
 
@@ -19,7 +19,7 @@ Un bug reproductible est un bug à moitié corrigé.
 
 ## Proposer une idée
 
-Même endroit. Dites la **règle** que vous voudriez voir gérée, avec son **ouvrage et sa page** : c'est ce qui permet de trancher entre une automatisation et une règle maison.
+Même endroit, modèle **Demande de fonctionnalité**. Dites la **règle** que vous voudriez voir gérée, avec son **ouvrage et sa page** : c'est ce qui permet de trancher entre une automatisation et une règle maison.
 
 ## Traduire
 
@@ -29,7 +29,7 @@ Voir [Traductions](Traductions).
 
 ## Contribuer au code
 
-Le dépôt est sur [GitHub](https://github.com/shadowfoundry/sr5).
+Le dépôt est sur [GitHub](https://github.com/DjamZee/sr5-unofficial) (le système d'origine reste sur [shadowfoundry/sr5](https://github.com/shadowfoundry/sr5)).
 
 Dans les grandes lignes : forkez, travaillez sur une branche dédiée, ouvrez une pull request qui explique **quelle règle** est implémentée et **d'où elle vient**. Une PR qui cite son livre et sa page se relit dix fois plus vite.
 
@@ -46,7 +46,7 @@ Quelques repères utiles avant de se lancer :
 Ce wiki est un dépôt Git à part entière. On peut le cloner, l'écrire dans un éditeur confortable, et pousser :
 
 ```bash
-git clone https://github.com/shadowfoundry/sr5.wiki.git
+git clone https://github.com/DjamZee/sr5-unofficial.wiki.git
 ```
 
 Conventions en vigueur :

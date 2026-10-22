@@ -4,19 +4,19 @@
 
 ### Le système n'apparaît pas dans la liste d'installation
 
-La liste de Foundry ne propose que le système officiel. L'alpha du fork s'installe par son manifeste, à une adresse fixe depuis la djamz.17 :
+La liste de Foundry ne propose que le système officiel. Shadowrun 5 (unofficial) s'installe par son manifeste, à une adresse fixe qui mène toujours à la dernière version :
 
 ```
-https://www.dropbox.com/scl/fi/us0jzx5owvqqf7y7br8vi/system.json?rlkey=oqspo998u4yvhpy6lr7g1zoas&dl=1
+https://github.com/DjamZee/sr5-unofficial/releases/latest/download/system.json
 ```
 
-Les anciens liens GitHub du fork (`…/releases/download/13.0.0-djamz.N/system.json`) vont cesser de fonctionner ; le lien `releases/latest/download/…` de shadowfoundry mène à la version 12.0.5, faite pour Foundry v12. Voir [Installation et mise à jour](Installation-et-mise-a-jour#quelle-version-installer-).
+Les anciens liens GitHub du fork (`…/releases/download/13.0.0-djamz.N/system.json`) ne répondent plus ; le lien `releases/latest/download/…` de shadowfoundry mène à la version 12.0.5, faite pour Foundry v12. Voir [Installation et mise à jour](Installation-et-mise-a-jour#quelle-version-installer-).
 
 ---
 
 ### Foundry ne me propose pas la nouvelle version
 
-Depuis la djamz.17, Foundry propose la mise à jour du fork, à condition que le système ait été installé par l'adresse Dropbox ci-dessus. Installé par un ancien lien GitHub (djamz.16 ou avant), il ne verra jamais de mise à jour : sauvegardez le monde, désinstallez le système, puis réinstallez-le une fois par l'adresse Dropbox. Voir [Mettre à jour](Installation-et-mise-a-jour#mettre-à-jour).
+Foundry propose la mise à jour à condition que le système ait été installé par l'adresse ci-dessus, ou par l'adresse Dropbox de la djamz.17 (qui sert désormais la 1.0, puis suit l'adresse GitHub d'elle-même). Installé par un ancien lien GitHub (djamz.16 ou avant), il ne verra jamais de mise à jour : sauvegardez le monde, désinstallez le système, puis réinstallez-le une fois par l'adresse ci-dessus. Voir [Mettre à jour](Installation-et-mise-a-jour#mettre-à-jour).
 
 ---
 
@@ -123,6 +123,6 @@ Une **migration** est peut-être en cours ou a été interrompue. Rechargez la p
 1. Réglages → **Activer le journal de développement**, filtre **Débogage**.
 2. Reproduisez le problème.
 3. Ouvrez la console (F12) et copiez ce qui s'y trouve.
-4. Ouvrez une [issue](https://github.com/shadowfoundry/sr5/issues) avec : version de Foundry, version du système, modules activés, ce que vous faisiez, et le contenu de la console.
+4. Ouvrez un [ticket](https://github.com/DjamZee/sr5-unofficial/issues/new/choose) (modèle « Rapport de bug ») avec : version de Foundry, version du système, modules activés, ce que vous faisiez, et le contenu de la console.
 
 Voir [Contribuer](Contribuer).
