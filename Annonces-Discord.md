@@ -1,37 +1,29 @@
 # Annonces Discord
 
-_Depuis la djamz.14._
+_Depuis la djamz.14 ; le système change de méthode avec la djamz.17._
 
-Chaque release **publiée** du fork `DjamZee/sr5` est annoncée sur le serveur Discord, en français, par un message
-« shadowtalk » posté par l'Action GitHub **Annonce Discord** (`.github/workflows/annonce-discord.yml`).
+## Le système
 
-## Ce que contient l'annonce
+**Depuis la djamz.17, le système s'annonce à la main** : un message posté sur le serveur Discord, en français, à
+chaque version publiée. Il ne passe plus par un dépôt public : il se distribue par **Dropbox**, avec un manifeste à
+**adresse fixe** qui sert toujours la dernière version (voir [Installation et mise à jour](Installation-et-mise-a-jour)).
+Le message donne ce qu'il faut pour installer depuis Foundry, sans lien GitHub :
 
-- un encadré magenta signé **Shadow Talker DjamZ** (avatar : l'icône du commlink de la couronne du PAN) ;
-- le **nom de la release** en titre, avec le lien vers sa page GitHub ;
-- une **accroche** de shadowtalk, tirée au hasard parmi quelques phrases ;
-- les **notes de la release**, mises en forme pour Discord (titres en gras, tableaux en listes, paragraphes
-  recollés). Discord limite la taille d'un encadré : au-delà, le texte est coupé à une fin de ligne et finit par
-  « … suite sur GitHub » ;
-- les liens utiles : **Manifeste** (l'adresse `system.json` à coller dans Foundry), **Téléchargement** (le zip),
-  **Wiki**, et les **PDF** joints à la release (rapport des correctifs, manuel) ;
-- pour une alpha (release marquée « pre-release ») : la mention **à tester avant une vraie partie**, pour que le
-  joueur ou la joueuse sauvegarde son monde avant d'installer.
+- le **nom de la version** et ses principales nouveautés ;
+- l'adresse du **manifeste** Dropbox, à coller dans Foundry (rien à faire si le système est déjà installé par cette
+  adresse : Foundry propose lui-même la mise à jour) ;
+- le lien du **wiki** et, quand il y en a, des **PDF** (rapport des correctifs, manuel) de la bibliothèque Dropbox ;
+- pour une alpha : la mention **à tester avant une vraie partie**, pour que le joueur ou la joueuse sauvegarde son
+  monde avant d'installer.
 
-## Réglages
-
-- L'adresse du webhook Discord est rangée dans le **secret de dépôt `DISCORD_WEBHOOK`** (Settings → Secrets and
-  variables → Actions). Elle n'apparaît nulle part ailleurs, ni dans le code ni dans les journaux de l'Action.
-- L'Action ne tourne que sur `DjamZee/sr5` : elle reste inerte sur le dépôt officiel et sur tout autre fork.
-- GitHub lit l'Action dans le **commit de la release** : elle doit donc être présente dans la version publiée.
-- Un lancement manuel (onglet Actions → Annonce Discord → Run workflow) annonce une release déjà publiée à partir
-  de son tag ; l'option **À blanc**, cochée par défaut, montre le message sans l'envoyer.
+Jusqu'à la djamz.16, l'annonce partait d'elle-même, par une Action GitHub de l'ancien dépôt public, à chaque release
+publiée ; ce dépôt est fermé ou va l'être.
 
 ## Les modules
 
-Chaque module de DjamZ annonce ses releases **dans son propre salon**. Leurs dépôts sont presque tous privés :
+Chaque module annonce ses releases **dans son propre salon**. Leurs dépôts sont tous privés :
 l'annonce ne donne **aucun lien GitHub**, seulement ce qu'il faut pour installer depuis Foundry. Technomancers+
-a deux salons : l'édition Lite (dépôt public) et l'édition complète (dépôt privé, salon réservé par un rôle Discord).
+a deux salons : l'édition Lite et l'édition complète (salon réservé par un rôle Discord).
 
 | Dépôt (DjamZee/…) | Module | Salon Discord |
 |---|---|---|
@@ -47,6 +39,10 @@ a deux salons : l'édition Lite (dépôt public) et l'édition complète (dépô
 | `vertige-sr5` | Vertige | #vertige |
 | `technomancers-plus-sr5-lite` | Technomancers+ Lite | #technomancer-plus-lite |
 | `technomancers-plus-sr5` | Technomancers+ (édition complète) | #technomancer-plus |
+| `cablage-maison-sr5` | Câblage Maison | salon réservé par un rôle |
+| `augur-vf-sr5` | Augur — VF | salon réservé par un rôle |
+| `casino-sr5` | Casino SR5 | salon réservé par un rôle |
+| `technologie-prototype-sr5` | Technologie prototype | salon réservé par un rôle |
 
 L'annonce d'un module contient :
 
