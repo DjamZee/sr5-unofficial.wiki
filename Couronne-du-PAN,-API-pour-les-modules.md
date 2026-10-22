@@ -291,7 +291,7 @@ Hooks.on("sr5.purchaseFunds", data => {
 
 ## Armure de situation au test de résistance
 
-_(À partir de la djamz.18.)_ **`sr5.situationalArmor`** (score), appelé au test de résistance aux dommages d'un personnage ou d'un grunt (dommages physiques, élémentaires ou non), chez le client qui lance le test, **avant** le plafond de la PA (la PA ne retire jamais plus que l'Armure, _Livre de base p. 171_) et **avant** la comparaison VD / Armure modifiée par la PA qui fait passer les dommages en étourdissants (_Livre de base p. 170_). Il laisse un module ajouter de l'Armure contre **cette attaque seulement**. Même patron que les crochets ci-dessus : chaque abonné est appelé à son tour, un abonné en erreur (inscrit dans la console) est ignoré et les autres gardés ; sans abonné, le livre.
+_(À partir de la 1.0.)_ **`sr5.situationalArmor`** (score), appelé au test de résistance aux dommages d'un personnage ou d'un grunt (dommages physiques, élémentaires ou non), chez le client qui lance le test, **avant** le plafond de la PA (la PA ne retire jamais plus que l'Armure, _Livre de base p. 171_) et **avant** la comparaison VD / Armure modifiée par la PA qui fait passer les dommages en étourdissants (_Livre de base p. 170_). Il laisse un module ajouter de l'Armure contre **cette attaque seulement**. Même patron que les crochets ci-dessus : chaque abonné est appelé à son tour, un abonné en erreur (inscrit dans la console) est ignoré et les autres gardés ; sans abonné, le livre.
 
 Son unique argument : `{actor, attack, card, armor, bonuses}`.
 
@@ -319,7 +319,7 @@ Mesuré en jeu (instance de test, MJ et joueuse) : pistolet lourd (VD 8, PA −1
 
 ## Messagerie commcode, contacts et attitudes de faction
 
-_(À partir de la djamz.18.)_ Trois objets pour un module qui passe des appels ou s'appuie sur les contacts (premier client : CONTACTS de Landing Page et Metroplexes). Un module les appelle **au lieu d'importer les fichiers du système par leur chemin**, qui peuvent changer d'une version à l'autre. Ils existent dès l'`init`.
+_(À partir de la 1.0.)_ Trois objets pour un module qui passe des appels ou s'appuie sur les contacts (premier client : CONTACTS de Landing Page et Metroplexes). Un module les appelle **au lieu d'importer les fichiers du système par leur chemin**, qui peuvent changer d'une version à l'autre. Ils existent dès l'`init`.
 
 **`game.sr5.commcode`**. Chaque demande passe par le MJ connecté, comme depuis la fenêtre de messagerie : un refus (appareil hors ligne, brouillé, pas le propriétaire…) s'affiche en notification chez qui a demandé.
 

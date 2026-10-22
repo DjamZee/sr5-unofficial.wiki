@@ -12,26 +12,26 @@ Le système n'est **pas** compatible Foundry v12 ou antérieur : installez-le su
 
 ## Quelle version installer ?
 
-Ce wiki décrit **l'alpha du fork**. Elle porte le même identifiant (`sr5`) que le système officiel de [shadowfoundry](https://github.com/shadowfoundry/sr5/releases) : installer l'un **remplace** l'autre sur votre Foundry.
+Ce wiki décrit **Shadowrun 5 (unofficial)**, le système de DjamZ dérivé de celui de shadowfoundry. Il porte le même identifiant (`sr5`) que le système officiel de [shadowfoundry](https://github.com/shadowfoundry/sr5/releases) : installer l'un **remplace** l'autre sur votre Foundry.
 
 | Vous voulez | Lien du manifeste |
 |---|---|
-| **L'alpha du fork** (ce que décrit ce wiki) | `https://www.dropbox.com/scl/fi/us0jzx5owvqqf7y7br8vi/system.json?rlkey=oqspo998u4yvhpy6lr7g1zoas&dl=1` — adresse fixe, toujours la dernière version |
+| **Shadowrun 5 (unofficial)** (ce que décrit ce wiki) | `https://github.com/DjamZee/sr5-unofficial/releases/latest/download/system.json` — adresse fixe, toujours la dernière version |
 | L'alpha officielle de shadowfoundry pour Foundry v13 | `https://github.com/shadowfoundry/sr5/releases/download/pre-release-alpha/system.json` |
 
-> ⚠️ **Depuis la djamz.17, le fork s'installe par Dropbox**, comme les modules. Si vous avez installé une djamz précédente par un lien GitHub (`https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.N/system.json`), **réinstallez une seule fois** par l'adresse ci-dessus : écran d'accueil → **Systèmes** → **sr5** → **Désinstaller**, puis **Installer un système** avec la nouvelle adresse. La désinstallation ne touche pas vos mondes, et un monde de la djamz.16 s'ouvre tel quel. L'ancien lien GitHub va cesser de fonctionner.
+> **Installé par l'adresse Dropbox de la djamz.17 ?** Rien à faire : cette adresse sert désormais la 1.0, Foundry propose la mise à jour dans l'onglet **Systèmes**, puis suit d'elle-même l'adresse ci-dessus. **Installé par un lien GitHub d'une djamz.16 ou plus ancienne ?** Ce lien ne répond plus : réinstallez une seule fois par l'adresse ci-dessus (écran d'accueil → **Systèmes** → **sr5** → **Désinstaller**, puis **Installer un système**). La désinstallation ne touche pas vos mondes.
 >
 > Le lien officiel `https://github.com/shadowfoundry/sr5/releases/latest/download/system.json` mène à la version stable **12.0.5**, faite pour **Foundry v12** : elle ne convient pas à Foundry v13.
 
 ### Où trouver le numéro de version
 
-- Dans le [Changelog](Changelog) : chaque section `13.0.0-djamz.N` correspond à une publication ; la plus récente est en haut. Chaque publication est aussi annoncée sur le Discord.
+- Dans le [Changelog](Changelog) : chaque section (`1.0 (13.1.0)`, puis les anciennes `13.0.0-djamz.N`) correspond à une publication ; la plus récente est en haut. Chaque publication est aussi annoncée sur le Discord.
 - Pour savoir quelle version est **installée** : onglet **Systèmes** de l'écran d'accueil, le numéro s'affiche à côté de « Shadowrun 5 ».
 
-Le manifeste, lui, ne change plus d'une version à l'autre (depuis la djamz.17) :
+Le manifeste, lui, ne change plus d'une version à l'autre :
 
 ```
-https://www.dropbox.com/scl/fi/us0jzx5owvqqf7y7br8vi/system.json?rlkey=oqspo998u4yvhpy6lr7g1zoas&dl=1
+https://github.com/DjamZee/sr5-unofficial/releases/latest/download/system.json
 ```
 
 ## Installer le système
@@ -48,22 +48,22 @@ Le système fournit les **règles**, pas le **contenu** : armes, sorts, augmenta
 
 Sans ce module, le système fonctionne, mais certaines créations automatiques (attaques naturelles d'un esprit, pouvoirs d'un sprite) ne trouveront rien à poser sur la fiche. Voir [Réglages du système](Reglages-du-systeme#compendiums-de-référence-monde) pour indiquer au système où chercher.
 
-### Les modules (djamz.17)
+### Les modules (1.0)
 
-Chaque module s'installe par son manifeste (**Modules complémentaires** → **Installer un module** → **URL du Manifeste**) ; ensuite, Foundry propose lui-même ses mises à jour. Installez le Mégapack (complet ou Lite) **avant** le Concepteur.
+Chaque module s'installe par son manifeste (**Modules complémentaires** → **Installer un module** → **URL du Manifeste**) ; ensuite, Foundry propose lui-même ses mises à jour. La Lite du Mégapack est livrée avec le système ; le Mégapack complet, s'il est installé, prend sa place. Installez-le **avant** le Concepteur.
 
 | Module | Version | Manifeste |
 |---|---|---|
-| **Câblage Maison** (Règles Maison en pack, volets décochés par défaut ; exige la djamz.17) | 0.1.0 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
+| **Câblage Maison** (Règles Maison en pack, volets décochés par défaut ; exige la 1.0) | 0.2.0 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
 | **Augur — VF (Shadowrun 5)** (demande les modules Augur, payants, chez leur auteur) | 0.2.0 | `https://www.dropbox.com/scl/fi/nyl6tfup3fxrxb4wekvhk/module.json?rlkey=z4tfzqo6pjezls3h81q99l9og&dl=1` |
 | **Casino SR5** (demande Gambit's Games, payant, chez son auteur ; exige la djamz.17) | 0.3.0 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
-| Mégapack SR5 | 2.0.22 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
-| Mégapack Lite | 2.0.22 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |
-| Concepteur de personnage | 0.10.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
+| Mégapack SR5 | 2.0.23 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
+| Mégapack Lite (inutile depuis la 1.0 : la Lite est dans le système) | 2.0.23 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |
+| Concepteur de personnage (exige la 1.0) | 0.11.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
 | Matrice | 1.2.2 | `https://www.dropbox.com/scl/fi/uc3l05c8jz6d6oc08kja3/module.json?rlkey=un4g0l8la2id63z22io7kgbx8&dl=1` |
 | Topologie | 0.5.0 | `https://www.dropbox.com/scl/fi/zv5igln0aiwrdhsjvjdrf/module.json?rlkey=rbwvual0iqaggpnh99ud9u42j&dl=1` |
-| Landing Page et Metroplexes | 1.2.0 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |
-| Technologie prototype | 0.3.0 | `https://www.dropbox.com/scl/fi/57gsph29rnskhy8cv6i4i/module.json?rlkey=vishxav2jboqcidwwppb3vhal&dl=1` |
+| Landing Page et Metroplexes (exige la 1.0) | 1.3.0 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |
+| Technologie prototype (exige la 1.0) | 0.3.1 | `https://www.dropbox.com/scl/fi/57gsph29rnskhy8cv6i4i/module.json?rlkey=vishxav2jboqcidwwppb3vhal&dl=1` |
 | Technomancers+ | 0.2.1 | `https://www.dropbox.com/scl/fi/3gxxgo6pecmrcx8too1ap/module.json?rlkey=la6a2upuzkfurroftg25ks5v6&st=lk27l8zl&dl=1` |
 | Technomancers+ Lite | 0.2.1 | `https://www.dropbox.com/scl/fi/fq8m8vo9lrlv7slwepfcp/module.json?rlkey=2ib6ha9a1yjbpy3a7rwja0elv&st=0g4o9zt4&dl=1` |
 
@@ -71,13 +71,13 @@ Chaque module s'installe par son manifeste (**Modules complémentaires** → **I
 
 > ⚠️ **Avant toute mise à jour, sauvegardez votre monde.** Le dossier à copier est `Data/worlds/<nom-du-monde>` dans votre dossier de données Foundry.
 
-**Depuis la djamz.17, Foundry propose lui-même la mise à jour**, comme pour un module : le système installé par l'adresse Dropbox (voir [Quelle version installer ?](#quelle-version-installer-)) apparaît avec un bouton de mise à jour dans l'onglet **Systèmes** dès qu'une nouvelle version est publiée.
+**Foundry propose lui-même la mise à jour**, comme pour un module : le système installé par l'adresse GitHub (ou par l'adresse Dropbox de la djamz.17) (voir [Quelle version installer ?](#quelle-version-installer-)) apparaît avec un bouton de mise à jour dans l'onglet **Systèmes** dès qu'une nouvelle version est publiée.
 
 **Installé par un ancien lien GitHub (djamz.16 ou avant) ?** Ce manifeste renvoie à sa propre version, Foundry n'y verra jamais de mise à jour, et le lien va cesser de fonctionner. Réinstallez **une dernière fois** :
 
 1. Sauvegardez le monde (voir ci-dessus).
 2. Écran d'accueil → **Systèmes** → **sr5** → **Désinstaller** (vos mondes ne sont pas touchés).
-3. **Installer un système** → collez l'adresse Dropbox dans **URL du Manifeste**.
+3. **Installer un système** → collez l'adresse GitHub ci-dessus dans **URL du Manifeste**.
 4. Ouvrez le monde : il s'ouvre tel quel.
 
 L'alpha officielle de shadowfoundry suit un canal (`pre-release-alpha`) : installée par ce lien, Foundry peut signaler ses nouvelles versions dans **Systèmes**.
@@ -94,7 +94,7 @@ Foundry ne permet pas de rétrograder un système depuis l'interface. Pour reven
 
 - **Par l'archive** :
   1. Fermez le monde.
-  2. Récupérez l'archive de la version voulue (`sr5_13.0.0-djamz.N.zip`). L'adresse Dropbox ne sert que la dernière version du fork : gardez donc une copie de l'archive de la version qui vous convient avant de mettre à jour. Les versions de shadowfoundry sont sur [ses publications](https://github.com/shadowfoundry/sr5/releases).
+  2. Récupérez l'archive de la version voulue (`sr5_13.0.0-djamz.N.zip`). Chaque version a son archive dans les [publications](https://github.com/DjamZee/sr5-unofficial/releases) (`sr5.zip`) ; celles de la djamz.17 et d'avant ne sont plus servies. Les versions de shadowfoundry sont sur [ses publications](https://github.com/shadowfoundry/sr5/releases).
   3. Remplacez le contenu du dossier `Data/systems/sr5` par celui de l'archive, puis rouvrez le monde depuis la sauvegarde faite avant la mise à jour.
 
 Ne récupérez jamais le système par un clone du dépôt Git : il lui manquerait ses styles.
