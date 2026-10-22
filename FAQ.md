@@ -4,19 +4,19 @@
 
 ### Le système n'apparaît pas dans la liste d'installation
 
-La liste de Foundry ne propose que le système officiel. L'alpha du fork s'installe par son manifeste, **par version** (remplacez N par le numéro de la version, par exemple 12) :
+La liste de Foundry ne propose que le système officiel. L'alpha du fork s'installe par son manifeste, à une adresse fixe depuis la djamz.17 :
 
 ```
-https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.N/system.json
+https://www.dropbox.com/scl/fi/us0jzx5owvqqf7y7br8vi/system.json?rlkey=oqspo998u4yvhpy6lr7g1zoas&dl=1
 ```
 
-Le lien en `releases/latest/download/…` ne marche pas pour le fork (ses publications sont des préversions) ; celui de shadowfoundry mène à la version 12.0.5, faite pour Foundry v12. Voir [Installation et mise à jour](Installation-et-mise-a-jour#quelle-version-installer-).
+Les anciens liens GitHub du fork (`…/releases/download/13.0.0-djamz.N/system.json`) vont cesser de fonctionner ; le lien `releases/latest/download/…` de shadowfoundry mène à la version 12.0.5, faite pour Foundry v12. Voir [Installation et mise à jour](Installation-et-mise-a-jour#quelle-version-installer-).
 
 ---
 
 ### Foundry ne me propose pas la nouvelle version
 
-C'est normal avec l'alpha du fork : le manifeste de chaque préversion renvoie à cette même version, donc Foundry ne voit jamais de mise à jour. Sauvegardez le monde, puis installez la nouvelle version par son propre lien de manifeste. Voir [Mettre à jour](Installation-et-mise-a-jour#mettre-à-jour).
+Depuis la djamz.17, Foundry propose la mise à jour du fork, à condition que le système ait été installé par l'adresse Dropbox ci-dessus. Installé par un ancien lien GitHub (djamz.16 ou avant), il ne verra jamais de mise à jour : sauvegardez le monde, désinstallez le système, puis réinstallez-le une fois par l'adresse Dropbox. Voir [Mettre à jour](Installation-et-mise-a-jour#mettre-à-jour).
 
 ---
 

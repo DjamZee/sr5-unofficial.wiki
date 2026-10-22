@@ -12,7 +12,7 @@ On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par
 
 - **Créer une faction** : un nom et un type (table des factions types, p. 156).
 - **Crayon** : renommer, changer le type, écrire une note, et cocher les **factions ennemies** (l'inimitié vaut dans les deux sens).
-- **Membres** : sélectionnez les jetons des PNJ sur la scène, puis **Ajouter les jetons sélectionnés**. Un PNJ n'a qu'une faction principale (p. 156) : l'ajouter ailleurs le retire de la précédente. _(Après la djamz.16)_ Sans jeton sur la scène, **glissez l'acteur** depuis la barre des acteurs sur la faction : un PNJ ou un **vendeur** y entre de la même façon. Un personnage joueur est refusé, avec un message : sa réputation se tient dans le journal, il n'est pas membre. Un acteur glissé directement depuis un **compendium** est refusé, avec un message : importez-le d'abord dans le monde, puis glissez-le depuis la barre des acteurs (corrigé le 22/10 ; mesuré en jeu : un acteur du compendium du Mégapack est refusé, un acteur du monde entre). C'est l'appartenance d'un vendeur que lisent les prix selon la réputation d'un module de règles maison (Câblage Maison).
+- **Membres** : sélectionnez les jetons des PNJ sur la scène, puis **Ajouter les jetons sélectionnés**. Un PNJ n'a qu'une faction principale (p. 156) : l'ajouter ailleurs le retire de la précédente. _(Depuis la djamz.17)_ Sans jeton sur la scène, **glissez l'acteur** depuis la barre des acteurs sur la faction : un PNJ ou un **vendeur** y entre de la même façon. Un personnage joueur est refusé, avec un message : sa réputation se tient dans le journal, il n'est pas membre. Un acteur glissé directement depuis un **compendium** est refusé, avec un message : importez-le d'abord dans le monde, puis glissez-le depuis la barre des acteurs (corrigé le 22/10 ; mesuré en jeu : un acteur du compendium du Mégapack est refusé, un acteur du monde entre). C'est l'appartenance d'un vendeur que lisent les prix selon la réputation d'un module de règles maison (Câblage Maison).
 - **Contacts** : choisissez un contact d'un personnage dans la liste, puis **Ajouter le contact**. Le joueur ou la joueuse voit la faction sur la fiche du contact, mais ne peut pas la changer.
 
 ### Mouvements de réputation (p. 157)
@@ -98,11 +98,11 @@ Seul le **MJ actif** écrit le registre. Un autre MJ (ou un MJ assistant) ouvre 
 
 La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.factions.open()` l'ouvre, avec les mêmes droits que le bouton (le module `topologie-sr5` la lit en premier). Mesuré en jeu : `game.sr5.factions.open` est présent.
 
-**Après la djamz.16**, le registre lui-même est offert en `game.sr5.factionRegistry` : `data` (toutes les factions et le journal), `faction(id)`, `factionOfActor(actorId)`, `factionOfContact(uuid)`, `score(factionId, actorId)`, `standing(actorId)`, `attitudeFor(actorId, cible)`, `canWrite`, et `update(mutation)`. Chaque lecture rend une **copie** : la modifier ne change rien au registre. `update` reste au **MJ actif** seul (refusé avec un avertissement pour tout autre utilisateur) et passe dans le même tour que la fenêtre, sur l'état le plus récent. Le module `topologie-sr5` s'en sert pour créer la faction d'une organisation de la pègre et la relier. Mesuré en jeu (instance de test, MJ).
+**Depuis la djamz.17**, le registre lui-même est offert en `game.sr5.factionRegistry` : `data` (toutes les factions et le journal), `faction(id)`, `factionOfActor(actorId)`, `factionOfContact(uuid)`, `score(factionId, actorId)`, `standing(actorId)`, `attitudeFor(actorId, cible)`, `canWrite`, et `update(mutation)`. Chaque lecture rend une **copie** : la modifier ne change rien au registre. `update` reste au **MJ actif** seul (refusé avec un avertissement pour tout autre utilisateur) et passe dans le même tour que la fenêtre, sur l'état le plus récent. Le module `topologie-sr5` s'en sert pour créer la faction d'une organisation de la pègre et la relier. Mesuré en jeu (instance de test, MJ).
 
 **Une faction par membre.** `members` donne la faction **principale** d'un acteur, jamais la liste de ses allégeances : un acteur figure dans les membres d'une seule faction au plus _(Cutting Aces p. 156 : un PNJ a « généralement » une seule faction)_. C'est un choix gardé tel quel (22/10). L'inscrire dans une seconde faction le **déplace**, il n'en ajoute pas une. Un lien secondaire (taupe, agent double, ancienne bande) se note ailleurs : dans les données du module, ou dans la note de la faction.
 
-## Factions de base de Seattle (module Topologie) _(après la djamz.16)_
+## Factions de base de Seattle (module Topologie) _(depuis la djamz.17)_
 
 Avec le module **Topologie** 0.4.0, le MJ crée d'un clic les factions d'un setup à Seattle : bouton **Factions de
 Seattle…** dans le panneau d'accueil de la Topologie. Un aperçu liste ce qui sera créé, en trois familles :
@@ -139,7 +139,7 @@ n'a pas été ouvert pendant cette mesure (prix lu par le crochet).
 
 ## Augur : les convictions suivent le registre
 
-Avec le module **Augur — VF (Shadowrun 5)** 0.2.0 _(après la djamz.16)_, les opinions d'Augur entre PNJ et
+Avec le module **Augur — VF (Shadowrun 5)** 0.2.0 _(depuis la djamz.17)_, les opinions d'Augur entre PNJ et
 organisations (−100 à +100) tiennent compte de ce registre. Dans le dossier d'une organisation d'Augur, **« Relier à une
 faction du système »** la rattache à une faction de cette fenêtre (ou la crée). Les organisations de Topologie, déjà
 reliées à leurs factions, passent par elles. _(Correction du 22/10.)_ La faction créée par « Créer dans le système »

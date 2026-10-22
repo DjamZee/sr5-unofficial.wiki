@@ -1,6 +1,6 @@
 # Limites connues
 
-Cette page recense ce que le système **ne fait pas**, ou fait seulement en partie, dans la version alpha en cours (djamz.16 et ce qui l'a suivie, voir « Après la djamz.16 » dans le [Changelog](Changelog)). Aucune de ces limites n'empêche de jouer : pour chacune, la page dit ce que le MJ peut faire à la main.
+Cette page recense ce que le système **ne fait pas**, ou fait seulement en partie, dans la version alpha en cours (djamz.17 et ce qui l'a suivie, voir « Après la djamz.17 » dans le [Changelog](Changelog)). Aucune de ces limites n'empêche de jouer : pour chacune, la page dit ce que le MJ peut faire à la main.
 
 Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décision au MJ, ou une automatisation complète coûterait plus qu'elle ne rapporterait. Elles sont signalées comme telles.
 
@@ -58,7 +58,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 ## Matrice
 
 - **Plafond de programmes d'une IA** *(choix, arbitrage de DjamZ du 05/10)*. Le plafond vaut le plus petit de Profondeur × 2 et des emplacements de l'appareil, 0 sans appareil ; au-delà, un avertissement s'affiche sans bloquer. *À faire :* trancher vous-même si un programme de trop doit être retiré (voir [Matrice : IA, appareils et véhicules](Matrice-IA-et-appareils)).
-- **Convergence : le MJ clique** _(après la djamz.16)_. Au seuil (40 par défaut, réglage « Seuil de la convergence »), le système envoie au MJ une carte avec le bouton **Appliquer la convergence** ; il ne l'applique pas seul, car un score monté par erreur ne se redescend pas. Les suites hors de la Matrice (forces de sécurité, escadron de Recherché par DIEU, sort d'une IA selon son SIN) restent des rappels sur la carte. Un persona sans appareil actif qui franchit le seuil ne reçoit pas de carte ; elle arrive quand il revient en ligne. *À faire :* cliquer le bouton, puis jouer les suites.
+- **Convergence : le MJ clique** _(depuis la djamz.17)_. Au seuil (40 par défaut, réglage « Seuil de la convergence »), le système envoie au MJ une carte avec le bouton **Appliquer la convergence** ; il ne l'applique pas seul, car un score monté par erreur ne se redescend pas. Les suites hors de la Matrice (forces de sécurité, escadron de Recherché par DIEU, sort d'une IA selon son SIN) restent des rappels sur la carte. Un persona sans appareil actif qui franchit le seuil ne reçoit pas de carte ; elle arrive quand il revient en ligne. *À faire :* cliquer le bouton, puis jouer les suites.
 - **Brouillages lancés avant la mise à jour.** Un brouillage posé avec une ancienne version peut encore donner des dés. *À faire :* le relancer.
 - **Spam modifié.** Changer la valeur d'un Spam ne change pas l'effet déjà posé. *À faire :* retirer l'effet et le poser à nouveau.
 - **CI qui verrouille.** Sur une cible déjà verrouillée, le bouton de verrou de la CI est caché, et poser un second verrou est malaisé. *À faire :* poser le second verrou à la main.
@@ -109,7 +109,7 @@ Certaines sont des **choix** (arbitrages de DjamZ) : le livre laisse la décisio
 
 ## Interface
 
-- **Manuel absent de la djamz.14** _(djamz.14 seulement ; corrigé dans la djamz.15)_. Le zip publié de la djamz.14 ne contient pas le compendium du manuel ni ses captures : le compendium « Manuel Shadowrun 5 » est vide. *À faire :* lire le [PDF joint à la djamz.14](https://github.com/DjamZee/sr5/releases/download/13.0.0-djamz.14/Manuel-SR5.pdf), ou installer la version suivante, qui le contient de nouveau.
+- **Manuel absent de la djamz.14** _(djamz.14 seulement ; corrigé dans la djamz.15)_. Le zip publié de la djamz.14 ne contient pas le compendium du manuel ni ses captures : le compendium « Manuel Shadowrun 5 » est vide. *À faire :* lire le [manuel en PDF](https://www.dropbox.com/scl/fi/xnwcn5p2z3fi9fxcotgw8/Manuel-SR5.pdf?rlkey=1vcxquh5g4z8cr9pukdc5asmq&dl=0), ou installer la version suivante, qui le contient de nouveau.
 - **Bandeau des effets de Foundry peu lisible** _(depuis la djamz.16, vu en jeu)_. Dans la fenêtre d'un effet actif de Foundry, le bandeau d'avertissement est clair sur orange, peu contrasté, et sa dernière ligne peut passer sous l'icône de l'effet. Le message est juste. *À faire :* rien ; la notification dit la même chose.
 - **Effets visuels (SFX) sans JB2A** _(vu à la vérification de la djamz.16)_. Sans le module gratuit JB2A, chaque animation manquante produit une notification rouge de Sequencer, visible du joueur ou de la joueuse. *À faire :* installer JB2A avec le module Effets visuels.
 - **Monde sans canevas.** Sans canevas, ou avec un canevas sans taille, le HUD de jeton est absent. *À faire :* activer le canevas.

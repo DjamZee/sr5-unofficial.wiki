@@ -31,7 +31,7 @@ L'option du **PJ esprit insecte libre** a sa page : [Esprit insecte libre](Espri
 
 Dans le Mégapack. Ceux qui ont un bonus chiffré sur un test le portent ; **Apnée surnaturelle** (+1 dé par niveau contre la fatigue de la course) et **Enracinement** (+1 à la limite physique par niveau pour ne pas être renversé) sont des **cases en situation** dans la fenêtre de jet. Les autres (Amnésie temporaire, Focus vivant, Demara, Volonté de fer…) sont en texte.
 
-Cutting Aces p. 152-153 : **Détecteur de mensonge** donne +1 par niveau à Jauger les intentions (lu par la fiche et les tests sociaux) ; le +1 à l'Observation astrale des émotions reste au MJ. **Osmose** (copie biométrique, Magie minutes) et **Ventriloque** (voix portée à Magie mètres) n'ont rien à calculer : ils restent en texte. _(Après la djamz.16 :)_ chacun dit sur l'objet du Mégapack, en italique, ce que Foundry fait et ce qui reste au MJ (le prérequis Imitation d'Osmose n'est pas vérifié) ; Ventriloque est à sa page, p. 153.
+Cutting Aces p. 152-153 : **Détecteur de mensonge** donne +1 par niveau à Jauger les intentions (lu par la fiche et les tests sociaux) ; le +1 à l'Observation astrale des émotions reste au MJ. **Osmose** (copie biométrique, Magie minutes) et **Ventriloque** (voix portée à Magie mètres) n'ont rien à calculer : ils restent en texte. _(Depuis la djamz.17 :)_ chacun dit sur l'objet du Mégapack, en italique, ce que Foundry fait et ce qui reste au MJ (le prérequis Imitation d'Osmose n'est pas vérifié) ; Ventriloque est à sa page, p. 153.
 
 ## Pouvoirs d'esprit d'Aetherologie (p. 39)
 
@@ -51,7 +51,7 @@ Le pouvoir de créature Pétrification (SR5 p. 401) est un autre effet (Réactio
 
 ## Traditions hybrides (Arcanes Interdites p. 98)
 
-Pas de mécanique propre : une tradition hybride garde le paradigme d'une tradition (Drain, esprits) et prend chez l'autre ses idéaux, son mentor ou ses sorts favoris. Dans Foundry, créez un objet Tradition avec le Drain et les esprits de la tradition dont on garde le paradigme, et donnez-lui son type de tradition (pour le champ magique aligné) dans les effets système. _(Après la djamz.16 :)_ la fiche de tradition le rappelle sous ses réglages, et le Mégapack donne l'exemple du livre, **Chamanisme hermétique (tradition hybride)** (Magie > Traditions) : drain Logique et esprits de l'hermétisme, idéaux et mentor chamaniques.
+Pas de mécanique propre : une tradition hybride garde le paradigme d'une tradition (Drain, esprits) et prend chez l'autre ses idéaux, son mentor ou ses sorts favoris. Dans Foundry, créez un objet Tradition avec le Drain et les esprits de la tradition dont on garde le paradigme, et donnez-lui son type de tradition (pour le champ magique aligné) dans les effets système. _(Depuis la djamz.17 :)_ la fiche de tradition le rappelle sous ses réglages, et le Mégapack donne l'exemple du livre, **Chamanisme hermétique (tradition hybride)** (Magie > Traditions) : drain Logique et esprits de l'hermétisme, idéaux et mentor chamaniques.
 
 ## Métaplans sauvages (Dark Terrors p. 180-191)
 
