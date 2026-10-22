@@ -317,6 +317,44 @@ Hooks.on("sr5.situationalArmor", ({ actor, attack, bonuses }) => {
 
 Mesuré en jeu (instance de test, MJ et joueuse) : pistolet lourd (VD 8, PA −1) contre une cible d'Armure 12 et de Constitution 3 ; VD 11 après la défense. Sans abonné, 14 dés et dommages physiques (11 n'est pas inférieur à 11). Avec un abonné d'essai à +4 contre les armes à distance, 18 dés, l'avis « Armure (15) supérieure à la VD modifiée (11) », et la carte propose 6 dommages étourdissants.
 
+## Messagerie commcode, contacts et attitudes de faction
+
+_(À partir de la djamz.18.)_ Trois objets pour un module qui passe des appels ou s'appuie sur les contacts (premier client : CONTACTS de Landing Page et Metroplexes). Un module les appelle **au lieu d'importer les fichiers du système par leur chemin**, qui peuvent changer d'une version à l'autre. Ils existent dès l'`init`.
+
+**`game.sr5.commcode`**. Chaque demande passe par le MJ connecté, comme depuis la fenêtre de messagerie : un refus (appareil hors ligne, brouillé, pas le propriétaire…) s'affiche en notification chez qui a demandé.
+
+| Méthode | Ce qu'elle fait |
+|---|---|
+| `open()`, `openDevice(deviceUuid)`, `cipherTool()` | la fenêtre de l'utilisateur (le MJ : tout le trafic), celle d'un appareil, l'outil de chiffrement du MJ |
+| `call({deviceUuid, to, text})` | un appel depuis un appareil que l'utilisateur possède ; le MJ peut aussi parler au nom d'un commcode sans fiche : `{asCommcode, asName, to, text}` |
+| `message({deviceUuid, to, text, key})` | un message, chiffré si `key` est donnée et le réglage actif |
+| `answer(entryId, {side})`, `refuse(entryId, {side})` | décrocher, refuser ; `side` vaut `"to"` (l'appelé, par défaut) ou `"from"`. Le MJ répond pour un commcode qu'aucun appareil ne porte |
+| `hangup(entryId, {side})`, `say(entryId, text, {side})` | raccrocher, dire une réplique d'un appel décroché ; sans `side`, le côté de l'utilisateur |
+| `entries()`, `unanswered()` | une **copie** des entrées du registre ; les appels qui sonnent vers un commcode sans appareil, ceux que le MJ décroche |
+| `directory.get(actor)`, `directory.set(actor, liste)`, `directory.add(actor, {name, commcode})` | l'annuaire du personnage, écrit par son propriétaire ; `add` renomme un commcode déjà listé au lieu de le doubler |
+| `commcodeOf(actor)`, `generate()` | le commcode sur lequel répond un acteur (`""` s'il n'en a pas) ; un commcode que personne n'a encore dans le monde, appareils et contacts compris |
+
+**`game.sr5.contacts`**
+
+| Méthode | Ce qu'elle fait |
+|---|---|
+| `favor(item, kind)` | une action de faveur de la fiche du contact _(Run Faster p. 170-172)_, par son propriétaire ; `kind` est l'une de `favorActions` (`"ask"` par défaut) |
+| `commcodeOf(item, {create})` | le commcode du contact : celui de la brute créée depuis lui s'il y en a une, sinon le sien (`system.commcode`) ; avec `create: true`, un contact qui n'en a pas en reçoit un, écrit par son propriétaire |
+| `ofCommcode(commcode)` | les contacts qui portent ce commcode |
+
+**`game.sr5.factions`** (la fenêtre des factions) gagne `attitudeShift(score)`, le cran de la table des conséquences de la réputation de faction _(Cutting Aces p. 160)_, de −4 à +4 ; `shiftAttitude(attitude, crans)`, une attitude de PNJ _(Livre de base p. 142)_ déplacée de ces crans ; et `attitudes`, ces attitudes de la plus amicale à la plus hostile.
+
+**Le champ `commcode` du contact.** Un contact joué sans fiche d'acteur a son commcode, sur sa fiche (onglet Configuration) : c'est sur lui que le MJ répond. Chez le MJ, un appel vers ce commcode affiche le nom du contact et le personnage dont il est le contact, au lieu de « aucune fiche ». Les commcodes que CONTACTS 1.2.0 gardait dans un drapeau du module passent dans ce champ au chargement du monde (par le MJ connecté) et à la création d'un contact ; le drapeau reste, le module le lit tant qu'il n'est pas passé à l'API.
+
+```js
+// Appeler un contact depuis l'appareil actif du personnage
+const code = await game.sr5.contacts.commcodeOf(contact, { create: true })
+await game.sr5.commcode.directory.add(pj, { name: contact.name, commcode: code })
+await game.sr5.commcode.call({ deviceUuid: appareil.uuid, to: code, text: "J'ai un job." })
+```
+
+Mesuré en jeu (instance de test, MJ et joueuse) : un contact créé avec le drapeau du module reçoit son commcode ; un contact dont seul le drapeau portait le commcode le reçoit au rechargement du MJ ; la joueuse appelle par l'API, le contact entre dans son annuaire, le MJ voit « Johnson (contact de …) » dans sa messagerie et dans `unanswered()`, décroche, répond une réplique, la joueuse répond et raccroche ; un second appel, que la joueuse tente de décrocher elle-même (refusé), est refusé par le MJ ; une faveur d'indice 2 demandée par l'API est obtenue (−2 faveurs).
+
 ## Types de sprite et attribut de Technodrain
 
 _(Depuis la djamz.14.)_ Deux points d'extension pour les technomanciens. Ils servent à un module de règles maison et ne changent rien sans lui.
