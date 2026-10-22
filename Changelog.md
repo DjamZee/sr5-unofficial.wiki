@@ -16,6 +16,10 @@ _Ce qui est prêt et partira dans la prochaine version._
 
 - **Contrôle automatique sur GitHub** : chaque pull request et chaque poussée sur le dépôt public passe le contrôle complet du système (lint, tests, styles, compendiums, fichiers de langue, manifeste, versions). Le Mégapack Lite, construit hors du dépôt, n'y est pas vérifié.
 
+### Corrections
+
+- **Manuel du système : trois retouches de texte.** _(Dans le manuel de la prochaine version, PDF et compendium.)_ Le chapitre 9.10 renvoie les arts martiaux du livre aux bonnes pages du _Run & Gun_ VF, _p. 140-153_ (il citait la pagination anglaise). Le chapitre 0.2 ne date plus la migration des descriptions « depuis la djamz.13 », sans objet pour qui découvre le système à la 1.0. Le manuel anglais signale que le wiki a ses pages d'entrée en anglais et y mène (EN-Home). Mesuré : PDF français (191 pages) et anglais (187 pages) sans erreur au contrôle de mise en page ; en jeu (instance de test, MJ), le bouton **Manuel** ouvre « 0. Démarrer » et les pages servies portent les trois retouches.
+
 ---
 
 ## 1.0 (13.1.0)
