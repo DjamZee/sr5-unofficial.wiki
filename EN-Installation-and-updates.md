@@ -44,7 +44,7 @@ None is required. Each installs from its manifest (**Add-on Modules** → **Inst
 | Module | Version | Manifest URL |
 |---|---|---|
 | **Concepteur de personnage** (Character Designer: guided character creation; requires 1.0) | 0.11.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
-| **Câblage Maison** (the House Rules as a pack, every part unticked by default; requires 1.0) | 0.2.1 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
+| **Câblage Maison** (the House Rules as a pack, every part unticked by default; requires 1.0) | 0.2.2 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
 | Mégapack SR5 (the full Megapack; replaces the Lite when installed) | 2.0.24 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
 | Mégapack Lite (not needed since 1.0: the Lite is in the system) | 2.0.23 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |
 | Matrice (Matrix House Rules, with the inside of hosts as a map) | 1.2.2 | `https://www.dropbox.com/scl/fi/uc3l05c8jz6d6oc08kja3/module.json?rlkey=un4g0l8la2id63z22io7kgbx8&dl=1` |

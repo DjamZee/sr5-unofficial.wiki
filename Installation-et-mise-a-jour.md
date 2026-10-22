@@ -54,7 +54,7 @@ Chaque module s'installe par son manifeste (**Modules complémentaires** → **I
 
 | Module | Version | Manifeste |
 |---|---|---|
-| **Câblage Maison** (Règles Maison en pack, volets décochés par défaut ; exige la 1.0) | 0.2.1 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
+| **Câblage Maison** (Règles Maison en pack, volets décochés par défaut ; exige la 1.0) | 0.2.2 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
 | **Augur — VF (Shadowrun 5)** (demande les modules Augur, payants, chez leur auteur) | 0.2.1 | `https://www.dropbox.com/scl/fi/nyl6tfup3fxrxb4wekvhk/module.json?rlkey=z4tfzqo6pjezls3h81q99l9og&dl=1` |
 | **Casino SR5** (demande Gambit's Games, payant, chez son auteur ; exige la djamz.17) | 0.3.0 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
 | Mégapack SR5 | 2.0.24 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
