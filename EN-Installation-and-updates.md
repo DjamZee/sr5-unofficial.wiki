@@ -49,7 +49,7 @@ None is required. Each installs from its manifest (**Add-on Modules** → **Inst
 | Mégapack Lite (not needed since 1.0: the Lite is in the system) | 2.0.23 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |
 | Matrice (Matrix House Rules, with the inside of hosts as a map) | 1.2.2 | `https://www.dropbox.com/scl/fi/uc3l05c8jz6d6oc08kja3/module.json?rlkey=un4g0l8la2id63z22io7kgbx8&dl=1` |
 | Topologie (corporate topology: the map of the megacorporations, era by era) | 0.5.0 | `https://www.dropbox.com/scl/fi/zv5igln0aiwrdhsjvjdrf/module.json?rlkey=rbwvual0iqaggpnh99ud9u42j&dl=1` |
-| Landing Page et Metroplexes (requires 1.0) | 1.4.0 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |
+| Landing Page et Metroplexes (requires 1.0) | 1.5.0 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |
 | Technologie prototype (prototype technology; requires 1.0) | 0.3.1 | `https://www.dropbox.com/scl/fi/57gsph29rnskhy8cv6i4i/module.json?rlkey=vishxav2jboqcidwwppb3vhal&dl=1` |
 | Technomancers+ | 0.2.1 | `https://www.dropbox.com/scl/fi/3gxxgo6pecmrcx8too1ap/module.json?rlkey=la6a2upuzkfurroftg25ks5v6&st=lk27l8zl&dl=1` |
 | Technomancers+ Lite | 0.2.1 | `https://www.dropbox.com/scl/fi/fq8m8vo9lrlv7slwepfcp/module.json?rlkey=2ib6ha9a1yjbpy3a7rwja0elv&st=0g4o9zt4&dl=1` |
