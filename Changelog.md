@@ -10,6 +10,10 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la djamz.17
 
+### Ajouts
+
+- **L'anarch a ses images par défaut.** Comme les autres esprits, un anarch créé à la main, invoqué depuis la fiche d'un personnage ou importé d'un compendium reçoit un portrait et un jeton rond. Il n'en a que deux : l'un jusqu'à la Puissance 3, l'autre à partir de la Puissance 4. Une image choisie par le MJ n'est jamais remplacée (réglage « Esprits : images par défaut »). Mesuré en jeu (instance de test) : anarch de Puissance 2 et 6 créé par le MJ, Puissance passée de 2 à 8, anarch lié invoqué par une joueuse depuis sa fiche. Limite connue : les esprits insectes, le shedim et le maître shedim, le veilleur et l'homoncule n'ont pas encore d'image et gardent l'icône.
+
 ### Corrections
 
 - **Câblage Maison : un implant allégé par le Concepteur reprend son coût du livre hors de la règle 7.** _(À partir de la djamz.18, avec la version suivante de Câblage Maison.)_ Quand le Concepteur de personnage a divisé l'Essence d'un implant à la création (règle 7 des Règles Maison), cet implant restait à moitié prix si le MJ décochait ensuite le volet « Essence des non-Éveillés », ou si le personnage s'éveillait. Il reprend désormais son coût du livre dans ces deux cas, comme les autres implants _(Règles Maison p. 4)_. Rappel : le système garde le plus haut coût qu'un implant ait pris _(Livre de base p. 53)_, recocher le volet ne rend donc pas l'Essence déjà comptée pleine.
