@@ -19,6 +19,7 @@ _Ce qui est prêt et partira dans la prochaine version._
 
 ### Corrections
 
+- **Augur — VF 0.2.1 : le module déclare le système qu'il accompagne.** _(Dans la prochaine version du module.)_ La 0.2.0 ne disait pas à Foundry qu'elle va avec Shadowrun 5 : son annonce sur Discord affichait « Système requis : Aucun ». La 0.2.1 déclare le système `sr5`, 1.0 (13.1.0) au minimum, vérifié avec la 1.0.1 ; Foundry l'installe et l'active sans alerte de dépendance. Rien d'autre ne change.
 - **Mégapack : les formes complexes de Kill Code ont leur nom VO.** _(Dans la prochaine version du Mégapack, 2.0.24.)_ Les 18 formes arrivées avec la 2.0.23 (flux Overdrive, LOTO, Hypertissage, Sprite de compagnie, formes de « Dans le flux », formes dissonantes) affichent leur nom anglais, lu dans _Kill Code_ VO : par exemple « Hyperthreading », « Sprite Pet », « Pinch » pour Blast et « Primed Charge » pour Surcharge. Suture portait le nom VO de Voile de résonance ; c'est « Stitches » _(Livre de base VO p. 253)_. Les copies posées sur les PNJ suivent. Vérifié aux contrôles des compendiums ; pas rejoué en jeu.
 
 ---
