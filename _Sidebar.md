@@ -1,5 +1,13 @@
 ### [🏠 Accueil](Home)
 
+**English**
+- [Home](EN-Home)
+- [Installation and updates](EN-Installation-and-updates)
+- [Getting started](EN-Getting-started)
+- [FAQ](EN-FAQ)
+- [How to report a bug](EN-How-to-report-a-bug)
+- [Credits and licence](EN-Credits-and-licence)
+
 **Démarrer**
 - [Installation](Installation-et-mise-a-jour)
 - [Réglages du système](Reglages-du-systeme)

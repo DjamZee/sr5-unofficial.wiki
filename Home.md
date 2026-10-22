@@ -1,5 +1,7 @@
 # Shadowrun 5 pour Foundry VTT
 
+> 🇬🇧 **English speakers:** start at the [English entry page](EN-Home) (installation, getting started, FAQ, bug reports, credits).
+
 Bienvenue sur le wiki du système **sr5**, l'implémentation de _Shadowrun 5e édition_ pour Foundry Virtual Tabletop.
 
 Ce wiki est la documentation de référence du système : il explique comment installer le système, remplir une fiche, lancer les dés, mener un combat, gérer la Matrice, et personnaliser le tout.
