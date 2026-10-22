@@ -58,9 +58,11 @@ L'annonce d'un module contient :
 Comment c'est branché :
 
 - Chaque dépôt de module porte `.github/workflows/annonce-discord.yml`, qui appelle l'action du système
-  **`DjamZee/sr5/.github/actions/annonce-discord@dev`** avec `type: module`. Un dépôt privé peut appeler l'action
-  d'un dépôt public. La référence est **la branche `dev` du fork**, sa branche par défaut : elle ne bouge que sur une
-  poussée volontaire, et une correction de l'action y profite d'un coup aux onze modules.
+  **`DjamZee/sr5-alpha/.github/actions/annonce-discord@dev`** avec `type: module` (après la djamz.17 ; avant,
+  `DjamZee/sr5`, le fork public). `sr5-alpha` est privé : il partage son action avec les autres dépôts **privés** du
+  même compte (Settings → Actions → General → Access), et un dépôt public ne peut pas l'appeler. La référence est
+  **la branche `dev`** : elle ne bouge que sur une poussée volontaire, et une correction de l'action y profite d'un
+  coup à tous les modules.
 - Chaque dépôt a son propre secret **`DISCORD_WEBHOOK`** : l'adresse du webhook de son salon.
 - Un lancement manuel (onglet Actions du dépôt → Annonce Discord → Run workflow) annonce une version à partir de son
   tag ; **À blanc**, cochée par défaut, montre le message sans l'envoyer, même sans secret et même si le tag n'a pas
