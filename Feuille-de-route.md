@@ -38,4 +38,4 @@ Le sommaire de l'accueil ne renvoie qu'aux pages qui existent. Celles-ci sont pr
 
 ## Ce qui reste à faire
 
-Le chantier est loin d'être clos. Les priorités se discutent sur le [suivi des issues](https://github.com/shadowfoundry/sr5/issues) : c'est le bon endroit pour proposer une règle à automatiser, en citant son ouvrage et sa page.
+Le chantier est loin d'être clos. Les priorités se discutent sur le [suivi des tickets](https://github.com/DjamZee/sr5-unofficial/issues) : c'est le bon endroit pour proposer une règle à automatiser, en citant son ouvrage et sa page.

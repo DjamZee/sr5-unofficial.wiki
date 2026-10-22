@@ -308,4 +308,4 @@ Deux autres préférences d'affichage ne figurent pas dans cette fenêtre : elle
 | **Activer le journal de développement** ↻ | désactivé | Affiche les messages internes du système dans la console du navigateur (F12). |
 | **Filtre du journal** ↻ | Erreurs uniquement | Erreurs / Avertissements / Informations / Débogage, du plus silencieux au plus bavard. |
 
-Si vous ouvrez une [issue](https://github.com/shadowfoundry/sr5/issues), activez le journal en **Débogage**, reproduisez le problème, et joignez le contenu de la console : c'est ce qui fait gagner le plus de temps.
+Si vous ouvrez un [ticket](https://github.com/DjamZee/sr5-unofficial/issues/new/choose), activez le journal en **Débogage**, reproduisez le problème, et joignez le contenu de la console : c'est ce qui fait gagner le plus de temps.
