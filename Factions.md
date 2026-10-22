@@ -12,7 +12,7 @@ On l'ouvre depuis **Paramètres → Réglages du système → Factions**, ou par
 
 - **Créer une faction** : un nom et un type (table des factions types, p. 156).
 - **Crayon** : renommer, changer le type, écrire une note, et cocher les **factions ennemies** (l'inimitié vaut dans les deux sens).
-- **Membres** : sélectionnez les jetons des PNJ sur la scène, puis **Ajouter les jetons sélectionnés**. Un PNJ n'a qu'une faction principale (p. 156) : l'ajouter ailleurs le retire de la précédente. _(Après la djamz.16)_ Sans jeton sur la scène, **glissez l'acteur** depuis la barre des acteurs sur la faction : un PNJ ou un **vendeur** y entre de la même façon. Un personnage joueur est refusé, avec un message : sa réputation se tient dans le journal, il n'est pas membre. Limite connue (relecture du 22/10) : un acteur glissé directement depuis un compendium est accepté et s'affiche « ? » dans la liste ; importez-le d'abord dans le monde. C'est l'appartenance d'un vendeur que lisent les prix selon la réputation d'un module de règles maison (Câblage Maison).
+- **Membres** : sélectionnez les jetons des PNJ sur la scène, puis **Ajouter les jetons sélectionnés**. Un PNJ n'a qu'une faction principale (p. 156) : l'ajouter ailleurs le retire de la précédente. _(Après la djamz.16)_ Sans jeton sur la scène, **glissez l'acteur** depuis la barre des acteurs sur la faction : un PNJ ou un **vendeur** y entre de la même façon. Un personnage joueur est refusé, avec un message : sa réputation se tient dans le journal, il n'est pas membre. Un acteur glissé directement depuis un **compendium** est refusé, avec un message : importez-le d'abord dans le monde, puis glissez-le depuis la barre des acteurs (corrigé le 22/10 ; mesuré en jeu : un acteur du compendium du Mégapack est refusé, un acteur du monde entre). C'est l'appartenance d'un vendeur que lisent les prix selon la réputation d'un module de règles maison (Câblage Maison).
 - **Contacts** : choisissez un contact d'un personnage dans la liste, puis **Ajouter le contact**. Le joueur ou la joueuse voit la faction sur la fiche du contact, mais ne peut pas la changer.
 
 ### Mouvements de réputation (p. 157)
@@ -100,6 +100,8 @@ La classe de la fenêtre est exposée en `game.sr5.factions` : `game.sr5.faction
 
 **Après la djamz.16**, le registre lui-même est offert en `game.sr5.factionRegistry` : `data` (toutes les factions et le journal), `faction(id)`, `factionOfActor(actorId)`, `factionOfContact(uuid)`, `score(factionId, actorId)`, `standing(actorId)`, `attitudeFor(actorId, cible)`, `canWrite`, et `update(mutation)`. Chaque lecture rend une **copie** : la modifier ne change rien au registre. `update` reste au **MJ actif** seul (refusé avec un avertissement pour tout autre utilisateur) et passe dans le même tour que la fenêtre, sur l'état le plus récent. Le module `topologie-sr5` s'en sert pour créer la faction d'une organisation de la pègre et la relier. Mesuré en jeu (instance de test, MJ).
 
+**Une faction par membre.** `members` donne la faction **principale** d'un acteur, jamais la liste de ses allégeances : un acteur figure dans les membres d'une seule faction au plus _(Cutting Aces p. 156 : un PNJ a « généralement » une seule faction)_. C'est un choix gardé tel quel (22/10). L'inscrire dans une seconde faction le **déplace**, il n'en ajoute pas une. Un lien secondaire (taupe, agent double, ancienne bande) se note ailleurs : dans les données du module, ou dans la note de la faction.
+
 ## Factions de base de Seattle (module Topologie) _(après la djamz.16)_
 
 Avec le module **Topologie** 0.4.0, le MJ crée d'un clic les factions d'un setup à Seattle : bouton **Factions de
@@ -117,8 +119,16 @@ Seattle…** dans le panneau d'accueil de la Topologie. Un aperçu liste ce qui 
 Les **ennemis** viennent des rivalités et guerres tracées sur les cartes (et de quelques liens entre cartes tirés des
 livres, page en note du module) ; les alliances et trêves vont dans la note de la faction, puisque le registre ne
 connaît que des ennemis _(Cutting Aces p. 157)_. La **réputation de départ est neutre** : aucun mouvement n'est inscrit.
-Rien n'est créé deux fois : une faction du même nom, ou déjà reliée à son nœud, est laissée telle quelle. Ce n'est pas
-une règle du livre : c'est un préréglage pour jouer à Seattle.
+Rien n'est créé deux fois : une faction du même nom, ou déjà reliée à son nœud, est reprise (nom, type, note et membres
+gardés). Chaque inimitié s'écrit **des deux côtés**, faction reprise comprise ; le préréglage en ajoute, il n'en retire
+jamais. Ce n'est pas une règle du livre : c'est un préréglage pour jouer à Seattle.
+
+_(Correction du 22/10.)_ Une faction reprise ne recevait pas ses inimitiés, certaines n'étaient écrites que d'un côté,
+et une faction du même nom créée entre l'aperçu et la confirmation laissait un nœud relié à une faction inexistante.
+Corrigé ; la barre de titre de la Topologie dit aussi la carte affichée (Topologie corporatiste, Pègre de Seattle,
+Ombres de Seattle). Mesuré en jeu (instance de test, MJ) : préréglage appliqué (49 factions dans le registre), aucune inimitié d'un seul
+côté et aucun identifiant inexistant ; la faction reprise reçoit ses quatre ennemies en gardant sa note ; un aperçu pris
+avant que les factions n'existent, confirmé après, ne crée ni doublon ni nœud orphelin.
 
 Dans le dossier d'un nœud relié, chaque PNJ ou vendeur déposé a un bouton **affilier** : il devient membre de la
 faction et quitte toute autre. Mesuré en jeu (instance de test, MJ et joueuse) : 48 factions créées, un second passage
@@ -132,7 +142,10 @@ n'a pas été ouvert pendant cette mesure (prix lu par le crochet).
 Avec le module **Augur — VF (Shadowrun 5)** 0.2.0 _(après la djamz.16)_, les opinions d'Augur entre PNJ et
 organisations (−100 à +100) tiennent compte de ce registre. Dans le dossier d'une organisation d'Augur, **« Relier à une
 faction du système »** la rattache à une faction de cette fenêtre (ou la crée). Les organisations de Topologie, déjà
-reliées à leurs factions, passent par elles.
+reliées à leurs factions, passent par elles. _(Correction du 22/10.)_ La faction créée par « Créer dans le système »
+prend le type tiré du type de l'organisation d'Augur (Syndicate → syndicat du crime, Corporation → corporation, Cult →
+société ; « Autre » quand rien ne correspond) au lieu de toujours « Autre ». Mesuré en jeu (MJ) : une organisation
+« Syndicate » donne une faction de type syndicat, et le bouton du dialogue dit « Annuler ».
 
 Le registre reste **la source** : le module ne fait que lire, et ajoute à l'opinion d'Augur une part « Factions du
 système », visible dans son détail, en plus de ce que le MJ y a réglé.
