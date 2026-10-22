@@ -330,9 +330,9 @@ _(À partir de la 1.0.)_ Trois objets pour un module qui passe des appels ou s'a
 | `message({deviceUuid, to, text, key})` | un message, chiffré si `key` est donnée et le réglage actif |
 | `answer(entryId, {side})`, `refuse(entryId, {side})` | décrocher, refuser ; `side` vaut `"to"` (l'appelé, par défaut) ou `"from"`. Le MJ répond pour un commcode qu'aucun appareil ne porte |
 | `hangup(entryId, {side})`, `say(entryId, text, {side})` | raccrocher, dire une réplique d'un appel décroché ; sans `side`, le côté de l'utilisateur |
-| `entries()`, `unanswered()` | une **copie** des entrées du registre ; les appels qui sonnent vers un commcode sans appareil, ceux que le MJ décroche |
+| `entries()`, `unanswered()` | une **copie** des entrées du registre ; les appels qui sonnent vers un commcode sans appareil, ceux que le MJ décroche. Le MJ reçoit tout ; un joueur ou une joueuse seulement ce que voient les appareils de ses personnages dans leur propre fenêtre (_après la 1.0.1_) |
 | `directory.get(actor)`, `directory.set(actor, liste)`, `directory.add(actor, {name, commcode})` | l'annuaire du personnage, écrit par son propriétaire ; `add` renomme un commcode déjà listé au lieu de le doubler |
-| `commcodeOf(actor)`, `generate()` | le commcode sur lequel répond un acteur (`""` s'il n'en a pas) ; un commcode que personne n'a encore dans le monde, appareils et contacts compris |
+| `commcodeOf(actor)`, `generate()` | le commcode sur lequel répond un acteur (`""` s'il n'en a pas) ; un commcode que personne n'a encore dans le monde, appareils et contacts compris. **Limite connue** : appelé par un joueur ou une joueuse, il ne voit pas les acteurs qui lui sont cachés ; un commcode déjà pris par l'un d'eux pourrait être redonné (collision très improbable) |
 
 **`game.sr5.contacts`**
 
