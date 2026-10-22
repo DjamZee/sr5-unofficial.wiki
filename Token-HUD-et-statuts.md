@@ -26,7 +26,7 @@ Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item) pour comprendr
 Deux états sont aussi lus par Foundry lui-même :
 
 - **Invisible** — la vision ordinaire ne voit plus le jeton ; la vision ultrasonique et la perception astrale le voient encore. Voir [L'ultrason et l'état Invisible](Types-de-vision#lultrason-et-létat-invisible).
-- **Mort** — Foundry le lit comme « vaincu » : au combat, le personnage est marqué vaincu et son tour est sauté. **Décision de DjamZ**, qui change les parties en cours : jusqu'à la djamz.9, cet état ne touchait pas le tracker.
+- **Mort** — Foundry le lit comme « vaincu » : au combat, le personnage est marqué vaincu et son tour est sauté. Ce choix change les parties en cours : jusqu'à la djamz.9, cet état ne touchait pas le tracker.
 
 Ces états tiennent aussi sur un jeton non lié, après un rechargement.
 

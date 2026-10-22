@@ -86,7 +86,7 @@ Rien ne change dans le déroulé : attaque, défense, **Résister à la toxine**
 
 La fenêtre de résistance a un champ **Doses reçues en même temps** : chaque dose au-delà de la première ajoute **+1 Puissance** _(p. 410)_. Le titre de la fenêtre et de la carte suit la Puissance (« Encaisser Seven-7 [12P] »).
 
-## Arbitrages de DjamZ
+## Choix du système
 
 Le livre ne tranche pas ces points ; le système applique ces choix, tous conformes au texte :
 
@@ -96,7 +96,7 @@ Le livre ne tranche pas ces points ; le système applique ces choix, tous confor
 4. **Ingestion** : le livre la dit « plus lente » sans chiffre ; la rapidité reste celle que le MJ saisit.
 5. **Nausée** : la neutralisation de 3 tours et le doublement des malus de blessure courent ensemble ; deux Nausées ne se cumulent pas.
 6. **Paralysie** : seules les actions physiques sont bloquées ; la Matrice et l'astral restent possibles.
-7. **Antitoxine** : le livre ne dit pas si deux antitoxines se cumulent ; le système retient **le plus haut indice**, comme les autres bonus de SR5 (arbitrage de DjamZ).
+7. **Antitoxine** : le livre ne dit pas si deux antitoxines se cumulent ; le système retient **le plus haut indice**, comme les autres bonus de SR5.
 
 ## Antitoxine
 
@@ -165,7 +165,7 @@ Le masque à gaz rend **immunisé aux toxines inhalées**. L'isolation chimique 
 - Une toxine contre laquelle le personnage est immunisé ne lance aucun test. Un message dit ce qui l'a protégé.
 - Une toxine à deux vecteurs (gaz lacrymogène : contact et inhalation) contre un simple masque : seul le contact reste, et le choix du vecteur ne s'ouvre plus.
 - Un pathogène : le MJ qui clique **Infecter** voit les personnages immunisés écartés. Ils sont nommés dans le message, sans être infectés.
-- L'immunité vaut **tant que l'objet est actif** : il n'y a ni minuterie pour l'heure d'autonomie, ni suivi des dégâts. Quand la réserve d'air est vide ou l'isolation percée, **le MJ décoche l'objet** (arbitrage de DjamZ).
+- L'immunité vaut **tant que l'objet est actif** : il n'y a ni minuterie pour l'heure d'autonomie, ni suivi des dégâts. Quand la réserve d'air est vide ou l'isolation percée, **le MJ décoche l'objet**.
 - L'isolation chimique est un accessoire : elle doit être **branchée sur une armure** pour compter.
 - Dans les effets d'un objet : **Propriétés spéciales > Immunité aux toxines de contact / inhalées** (valeur 1).
 - Données : masque à gaz, isolation chimique, et les armures qui les intègrent (Mitsuhama EE, Evo Armadillo, combinaisons spatiales, plongée étanche, Arctic Forces, Evo HEL), dans le Mégapack et dans les compendiums. Le pis-aller « +50 dés » a été retiré.
@@ -194,7 +194,7 @@ Chaque succès retire 1 à la Puissance, et ce qui reste fait l'effet. La Nausé
 
 L'Evo Armadillo est dite « protégée contre les radiations » _(Run & Gun p. 96)_, mais sa fiche ne donne pas d'indice _(p. 97)_ : aucun dé n'est ajouté, et une note dans l'objet le rappelle au MJ.
 
-**Arbitrages de DjamZ.** Run & Gun ne chiffre que Légère et Modérée. Sévère, Extrême et Mortelle suivent la fatigue due à l'environnement _(Livre de base p. 174)_ : 1, 2, 3… cases étourdissantes à chaque intervalle, plus la Nausée.
+Run & Gun ne chiffre que Légère et Modérée. Sévère, Extrême et Mortelle suivent la fatigue due à l'environnement _(Livre de base p. 174)_ : 1, 2, 3… cases étourdissantes à chaque intervalle, plus la Nausée.
 
 **Non automatisé, rappelé sur la carte du MJ** _(Run & Gun p. 165)_ : après une exposition Sévère ou pire, le personnage irradie lui-même dans un rayon de 10 m. Aucun test de guérison n'est possible dans une zone radioactive. En rigueur Modérée, on tombe inconscient au bout de 72 h et on meurt 72 h plus tard.
 

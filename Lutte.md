@@ -59,9 +59,9 @@ Le test d'Évasion du bloc Arts martiaux (**Combat à mains nues + Force [Physiq
 
 **Ces deux techniques demandent le Mégapack.** Le compendium officiel du système n'en a pas d'automatisée : ce sont les objets **« Attaque ciblée (renversement de situation) »** et **« Contre-prise »** du Mégapack (dossier Personnages > Arts martiaux) qui les activent.
 
-## Les arbitrages de DjamZ
+## Choix du système
 
-Le livre ne tranche pas ces points ; ce sont des choix de DjamZ (octobre 2026) :
+Le livre ne tranche pas ces points ; voici les choix du système :
 
 | | Question | Choix |
 |---|---|---|

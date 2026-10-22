@@ -88,7 +88,7 @@ Une addiction a un niveau (Légère, Modérée, Grave, Dévorante), et chaque ni
 - **Échec** : la carte annonce le **manque**, −2 dés (Légère), −4 (Modérée ou Grave) ou −6 (Dévorante), aux tests basés sur les attributs physiques (addiction physiologique) ou mentaux (psychologique), jusqu'au prochain fix _(p. 79)_. Le meneur applique ce malus ; il n'est pas posé automatiquement.
 - Un échec au sevrage **n'aggrave jamais** l'addiction : seul le test d'addiction l'aggrave _(p. 416)_.
 
-Le livre demande d'appliquer au test de sevrage « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer. C'est un réglage de monde (arbitrage de DjamZ) :
+Le livre demande d'appliquer au test de sevrage « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer. C'est un réglage de monde :
 
 | Réglage | Défaut | Rôle |
 |---|---|---|

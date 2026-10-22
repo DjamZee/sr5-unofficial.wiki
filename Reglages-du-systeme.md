@@ -145,7 +145,7 @@ Voir [Calendrier](Calendrier). L'année et le combat sont sans effet quand un mo
 | **Calendrier : année de départ** ↻ | 2070 | L'heure zéro du monde tombe le 1er janvier de cette année, à minuit. Le changer décale toutes les dates du monde. |
 | **Calendrier : le combat avance l'heure** | coché | Chaque tour de combat avance l'heure du monde de 3 secondes _(Livre de base p. 51)_. |
 | **Calendrier : montrer les échéances aux joueurs** | décoché | Coché, le joueur ou la joueuse reçoit aussi, sans les boutons du meneur, les échéances de son personnage (sevrage, loyer). Décoché, le meneur peut en montrer une à la fois depuis sa carte. |
-| **Sevrage : modificateur du test selon le niveau** | Aucun (le livre ne le chiffre pas) | Le livre demande « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer _(Livre de base p. 417)_. **Malus du manque** : −2 Légère, −4 Modérée ou Grave, −6 Dévorante, valeurs de la p. 79 (arbitrage de DjamZ). |
+| **Sevrage : modificateur du test selon le niveau** | Aucun (le livre ne le chiffre pas) | Le livre demande « les modificateurs appropriés en fonction du degré d'addiction » sans les chiffrer _(Livre de base p. 417)_. **Malus du manque** : −2 Légère, −4 Modérée ou Grave, −6 Dévorante, valeurs de la p. 79. |
 
 ---
 
@@ -181,12 +181,12 @@ Ces valeurs chiffrent les règles d'achat et de revente du Livre de base. Les d�
 | **Boutique : le marché est ouvert aux joueurs** _(depuis la djamz.11)_ | coché | Décoché, les joueurs et joueuses n'achètent que chez les [vendeurs du MJ](Boutique-et-fourgue#les-vendeurs-du-mj-depuis-la-djamz11). |
 | **Boutique : test de Disponibilité aussi chez un vendeur** _(depuis la djamz.11)_ | décoché | Par défaut, un objet en rayon est déjà trouvé : pas de test (SR5 p. 420, le test sert à trouver). Coché, le test et la pastille reviennent sur le stock. |
 | **Livraison des achats** _(depuis la djamz.11)_ | après le délai de recherche | Un objet qui a une Disponibilité arrive après le délai de recherche _(SR5 p. 420)_ : payé à la commande, il attend dans « En commande » et le MJ le livre d'un clic à l'échéance. « Immédiate » livre à l'encaissement, comme avant. Voir [Boutique et fourgue](Boutique-et-fourgue#la-livraison-depuis-la-djamz11). |
-| **Livraison express (règle maison)** _(depuis la djamz.11)_ | décoché | Absente du livre (arbitrage de DjamZ). Cochée, le joueur ou la joueuse peut choisir l'express à la commande : surcoût sur le prix de base, délai divisé. Plus avantageux que la surenchère du livre, et c'est voulu. |
+| **Livraison express (règle maison)** _(depuis la djamz.11)_ | décoché | Absente du livre. Cochée, le joueur ou la joueuse peut choisir l'express à la commande : surcoût sur le prix de base, délai divisé. Plus avantageux que la surenchère du livre, et c'est voulu. |
 | **Express : surcoût (%)** _(depuis la djamz.11)_ | 25 | Part du prix de base ajoutée à une ligne livrée en express. |
 | **Express : délai divisé par** _(depuis la djamz.11)_ | 2 | Le délai obtenu au test est divisé par ce nombre. |
 | **Boutique : dossier des bannières** _(depuis la djamz.11)_ | vide | Dossier des bannières 3:1 des vendeurs, nommées comme les modèles. Vide : celles du Mégapack s'il est actif (`modules/megapack-sr5-foundry-vtt/assets/banners-shop`), sinon pas de bannière. Voir [Boutique et fourgue](Boutique-et-fourgue). |
-| **Mode création** (case dans la boutique) | décoché | **Réglage de monde, réservé au MJ** (arbitrage de DjamZ) : ajoute sans débiter. Avant, chaque joueur ou joueuse le cochait pour soi ; l'ancienne valeur est oubliée à la mise à jour. |
-| **Boutique : niveau de création** | Runner expérimenté (Disponibilité 12, indice 6) | Limites d'équipement du mode création (arbitrage de DjamZ : un réglage, le livre par défaut). Niveau rue 10 / 4 et runner d'élite 15 / 6 _(SR5 p. 66)_, runner expérimenté 12 / 6 _(SR5 p. 420)_, ou **Libre**. L'indice compté est l'indice ou l'Indice d'appareil. Au-delà, la ligne est grisée et la caisse refuse ; le MJ passe outre par Équiper. |
+| **Mode création** (case dans la boutique) | décoché | **Réglage de monde, réservé au MJ** : ajoute sans débiter. Avant, chaque joueur ou joueuse le cochait pour soi ; l'ancienne valeur est oubliée à la mise à jour. |
+| **Boutique : niveau de création** | Runner expérimenté (Disponibilité 12, indice 6) | Limites d'équipement du mode création (un réglage, le livre par défaut). Niveau rue 10 / 4 et runner d'élite 15 / 6 _(SR5 p. 66)_, runner expérimenté 12 / 6 _(SR5 p. 420)_, ou **Libre**. L'indice compté est l'indice ou l'Indice d'appareil. Au-delà, la ligne est grisée et la caisse refuse ; le MJ passe outre par Équiper. |
 | **Boutique : Disponibilité maximum à la création (libre)** | 12 | Utilisée seulement au niveau **Libre**. `0` = pas de limite. |
 | **Boutique : indice maximum à la création (libre)** | 6 | Utilisé seulement au niveau **Libre**. `0` = pas de limite. |
 

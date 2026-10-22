@@ -143,7 +143,7 @@ Les portées d'une grenade se calculent sur la **Force** du lanceur, comme celle
 
 **Sorts de zone indirects** — ils se lancent avec un seuil de 3 et dévient comme une grenade quand le seuil est manqué : voir [Sorts de zone, résistance et contresort](Sorts-de-zone-et-contresort). _(depuis la djamz.9)_
 
-**Sorts de combat indirects et environnement** — ni leur lancement ni la défense contre eux ne subissent les modificateurs d'environnement (visibilité, lumière, vent) : seule compte la ligne de tir dégagée. Le livre est muet ; c'est la décision de DjamZ (06/10), et le comportement de l'alpha.
+**Sorts de combat indirects et environnement** — ni leur lancement ni la défense contre eux ne subissent les modificateurs d'environnement (visibilité, lumière, vent) : seule compte la ligne de tir dégagée. Le livre est muet ; c'est le choix du système.
 
 **Le rayon du gabarit est celui du livre**, exprimé en mètres : le rayon de souffle de la grenade, ou la Puissance du sort pour un sort de zone _(p. 282)_. Il est dessiné à la bonne taille quelle que soit l'unité de votre scène.
 
@@ -162,7 +162,7 @@ Le bouton **Déviation** de la carte d'attaque déplace le gabarit **du tir en c
 - Seul **celui qui a posé le gabarit**, ou le meneur, peut le dévier ou le retirer : les autres sont prévenus et le bouton reste sur la carte.
 - Si le gabarit a été retiré, l'encaissement du souffle est refusé avec un avertissement : sans gabarit, il n'y a plus de point d'où mesurer la distance. Replacez-le, ou réglez les dommages à la main.
 - **Une carte d'attaque plus ancienne que le suivi des gabarits** (tirée avant la djamz.8) ne sait pas quel cercle est le sien. Elle ne déplace donc plus le gabarit le plus récent de la même grenade : elle prévient, et ne lance aucun dé. Faites la déviation à la main. _(Depuis la djamz.11.)_
-- **À 0 succès**, la grenade dévie de toute la distance tirée _(p. 183)_. Un sort indirect de zone à 0 succès, lui, échoue et ne part pas : c'est un arbitrage de DjamZ du 04/10.
+- **À 0 succès**, la grenade dévie de toute la distance tirée _(p. 183)_. Un sort indirect de zone à 0 succès, lui, échoue et ne part pas : c'est un choix du système.
 - **Une cible hors du souffle** (les dommages tombent à 0 avec la distance, _p. 184_) n'a rien à encaisser : le bouton prévient « cible trop éloignée » et n'ouvre pas de fenêtre.
 
 > **Depuis la djamz.8.** Avant cela, la direction se tirait au 1D8 sur une rose des vents fixe, le lance-grenades déviait de 1D6, et après deux lancers c'était le premier cercle qui déviait.

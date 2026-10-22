@@ -170,7 +170,7 @@ Les ultrasons repèrent « des personnes cachées par un sort d'Invisibilité »
 4. La **perception astrale** le voit aussi : son aura reste visible _(p. 294)_.
 5. Quand le sort prend fin, le meneur retire l'état.
 
-**Arbitrages de DjamZ**, là où le livre se tait :
+**Choix du système**, là où le livre se tait :
 
 - **L'ultrason perce aussi l'Invisibilité physique.** Le livre dit que celle-ci trompe aussi les senseurs technologiques _(p. 294)_ ; mais le sort ne touche que la vue, et l'ultrason n'est pas une vision lumineuse. C'est une lecture de la p. 449, pas une citation.
 - **La résistance au sort reste manuelle.** Celui qui résiste voit le sujet _(p. 294)_ ; Foundry ne sait pas montrer un jeton à un observateur et pas à un autre. Le meneur retire l'état si la scène le demande.

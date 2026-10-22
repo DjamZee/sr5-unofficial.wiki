@@ -28,7 +28,7 @@ La Limite suit l'**action**, pas l'attribut : Perception + Charisme garde la Lim
 
 ## « Garder cet attribut »
 
-_Arbitrage de DjamZ._ Cochée, la case retient l'attribut choisi pour **cette compétence de ce personnage** : il est présélectionné aux jets suivants, jusqu'à ce qu'on décoche la case. Garder l'attribut associé ne retient rien.
+Cochée, la case retient l'attribut choisi pour **cette compétence de ce personnage** : il est présélectionné aux jets suivants, jusqu'à ce qu'on décoche la case. Garder l'attribut associé ne retient rien.
 
 Sur les tests ajoutés dans la djamz.13, la case s'appelle **Garder cet attribut pour ce jet** : le choix est retenu pour ce test seulement (l'attaque, par type d'arme ; le mouvement, par mouvement), pas pour la compétence. Il n'apparaît pas à côté de la compétence sur la fiche.
 

@@ -91,7 +91,7 @@ Comment la catégorie est choisie :
 - **Véhicule** : drone ou véhicule selon son type.
 - **Équipement** : un accessoire de vision (compensation anti-flash, vision nocturne, vision thermographique) prend l'**implant oculaire** ; caméra, senseur ou maglock quand son nom le dit (« Micro-caméra », « Senseur (…) », « Maglock ») ; sinon autre appareil.
 
-**Les pastilles de vision** _(choix de DjamZ, depuis la djamz.13)_ : une pièce de vision porte en bas à gauche une petite pastille verte qui dit ce qu'elle fait — **éclair** pour la compensation anti-flash, **lune** pour la vision nocturne, **vagues de chaleur** pour la vision thermographique (lu dans ses effets, sinon dans son nom). Un **implant oculaire** porte en plus, en haut à droite, un **rouage chromé** ; un accessoire n'en porte pas. Ni le fond ni les anneaux ne changent : ils gardent le mode, le maître et le contour jaune du MJ.
+**Les pastilles de vision** _(depuis la djamz.13)_ : une pièce de vision porte en bas à gauche une petite pastille verte qui dit ce qu'elle fait — **éclair** pour la compensation anti-flash, **lune** pour la vision nocturne, **vagues de chaleur** pour la vision thermographique (lu dans ses effets, sinon dans son nom). Un **implant oculaire** porte en plus, en haut à droite, un **rouage chromé** ; un accessoire n'en porte pas. Ni le fond ni les anneaux ne changent : ils gardent le mode, le maître et le contour jaune du MJ.
 - **Acteur** (sa propre couronne, ou dans celle de son maître) : drone ou véhicule, sprite, agent ; un acteur Appareil de type serveur, CI ou maglock prend cette icône. **Un appareil de décor se reconnaît à son nom**, ou à celui de son appareil, en français comme en anglais : caméra, porte, capteur / senseur / détecteur, tourelle, ascenseur, éclairage / lampe, terminal / ordinateur, maglock / serrure. « Porte à maglock » donne le maglock, « Tourelle caméra » la tourelle. Un nom qui ne dit rien donne l'icône « autre appareil » : le MJ lui en choisit une autre (voir ci-dessous).
 
 ### Une icône à soi
@@ -151,7 +151,7 @@ Une action est **grisée** quand elle ne peut pas partir, et sa raison s'affiche
 
 **Contrôler un appareil** reste ouvert : ses marks dépendent de l'action faite à travers l'appareil _(Livre de base p. 239)_.
 
-Un clic sur une action lance **le test habituel du système**, avec sa fenêtre de jet : le jeton porteur est ciblé, et l'appareil est déjà choisi. À la défense, le MJ n'a plus à choisir l'appareil visé : c'est l'attaquant qui l'a choisi sur la couronne (décision de DjamZ). Un jet lancé depuis la fiche garde la fenêtre de choix habituelle à la défense. Une mark posée sur un esclave l'est aussi sur le maître, comme avant.
+Un clic sur une action lance **le test habituel du système**, avec sa fenêtre de jet : le jeton porteur est ciblé, et l'appareil est déjà choisi. À la défense, le MJ n'a plus à choisir l'appareil visé : c'est l'attaquant qui l'a choisi sur la couronne. Un jet lancé depuis la fiche garde la fenêtre de choix habituelle à la défense. Une mark posée sur un esclave l'est aussi sur le maître, comme avant.
 
 ### Le propriétaire
 
@@ -198,7 +198,7 @@ Le bouton ouvre la liste complète du livre, et l'on coche au plus autant d'info
 
 **Toute information obtenue repère l'icône**, même silencieuse _(Livre de base p. 237)_.
 
-Quand toutes les informations demandées se calculent, **aucune fenêtre ne s'ouvre chez le MJ** : les réponses partent d'elles-mêmes (décision de DjamZ). Le MJ n'a une fenêtre que si une question lui revient (« dans ce serveur », ou une question sur les fichiers posée à une icône qui n'est pas un [fichier](Fichiers) : sur un fichier, le système répond seul) : elle montre les réponses calculées et un champ pour chaque réponse à taper ; pour une carte lancée par un joueur ou une joueuse, elle vaut aussi confirmation (**Envoyer** ou **Refuser** ; un refus laisse le bouton en place). Les réponses arrivent dans un **message privé**, lu par l'observateur et le MJ seulement. Sur la couronne de l'observateur, l'icône repérée devient visible ; si la Perception a lu le moniteur, une **barre** s'affiche sous l'icône, et si elle a compté les marks, un **◇ n** à son côté. Rien de cela n'apparaît chez les autres.
+Quand toutes les informations demandées se calculent, **aucune fenêtre ne s'ouvre chez le MJ** : les réponses partent d'elles-mêmes. Le MJ n'a une fenêtre que si une question lui revient (« dans ce serveur », ou une question sur les fichiers posée à une icône qui n'est pas un [fichier](Fichiers) : sur un fichier, le système répond seul) : elle montre les réponses calculées et un champ pour chaque réponse à taper ; pour une carte lancée par un joueur ou une joueuse, elle vaut aussi confirmation (**Envoyer** ou **Refuser** ; un refus laisse le bouton en place). Les réponses arrivent dans un **message privé**, lu par l'observateur et le MJ seulement. Sur la couronne de l'observateur, l'icône repérée devient visible ; si la Perception a lu le moniteur, une **barre** s'affiche sous l'icône, et si elle a compté les marks, un **◇ n** à son côté. Rien de cela n'apparaît chez les autres.
 
 **Le repérage se perd** _(Livre de base p. 236)_ quand l'icône redémarre ou se débranche (pour tous ceux qui l'avaient repérée), quand l'observateur redémarre ou se débranche lui-même (il repart de zéro), et quand l'icône réussit **Se cacher** contre lui.
 

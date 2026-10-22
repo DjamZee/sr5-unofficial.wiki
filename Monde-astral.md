@@ -45,8 +45,8 @@ Les deux rituels sont dans le compendium **Rituels** _(Shadow Spells p. 25)_.
 3. Le champ de la scène se rapproche de 0 de 1 point pendant **[Puissance] heures de jeu**.
 
 Règles appliquées :
-- **Flux mana** ne réussit que sur un champ **négatif**, **Creux mana** que sur un champ **positif**. Sinon, le bouton explique l'échec ; le Drain reste à résister. Le texte de Creux mana se contredit en VF comme en VO ; c'est l'arbitrage de DjamZ.
-- Plusieurs rituels **se cumulent**, mais le champ ne passe jamais de l'autre côté de 0 (arbitrage de DjamZ).
+- **Flux mana** ne réussit que sur un champ **négatif**, **Creux mana** que sur un champ **positif**. Sinon, le bouton explique l'échec ; le Drain reste à résister. Le texte de Creux mana se contredit en VF comme en VO ; le système retient cette lecture.
+- Plusieurs rituels **se cumulent**, mais le champ ne passe jamais de l'autre côté de 0.
 - Le rayon de Puissance × 100 m n'est pas géré : toute la scène compte.
 
 La fenêtre de scène liste les rituels en cours, avec leur temps restant et une corbeille pour en retirer un. Un rituel expiré disparaît quand le MJ avance l'horloge (voir [Calendrier](Calendrier)).
@@ -64,7 +64,7 @@ Ils **ne se cumulent pas** : seul l'indice le plus haut compte. Leurs effets :
 
 - **+indice dés** pour résister à un sort, un sort direct ou un pouvoir magique. Rien contre un **focus d'arme**, qui reste une attaque physique.
 - Un **Éveillé** qui le porte perd **l'indice en dés** sur tout jet lié à sa Magie.
-- Un **sort maintenu** lancé en le portant perd **1 de Puissance et 1 succès** (arbitrage de DjamZ). Un message le signale.
+- Un **sort maintenu** lancé en le portant perd **1 de Puissance et 1 succès**. Un message le signale.
 
 Le livre dit que l'armure joue aussi contre les sorts **bénéfiques**. Le système ne fait pas de jet de résistance aux sorts bénéfiques : cette partie n'est pas automatisée.
 

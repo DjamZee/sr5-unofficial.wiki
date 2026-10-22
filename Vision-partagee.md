@@ -86,7 +86,7 @@ Un joueur ou une joueuse ne peut se donner une vision qu'à bon droit : seul le 
 
 ---
 
-## Les arbitrages de DjamZ
+## Choix du système
 
 Le livre ne tranche pas ces cinq points. Ils ont été décidés le 2026-10-04 :
 

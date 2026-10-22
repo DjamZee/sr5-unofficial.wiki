@@ -103,10 +103,10 @@ Options de percussion, **signature** de la cible pour un tir au capteur.
 | Terrestre | × 1 | p. 184 |
 | Aéronef à rotors | × 3 | p. 184 |
 | Avion à réaction | × 4 | p. 184 |
-| Poussée vectorielle | × 3 | **arbitrage de DjamZ** |
-| Dirigeable | × 1 | **arbitrage de DjamZ** |
+| Poussée vectorielle | × 3 | **choix du système** |
+| Dirigeable | × 1 | **choix du système** |
 
-Le livre se tait sur la poussée vectorielle et le dirigeable. La p. 179 donne × 3 pour « un avion » ; **DjamZ a retenu le × 4 de la p. 184**, plus détaillé. Le × 0,8 n'est pas arrondi par le livre. **Arbitrage de DjamZ** : arrondi au plus proche, au moins 1 dès que le véhicule avance.
+Le livre se tait sur la poussée vectorielle et le dirigeable. La p. 179 donne × 3 pour « un avion » ; **le système retient le × 4 de la p. 184**, plus détaillé. Le × 0,8 n'est pas arrondi par le livre. **Choix du système** : arrondi au plus proche, au moins 1 dès que le véhicule avance.
 
 **Vitesse relative nulle** — aucun dégât, ni pour la cible ni pour le véhicule qui percute, même avec des succès excédentaires. La carte l'indique : « Aucun dégât : vitesse relative nulle ».
 

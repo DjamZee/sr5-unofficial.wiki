@@ -14,7 +14,7 @@ Un bloc **Réputation auprès des esprits** apparaît dans l'onglet Magie de la 
 
 - **Index spirituel** : saisi par le MJ.
 - **Réputation astrale** = index ÷ 25, arrondi à l'inférieur, plus un **ajustement**. L'ajustement sert pour le +6 de l'élémentaliste hermétique, pour le −1 de chaque geas de conjuration et pour l'expiation. Elle ne descend jamais sous 0.
-- **Effet** : un malus égal à la Réputation astrale sur les tests d'**Invocation**, de **Lien d'esprit** et de **Bannissement**. Il est coché d'office dans la fenêtre de jet. Le livre dit « peut subir », donc le MJ peut le décocher (arbitrage de DjamZ, 2026-10-06). Côté joueur, la case est grisée. Le malus reste en place quand on choisit le type d'esprit dans la fenêtre.
+- **Effet** : un malus égal à la Réputation astrale sur les tests d'**Invocation**, de **Lien d'esprit** et de **Bannissement**. Il est coché d'office dans la fenêtre de jet. Le livre dit « peut subir », donc le MJ peut le décocher. Côté joueur, la case est grisée. Le malus reste en place quand on choisit le type d'esprit dans la fenêtre.
 - **Limite** : la fenêtre de jet tourne sur le poste du joueur ou de la joueuse. Une personne décidée à tricher peut toujours retirer le malus par la console, mais la carte de jet affiche les modificateurs, et le MJ le voit.
 - **Pas automatisé** : le malus sur les tests sociaux avec les esprits, et la Loyauté des esprits alliés.
 
@@ -86,7 +86,7 @@ Déjà présent avant ce lot : voir [Mentors, métamagies, maîtrises](Mentors-m
 Ce sont des **données du Mégapack** (traits, dossier « Cristaux de Sang »). Comme tous les traits, un cristal posé sur une fiche doit être **coché (actif)** pour que ses effets jouent. Corrections faites :
 
 - **Essence** : chaque cristal implanté porte sa perte d'Essence (1, ou 0,5 par organe interne). Elle **ne réduit pas la Magie**, comme le dit le livre, mais l'Essence plus basse sert ailleurs (la Limite sociale, par exemple).
-- **Moniteurs** : −1 case au moniteur physique et au moniteur étourdissant **par cristal implanté**, 0 pour les maîtrises. Le livre ne chiffre pas ce que coûtent les implantations suivantes : arbitrage de DjamZ (2026-10-06).
+- **Moniteurs** : −1 case au moniteur physique et au moniteur étourdissant **par cristal implanté**, 0 pour les maîtrises. Le livre ne chiffre pas ce que coûtent les implantations suivantes : c'est un choix du système.
 - **Vision Cristalline** : 15 Karma (la fiche disait 0). Elle n'offre plus de rang d'Observation astrale : elle donne seulement le droit d'en acquérir.
 - **Pas automatisé** :
   - les armes des cristaux (lame, griffes, aiguilles) ; la mâchoire a son arme dans le Mégapack, à poser avec le trait ;

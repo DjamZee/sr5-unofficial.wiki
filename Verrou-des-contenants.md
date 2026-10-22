@@ -48,7 +48,7 @@ Bouton **Crocheter** (le personnage doit se tenir à côté, son jeton sélectio
 - Il ajoute son indice à la **Limite** _(table de l'équipement, p. 450)_.
 - Son indice peut **remplacer Serrurerie** quand il est meilleur : réserve = indice + Agilité _(p. 365)_.
 
-Le livre se contredit entre la p. 365 (indice en dés, à la place de la compétence) et la p. 450 (indice à la Limite) : **arbitrage de DjamZ**, les deux s'appliquent comme ci-dessus.
+Le livre se contredit entre la p. 365 (indice en dés, à la place de la compétence) et la p. 450 (indice à la Limite) : les deux s'appliquent comme ci-dessus.
 
 ### Anti-effraction (maglock seulement)
 
@@ -76,7 +76,7 @@ Un objet rangé dans un contenant verrouillé ne peut pas être volé à la tire
 
 ## Limites connues
 
-- **Lecture par la console** : une personne qui tape des commandes dans la console de son navigateur peut lire le contenu d'un contenant verrouillé, car Foundry envoie toutes les données à tous les joueurs et joueuses. Les écritures (ouvrir, prendre, changer ses droits) sont bien refusées. Décision de DjamZ : on s'en tient là.
+- **Lecture par la console** : une personne qui tape des commandes dans la console de son navigateur peut lire le contenu d'un contenant verrouillé, car Foundry envoie toutes les données à tous les joueurs et joueuses. Les écritures (ouvrir, prendre, changer ses droits) sont bien refusées. C'est une limite acceptée.
 - **Autocrocheteur qui remplace Serrurerie** : la réserve (indice + Agilité) ne tient pas compte des malus de blessure.
 - **Droits changés depuis un dossier** : la fenêtre « Droits » d'un dossier d'acteurs ne connaît pas les droits que le MJ veut donner à l'ouverture d'un contenant verrouillé. Les changer par ce chemin pendant le verrou peut effacer ces souhaits : à l'ouverture, une personne peut rester à Limité au lieu du droit prévu. Personne n'obtient pour autant plus que Limité pendant le verrou. Pour un contenant verrouillé, mieux vaut passer par la fenêtre « Droits » du contenant lui-même.
 

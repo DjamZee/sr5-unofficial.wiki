@@ -34,14 +34,14 @@ Tout ce qui précède, plus un bonus selon le palier dépensé _(p. 181)_ :
 | Raffiné | **+5** | −2 en Sorcellerie (sorts, rituels, contresort), −1 au lien d'esprit |
 | Radical | **plus de Limite** | −4 en Sorcellerie, −2 en Conjuration (invocation, lien, bannissement) |
 
-- Le bonus de Limite compte **une fois par test**, et s'ajoute aux drachmes (arbitrage de DjamZ). Exemple : 6 drachmes brutes donnent une Limite de 6 + 1 = 7.
+- Le bonus de Limite compte **une fois par test**, et s'ajoute aux drachmes. Exemple : 6 drachmes brutes donnent une Limite de 6 + 1 = 7.
 - Le rituel et le lien d'esprit reçoivent aussi ce bonus de Limite, puisque le livre parle de « tous les tests utilisant la Magie ». Les drachmes, elles, ne remplacent pas leur Limite.
 - La somme des bonus (Limite et Drain) ne dépasse jamais la Magie. Avec une Magie de 6, 2 drachmes raffinées donnent +5 à la Limite et seulement −1 au Drain.
 - Le Drain ne descend jamais sous son minimum habituel.
 - **Récolter** propose en plus les **zones surexploitées** : 1 drachme par 4 succès dans votre tradition, 1 par 6 hors de votre tradition.
 - Il n'existe pas d'errata d'Arcanes Interdites.
 - Un jet sans Limite (réactifs radicaux) n'en affiche aucune sur sa carte. La **Seconde chance** y garde tous ses nouveaux succès _(Livre de base p. 58)_.
-- **Résistance d'objet** _(depuis la djamz.11)_ : chaque drachme radicale dépensée pour le sort retire 1 dé au test de Résistance d'objet que lance le MJ, comme le dit le texte (arbitrage de DjamZ : par drachme). Le total des bonus ne dépasse pas la Magie du lanceur : avec Magie 6 et 4 points de Drain déjà retirés, il reste au plus −2. Le MJ voit la ligne « Réactifs radicaux » dans sa fenêtre ; elle ne compte que si l'auteur ou l'autrice de la carte possède le lanceur, et le MJ peut la modifier. **Limite acceptée** (arbitrage de DjamZ) : le système ne vérifie pas que les drachmes ont vraiment été dépensées ; la borne par la Magie tient quand même.
+- **Résistance d'objet** _(depuis la djamz.11)_ : chaque drachme radicale dépensée pour le sort retire 1 dé au test de Résistance d'objet que lance le MJ, comme le dit le texte (par drachme). Le total des bonus ne dépasse pas la Magie du lanceur : avec Magie 6 et 4 points de Drain déjà retirés, il reste au plus −2. Le MJ voit la ligne « Réactifs radicaux » dans sa fenêtre ; elle ne compte que si l'auteur ou l'autrice de la carte possède le lanceur, et le MJ peut la modifier. **Limite acceptée** : le système ne vérifie pas que les drachmes ont vraiment été dépensées ; la borne par la Magie tient quand même.
 
 ## Qui peut modifier les stocks
 

@@ -2,7 +2,7 @@
 
 Un personnage peut faire les poches d'un autre jeton à sa portée : un clic droit sur la cible, un jet d'Escamotage, la Perception de la cible jetée en secret par le MJ, et l'objet change de mains. _(depuis la djamz.11)_
 
-Règles appliquées : _Livre de base, p. 135_ (Escamotage : subtiliser de petits objets, spécialisation Pickpocket ; pas d'utilisation sans l'avoir apprise) ; _p. 422_ (test opposé d'un objet dissimulé : Escamotage + Agilité [Physique] contre Perception + Intuition [Mentale], la dissimulation de l'objet s'ajoutant à la réserve de l'observateur, égalité au profit de l'observateur) ; _p. 139_ (modificateurs de Perception). Le livre n'a pas de règle propre au vol à la tire : c'est ce test, appliqué à une poche. Ce qu'il ne tranche pas a été arbitré par DjamZ et est signalé comme tel.
+Règles appliquées : _Livre de base, p. 135_ (Escamotage : subtiliser de petits objets, spécialisation Pickpocket ; pas d'utilisation sans l'avoir apprise) ; _p. 422_ (test opposé d'un objet dissimulé : Escamotage + Agilité [Physique] contre Perception + Intuition [Mentale], la dissimulation de l'objet s'ajoutant à la réserve de l'observateur, égalité au profit de l'observateur) ; _p. 139_ (modificateurs de Perception). Le livre n'a pas de règle propre au vol à la tire : c'est ce test, appliqué à une poche. Ce qu'il ne tranche pas est un choix du système, signalé comme tel.
 
 ## Côté joueur
 
@@ -13,7 +13,7 @@ Règles appliquées : _Livre de base, p. 135_ (Escamotage : subtiliser de petits
 
 Votre carte part **en privé au MJ** : la cible n'en sait rien. Sans Escamotage appris, le jet est refusé.
 
-En combat, le vol coûte une **action complexe** (arbitrage de DjamZ ; la p. 422 donne l'action complexe en exemple).
+En combat, le vol coûte une **action complexe** (la p. 422 donne l'action complexe en exemple).
 
 ## Déposer un objet sur quelqu'un
 
@@ -30,7 +30,7 @@ Le MJ lance la Perception de la cible comme pour un vol. **L'objet et la quantit
 | Le voleur l'emporte | Bouton MJ **Déposer : objet** ; l'objet passe du voleur à la cible, sans que la cible le sache. |
 | Avec une **complication** | L'objet est déposé, mais la cible sent quelque chose, sans savoir qui. |
 | Égalité ou victoire de la cible | Bouton MJ **Repéré : prévenir la cible**. La cible apprend qui a tenté de lui glisser quelque chose ; rien ne bouge. |
-| **Échec critique** | Pas de Perception. **L'objet tombe à côté de la cible** et la cible apprend qui (arbitrage de DjamZ). Dans le système, il reste au voleur ; c'est au MJ de dire où il atterrit. |
+| **Échec critique** | Pas de Perception. **L'objet tombe à côté de la cible** et la cible apprend qui. Dans le système, il reste au voleur ; c'est au MJ de dire où il atterrit. |
 
 ## Côté MJ : la Perception de la cible
 
@@ -54,7 +54,7 @@ Une carte de voleur ne reçoit **qu'une seule** Perception : son bouton dispara�
 - La **dissimulation** est celle que le système calcule pour chaque objet (valeur de la fiche et modificateurs), sur l'échelle du livre, **de −6 (marqueur RFID) à +10** _(p. 422)_. Elle peut être négative : un pistolet de poche à −4 rend la Perception plus difficile.
 - Un objet rangé dans un **contenant verrouillé** de la cible n'est pas proposé. Dans un sac ouvert ou sans verrou, il reste volable, et le MJ juge.
 
-## Quantité volée (arbitrage de DjamZ)
+## Quantité volée
 
 Pour une pile (munitions, drogues, toxines, grenades…), le MJ choisit combien d'unités partent. Par défaut, c'est **1** d'une pile et l'**objet entier** pour le reste.
 
@@ -67,9 +67,9 @@ Les succès nets du voleur décident, l'égalité allant à la cible _(p. 422)_ 
 | Résultat | Ce qui se passe |
 | --- | --- |
 | Le voleur l'emporte | Bouton MJ **Subtiliser : objet** ; l'objet change de mains, le voleur et le MJ en sont avertis. |
-| Le voleur l'emporte, avec une **complication** | L'objet est pris, mais la cible **sent quelque chose, sans savoir qui** (arbitrage de DjamZ). |
+| Le voleur l'emporte, avec une **complication** | L'objet est pris, mais la cible **sent quelque chose, sans savoir qui**. |
 | Égalité ou victoire de la cible | Bouton MJ **Repéré : prévenir la cible** ; la cible apprend **qui** a tenté de la voler. Rien ne bouge. |
-| **Échec critique** du voleur | Pas de Perception : bouton MJ **pris la main dans le sac, prévenir la cible**, qui apprend qui (arbitrage de DjamZ). |
+| **Échec critique** du voleur | Pas de Perception : bouton MJ **pris la main dans le sac, prévenir la cible**, qui apprend qui. |
 
 Les avertissements vont en privé aux joueurs et joueuses de la cible et au MJ ; pour un PNJ, au MJ seul.
 
@@ -113,7 +113,7 @@ Exemple mesuré en jeu : pistolet de poche (-4) caché avec 4 succès. Un garde 
 - **Cacher et fouiller** : seuls les objets cachés par le bouton **Cacher sur soi** sont cherchés ; une arme simplement portée sous un manteau, sans ce jet, reste à l'appréciation du MJ. La loupe et la main n'apparaissent que si la ligne Perception est affichée sur la fiche. Le test du fouilleur est jeté par le MJ, sans Chance ni seconde chance.
 - **Une carte de jet fabriquée de toutes pièces** passerait la vérification. Le système laisse déjà chacun retoucher ses propres cartes de jet ; c'est une faille générale, pas propre au vol. Elle ne peut plus annoncer plus de succès que la réserve d'Escamotage et la Chance de la fiche, et une carte au nom d'un voleur que son auteur ou son autrice ne joue pas est refusée.
 - **Une retouche sous le plafond ne se voit pas** _(limite acceptée : le MJ confirme)_. Un joueur ou une joueuse qui fait passer ses succès de 4 à 7, avec un plafond de 9, n'est pas détectée. Le texte de la carte garde le jet d'origine : le MJ peut le comparer au chiffre annoncé avant de confirmer.
-- **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, que le joueur ou la joueuse peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. **Décision de DjamZ (06/10) : on s'en tient là, rien ne change au jeu** ; le MJ juge sur les dés affichés sur la carte.
+- **Les complications du voleur** (complication, échec critique) sont lues sur sa carte, que le joueur ou la joueuse peut retoucher avant le premier clic du MJ. Le système ne peut pas les recompter sans les dés. **C'est une limite acceptée, rien ne change au jeu** ; le MJ juge sur les dés affichés sur la carte.
 - **Une carte de voleur ne sert qu'une fois tant que la réponse du MJ reste dans le chat** : le système s'en souvient grâce à la carte de Perception du MJ (ou à son avis « pris la main dans le sac »). Si le MJ efface ces messages en faisant le ménage du chat, ce souvenir disparaît avec eux.
 
 Voir aussi : [Token HUD et statuts](Token-HUD-et-statuts), [Stockage et rangement](Stockage-et-rangement), [Limites, Chance, complications](Limites-Chance-et-complications).

@@ -80,7 +80,7 @@ C'est une règle optionnelle du livre. Le réglage de monde **Masque du mentor**
 
 - **Magicien** : tous ses Drains −1, sans descendre sous le plancher du livre, qui est de 2 (Livre de base p. 284, 299, 303, 304). Le bouton « Résister au drain (N) » montre déjà la valeur réduite.
 - **Adepte** : +1 point de pouvoir.
-- **Arbitrage de DjamZ** : un adepte mystique qui a choisi la voie Adepte a, en plus de son +1 PP, le −1 au Drain quand il lance un sort.
+- **Choix du système** : un adepte mystique qui a choisi la voie Adepte a, en plus de son +1 PP, le −1 au Drain quand il lance un sort.
 - Le seuil « −3 pour remarquer la magie » n'est pas automatisé.
 
 ## Nouvelles métamagies (Arcanes Interdites p. 42-45)
@@ -105,7 +105,7 @@ Une maîtrise est une **qualité**, qui doit être **active** pour s'appliquer, 
 - **Chasseur de mage** (p. 34) : un échange choisi à chaque sort de Combat. La case **Chasseur de mage** de la fenêtre du sort est décochée par défaut. Cochée, elle ajoute +1 au Drain par niveau, et la carte du sort affiche « Contresort adverse −2 × niveau », que le MJ applique : le système n'ajoute pas de lui-même les dés de défense par contresort au test de résistance au sort (la réserve de défense de la fiche se dépense à la main), il ne peut donc pas les retirer non plus.
 - **Semeur de mort** (p. 40) : sur les sorts de Combat, VD +1 et Drain +1 par niveau. Les deux sont nommés dans le détail du Drain. Le +1 VD de la version adepte (Coup critique) reste à appliquer à la main. _Corrigé dans la djamz.11 : un adepte ou un adepte mystique qui a la maîtrise aura +1 VD sur ses armes de mêlée, au premier niveau seulement, inscrit dans la VD de l'arme._
 - **Illusionniste** (p. 37) : un sort d'Illusion maintenu sans malus par niveau, si sa Puissance ne dépasse pas la Magie. Le champ **Type de sort d'Illusion** de la qualité (Physique ou Mana) limite la dispense à ce type ; laissé vide, il vaut pour les deux.
-- **Maître manipulateur** (p. 38) : un sort de Manipulation mentale maintenu sans malus par niveau. **Arbitrage de DjamZ** : dès qu'un sort maintenu, quel qu'il soit, a une Puissance supérieure à la Magie, la maîtrise ne dispense plus aucun sort.
+- **Maître manipulateur** (p. 38) : un sort de Manipulation mentale maintenu sans malus par niveau. **Choix du système** : dès qu'un sort maintenu, quel qu'il soit, a une Puissance supérieure à la Magie, la maîtrise ne dispense plus aucun sort.
 - **Garde du corps arcanique** (p. 36) : la réserve de défense contre les sorts est doublée. La limite « au plus un tiers pour soi » reste à appliquer à la main.
 - **Archiviste** (p. 32) et **Spécialiste de la conjuration** (p. 40) : un bonus de Magie qui sert seulement à décider si le Drain est physique ou étourdissant. Pour l'Archiviste, le joueur ou la joueuse saisit comme indice le nombre de paires de connaissances magiques au rang 4 ou plus. Pour le Spécialiste, le +1 ne vaut que pour Invocation, Lien et Bannissement.
 - **Maître du lancement de sorts précipité** (p. 38) _(depuis la djamz.13)_ : dans la fenêtre du sort, une case sous **Lancement de sort précipité** le fait **sans majoration du Drain**, une fois par jour et par niveau ; la ligne dit combien d'usages restent (« 1/2 aujourd'hui »). Les usages reviennent un jour de temps de jeu après le premier ; quand il n'en reste plus, la case devient **repos de huit heures pris** : cochée, les usages reviennent et celui-ci compte. L'usage n'est compté que si le sort part en lancement précipité.
@@ -163,7 +163,7 @@ Le pendant des esprits mentors pour un technomancien. _(Prochaine version du Mé
 
 Mesuré en jeu sur un technomancien d'essai, objets créés depuis les sources : Architecte, Éditer un fichier 8 → 9 dés et limite 5 → 6, Fureter 4 → 3 et 4 → 3 ; Delphe, tissage 8 → 9, initiatives 8 → 6 ; Pistolero, Pic de données limite 3 → 5, Précision d'un Ares Predator V 5 → 6, compilation 8 → 6. Sur les cartes de jet : tissage au niveau 5, limite 6 (Delphe +1) ; compilation au niveau 5, limite 3 (Pistolero −1, Marqué par la dissonance −1).
 
-## Arbitrages de DjamZ (2026-10-05)
+## Choix du système
 
 - **Masque + Lancement structuré** : le Drain d'un sort peut descendre jusqu'à 1. Le supplément prime sur le plancher de 2 du Livre de base p. 284.
 - **Adepte mystique en voie Adepte** : il a le −1 au Drain du Masque quand il lance un sort.

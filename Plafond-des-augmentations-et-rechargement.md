@@ -19,8 +19,8 @@ Réglage **Plafond des augmentations** (la page se recharge quand on le change) 
 | Choix | Ce qui borne l'attribut |
 |---|---|
 | **+4 au plus sur l'attribut naturel** _(défaut, livre p. 96)_ | L'attribut augmenté ne dépasse pas l'attribut naturel + 4. |
-| **Maximum augmenté seulement** | L'attribut augmenté ne dépasse pas le maximum du métatype + 4 _(p. 68, 290, 312)_. Un troll de Force 5 peut donc monter jusqu'à 14. _Arbitrage de DjamZ._ |
-| **Aucun plafond** | Les augmentations comptent en entier, sauf les sorts et pouvoirs d'adepte qui augmentent un attribut, toujours bornés au maximum augmenté (voir plus bas). _Arbitrage de DjamZ._ |
+| **Maximum augmenté seulement** | L'attribut augmenté ne dépasse pas le maximum du métatype + 4 _(p. 68, 290, 312)_. Un troll de Force 5 peut donc monter jusqu'à 14. |
+| **Aucun plafond** | Les augmentations comptent en entier, sauf les sorts et pouvoirs d'adepte qui augmentent un attribut, toujours bornés au maximum augmenté (voir plus bas). |
 
 Ce qui est plafonné :
 
@@ -61,7 +61,7 @@ Recharger coûte des actions selon l'arme et le chargeur _(Livre de base p. 167 
 
 Coché, en combat, cliquer sur le bouton de rechargement d'une arme **ne coûte aucune action** et n'en demande aucune, **à condition que les munitions du bon type soient dans l'inventaire**. Sans munitions, le comportement du livre s'applique.
 
-Arbitrages de DjamZ :
+Choix du système :
 
 - **éjecter seul** un chargeur (clic droit) garde son coût du livre : ce n'est pas recharger ;
 - le **remplissage complet** d'un magasin interne ou d'un chargeur, d'habitude impossible en combat, devient possible ;

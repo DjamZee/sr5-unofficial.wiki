@@ -97,7 +97,7 @@ La durée et les dommages de descente viennent de la fiche de chaque drogue du l
 Ce qui s'ajoute _(depuis la djamz.11)_ :
 
 - **La statistique de drogue** — une drogue des compendiums connaît sa Vitesse, sa Durée et sa descente : elle porte un effet système de catégorie **Drogue**. Sans lui, rien n'est compté ; le meneur reçoit alors un message en privé quand quelqu'un la prend, au lieu de rien.
-- **L'interaction de 7 à 9** — « les descentes se déclenchent immédiatement » _(Chrome Flesh, p. 197)_ : seules les drogues du mélange qui ont une descente y passent ; une drogue sans descente (Nightwatch, par exemple) garde son effet jusqu'à sa fin normale (arbitrage de DjamZ du 06/10).
+- **L'interaction de 7 à 9** — « les descentes se déclenchent immédiatement » _(Chrome Flesh, p. 197)_ : seules les drogues du mélange qui ont une descente y passent ; une drogue sans descente (Nightwatch, par exemple) garde son effet jusqu'à sa fin normale.
 - **L'horloge du monde** — quand la durée de l'effet ou de la descente est écoulée, le meneur reçoit une carte avec le bouton qui fait passer la drogue à la suite. Rien ne change sans son clic.
 - **Une drogue sans descente** (psychopuce, médicaments) revient à « non prise » à la fin de son effet.
 - **La gamme** — sur la fiche de la drogue : **Préparée dans les rues**, **Standard** (par défaut), **Pharmaceutique** ou **Sur mesure** _(Chrome Flesh, p. 194)_ :
