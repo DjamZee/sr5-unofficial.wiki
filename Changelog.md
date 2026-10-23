@@ -8,7 +8,13 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la 1.0.1
+## Après la 1.0.2
+
+_Rien pour l'instant._
+
+## 1.0.2 (13.1.2)
+
+_Version corrective, **Shadowrun 5 (unofficial) 1.0.2** (numéro technique 13.1.2), publiée le 23/10/2026 sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.0 ou de la 1.0.1 s'ouvre tel quel, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Au programme : dépendance d'un seul niveau, options de style de vie affichées, Discrétion sans compétence, bonus d'Initiative des brutes, compendiums et manuel dans la langue de la table. Les entrées sur l'éditeur de cartes, le Concepteur et les modules décrivent des outils publiés à part._
 
 _Ce qui est prêt et partira dans la prochaine version._
 

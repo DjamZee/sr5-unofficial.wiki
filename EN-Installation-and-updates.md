@@ -53,7 +53,7 @@ None is required. Each installs from its manifest (**Add-on Modules** → **Inst
 | Technologie prototype (prototype technology; requires 1.0) | 0.3.1 | `https://www.dropbox.com/scl/fi/57gsph29rnskhy8cv6i4i/module.json?rlkey=vishxav2jboqcidwwppb3vhal&dl=1` |
 | Technomancers+ | 0.2.1 | `https://www.dropbox.com/scl/fi/3gxxgo6pecmrcx8too1ap/module.json?rlkey=la6a2upuzkfurroftg25ks5v6&st=lk27l8zl&dl=1` |
 | Technomancers+ Lite | 0.2.1 | `https://www.dropbox.com/scl/fi/fq8m8vo9lrlv7slwepfcp/module.json?rlkey=2ib6ha9a1yjbpy3a7rwja0elv&st=0g4o9zt4&dl=1` |
-| Casino SR5 (needs Gambit's Games, a paid module from its author) | 0.3.0 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
+| Casino SR5 (needs Gambit's Games, a paid module from its author) | 0.3.1 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
 | Augur — VF (a French-language generator for The Augur modules, which are paid, from their author) | 0.2.1 | `https://www.dropbox.com/scl/fi/nyl6tfup3fxrxb4wekvhk/module.json?rlkey=z4tfzqo6pjezls3h81q99l9og&dl=1` |
 
 The French page [Installation et mise à jour](Installation-et-mise-a-jour) keeps this table up to date with each release.
