@@ -39,10 +39,10 @@ a deux salons : l'édition Lite et l'édition complète (salon réservé par un 
 | `vertige-sr5` | Vertige | #vertige |
 | `technomancers-plus-sr5-lite` | Technomancers+ Lite | #technomancer-plus-lite |
 | `technomancers-plus-sr5` | Technomancers+ (édition complète) | #technomancer-plus |
-| `cablage-maison-sr5` | Câblage Maison | salon réservé par un rôle |
-| `augur-vf-sr5` | Augur — VF | salon réservé par un rôle |
-| `casino-sr5` | Casino SR5 | salon réservé par un rôle |
-| `technologie-prototype-sr5` | Technologie prototype | salon réservé par un rôle |
+| `cablage-maison-sr5` | Câblage Maison | #cablages-maison (réservé par un rôle) |
+| `augur-vf-sr5` | Augur — VF | #augur-vf (réservé par un rôle) |
+| `casino-sr5` | Casino SR5 | #casino (réservé par un rôle) |
+| `technologie-prototype-sr5` | Technologie prototype | #technologie-prototype (réservé par un rôle) |
 
 L'annonce d'un module contient :
 
