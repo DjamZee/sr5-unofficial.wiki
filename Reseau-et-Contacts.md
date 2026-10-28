@@ -1,6 +1,6 @@
 # Réseau, Contacts et runs
 
-_(Après la 1.0.3.)_ Le carnet des contacts de l'équipe, le Réseau (accès matriciels et boutiques connues) et le tableau des runs, venus du module **Landing Page et Metroplexes** : on les utilisait davantage que les cartes, ils sont désormais dans le système.
+_(À partir de la 1.1.)_ Le carnet des contacts de l'équipe, le Réseau (accès matriciels et boutiques connues) et le tableau des runs, venus du module **Landing Page et Metroplexes** : on les utilisait davantage que les cartes, ils sont désormais dans le système.
 
 Réglage de monde **Réseau et Contacts** (onglet Interface des réglages Shadowrun), **coché par défaut** : il n'ajoute aucune règle, et rien n'est chargé tant qu'aucune fenêtre n'est ouverte. Décoché, les boutons disparaissent et les fenêtres refusent de s'ouvrir.
 
@@ -9,7 +9,7 @@ Réglage de monde **Réseau et Contacts** (onglet Interface des réglages Shadow
 ## Où les trouver
 
 - **Sans Landing Page et Metroplexes** : deux boutons dans les contrôles des jetons, à gauche de la scène, **Réseau** (icône de réseau) et **Contacts** (icône de carnet), pour le MJ comme pour le joueur ou la joueuse. Ils répondent dès qu'une scène est affichée.
-- **Avec Landing Page et Metroplexes 1.9.0** : rien ne change de place. Les pages CONTACTS et NETWORKS du deck montrent la version du système, à l'identique, avec en plus ce qui relève des cartes : **Lieux découverts**, **Dernières annonces**, et l'écho d'un run clos dans le fil d'infos. Les boutons du système n'apparaissent pas en double.
+- **Avec Landing Page et Metroplexes 1.9.0** : rien ne change de place. Les pages CONTACTS et NETWORKS du deck montrent la version du système, à l'identique, avec en plus ce qui relève des cartes : **Lieux découverts**, **Dernières annonces**, et l'écho d'un run clos dans le fil d'infos. Les boutons du système n'apparaissent pas en double. Dans un monde où le deck n'est pas encore construit, le bouton du deck dit au joueur ou à la joueuse que le MJ doit d'abord le construire (bouton **Construire ou mettre à jour le deck**).
 - **Avec une version plus ancienne de Landing (1.8.0 ou avant)**, Landing garde sa propre copie : les boutons du système restent cachés et le MJ est invité à mettre le module à jour.
 
 ## Contacts
