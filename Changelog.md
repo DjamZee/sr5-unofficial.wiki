@@ -10,6 +10,8 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la 1.0.3
 
+- **Mémoire du navigateur : écran de pause allégé, images libérées.** Le bandeau « Jeu en pause » garde sa lueur néon, mais seule son intensité pulse : l'ancienne animation faisait redessiner tout l'écran à chaque image et coûtait environ 330 Mo à Chrome et Edge tant que le jeu restait en pause (Firefox n'est pas touché). Les images de la couronne du PAN sont réduites à la taille du masque et rendues au changement de scène ; le fond des fenêtres passe en WebP demi-taille (8 Mo en mémoire au lieu de 32), même aspect ; la liste d'objets d'une catégorie (pouvoirs d'un esprit, par exemple) est relue après 10 s au lieu d'être gardée. Mesuré en jeu dans Chrome sur un monde neuf : 1 160 Mo en pause avant, 790 Mo après ; Foundry seul en prend 730 ; le Mégapack et les compendiums n'ajoutent rien au repos. Dice So Nice, s'il est actif, ajoute à lui seul environ 225 Mo.
+
 ## 1.0.3 (13.1.3)
 
 _Version corrective, **Shadowrun 5 (unofficial) 1.0.3** (numéro technique 13.1.3), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.0, de la 1.0.1 ou de la 1.0.2 s'ouvre tel quel, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Au programme : page anglaise du message d'addiction, textes de traduction inutilisés retirés, règles revérifiées sans changement. Les entrées sur l'éditeur de cartes et Landing Page et Metroplexes décrivent des outils publiés à part._
