@@ -112,7 +112,7 @@ Deux règles optionnelles de _Balles et Pansements_, chacune un réglage de mond
 - **Sort Soins** : réussi sur un patient qui saigne, hors du surplus, il le stabilise d'office _(p. 16)_ : même bouton du meneur. Le meneur revérifie la condition au clic (Puissance plafonnée au double de la Magie du lanceur).
 - **Ce que le meneur applique, il le recompte** : la réduction des malus vient des succès de la carte bornés par les dés lancés, et du seuil du patient au moment du clic ; le bouton et la confirmation affichent le même chiffre. Une fois appliqué, le bouton devient « … : fait ».
 
-**Médikits avancés** _(Balles et Pansements p. 16-19)_ : l'indice du médikit est un bonus de dés (et toujours de Limite) ; ses **fournitures** sont ses charges, une de moins par patient soigné ou stabilisé ; vide, il garde son bonus mais le −3 « sans fournitures » revient. Le meneur corrige les charges sur l'objet.
+**Médikits avancés** _(Balles et Pansements p. 16-19)_ : l'indice du médikit est un bonus de dés seulement, la limite reste Mentale (table des Réserves de dés de Biotech, p. 18) ; ses **fournitures** sont ses charges, une de moins par patient soigné ou stabilisé, quel que soit le nombre de jets du test étendu ; vide, il garde son bonus mais le −3 « sans fournitures » revient. Le meneur corrige les charges sur l'objet.
 
 Les compteurs (saignement, stabilisation, diagnostic) vivent dans un registre que **seul le meneur actif** écrit ; un joueur ou une joueuse qui clique un bouton du meneur reçoit un avertissement et rien ne change.
 
