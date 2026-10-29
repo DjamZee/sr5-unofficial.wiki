@@ -14,7 +14,7 @@ Réglage de monde **Réseau et Contacts** (onglet Interface des réglages Shadow
 
 ## Contacts
 
-Le carnet lit les fiches : l'**Influence** et la **Loyauté** de chaque contact _(Livre de base p. 57 et 100 : Loyauté de 1 à 6, Influence de 1 à 12 ; leur usage p. 386-389)_, ses faveurs, son métier.
+Le carnet lit les fiches : l'**Influence** et la **Loyauté** de chaque contact _(Livre de base p. 57 et 100 : Loyauté de 1 à 6, Influence de 1 à 12 ; leur usage p. 388-391)_, ses faveurs, son métier.
 
 - **Favoris** : jusqu'à 12 par utilisateur ou utilisatrice, en grand en haut ; l'étoile d'une ligne en ajoute un.
 - **Partage**, décidé par le propriétaire du contact (jamais par le MJ) : **Privé**, **Portrait** (visage, nom, métier, Influence) ou **Carnet** (plus la Loyauté et les faveurs), pour toute l'équipe ou pour des partenaires choisis. Le même réglage permet de corriger le rangement par métier.
