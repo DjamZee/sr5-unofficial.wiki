@@ -2,7 +2,7 @@
 
 _(À partir de la 1.1.)_ Le carnet des contacts de l'équipe, le Réseau (accès matriciels et boutiques connues) et le tableau des runs, venus du module **Landing Page et Metroplexes** : on les utilisait davantage que les cartes, ils sont désormais dans le système.
 
-Réglage de monde **Réseau et Contacts** (onglet Interface des réglages Shadowrun), **coché par défaut** : il n'ajoute aucune règle, et rien n'est chargé tant qu'aucune fenêtre n'est ouverte. Décoché, les boutons disparaissent et les fenêtres refusent de s'ouvrir.
+Réglage de monde **Réseau et Contacts** (onglet Interface des réglages Shadowrun), **coché par défaut** : il n'ajoute aucune règle, et rien n'est chargé tant qu'aucune fenêtre n'est ouverte. Décoché, les boutons disparaissent, les fenêtres refusent de s'ouvrir, les pages du deck de la Landing Page ne se montent plus et les envois au MJ sont ignorés.
 
 ---
 
