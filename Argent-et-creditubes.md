@@ -43,9 +43,13 @@ Le système annonce le maximum possible à chaque fois : le retrait est limité 
 
 ### Faire circuler l'argent
 
-**Le liquide suit le tube.** Donnez le créditube à un autre personnage — par un simple glisser-déposer d'une fiche à l'autre — et les nuyens partent avec lui. Le donneur n'a plus rien, le receveur peut dépenser, ou tout déposer dans ses propres comptes.
+**Le liquide suit le tube, jamais sa copie.** Un tube subtilisé par un vol à la tire ou déposé à la sauvette emporte sa part du solde : pour une pile, à parts égales entre les tubes. Le donneur n'a plus cette part, le receveur peut la dépenser ou la déposer dans ses propres comptes.
 
-C'est aussi vrai pour ce qui traîne : un tube laissé dans une [planque](Stockage-et-rangement) y reste avec son contenu, et un tube sur un corps se ramasse comme une arme.
+Glisser-déposer un tube d'une fiche à une autre, ou le dupliquer d'un Ctrl+clic, en fait une **copie**, comme pour n'importe quel objet : l'original reste en place, avec son argent, et la copie arrive vide. Aucun geste de la fiche ne verse de l'argent à un autre personnage ; le MJ règle ce cas à la main.
+
+Dans une [planque](Stockage-et-rangement), un tube garde son contenu et l'emporte quand on le ramasse. Sur un corps, glisser le tube sur sa fiche donne aussi une copie vide : l'argent reste sur le corps.
+
+À la revente, un tube chargé est refusé, en boutique comme chez un receleur, même s'il a été chargé après l'offre : videz-le d'abord.
 
 ---
 
