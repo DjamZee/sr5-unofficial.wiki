@@ -48,9 +48,15 @@ Le système annonce le maximum possible à chaque fois : le retrait est limité 
 **Glisser un tube d'une fiche à une autre le déplace, argent compris**, comme tout objet :
 
 - depuis votre propre fiche, il part aussitôt ;
-- depuis une fiche qui n'est pas à vous (un corps, un PNJ, un autre personnage), le MJ reçoit la question, avec le montant : « X prend Créditube (3 000 ¥) de Y : accepter ? ». Oui : le tube et son argent passent. Non : rien ne bouge. Sur un corps comme ailleurs, l'argent suit donc le tube.
+- depuis une fiche qui n'est pas à vous (un corps, un PNJ, un autre personnage), le MJ reçoit la question, avec le montant : « X prend Créditube (3 000 ¥) de Y : accepter ? ». Oui : le tube et son argent passent. Non : rien ne bouge. Sur un corps comme ailleurs, l'argent suit donc le tube. Cela vaut pour les objets qu'on peut tenir en main. Le reste d'une fiche qui n'est pas à vous (ligne de compte, sort, qualité, SIN, programme, effet) ne se prend pas et ne se copie pas : le geste est refusé avec un message. Le MJ garde tous ses droits.
+
+**Une ligne de compte** se déplace aussi d'une de vos fiches à une autre, vers une fiche qui tient des comptes : elle quitte la première, le total ne double pas. Elle ne part pas sur la fiche de quelqu'un d'autre : pour payer, utilisez la fenêtre d'échange ou un créditube.
 
 Écrire sur la fiche d'autrui passe par le MJ : sans MJ connecté, le geste est refusé avec un message et rien ne bouge. Seul un joueur ou une joueuse qui possède les deux fiches peut encore déplacer un objet entre elles dans ce cas.
+
+> **Limite connue, sans MJ connecté.** Entre vos propres fiches, un déplacement fait sans MJ n'est pas écrit au journal qui permet de le terminer : si la page se ferme à l'instant précis où l'objet a quitté la première fiche sans avoir atteint la seconde, il est perdu, avec l'argent qu'il portait. Avec un MJ connecté, une coupure est reprise et le déplacement se termine.
+
+**Un MJ s'est déconnecté pendant votre geste ?** Le système vous le dit, et le déplacement sera terminé au retour d'un MJ si votre demande lui était parvenue. Regardez la fiche avant de recommencer. Un échange déjà payé reste payé : il n'est jamais rouvert.
 
 **Le dupliquer d'un Ctrl+clic reste une copie à solde vide** : l'original garde son argent. Un tube glissé d'un compendium ou de la barre latérale reste aussi une copie, et n'a jamais rien porté. Le MJ garde une copie à la main : Ctrl enfoncé au moment de déposer, le tube arrive vide et l'original ne bouge pas.
 
@@ -63,12 +69,12 @@ Pour payer ou troquer proprement, le bouton **⇄ Échanger** ouvre une fenêtre
 - Chacun **glisse dans sa colonne** des objets de sa fiche, choisit la quantité d'une pile et indique une somme. Chacun voit l'offre de l'autre en direct.
 - La case **En liquide** vaut pour tout l'échange. Cochée, l'argent va de créditube à créditube, ceux portés sur soi et hors de l'offre, et il faut chez l'autre un tube qui a la place. Décochée, il passe par les comptes : un figurant n'en a pas, il paie donc en liquide.
 - **Un tube chargé montre son solde.** Le système demande confirmation quand vous le mettez dans l'offre, et l'autre partie voit le montant. Pour l'offrir vide, déposez d'abord son contenu. Si son solde change ensuite, l'échange s'arrête et l'offre affiche le nouveau montant.
-- **Chacun clique Accepter.** Toute modification de l'offre annule les deux accords.
+- **Chacun clique Accepter.** Toute modification de l'offre annule les deux accords. La touche Échap range la fenêtre sans annuler l'échange : le bouton ⇄, ou un changement de l'offre, la rouvre.
 - Tout se fait **d'un seul tenant**, quand les deux ont accepté : si une partie échoue, rien ne bouge. Une carte de chat, visible des deux parties et du MJ, dit ce qui a été échangé. Fermer la fenêtre annule l'échange pour les deux.
 
 Un MJ doit être connecté pour qu'un échange aboutisse. Le réglage de monde **Le MJ valide les échanges**, décoché par défaut, lui ajoute une question avant l'exécution.
 
-Ce qui ne s'échange pas : un implant en place, un accessoire monté, un véhicule déployé, un objet dans un contenant fermé à clé, et un sac qui contient encore quelque chose (videz-le : ce qu'il contient doit paraître dans l'offre). Un objet équipé quitte l'équipement de celui ou celle qui le donne ; à l'arrivée, il s'équipe seulement si rien d'équivalent ne l'est déjà.
+Ce qui ne s'échange pas : un implant en place, un accessoire monté, un véhicule déployé, une drogue en cours d'effet ou de contrecoup (passé ce temps, elle se donne comme neuve), un objet dans un contenant fermé à clé, et un sac qui contient encore quelque chose (videz-le : ce qu'il contient doit paraître dans l'offre). Un objet équipé quitte l'équipement de celui ou celle qui le donne ; à l'arrivée, il s'équipe seulement si rien d'équivalent ne l'est déjà.
 
 À la revente, un tube chargé est refusé, en boutique comme chez un receleur, même s'il a été chargé après l'offre : videz-le d'abord.
 
