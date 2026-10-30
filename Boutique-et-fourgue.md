@@ -20,7 +20,7 @@ La fenêtre prend les couleurs du Concepteur. Elle se redimensionne.
 
 | Colonne | Contenu |
 |---|---|
-| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Véhicules, Drones _(depuis la djamz.13 : séparés, chacun avec ses modifications)_, Drogues et toxines, Magie (foci), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
+| **Rayons** (gauche) | Tout, Armes (dépliable : armes à distance, de mêlée, grenades, accessoires), Munitions, Armures, Cyberware, Bioware, Autres augmentations, Électronique et programmes, Matériel, Véhicules, Drones _(depuis la djamz.13 : séparés, chacun avec ses modifications)_, Drogues et toxines, Magie (foci et réactifs), Identités et licences, Contenants. Le nombre d'objets à côté de chaque rayon. |
 | **Les objets** (centre) | Une ligne par objet : nom entier, résumé (dégâts, PA, Essence d'un implant…), **Disponibilité** avec sa lettre, **pastille**, **délai**, **gamme** des implants, **prix**, puis quantité, 🎲 tester la Disponibilité et ＋🛒 ajouter au panier. Un clic sur la ligne ouvre la fiche de l'objet ; on peut aussi la glisser sur une fiche. |
 | **La caisse** (droite) | L'acheteur et son **solde**, **qui cherche** (soi-même ou un contact) avec le **surcoût** et la réserve ou la limite imposées, le **panier**, puis **Tester la Disponibilité du panier**, **Payer**, **Revendre du matériel**. Pour le MJ, les cases **Mode création** et **Équiper**. |
 
@@ -284,12 +284,12 @@ Les valeurs des modèles sont **des choix de jeu, pas des règles** : aucun livr
 | Drogues | Dealer de BTL | Drogues, Électronique | R + P | +20 % | 12 |
 | Drogues | Dealer de drogues | Drogues | légal + R + P | +10 % | 12 |
 | Drogues | Dealer de nightclub | Drogues | légal + R | +30 % | 8 |
-| Magie | Talismonger de ruelle | Magie (foci) | légal + R | +10 % | 12 |
-| Magie | Échoppe de talismonger traditionnelle | Magie (foci) | légal | 0 % | 8 |
-| Magie | Atelier d'enchantement, loge magique | Magie (foci) | légal + R | +20 % | 16 |
-| Magie | Marchand de réactifs et télesma | Magie (foci) | légal | 0 % | 8 |
-| Magie | Boutique de formules et grimoires | Magie (foci) | légal + R | +10 % | 12 |
-| Magie | Boutique aztèque | Magie (foci) | légal + R | +20 % | 12 |
+| Magie | Talismonger de ruelle | Magie (foci et réactifs) | légal + R | +10 % | 12 |
+| Magie | Échoppe de talismonger traditionnelle | Magie (foci et réactifs) | légal + R | 0 % | 8 |
+| Magie | Atelier d'enchantement, loge magique | Magie (foci et réactifs) | légal + R | +20 % | 16 |
+| Magie | Marchand de réactifs et télesma | Magie (foci et réactifs) | légal | 0 % | 8 |
+| Magie | Boutique de formules et grimoires | Magie (foci et réactifs) | légal + R | +10 % | 12 |
+| Magie | Boutique aztèque | Magie (foci et réactifs) | légal + R | +20 % | 12 |
 | Divers | Matériel de survie | Matériel, Armures, Contenants | légal | 0 % | 8 |
 | Divers | Distributeurs automatiques | Matériel, Drogues | légal | 0 % | 1 |
 | Divers | Marchand de sommeil (capsules) | Matériel | légal | 0 % | 4 |
