@@ -45,9 +45,30 @@ Le système annonce le maximum possible à chaque fois : le retrait est limité 
 
 **Le liquide suit le tube, jamais sa copie.** Un tube subtilisé par un vol à la tire ou déposé à la sauvette emporte sa part du solde : pour une pile, à parts égales entre les tubes. Le donneur n'a plus cette part, le receveur peut la dépenser ou la déposer dans ses propres comptes.
 
-Glisser-déposer un tube d'une fiche à une autre, ou le dupliquer d'un Ctrl+clic, en fait une **copie**, comme pour n'importe quel objet : l'original reste en place, avec son argent, et la copie arrive vide. Aucun geste de la fiche ne verse de l'argent à un autre personnage ; le MJ règle ce cas à la main.
+**Glisser un tube d'une fiche à une autre le déplace, argent compris**, comme tout objet :
 
-Dans une [planque](Stockage-et-rangement), un tube garde son contenu et l'emporte quand on le ramasse. Sur un corps, glisser le tube sur sa fiche donne aussi une copie vide : l'argent reste sur le corps.
+- depuis votre propre fiche, il part aussitôt ;
+- depuis une fiche qui n'est pas à vous (un corps, un PNJ, un autre personnage), le MJ reçoit la question, avec le montant : « X prend Créditube (3 000 ¥) de Y : accepter ? ». Oui : le tube et son argent passent. Non : rien ne bouge. Sur un corps comme ailleurs, l'argent suit donc le tube.
+
+Écrire sur la fiche d'autrui passe par le MJ : sans MJ connecté, le geste est refusé avec un message et rien ne bouge. Seul un joueur ou une joueuse qui possède les deux fiches peut encore déplacer un objet entre elles dans ce cas.
+
+**Le dupliquer d'un Ctrl+clic reste une copie à solde vide** : l'original garde son argent. Un tube glissé d'un compendium ou de la barre latérale reste aussi une copie, et n'a jamais rien porté. Le MJ garde une copie à la main : Ctrl enfoncé au moment de déposer, le tube arrive vide et l'original ne bouge pas.
+
+Dans une [planque](Stockage-et-rangement), un tube garde son contenu et l'emporte quand on le ramasse.
+
+### Échanger
+
+Pour payer ou troquer proprement, le bouton **⇄ Échanger** ouvre une fenêtre à deux colonnes. Il est dans la barre de titre de la fiche et à côté des noms dans la liste des joueurs et joueuses : il ne demande aucun jeton sur la carte. Choisissez l'autre personnage, sa fenêtre s'ouvre chez la personne qui le joue ; un PNJ sans joueur ni joueuse répond par la main du MJ.
+
+- Chacun **glisse dans sa colonne** des objets de sa fiche, choisit la quantité d'une pile et indique une somme. Chacun voit l'offre de l'autre en direct.
+- La case **En liquide** vaut pour tout l'échange. Cochée, l'argent va de créditube à créditube, ceux portés sur soi et hors de l'offre, et il faut chez l'autre un tube qui a la place. Décochée, il passe par les comptes : un figurant n'en a pas, il paie donc en liquide.
+- **Un tube chargé montre son solde.** Le système demande confirmation quand vous le mettez dans l'offre, et l'autre partie voit le montant. Pour l'offrir vide, déposez d'abord son contenu. Si son solde change ensuite, l'échange s'arrête et l'offre affiche le nouveau montant.
+- **Chacun clique Accepter.** Toute modification de l'offre annule les deux accords.
+- Tout se fait **d'un seul tenant**, quand les deux ont accepté : si une partie échoue, rien ne bouge. Une carte de chat, visible des deux parties et du MJ, dit ce qui a été échangé. Fermer la fenêtre annule l'échange pour les deux.
+
+Un MJ doit être connecté pour qu'un échange aboutisse. Le réglage de monde **Le MJ valide les échanges**, décoché par défaut, lui ajoute une question avant l'exécution.
+
+Ce qui ne s'échange pas : un implant en place, un accessoire monté, un véhicule déployé, un objet dans un contenant fermé à clé, et un sac qui contient encore quelque chose (videz-le : ce qu'il contient doit paraître dans l'offre). Un objet équipé quitte l'équipement de celui ou celle qui le donne ; à l'arrivée, il s'équipe seulement si rien d'équivalent ne l'est déjà.
 
 À la revente, un tube chargé est refusé, en boutique comme chez un receleur, même s'il a été chargé après l'offre : videz-le d'abord.
 

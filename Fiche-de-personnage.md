@@ -72,7 +72,7 @@ Les qualités positives et négatives, les modes de **vision**, les **dépendanc
 
 ## Panneau principal — ce que vous manipulez
 
-Dix onglets. Les objets qui s'y trouvent viennent des [Items](Panorama-des-objets) que possède le personnage : glisser-déposer un objet sur la fiche le range automatiquement dans le bon onglet.
+Dix onglets. Les objets qui s'y trouvent viennent des [Items](Panorama-des-objets) que possède le personnage : glisser-déposer un objet sur la fiche le range automatiquement dans le bon onglet. Depuis une autre fiche, un objet est **déplacé**, pas copié (voir [Argent et créditubes](Argent-et-creditubes#faire-circuler-largent)).
 
 | Onglet | Contenu |
 |---|---|
