@@ -321,7 +321,7 @@ _(Depuis la djamz.11.)_ **Vendeurs prêts** : le Mégapack range 24 vendeurs dan
 
 Dans la boutique d'un vendeur, **Revendre du matériel** ouvre la revente, mais l'acheteur est le vendeur. Il ne rachète que **ses rayons** (case **Rachète hors de ses rayons** sur la fiche).
 
-Un **créditube encore chargé** n'est pas racheté : videz-le d'abord, ses nuyens disparaîtraient sinon au comptoir _(depuis la djamz.11)_. Pour la même raison, un créditube vendu ou mis en rayon arrive toujours vide.
+Un **créditube encore chargé** n'est pas racheté : videz-le d'abord, ses nuyens disparaîtraient sinon au comptoir _(depuis la djamz.11)_. Pour la même raison, un créditube vendu ou mis en rayon arrive toujours vide. Chargé après l'écriture d'une carte de receleur, il la bloque sans la consommer : la carte s'encaisse une fois le tube vidé.
 
 - **Clients contacts** : sur la fiche de la boutique, le MJ tient la liste des personnages pour qui ce vendeur est un contact, avec leur **Loyauté**. Eux seuls revendent à **5 % × Loyauté** du prix listé, sans test. Un contact que le joueur ou la joueuse s'écrirait sur sa propre fiche ne compte pas.
 - Sinon : test opposé de **Négociation + Charisme**, le personnage contre la réserve du vendeur (son contact s'il en a un, sinon sa **réserve de Négociation**) : **25 % ± 5 % par succès net**. Le vendeur est là : pas d'étape « trouver un acheteur ».

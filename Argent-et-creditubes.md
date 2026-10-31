@@ -75,9 +75,9 @@ Pour payer ou troquer proprement, le bouton **⇄ Échanger** ouvre une fenêtre
 
 Un MJ doit être connecté pour qu'un échange aboutisse. Le réglage de monde **Le MJ valide les échanges**, décoché par défaut, lui ajoute une question avant l'exécution.
 
-Ce qui ne s'échange pas : un implant en place, un accessoire monté, un véhicule déployé, une drogue en cours d'effet ou de contrecoup, même rangée dans le sac qu'on déplace (passé ce temps, elle se donne comme neuve), un objet dans un contenant fermé à clé, et un sac qui contient encore quelque chose (videz-le : ce qu'il contient doit paraître dans l'offre). Un objet équipé quitte l'équipement de celui ou celle qui le donne ; à l'arrivée, il s'équipe seulement si rien d'équivalent ne l'est déjà.
+Ce qui ne s'échange pas : un implant en place, un accessoire monté, un véhicule déployé, une drogue en cours d'effet ou de contrecoup, même rangée dans le sac qu'on déplace (passé ce temps, elle se donne comme neuve), un objet dans un contenant fermé à clé, un comptoir ou un garage, garni ou non (ils restent où ils sont), et un sac qui contient encore quelque chose (videz-le : ce qu'il contient doit paraître dans l'offre). Un objet équipé quitte l'équipement de celui ou celle qui le donne ; à l'arrivée, il s'équipe seulement si rien d'équivalent ne l'est déjà.
 
-À la revente, un tube chargé est refusé, en boutique comme chez un receleur, même s'il a été chargé après l'offre : videz-le d'abord.
+À la revente, un tube chargé est refusé, en boutique comme chez un receleur, même s'il a été chargé après l'offre : videz-le d'abord. Chez un receleur, la carte de vente attend : elle s'encaisse une fois le tube vidé.
 
 ---
 
