@@ -50,7 +50,7 @@ Le système annonce le maximum possible à chaque fois : le retrait est limité 
 - depuis votre propre fiche, il part aussitôt ;
 - depuis une fiche qui n'est pas à vous (un corps, un PNJ, un autre personnage), le MJ reçoit la question, avec le montant : « X prend Créditube (3 000 ¥) de Y : accepter ? ». Oui : le tube et son argent passent. Non : rien ne bouge. Sur un corps comme ailleurs, l'argent suit donc le tube. Cela vaut pour les objets qu'on peut tenir en main. Le reste d'une fiche qui n'est pas à vous (ligne de compte, sort, qualité, SIN, programme, effet) ne se prend pas et ne se copie pas : le geste est refusé avec un message. Le MJ garde tous ses droits.
 
-**Une ligne de compte ou de Karma** se déplace aussi d'une de vos fiches à une autre, vers une fiche de personnage : elle quitte la première, le total ne double pas. Elle ne part pas sur la fiche de quelqu'un d'autre : pour payer, utilisez la fenêtre d'échange ou un créditube.
+**Une ligne de compte ou de Karma** se déplace aussi, par sa poignée ⠿, d'une de vos fiches à une autre, vers une fiche de personnage : elle quitte la première, le total ne double pas. Elle ne part pas sur la fiche de quelqu'un d'autre : pour payer, utilisez la fenêtre d'échange ou un créditube.
 
 Écrire sur la fiche d'autrui passe par le MJ : sans MJ connecté, le geste est refusé avec un message et rien ne bouge. Seul un joueur ou une joueuse qui possède les deux fiches peut encore déplacer un objet entre elles dans ce cas.
 
@@ -67,7 +67,7 @@ Dans une [planque](Stockage-et-rangement), un tube garde son contenu et l'emport
 Pour payer ou troquer proprement, le bouton **⇄ Échanger** ouvre une fenêtre à deux colonnes. Il est dans la barre de titre de la fiche et à côté des noms dans la liste des joueurs et joueuses : il ne demande aucun jeton sur la carte. Choisissez l'autre personnage, sa fenêtre s'ouvre chez la personne qui le joue ; un PNJ sans joueur ni joueuse répond par la main du MJ.
 
 - Chacun **glisse dans sa colonne** des objets de sa fiche, choisit la quantité d'une pile et indique une somme. Chacun voit l'offre de l'autre en direct.
-- La case **En liquide** vaut pour tout l'échange. Cochée, l'argent va de créditube à créditube, ceux portés sur soi et hors de l'offre, et il faut chez l'autre un tube qui a la place. Décochée, il passe par les comptes : un figurant n'en a pas, il paie donc en liquide.
+- La case **En liquide** vaut pour tout l'échange. Cochée, l'argent va de créditube à créditube, ceux portés sur soi et hors de l'offre, et il faut chez l'autre un tube qui a la place. Décochée, il passe par les comptes : une fiche Brute ou créature n'en a pas, elle paie donc en liquide.
 - **Un tube chargé montre son solde.** Le système demande confirmation quand vous le mettez dans l'offre, et l'autre partie voit le montant. Pour l'offrir vide, déposez d'abord son contenu. Si son solde change ensuite, l'échange s'arrête et l'offre affiche le nouveau montant.
 - **Chacun clique Accepter.** Toute modification de l'offre annule les deux accords. La touche Échap range la fenêtre sans annuler l'échange : le bouton ⇄, ou un changement de l'offre, la rouvre.
 - Deux piles identiques offertes en même temps peuvent rester séparées à l'arrivée : l'une rejoint la pile de l'autre personnage, la seconde reste à part. Rien n'est perdu.
@@ -94,7 +94,7 @@ Le système ne fournit aucun créditube : ce sont les modules de contenu qui les
 
 ## Et les PNJ ?
 
-Un figurant, un véhicule ou un sac posé au sol **n'ont pas de registre** : les comptes sont réservés aux personnages joueurs.
+C'est le type de fiche qui décide : une fiche de Personnage a des comptes, PNJ et créatures compris. Une fiche Brute ou créature, un véhicule ou un sac posé au sol **n'ont pas de registre**.
 
 En revanche, **ils peuvent porter un créditube**. C'est ainsi qu'un marchand a une caisse, qu'un coursier transporte une paie, et que les deux peuvent se faire détrousser.
 
