@@ -70,6 +70,7 @@ Pour payer ou troquer proprement, le bouton **⇄ Échanger** ouvre une fenêtre
 - La case **En liquide** vaut pour tout l'échange. Cochée, l'argent va de créditube à créditube, ceux portés sur soi et hors de l'offre, et il faut chez l'autre un tube qui a la place. Décochée, il passe par les comptes : un figurant n'en a pas, il paie donc en liquide.
 - **Un tube chargé montre son solde.** Le système demande confirmation quand vous le mettez dans l'offre, et l'autre partie voit le montant. Pour l'offrir vide, déposez d'abord son contenu. Si son solde change ensuite, l'échange s'arrête et l'offre affiche le nouveau montant.
 - **Chacun clique Accepter.** Toute modification de l'offre annule les deux accords. La touche Échap range la fenêtre sans annuler l'échange : le bouton ⇄, ou un changement de l'offre, la rouvre.
+- Deux piles identiques offertes en même temps peuvent rester séparées à l'arrivée : l'une rejoint la pile de l'autre personnage, la seconde reste à part. Rien n'est perdu.
 - Tout se fait **d'un seul tenant**, quand les deux ont accepté : si une partie échoue, rien ne bouge. Une carte de chat, visible des deux parties et du MJ, dit ce qui a été échangé. Fermer la fenêtre annule l'échange pour les deux.
 
 Un MJ doit être connecté pour qu'un échange aboutisse. Le réglage de monde **Le MJ valide les échanges**, décoché par défaut, lui ajoute une question avant l'exécution.
