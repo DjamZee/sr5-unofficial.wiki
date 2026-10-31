@@ -127,7 +127,7 @@ distribue que ce qui est un objet.
 - **Un seul destinataire.** Le butin ne se duplique pas : sélectionnez un seul
   jeton. Avec deux jetons sélectionnés, rien n'est donné et le bouton reste à
   cliquer.
-- **N'importe qui peut recevoir** — un personnage, un figurant, une planque.
+- **N'importe qui peut recevoir** — un personnage, une brute, une planque.
   Contrairement à l'argent, le matériel ne demande pas une bourse.
 - Si un compendium a été désactivé depuis le tirage, les objets manquants sont
   **comptés et signalés** : vous savez ce qui n'a pas été remis.
@@ -143,7 +143,7 @@ Ce qu'il faut savoir avant de cliquer :
   personnage sélectionné reçoit tout.
 - **Le bouton est au MJ.** Vos joueurs et joueuses voient le montant sur la carte, mais pas
   le bouton : distribuer le butin vous revient.
-- **Seuls les personnages joueurs peuvent recevoir.** Un figurant n'a pas de
+- **Seuls les personnages joueurs peuvent recevoir.** Une brute n'a pas de
   bourse : le sélectionner donne un avertissement, et rien n'est versé.
 - **Le bouton ne sert qu'une fois.** La carte garde ensuite la trace de qui a
   été payé. Un versement refusé, lui, ne consomme rien — vous pouvez corriger

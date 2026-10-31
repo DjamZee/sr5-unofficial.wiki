@@ -1,4 +1,4 @@
-# Grunt (brute, figurant, créature)
+# Grunt (brute, créature)
 
 Le **Grunt** est la fiche des PNJ courants : gardes, gangers, badauds, animaux, créatures. C'est la même mécanique qu'un personnage joueur, en plus rapide à remplir.
 
@@ -13,7 +13,7 @@ La fiche reprend celle d'un personnage, à trois détails près :
 | | PJ | Grunt |
 |---|---|---|
 | Chance | Points de **Chance** | **Professionnalisme** — l'indice qui tient lieu de Chance aux grunts |
-| Onglet Équipement | avec l'argent | sans l'argent : un figurant ne tient pas de comptabilité |
+| Onglet Équipement | avec l'argent | sans l'argent : une brute ne tient pas de comptabilité |
 | Onglet Biographie | biographie, description, historique, karma | contact, description, historique — pas de karma |
 
 Tout le reste est identique : attributs, compétences, combat, magie, Matrice, moniteurs, effets. Un grunt peut donc être aussi détaillé que nécessaire — un mage d'entreprise ou un drone de sécurité se montent sur cette fiche.
