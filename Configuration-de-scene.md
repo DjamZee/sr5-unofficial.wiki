@@ -64,6 +64,8 @@ Ce bruit est appliqué aux actions matricielles faites depuis la scène, et se c
 
 **Quelle scène compte pour un personnage lié ?** Dans cet ordre : la scène regardée s'il y a un jeton, sinon la scène active s'il y en a un. Sans jeton sur l'une ou l'autre, le jet lit le bruit de la scène active et ne compte aucun champ magique. L'indicateur sous la liste des joueurs et joueuses suit le même ordre pour le personnage, et son infobulle nomme la scène dont il parle. Si un autre de vos jetons se trouve sur la scène regardée (drone, esprit, sprite), il montre cette scène ; le MJ voit toujours celle qu'il regarde.
 
+**Scène supprimée ou désactivée pendant qu'on la regarde.** Foundry vide alors le canevas. L'indicateur et les personnages suivent aussitôt, chez le MJ comme chez les joueurs et joueuses : plus de bruit ni de champ magique tant qu'aucune scène n'est affichée ou active, et le premier sort se lance sans le champ de cette scène. Un gabarit posé sur cette scène cesse de compter. Si le MJ regarde une autre scène, elle reste celle qui compte pour lui. Chaque client recalcule ses propres personnages, sans rien écrire.
+
 Un jeton posé sur une scène qui n'est ni regardée ni active n'est pas lu : le système ne peut pas distinguer un personnage vraiment là-bas d'un jeton oublié. Voir les [limites connues](Limites-connues).
 
 ---
