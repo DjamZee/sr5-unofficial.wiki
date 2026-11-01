@@ -10,6 +10,16 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la 1.1.6
 
+### Ajouts
+
+- **Images par défaut des derniers esprits.** Les six castes d'esprits insectes (éclaireur, nourrice, nymphe, ouvrier, reine, soldat), le shedim, le maître shedim, le veilleur et l'homoncule reçoivent à leur création un portrait et un jeton rond, comme les autres esprits. Chacun n'en a qu'un, quelle que soit sa Puissance. Une image choisie par le MJ n'est jamais écrasée.
+- **Six nouveaux visages de contacts.** Trois naines (armurière, doc des rues, codeuse) et trois trolles (marchande de talismans, mécano, videuse) rejoignent les images tirées pour un contact qu'on fait venir depuis sa fiche.
+- **Mégapack : trois types de shedims illustrés.** Shedim Indestructible, Shedim Invoqué par la Lame et Shedim nomade ont une image à la place de l'icône générique. Un esprit créé avec l'un de ces types garde son icône : ces types ne sont pas rattachés au shedim officiel.
+
+### Corrections
+
+- **Le contact « Doc des rues » prend les images de sa profession**, au lieu d'un portrait tiré dans son seul métatype.
+
 ## 1.1.6 (13.2.6)
 
 _Version de suite, **Shadowrun 5 (unofficial) 1.1.6** (numéro technique 13.2.6), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.5 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Sortie avec le Concepteur 0.14.0 ; le Mégapack 2.1.0, Landing 1.9.1 et Matrice 1.2.4 ne changent pas._
