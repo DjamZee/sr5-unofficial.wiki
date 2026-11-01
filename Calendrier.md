@@ -50,6 +50,10 @@ Chaque nouveau tour de combat ajoute **3 secondes** à l'heure du monde _(Livre 
 | **Calendrier : année de départ** | 2070 | L'heure zéro du monde tombe le 1er janvier de cette année, à minuit. Le changer **décale toutes les dates** du monde, et demande de recharger. |
 | **Calendrier : le combat avance l'heure** | coché | 3 secondes par tour de combat. |
 
+## Les lignes de comptes
+
+Les lignes de nuyens et de Karma que le système écrit portent la date de l'horloge : achats, ventes, échanges, créditubes, versements de run, loyers, création. Les lignes déjà écrites gardent la leur. Cette date ne sert qu'à l'affichage : aucun tri ni aucune échéance ne la lit.
+
 ## Avec un module de calendrier
 
 Si un module de calendrier est actif (Simple Calendar et ses successeurs Reborn et Compatibility Bridge, Seasons & Stars, GG Calendar, Calendaria), le système **s'efface** : il n'impose pas son calendrier, n'affiche pas son horloge et ne touche pas à l'avance du temps en combat. C'est le module qui gère la date, l'affichage et le combat ; le système lit seulement l'heure du monde. Les effets à durée, les échéances et le sevrage décrits plus bas continuent de suivre l'heure du monde.
