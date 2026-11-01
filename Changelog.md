@@ -13,12 +13,14 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 ### Ajouts
 
 - **Images par défaut des derniers esprits.** Les six castes d'esprits insectes (éclaireur, nourrice, nymphe, ouvrier, reine, soldat), le shedim, le maître shedim, le veilleur et l'homoncule reçoivent à leur création un portrait et un jeton rond, comme les autres esprits. Chacun n'en a qu'un, quelle que soit sa Puissance. Une image choisie par le MJ n'est jamais écrasée.
-- **Six nouveaux visages de contacts.** Trois naines (armurière, doc des rues, codeuse) et trois trolles (marchande de talismans, mécano, videuse) rejoignent les images tirées pour un contact qu'on fait venir depuis sa fiche.
-- **Mégapack : trois types de shedims illustrés.** Shedim Indestructible, Shedim Invoqué par la Lame et Shedim nomade ont une image à la place de l'icône générique. Un esprit créé avec l'un de ces types garde son icône : ces types ne sont pas rattachés au shedim officiel.
+- **Six nouveaux visages de contacts.** Trois naines (armurière, doc des rues, codeuse) et trois trolles (marchande de talismans, mécano, videuse) rejoignent les images tirées pour un contact qu'on fait venir depuis sa fiche. Quand de nouvelles images rejoignent cette réserve, un contact générique peut changer de visage à son prochain rappel ; un portrait choisi par le MJ ne bouge pas.
+- **Mégapack : trois types de shedims illustrés.** Shedim Indestructible, Shedim Invoqué par la Lame et Shedim nomade ont une image à la place de l'icône générique. Un esprit créé avec l'un de ces types depuis une fiche garde son icône. Créé par la fenêtre de création d'acteur, il prend cette image en portrait et en jeton, et ce jeton est carré, pas rond comme celui des autres esprits.
 
 ### Corrections
 
 - **Le contact « Doc des rues » prend les images de sa profession**, au lieu d'un portrait tiré dans son seul métatype.
+- **Un contact dont le genre est connu ne prend plus un visage de l'autre genre à cause de son métier.** Un troll marchand de talismans, un nain doc des rues ou une trolle garde-frontière recevaient la seule image de leur métier ; ils tirent maintenant un visage de leur métatype et de leur genre. Sans image de ce genre pour ce métatype, le tirage donne quand même un visage. Un contact sans genre ne change pas (non mesuré en jeu, test automatique).
+- **« Marchande de talismans » et « Mécanicienne » trouvent leur image**, comme « Marchand de talismans » et « Mécano » (non mesuré en jeu, test automatique).
 
 ## 1.1.6 (13.2.6)
 
