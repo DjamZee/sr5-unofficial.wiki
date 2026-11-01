@@ -100,6 +100,10 @@ En revanche, **ils peuvent porter un créditube**. C'est ainsi qu'un marchand a 
 
 ---
 
+## À la création
+
+Avec le Concepteur, 5 000 ¥ se gardent au plus, créditubes compris _(Livre de base p. 96-97)_. Le compte garde ce qu'il reste de place une fois les tubes comptés, et ce que les tubes portent au-delà en sort à la validation, le plus plein d'abord. L'argent de l'Équipement volé qui reste ne se garde pas, sur un tube non plus _(No Future p. 158)_ ([limites connues](Limites-connues)).
+
 ## À côté
 
 - [Boutique et fourgue](Boutique-et-fourgue) — acheter et revendre

@@ -52,7 +52,7 @@ Chaque nouveau tour de combat ajoute **3 secondes** à l'heure du monde _(Livre 
 
 ## Les lignes de comptes
 
-Les lignes de nuyens et de Karma que le système écrit portent la date de l'horloge : achats, ventes, échanges, créditubes, versements de run, loyers, création. Les lignes déjà écrites gardent la leur. Cette date ne sert qu'à l'affichage : aucun tri ni aucune échéance ne la lit.
+Les lignes de nuyens et de Karma que le système écrit portent la date de l'horloge : achats, ventes, échanges, créditubes, versements de run, loyers, création. Les lignes déjà écrites gardent la leur. Une table qui ne règle jamais l'horloge écrit donc le 01/01 de l'année de départ (2070 par défaut) ; **Aller à une date** suffit à poser la bonne. Cette date ne sert qu'à l'affichage : aucun tri ni aucune échéance ne la lit.
 
 ## Avec un module de calendrier
 

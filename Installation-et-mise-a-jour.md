@@ -59,7 +59,7 @@ Chaque module s'installe par son manifeste (**Modules complémentaires** → **I
 | **Casino SR5** (demande Gambit's Games, payant, chez son auteur ; exige la 1.0) | 0.3.1 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
 | Mégapack SR5 (exige la 1.1.5) | 2.1.0 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
 | Mégapack Lite — **abandonné** : la Lite est dans le système depuis la 1.0 ; ne plus l'installer, et le désactiver s'il est présent | 2.0.23 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |
-| Concepteur de personnage (exige la 1.0 ; la 1.1.1 pour l'Amplification des monades) | 0.13.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
+| Concepteur de personnage (exige la 1.0 ; la 1.1.1 pour l'Amplification des monades) | 0.14.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
 | Matrice (exige la 1.1) | 1.2.4 | `https://www.dropbox.com/scl/fi/uc3l05c8jz6d6oc08kja3/module.json?rlkey=un4g0l8la2id63z22io7kgbx8&dl=1` |
 | Topologie | 0.5.0 | `https://www.dropbox.com/scl/fi/zv5igln0aiwrdhsjvjdrf/module.json?rlkey=rbwvual0iqaggpnh99ud9u42j&dl=1` |
 | Landing Page et Metroplexes (exige la 1.1) | 1.9.1 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |

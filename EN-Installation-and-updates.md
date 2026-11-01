@@ -43,7 +43,7 @@ None is required. Each installs from its manifest (**Add-on Modules** → **Inst
 
 | Module | Version | Manifest URL |
 |---|---|---|
-| **Concepteur de personnage** (Character Designer: guided character creation; requires 1.0, 1.1.1 for the monads' Attribute Amplification) | 0.13.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
+| **Concepteur de personnage** (Character Designer: guided character creation; requires 1.0, 1.1.1 for the monads' Attribute Amplification) | 0.14.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
 | **Câblage Maison** (the House Rules as a pack, every part unticked by default; requires 1.0) | 0.2.2 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
 | Mégapack SR5 (the full Megapack; replaces the Lite when installed; requires 1.1.5) | 2.1.0 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
 | Mégapack Lite — **discontinued**: the Lite is part of the system since 1.0; do not install it, and disable it if present | 2.0.23 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |

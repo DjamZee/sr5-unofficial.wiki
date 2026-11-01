@@ -108,6 +108,12 @@ Certaines sont des **choix** : le livre laisse la décision au MJ, ou une automa
 
 - **AGP.** La vitesse n'est pas calculée. *À faire :* l'indiquer à la main.
 
+## Création au Concepteur
+
+- **Créditube passé à un autre acteur avant la validation**. Le liquide compté dans les 5 000 ¥ gardés _(Livre de base p. 96-97)_ est celui des créditubes de la fiche : un tube donné à un véhicule, un drone ou un autre personnage n'est plus compté, car rien ne distingue ce transfert d'un don. *À faire :* le MJ corrige à la main s'il le remarque.
+- **Karma converti et Équipement volé cumulés**. Les points d'Équipement volé remplacent le Karma normalement converti en nuyens _(No Future p. 158)_, mais le Concepteur ne détecte pas le cumul des deux. *À faire :* le MJ le refuse à la validation.
+- **Pack acheté avant le Concepteur 0.14.0**. Il garde son ancien débit : retirer ses pièces peut encore créer un écart, sans mention à l'écran. *À faire :* corriger à la main.
+
 ## Boutique
 
 - **Poids de la boutique.** La boutique charge environ 35 Mo ; en cas de plantage, la recherche peut perdre le focus. *À faire :* recliquer dans le champ de recherche (voir [Boutique et fourgue](Boutique-et-fourgue)).
