@@ -62,6 +62,10 @@ Le **niveau de bruit de la zone** — ce que le livre appelle le spam de la zone
 
 Ce bruit est appliqué aux actions matricielles faites depuis la scène, et se combine avec le bruit de distance.
 
+**Quelle scène compte pour un personnage lié ?** Dans cet ordre : la scène regardée s'il y a un jeton, sinon la scène active s'il y en a un. Sans jeton sur l'une ou l'autre, le jet lit le bruit de la scène active et ne compte aucun champ magique. L'indicateur sous la liste des joueurs et joueuses suit le même ordre pour le personnage, et son infobulle nomme la scène dont il parle. Si un autre de vos jetons se trouve sur la scène regardée (drone, esprit, sprite), il montre cette scène ; le MJ voit toujours celle qu'il regarde.
+
+Un jeton posé sur une scène qui n'est ni regardée ni active n'est pas lu : le système ne peut pas distinguer un personnage vraiment là-bas d'un jeton oublié. Voir les [limites connues](Limites-connues).
+
 ---
 
 ## Champ magique
