@@ -129,4 +129,4 @@ Voir [Ajouter un effet via un Item](Ajouter-un-effet-via-un-Item).
 | **Brute ou créature** | PNJ simplifié — [Grunt](Grunt) |
 | **Esprit**, **Sprite**, **Agent** | Compagnons invoqués, compilés ou lancés depuis une fiche |
 | **Drone ou véhicule** | Fiche de véhicule ou de drone, pilotée depuis le rigger ou en autonomie |
-| **Appareil** | Un nœud matriciel autonome (hôte, appareil, CI) |
+| **Appareil** | Un nœud matriciel autonome (serveur, appareil, CI) |
