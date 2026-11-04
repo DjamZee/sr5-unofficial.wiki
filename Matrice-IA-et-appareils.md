@@ -111,8 +111,6 @@ _(Depuis la djamz.13, lot 19.)_ Action complexe sans test, vers une grille à la
 
 ### Recherche matricielle dans un serveur
 
-_(Après la 1.1.6.)_ La Recherche matricielle se lance en **Informatique + Intuition [Traitement de données]** _(Livre de base VO p. 241, Data Trails p. 185, Fragmentation p. 54)_. Le Livre de base VF p. 244 imprime « Logique » : c'est une coquille, que l'errata VF ne relève pas.
-
 _(Depuis la djamz.13, lot 19.)_ Le type d'information **Protégée ou secrète, cherchée dans son serveur** prend un temps de base d'une minute, quelle que soit l'information _(Livre de base p. 244)_. Le livre ne donne pas de seuil pour ce cas : le système prend 3, celui des données privées (arbitrage à dire comme tel ; le MJ peut l'ignorer).
 
 ### Marks des CI lancées dans deux serveurs
