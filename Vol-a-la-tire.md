@@ -75,7 +75,7 @@ Les avertissements vont en privé aux joueurs et joueuses de la cible et au MJ ;
 
 ## Réglage « le voleur choisit l'objet »
 
-Dans les réglages du système : **Vol à la tire : le voleur choisit l'objet**, décoché par défaut (le livre laisse l'objet au MJ).
+Dans les réglages du système : **Vol à la tire (Escamotage) : le voleur choisit l'objet**, décoché par défaut (le livre ne dit pas qui choisit l'objet : par défaut, le MJ).
 
 Coché, le voleur choisit lui-même l'objet dans sa fenêtre, parmi les petits objets de la cible, ou au hasard, avant son jet. Le MJ reçoit ce choix présélectionné et verrouillé ; il garde la Perception, la quantité et le transfert.
 

@@ -23,7 +23,7 @@ Les versions `13.0.0-alpha.x` sont les jalons de ce portage.
 
 ## Fiches d'acteur disponibles
 
-Personnage, Grunt, Esprit, Sprite, Drone/Véhicule, Hôte/Appareil/CI.
+Personnage, Grunt, Esprit, Sprite, Drone/Véhicule, Serveur/Appareil/CI.
 
 ## Pages du wiki à écrire
 

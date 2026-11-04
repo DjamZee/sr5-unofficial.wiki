@@ -220,7 +220,7 @@ Sous chacun des trois réglages, un réglage **« + Compendiums … supplémenta
 
 ## Jetons créés en cours de partie (monde) _(depuis la djamz.13)_
 
-Bouton **Configurer les jetons**, onglet **Outils du MJ**. Pour chaque famille d'acteurs que le système crée lui-même — **esprits**, **sprites**, **CI**, **appareils et hôtes**, **drones et véhicules**, **agents** —, le MJ choisit le jeton qu'ils reçoivent à leur création : **taille** (en cases, de 0,5 à 10), **disposition**, **nom affiché**, **barres affichées**, **barre 1** et **barre 2**, **vision** et sa **portée** (en mètres).
+Bouton **Configurer les jetons**, onglet **Outils du MJ**. Pour chaque famille d'acteurs que le système crée lui-même — **esprits**, **sprites**, **CI**, **appareils et serveurs**, **drones et véhicules**, **agents** —, le MJ choisit le jeton qu'ils reçoivent à leur création : **taille** (en cases, de 0,5 à 10), **disposition**, **nom affiché**, **barres affichées**, **barre 1** et **barre 2**, **vision** et sa **portée** (en mètres).
 
 Un champ laissé sur **« — »** garde ce que le système donne aujourd'hui : par défaut, rien ne change. Le réglage s'applique **à la création** de l'acteur (invocation, compilation, CI posée, drone ou agent sorti d'une fiche) ; un jeton déjà posé ne change pas, et le jeton gardé au renvoi d'un esprit ou d'un sprite reste prioritaire. Les personnages, les grunts et les stockages gardent leur jeton habituel.
 
