@@ -111,7 +111,7 @@ Certaines sont des **choix** : le livre laisse la décision au MJ, ou une automa
 ## Création au Concepteur
 
 - **Créditube passé à un autre acteur avant la validation**. Le liquide compté dans les 5 000 ¥ gardés _(Livre de base p. 96-97)_ est celui des créditubes de la fiche : un tube donné à un véhicule, un drone ou un autre personnage n'est plus compté, car rien ne distingue ce transfert d'un don. *À faire :* le MJ corrige à la main s'il le remarque.
-- **Karma converti et Équipement volé cumulés**. Les points d'Équipement volé remplacent le Karma normalement converti en nuyens _(No Future p. 158)_, mais le Concepteur ne détecte pas le cumul des deux. *À faire :* le MJ le refuse à la validation.
+- **Équipement volé en création au Karma**. Le Concepteur 0.15.0 refuse le cumul de Karma converti, d'Endetté et d'Équipement volé aux priorités et au Sum-to-Ten _(Run Faster p. 124, No Future p. 158)_, mais en création au Karma, ni No Future ni Run Faster ne disent comment Équipement volé se combine avec les 235 Karma de ressources : le Concepteur les additionne, sans faute. *À faire :* le MJ tranche à la validation.
 - **Pack acheté avant le Concepteur 0.14.0**. Il garde son ancien débit : retirer ses pièces peut encore créer un écart, sans mention à l'écran. *À faire :* corriger à la main.
 
 ## Boutique

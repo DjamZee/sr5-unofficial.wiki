@@ -8,7 +8,11 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la 1.1.6
+## Après la 1.1.7
+
+## 1.1.7 (13.2.7)
+
+_Version de suite, **Shadowrun 5 (unofficial) 1.1.7** (numéro technique 13.2.7), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.6 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Sortie avec le Mégapack 2.1.1 (qui exige la 1.1.7), le Concepteur 0.15.0, Landing 1.9.2, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.2.1, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
 
 ### Ajouts
 
@@ -19,6 +23,12 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
   - **Senseur détruit** et **Vitre détruite** : un statut sur le véhicule, avec un texte qui rappelle que le MJ fixe l'effet exact selon la VD infligée. Le système n'applique aucun malus chiffré, le livre n'en donne pas.
 - **Mégapack : trois types de shedims illustrés.** Shedim Indestructible, Shedim Invoqué par la Lame et Shedim nomade ont une image à la place de l'icône générique. Un esprit créé avec l'un de ces types depuis une fiche garde son icône. Créé par la fenêtre de création d'acteur, il prend cette image en portrait et en jeton, et ce jeton est carré, pas rond comme celui des autres esprits.
 - **Effets : un nouveau type « Multiplication ».** Dans l'éditeur d'effets d'un objet, à côté de « Division », le type **Multiplication** multiplie la propriété visée par le nombre de la colonne **M** (2 pour doubler). La multiplication s'applique une fois toutes les additions faites, quel que soit l'ordre des objets ; deux multiplications par 2 font ×4. Exemple, **Nageur surpuissant** _(Shadow Spells p. 27)_ : deux effets Multiplication ×2, sur Mouvements › Nager [Base] et Nager [Extra], doublent la vitesse de nage et les mètres gagnés par succès. Mesuré en jeu, côté MJ et côté joueuse, Agilité et Force 4 : un humain passe de 4 m et +1 m par succès à 8 m et +2 m, une elfe de 4 m et +2 m à 8 m et +4 m _(Livre de base p. 138)_.
+
+### Modifications
+
+- **« Serveur » au lieu d'« hôte »** pour les serveurs de la Matrice, dans l'interface et le manuel en français, comme le Livre de base VF ; l'anglais garde « host ».
+- **Réglage « Vol à la tire (Escamotage) : le voleur choisit l'objet »** : nouveau libellé, qui renvoie à la règle d'Escamotage _(Livre de base p. 135)_. Son effet ne change pas.
+- **Concepteur 0.15.0 : Karma converti, Endetté et Équipement volé ne s'additionnent plus.** _(Run Faster p. 124, No Future p. 158.)_ Aux priorités et au Sum-to-Ten, les trois restent ensemble sous le plus haut des plafonds (75 000 ¥ pour Endetté, 150 000 ¥ pour Équipement volé) ; au-delà, une faute « Fonds additionnels » s'affiche et le surplus n'est pas compté.
 
 ### Corrections
 
