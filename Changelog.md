@@ -40,6 +40,8 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
   - Le détail du loyer nomme **Économique**, qui s'affichait « undefined ».
   - **Pourcentages, comportement inchangé et assumé** _(Hard Targets p. 141)_ : une option en pourcentage (Zone dangereuse, Hanté, Ni Dieu ni Maître…) se calcule sur le loyer de base, avant d'ajouter les montants fixes des autres options, comme le demande le livre. Les exemples chiffrés de Butte (p. 21) ne suivent pas tous le même ordre de calcul ; le système suit la règle écrite de HT p. 141.
 
+- **Punaises d'équipement : le matériel non équipé se reconnaît d'un coup d'œil.** Sur les fiches, la punaise d'un objet non équipé (ou d'une technique, d'une métamagie, d'un rituel, d'un écho, d'une qualité inactifs) avait presque la même couleur que celle d'un objet équipé. Elle est désormais pâle, comme celle des accessoires : armes à distance et de mêlée, grenades, protections, accessoires d'arme, arts martiaux, focus, métamagies, rituels, échos, qualités, augmentations, équipement divers, modifications de véhicule et appareils. Un clic sur la punaise équipe ou déséquipe, comme avant. Les punaises des en-têtes de colonne, des visions et des initiatives ne changent pas.
+
 ## 1.1.7 (13.2.7)
 
 _Version de suite, **Shadowrun 5 (unofficial) 1.1.7** (numéro technique 13.2.7), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.6 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Sortie avec le Mégapack 2.1.1 (qui exige la 1.1.7), le Concepteur 0.15.0, Landing 1.9.2, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.2.1, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
