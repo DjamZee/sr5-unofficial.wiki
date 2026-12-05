@@ -27,6 +27,14 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
   Pour le **Tunnel d'évasion** et la **Chasse/Collecte**, le joueur ou la joueuse saisit le nombre de points dans la colonne **Points** de l'option ; le loyer et les points restants suivent. Le résumé du style de vie affiche aussi le nom de Retranché et d'Économique, qui restaient vides.
 
+### Corrections
+
+- **Styles de vie : points, rangs et plafonds** _(Run Faster p. 210-219 ; Hard Targets p. 141 ; Shadows in Focus: Butte p. 19)_.
+  - Les options de Run Faster comptent leurs **points entiers** : elles n'en comptaient que la moitié. Une Armurerie sur un style de vie Moyen laisse 2 points sur 4, et non plus 3 ; Pas une habitation et Zone W rapportent +1 point, et non plus +0,5. ⚠️ Les points restants d'un style de vie existant peuvent baisser ou monter à la prochaine ouverture : vérifiez-les.
+  - **Rangs du livre** pour savoir si une option se paie (elle est gratuite à partir de son style de vie minimum) : le Refuge compte comme Squatteur, le Voyageur comme Bas, le Commerçant comme Moyen. Une Chambre privée ou un Tunnel d'évasion ne se paient plus sur un Refuge. Un Majordome, un garage d'avion ou d'hélicoptère se paient désormais sur un Commerçant, qui ne valait plus Luxueux par erreur. Les options réservées aux Commerçants (Magasin, Chambre froide) se paient sur tout autre style de vie. Le contrôle « garage / style de vie minimum » du rangement des véhicules suit ces mêmes rangs.
+  - **Sécurité** et **Quartier** montent jusqu'à leur propre maximum : ils étaient bloqués au maximum de Confort et nécessités (une Sécurité de Luxe s'arrêtait à 7 au lieu de 8).
+  - Le détail du loyer nomme **Économique**, qui s'affichait « undefined ».
+
 ## 1.1.7 (13.2.7)
 
 _Version de suite, **Shadowrun 5 (unofficial) 1.1.7** (numéro technique 13.2.7), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.6 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Sortie avec le Mégapack 2.1.1 (qui exige la 1.1.7), le Concepteur 0.15.0, Landing 1.9.2, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.2.1, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
