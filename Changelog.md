@@ -10,6 +10,23 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la 1.1.7
 
+### Ajouts
+
+- **Onze options de style de vie de plus** _(Hard Targets p. 142-143 ; Shadows in Focus: Butte p. 20, en anglais)_. Dans l'onglet des options d'un style de vie, la liste propose désormais :
+  - **Retranché** (Refuge seulement) : +2 000 ¥ par mois ; le +2 au seuil des tests pour retrouver le personnage est rappelé dans le texte de l'option.
+  - **Gremlins domestiques** (niveau 1 ou 2) : −300 ou −600 ¥ par mois. Le 1D6 mensuel du MJ et la baisse de Confort et nécessités qui suit ne sont pas automatisés.
+  - **Espace de vie réduit** : +1 point.
+  - **Hanté** : −20 % du loyer de base ; les +4 dés des visiteurs contre la sécurité sont dans le texte.
+  - **Sécurité laxiste** : Sécurité −1 et +1 point.
+  - **Ni Dieu ni Maître** : −10 % du loyer de base. Le système ne l'empêche pas avec Propriété corporatiste ni avec un SIN corporatif : à vérifier par le MJ.
+  - **Quartier dangereux** : Quartier −1 et +1 point. À ne pas confondre avec **Zone dangereuse** (Run Faster), qui baisse le loyer.
+  - **Tunnel d'évasion** : 1 point par tranche de 100 m, 75 ¥ par point sous un style de vie Squatteur.
+  - **Garage : Écurie** : 1 point, 200 ¥ sous un style de vie Moyen. Elle ne change rien au contrôle « garage / style de vie minimum » du rangement des véhicules.
+  - **Chasse/Collecte de nourriture** : 1 à 4 points, 15 ¥ par point sous un style de vie Squatteur. Le test mensuel de Survie n'est pas lancé par le système : le texte de l'option donne le test, la limite et le seuil.
+  - **Majordome/Servante** en drones (1 point, 7 000 ¥ sous Élevé), en serviteurs (2 points, 15 000 ¥ sous Luxueux) ou en zombies (2 points, 20 000 ¥ sous Élevé).
+
+  Pour le **Tunnel d'évasion** et la **Chasse/Collecte**, le joueur ou la joueuse saisit le nombre de points dans la colonne **Points** de l'option ; le loyer et les points restants suivent. Le résumé du style de vie affiche aussi le nom de Retranché et d'Économique, qui restaient vides.
+
 ## 1.1.7 (13.2.7)
 
 _Version de suite, **Shadowrun 5 (unofficial) 1.1.7** (numéro technique 13.2.7), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.6 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Sortie avec le Mégapack 2.1.1 (qui exige la 1.1.7), le Concepteur 0.15.0, Landing 1.9.2, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.2.1, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
