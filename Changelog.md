@@ -8,9 +8,15 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la 1.1.7
+## Après la 1.1.8
+
+## 1.1.8 (13.2.8)
+
+_Version de suite, **Shadowrun 5 (unofficial) 1.1.8** (numéro technique 13.2.8), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.7 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Le manuel est à jour._
 
 ### Ajouts
+
+- **Manuel : sommaire général et navigation.** Dans Foundry, le bouton « Manuel » ouvre la partie « 0. Démarrer » sur un sommaire général qui mène à chaque partie ; chaque partie se termine par « Chapitre suivant » et un retour au sommaire général, en français comme en anglais. Le PDF garde son propre sommaire. Le manuel décrit aussi les nouveautés de cette version : options de style de vie et Voyageur (chapitre 7.3), jet de Psychométrie (chapitre 4.5).
 
 - **Jet de Psychométrie** _(Grimoire des Ombres p. 146-147)_. Quand le personnage possède la métamagie Psychométrie (reconnue par son nom, en français ou en anglais), sa ligne dans la liste des métamagies porte un bouton « Lire un objet ». Il lance Observation astrale + Intuition + grade d'initiation [Astrale]. La boîte de dialogue reprend la table de psychométrie : une liste pour le temps depuis l'empreinte (1 jour +0 à 1 décennie −8) et un nombre de décennies supplémentaires (−2 chacune), des cases pour l'objet fortement lié à l'empreinte (+2), la connexion forte de l'initié (+2), la violence ou les fortes émotions (+3), la mort violente (+4), le lieu de plus de 500 km² (−2) et la signature astrale effacée (−1), une case avec sa valeur pour le focus lié (+ indice) et pour la Purification (− Puissance), et des nombres pour les empreintes significatives supplémentaires (−1 chacune) et les tentatives précédentes (−2 chacune). Le message du jet donne les informations obtenues selon les succès et rappelle que, pendant la lecture, le personnage subit −2 dés à toutes ses autres actions et ne peut pas l'arrêter (1D6 minutes ou au choix du MJ) ; ce malus n'est pas appliqué automatiquement, le joueur ou la joueuse le retire à la main.
 
