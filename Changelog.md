@@ -12,7 +12,7 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## 1.1.8 (13.2.8)
 
-_Version de suite, **Shadowrun 5 (unofficial) 1.1.8** (numéro technique 13.2.8), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.7 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Modules à jour à sa sortie : Mégapack 2.3.1, Concepteur 0.15.0, Landing 1.9.3, Matrice 1.2.5, Câblage Maison 0.2.3, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
+_Version de suite, **Shadowrun 5 (unofficial) 1.1.8** (numéro technique 13.2.8), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.7 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Modules à jour à sa sortie : Mégapack 2.3.1, Concepteur 0.15.0, Landing 1.9.3, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.3.0, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
 
 ### Ajouts
 
