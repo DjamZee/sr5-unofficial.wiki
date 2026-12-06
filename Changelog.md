@@ -12,9 +12,11 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## 1.1.8 (13.2.8)
 
-_Version de suite, **Shadowrun 5 (unofficial) 1.1.8** (numéro technique 13.2.8), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.7 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Le manuel est à jour._
+_Version de suite, **Shadowrun 5 (unofficial) 1.1.8** (numéro technique 13.2.8), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). Un monde de la 1.1.7 s'ouvre tel quel, sans mise à jour de ses données, et Foundry propose la mise à jour dans l'onglet **Systèmes**. Modules à jour à sa sortie : Mégapack 2.3.1, Concepteur 0.15.0, Landing 1.9.3, Matrice 1.2.5, Câblage Maison 0.2.3, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
 
 ### Ajouts
+
+- **Mégapack Lite 2.3.1.** Le Mégapack Lite inclus dans le système passe de la 2.1.1 à la 2.3.1 : jetons de véhicules de six suppléments, jetons de Rigger 5.0 refaits, taille des jetons de PNJ selon leur métatype.
 
 - **Manuel : sommaire général et navigation.** Dans Foundry, le bouton « Manuel » ouvre la partie « 0. Démarrer » sur un sommaire général qui mène à chaque partie ; chaque partie se termine par « Chapitre suivant » et un retour au sommaire général, en français comme en anglais. Le PDF garde son propre sommaire. Le manuel décrit aussi les nouveautés de cette version : options de style de vie et Voyageur (chapitre 7.3), jet de Psychométrie (chapitre 4.5).
 
