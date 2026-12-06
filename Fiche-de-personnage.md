@@ -87,7 +87,16 @@ Dix onglets. Les objets qui s'y trouvent viennent des [Items](Panorama-des-objet
 | **Social** | Contacts, styles de vie, SIN, réputation |
 | **Biographie** | Biographie, description, historique, karma |
 
-Les onglets Magicien et Technomancien ne servent que si le personnage est Éveillé ou Émergé ; ils restent accessibles dans tous les cas.
+**La fiche n'affiche que ce qui sert au personnage** _(depuis la version qui suit la 1.1.8)_. Tant qu'aucune disposition personnalisée n'est enregistrée, la fiche masque ce que la nature du personnage n'utilise pas. Cette nature est lue sur ses données (type de magie, Magie, Résonance, objets possédés), jamais sur son nom :
+
+- **pas Éveillé** : onglets Magie (panneau latéral) et Magicien masqués ;
+- **pas Émergé** : onglet Technomancien masqué ;
+- **magicien ou magicien spécialisé** : blocs Pouvoirs, Pouvoirs d'adepte et Points de pouvoir masqués ;
+- **adepte** : Sorts, Préparations, Rituels, Esprits invoqués et Pouvoirs masqués tant qu'ils sont vides ;
+- l'**adepte mystique**, la **créature éveillée** et l'Éveillé sans type (un infecté, par exemple) gardent toute leur magie ;
+- **métahumain** : bloc Biographie de créature masqué ; **créature** : bloc Biographie masqué. Sans métatype, le personnage compte comme humain, sauf s'il porte des pouvoirs de créature : alors les deux biographies restent.
+
+Un bloc qui contient quelque chose n'est jamais masqué : un sort ajouté à un personnage non éveillé fait revenir l'onglet Magicien. Les brutes suivent les mêmes règles. Les esprits, sprites, drones et appareils gardent leur disposition. Tout ce qui est masqué se réaffiche dans **Personnaliser l'affichage** (voir plus bas).
 
 ---
 
@@ -111,7 +120,7 @@ Passez la fiche en **mode édition**, puis cliquez sur l'icône **🛠 Personnal
 Deux contraintes à connaître :
 
 - un bloc a une **taille** (simple, double, triple). Un bloc double ne peut pas entrer dans un panneau à une seule colonne — c'est pourquoi les blocs du panneau latéral et ceux du panneau principal ne sont pas interchangeables ;
-- la disposition est enregistrée **par acteur**. Un bouton permet de revenir à la disposition par défaut.
+- la disposition est enregistrée **par acteur**. Un bouton permet de revenir à la disposition par défaut, celle qui masque ce que la nature du personnage n'utilise pas. Le dialogue part de cette disposition : un onglet ou un bloc masqué y apparaît grisé, et l'œil le réaffiche. Une fois enregistrée, la disposition ne suit plus la nature du personnage.
 
 ---
 
