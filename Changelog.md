@@ -8,16 +8,25 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la 1.1.8
+## Après la 1.1.9
+
+## 1.1.9 (13.2.9)
+
+_Version de suite, **Shadowrun 5 (unofficial) 1.1.9** (numéro technique 13.2.9), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). **Dernière version pour Foundry V13** : la suivante visera Foundry V14. ⚠️ **Ouvrez chacun de vos mondes une fois en 1.1.9, sous Foundry V13, avant tout passage en V14** : au premier chargement par le ou la MJ, une migration unique prépare les états du système (voir Modifications). Foundry propose la mise à jour dans l'onglet **Systèmes**. **Pour rester en Foundry V13**, installez par l'adresse fixe `https://github.com/DjamZee/sr5-unofficial/releases/download/v13.2.9/system.json`, qui sert toujours la 1.1.9. Modules à jour à sa sortie, inchangés : Mégapack 2.3.1, Concepteur 0.15.0, Landing 1.9.3, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.3.0, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
 
 ### Ajouts
 
+- **Manuel 1.1.9.** Le chapitre 0.2 donne l'adresse V13 fixe et le conseil d'ouvrir chaque monde en 1.1.9 avant la V14 ; le chapitre 2 dit comment réafficher un onglet masqué. Dans la version anglaise, la Psychométrie (4.5) renvoie aux pages de _Street Grimoire_ (p. 145-146) et les options de style de vie (7.3) citent _Hard Targets_ (p. 140-141) et le Service de nettoyage discret _Run Faster_ p. 221 dans le texte.
 - **La fiche n'affiche que ce qui sert.** Sans disposition personnalisée, la fiche d'un personnage ou d'une brute masque ce que sa nature n'utilise pas : les onglets de magie d'un personnage non éveillé, l'onglet Technomancien d'un personnage non émergé, les Pouvoirs et Pouvoirs d'adepte d'un magicien, les Sorts et Esprits vides d'un adepte, la Biographie de créature d'un métahumain et la Biographie d'une créature. Un bloc qui contient quelque chose n'est jamais masqué, et tout se réaffiche dans « Personnaliser l'affichage ». Les acteurs du Mégapack et des aventures que leurs mises à jour avaient réglés ainsi reprennent ce fonctionnement automatique ; une disposition faite à la main ne change pas. Détail : [Fiche de personnage](Fiche-de-personnage#panneau-principal--ce-que-vous-manipulez).
 
 ### Modifications
 
 - **Préparation de Foundry V14 : les états du système ont leur propre marque.** Le système reconnaissait ses états (à terre, couvert, défense totale, incapable d'agir, mode d'initiative, effets des toxines, tirs ciblés…) par un champ que Foundry V14 vide et range ailleurs. Ces états portent désormais une marque du système. Au premier chargement du monde par le ou la MJ, une migration la pose sur ce que le monde contient déjà : acteurs, objets, jetons non liés, et compendiums du monde (acteurs, objets, scènes). Elle ne tourne qu'une fois et ne change rien d'autre. Ce qui arrive ensuite (un acteur importé d'un compendium de module, un effet créé par un module ou une macro) reçoit la marque à sa création. Un monde ouvert directement en V14 reste lisible : le système retrouve l'ancienne marque là où la V14 l'a rangée, et la migration y tourne aussi. Passer par cette version en V13 reste le chemin conseillé.
 - **Compatibilité V14 préparée** pour les modes de détection des jetons et la configuration de scène. Rien ne change en V13. Le système reste limité à la V13 tant que son passage en V14 n'est pas publié. Limites connues : une scène importée d'un compendium après la migration garde ses jetons non liés sans la marque, que le système lit quand même par l'ancienne ; une Aventure rangée dans un compendium du monde n'est pas ouverte par la migration ; ses états reçoivent la marque quand elle est importée, sauf les jetons non liés de ses scènes, que le système lit quand même par l'ancienne marque.
+
+### Corrections
+
+- **Carte de psychométrie : le livre en toutes lettres.** La table et le message du jet citaient « GRI p. 146 » (« SG » en anglais), quand le manuel écrit le titre : ils disent maintenant _Grimoire des Ombres_ p. 146 et 147. En anglais, le rappel du −2 dés renvoie à la bonne page du livre anglais, _Street Grimoire_ p. 145 (il citait la p. 147 de l'édition française).
 
 ## 1.1.8 (13.2.8)
 

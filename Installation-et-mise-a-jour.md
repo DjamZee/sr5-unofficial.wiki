@@ -17,6 +17,7 @@ Ce wiki décrit **Shadowrun 5 (unofficial)**, le système de DjamZ dérivé de c
 | Vous voulez | Lien du manifeste |
 |---|---|
 | **Shadowrun 5 (unofficial)** (ce que décrit ce wiki) | `https://github.com/DjamZee/sr5-unofficial/releases/latest/download/system.json` — adresse fixe, toujours la dernière version |
+| Rester en **Foundry V13** (1.1.9, dernière version pour la V13) | `https://github.com/DjamZee/sr5-unofficial/releases/download/v13.2.9/system.json` — sert toujours la 1.1.9 ; ouvrez chaque monde une fois en 1.1.9 avant de le passer en V14 |
 | L'alpha officielle de shadowfoundry pour Foundry v13 | `https://github.com/shadowfoundry/sr5/releases/download/pre-release-alpha/system.json` |
 
 > **Installé par l'adresse Dropbox de la djamz.17 ?** Rien à faire : cette adresse sert désormais la 1.0, Foundry propose la mise à jour dans l'onglet **Systèmes**, puis suit d'elle-même l'adresse ci-dessus. **Installé par un lien GitHub d'une djamz.16 ou plus ancienne ?** Ce lien ne répond plus : réinstallez une seule fois par l'adresse ci-dessus (écran d'accueil → **Systèmes** → **sr5** → **Désinstaller**, puis **Installer un système**). La désinstallation ne touche pas vos mondes.
