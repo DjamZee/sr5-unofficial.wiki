@@ -10,6 +10,15 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la 1.1.9
 
+### Portage V14 (en cours)
+
+_Travail en cours sur une branche à part, pas encore publié. Cette version demandera Foundry V14 : une table restée en V13 ne la recevra pas et garde la 1.1.9._
+
+- **Zones d'effet en V14.** Foundry V14 range les gabarits parmi les Régions. Le système suit les Régions qui viennent de ses gabarits : un fumigène, un sort de zone ou un explosif posé en V14 donne son effet aux jetons couverts, le retire à ceux qui sortent, et le nettoie quand la zone est supprimée. Le rayon est mesuré sur la grille de la scène (une zone de 10 m reste de 10 m sur une carte à 256 px par case). La déviation d'une grenade déplace bien sa zone.
+- **Manifeste** : Foundry V14 minimum, vérifié en V14.
+- **Essayé en V14** : fiche de personnage, configuration de scène (onglets environnement, bruit, fond magique), modes de vision du système, icônes, couronne du PAN à l'ouverture.
+- **Limites connues** : rendu des effets de vision et de la couronne du PAN pas encore jugé à l'œil ; quelques écritures du système utilisent une syntaxe que V14 accepte encore mais retirera en V16 ; le passage complet des gabarits aux Régions viendra avant V16.
+
 ## 1.1.9 (13.2.9)
 
 _Version de suite, **Shadowrun 5 (unofficial) 1.1.9** (numéro technique 13.2.9), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial). **Dernière version pour Foundry V13** : la suivante visera Foundry V14. ⚠️ **Ouvrez chacun de vos mondes une fois en 1.1.9, sous Foundry V13, avant tout passage en V14** : au premier chargement par le ou la MJ, une migration unique prépare les états du système (voir Modifications). Foundry propose la mise à jour dans l'onglet **Systèmes**. **Pour rester en Foundry V13**, installez par l'adresse fixe `https://github.com/DjamZee/sr5-unofficial/releases/download/v13.2.9/system.json`, qui sert toujours la 1.1.9. Modules à jour à sa sortie, inchangés : Mégapack 2.3.1, Concepteur 0.15.0, Landing 1.9.3, Matrice 1.2.5, Câblage Maison 0.2.3, Effets visuels 1.3.0, Topologie 0.5.1 et Augmented siblings 0.4.2 ; le manuel est à jour._
