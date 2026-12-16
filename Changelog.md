@@ -8,11 +8,13 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ---
 
-## Après la 1.1.9
+## Après la 1.2.0
 
-### Portage V14 (préparé, pas encore publié)
+## 1.2.0 (14.0.0)
 
-_Préparé pour sortir en **Shadowrun 5 (unofficial) 1.2.0** (numéro technique 14.0.0), première version pour Foundry V14. Une table restée en V13 ne la recevra pas et garde la 1.1.9, installable par l'adresse fixe `https://github.com/DjamZee/sr5-unofficial/releases/download/v13.2.9/system.json`._
+_**Shadowrun 5 (unofficial) 1.2.0** (numéro technique 14.0.0), sur [DjamZee/sr5-unofficial](https://github.com/DjamZee/sr5-unofficial) : **première version pour Foundry V14** (minimum 14, vérifiée en 14.371). Foundry propose la mise à jour dans l'onglet **Systèmes**. Une table restée en V13 ne la reçoit pas et garde la 1.1.9, installable par l'adresse fixe `https://github.com/DjamZee/sr5-unofficial/releases/download/v13.2.9/system.json`. ⚠️ Avant le passage, ouvrez chaque monde une fois en 1.1.9 sous Foundry V13 (voir la 1.1.9). Modules passés en V14 en même temps : Mégapack 2.4.0, Concepteur 0.16.0, Landing 1.10.0, Matrice 1.3.0, Câblage Maison 0.3.0, Effets visuels 1.4.0, Topologie 0.6.0, Augmented siblings 0.5.0 et les autres modules de la table ; leurs dernières versions V13 restent disponibles en archive, à installer à la main. Le manuel est à jour (1.2.0)._
+
+### Portage V14
 
 - **Zones d'effet en V14.** Foundry V14 range les gabarits parmi les Régions. Le système suit les Régions qui viennent de ses gabarits : un fumigène, un sort de zone ou un explosif posé en V14 donne son effet aux jetons couverts, le retire à ceux qui sortent, et le nettoie quand la zone est supprimée. Le rayon est mesuré sur la grille de la scène (une zone de 10 m reste de 10 m sur une carte à 256 px par case). La déviation d'une grenade déplace bien sa zone.
 - **Passagers des véhicules** (remplace le module Token Attacher, qui n'existe pas en V14). Le ou la MJ pose les jetons des personnages sur un véhicule ou un drone, fait un clic droit sur le véhicule et choisit **Embarquer**. Quand le véhicule avance ou tourne, ses passagers le suivent et gardent leur place à bord, même quand c'est le joueur ou la joueuse qui conduit. Un passager glissé à la main hors du véhicule en descend ; glissé à l'intérieur, il change de place. Le menu du clic droit propose aussi **Faire descendre tous les passagers**, et sur un passager **Descendre du véhicule**. Un avertissement signale plus de personnes à bord que de Places (SR5 p. 465). Un passager supprimé ou envoyé dans une autre scène ne casse rien, et un véhicule supprimé laisse ses passagers à pied. **Limite** : sans MJ connecté, seuls les passagers qui appartiennent au joueur ou à la joueuse qui conduit suivent le véhicule. Les autres restent sur place, avec un message qui le dit, et descendent du véhicule.

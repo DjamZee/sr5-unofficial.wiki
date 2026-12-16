@@ -4,11 +4,11 @@
 
 | | |
 |---|---|
-| Foundry VTT | **version 13** (minimum 13, vérifiée 13.351) |
+| Foundry VTT | **version 14** (minimum 14, vérifiée 14.371) depuis la 1.2.0 ; la 1.1.9 reste disponible pour la version 13 |
 | Navigateur | Chrome, Edge ou l'application Foundry. Firefox fonctionne mais est moins testé |
 | Langues | Français et anglais fournis avec le système |
 
-Le système n'est **pas** compatible Foundry v12 ou antérieur : installez-le sur un monde v13.
+Depuis la 1.2.0, le système demande Foundry V14. Une table restée en V13 garde la 1.1.9 (adresse ci-dessous) ; les dernières versions V13 des modules sont en archive, à installer à la main.
 
 ## Quelle version installer ?
 
@@ -49,24 +49,24 @@ Le système fournit les **règles**, pas le **contenu** : armes, sorts, augmenta
 
 Sans ce module, le système fonctionne, mais certaines créations automatiques (attaques naturelles d'un esprit, pouvoirs d'un sprite) ne trouveront rien à poser sur la fiche. Voir [Réglages du système](Reglages-du-systeme#compendiums-de-référence-monde) pour indiquer au système où chercher.
 
-### Les modules (1.0)
+### Les modules (1.2.0, Foundry V14)
 
 Chaque module s'installe par son manifeste (**Modules complémentaires** → **Installer un module** → **URL du Manifeste**) ; ensuite, Foundry propose lui-même ses mises à jour. La Lite du Mégapack est livrée avec le système ; le Mégapack complet, s'il est installé, prend sa place. Installez-le **avant** le Concepteur.
 
 | Module | Version | Manifeste |
 |---|---|---|
-| **Câblage Maison** (Règles Maison en pack, volets décochés par défaut ; exige la 1.0) | 0.2.3 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
-| **Augur — VF (Shadowrun 5)** (demande les modules Augur, payants, chez leur auteur) | 0.2.1 | `https://www.dropbox.com/scl/fi/nyl6tfup3fxrxb4wekvhk/module.json?rlkey=z4tfzqo6pjezls3h81q99l9og&dl=1` |
-| **Casino SR5** (demande Gambit's Games, payant, chez son auteur ; exige la 1.0) | 0.3.1 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
-| Mégapack SR5 (exige la 1.1.7) | 2.1.1 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
+| **Câblage Maison** (Règles Maison en pack, volets décochés par défaut ; exige la 1.0) | 0.3.0 | `https://www.dropbox.com/scl/fi/q18axxhd7lmxy2lkubszh/module.json?rlkey=izfxr4qyogbppd1t9hlv5vmuf&dl=1` |
+| **Augur — VF (Shadowrun 5)** (demande les modules Augur, payants, chez leur auteur) | 0.3.0 | `https://www.dropbox.com/scl/fi/nyl6tfup3fxrxb4wekvhk/module.json?rlkey=z4tfzqo6pjezls3h81q99l9og&dl=1` |
+| **Casino SR5** (demande Gambit's Games, payant, chez son auteur ; exige la 1.0) | 0.4.0 | `https://www.dropbox.com/scl/fi/k9o73ooulg170jrhfll1s/module.json?rlkey=a0xf2s7xabts77l39eomwt1xv&dl=1` |
+| Mégapack SR5 (exige la 1.2.0) | 2.4.0 | `https://www.dropbox.com/scl/fi/dundxf0driu4s2hty40k7/module.json?rlkey=lbrh4gnwa5o9snv5jj1tvaagw&dl=1` |
 | Mégapack Lite — **abandonné** : la Lite est dans le système depuis la 1.0 ; ne plus l'installer, et le désactiver s'il est présent | 2.0.23 | `https://www.dropbox.com/scl/fi/xci3wd02qwvn3bwc69nw7/module.json?rlkey=gcwpcq7mu0hbqubm4trd1myni&dl=1` |
-| Concepteur de personnage (exige la 1.0 ; la 1.1.1 pour l'Amplification des monades) | 0.15.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
-| Matrice (exige la 1.1) | 1.2.5 | `https://www.dropbox.com/scl/fi/uc3l05c8jz6d6oc08kja3/module.json?rlkey=un4g0l8la2id63z22io7kgbx8&dl=1` |
-| Topologie | 0.5.1 | `https://www.dropbox.com/scl/fi/zv5igln0aiwrdhsjvjdrf/module.json?rlkey=rbwvual0iqaggpnh99ud9u42j&dl=1` |
-| Landing Page et Metroplexes (exige la 1.1) | 1.9.2 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |
-| Technologie prototype (exige la 1.0) | 0.3.1 | `https://www.dropbox.com/scl/fi/57gsph29rnskhy8cv6i4i/module.json?rlkey=vishxav2jboqcidwwppb3vhal&dl=1` |
-| Technomancers+ | 0.2.1 | `https://www.dropbox.com/scl/fi/3gxxgo6pecmrcx8too1ap/module.json?rlkey=la6a2upuzkfurroftg25ks5v6&st=lk27l8zl&dl=1` |
-| Technomancers+ Lite | 0.2.1 | `https://www.dropbox.com/scl/fi/fq8m8vo9lrlv7slwepfcp/module.json?rlkey=2ib6ha9a1yjbpy3a7rwja0elv&st=0g4o9zt4&dl=1` |
+| Concepteur de personnage (exige la 1.0 ; la 1.1.1 pour l'Amplification des monades) | 0.16.0 | `https://www.dropbox.com/scl/fi/h32uhi0wrkt5qlk20akqg/module.json?rlkey=3wi5gja8o1rnd9ym6z7b9kf4c&dl=1` |
+| Matrice (exige la 1.1) | 1.3.0 | `https://www.dropbox.com/scl/fi/uc3l05c8jz6d6oc08kja3/module.json?rlkey=un4g0l8la2id63z22io7kgbx8&dl=1` |
+| Topologie | 0.6.0 | `https://www.dropbox.com/scl/fi/zv5igln0aiwrdhsjvjdrf/module.json?rlkey=rbwvual0iqaggpnh99ud9u42j&dl=1` |
+| Landing Page et Metroplexes (exige la 1.1) | 1.10.0 | `https://www.dropbox.com/scl/fi/hiexh2dp2uif5eqzlkcro/module.json?rlkey=micm5d62zwoepu1hrg8k9ibt7&dl=1` |
+| Technologie prototype (exige la 1.0) | 0.4.0 | `https://www.dropbox.com/scl/fi/57gsph29rnskhy8cv6i4i/module.json?rlkey=vishxav2jboqcidwwppb3vhal&dl=1` |
+| Technomancers+ | 0.3.0 | `https://www.dropbox.com/scl/fi/3gxxgo6pecmrcx8too1ap/module.json?rlkey=la6a2upuzkfurroftg25ks5v6&st=lk27l8zl&dl=1` |
+| Technomancers+ Lite | 0.3.0 | `https://www.dropbox.com/scl/fi/fq8m8vo9lrlv7slwepfcp/module.json?rlkey=2ib6ha9a1yjbpy3a7rwja0elv&st=0g4o9zt4&dl=1` |
 
 ## Mettre à jour
 
