@@ -10,13 +10,14 @@ Chaque entrée suit le même découpage : **Ajouts** (nouveautés), **Modificati
 
 ## Après la 1.1.9
 
-### Portage V14 (en cours)
+### Portage V14 (préparé, pas encore publié)
 
-_Travail en cours sur une branche à part, pas encore publié. Cette version demandera Foundry V14 : une table restée en V13 ne la recevra pas et garde la 1.1.9._
+_Préparé pour sortir en **Shadowrun 5 (unofficial) 1.2.0** (numéro technique 14.0.0), première version pour Foundry V14. Une table restée en V13 ne la recevra pas et garde la 1.1.9, installable par l'adresse fixe `https://github.com/DjamZee/sr5-unofficial/releases/download/v13.2.9/system.json`._
 
 - **Zones d'effet en V14.** Foundry V14 range les gabarits parmi les Régions. Le système suit les Régions qui viennent de ses gabarits : un fumigène, un sort de zone ou un explosif posé en V14 donne son effet aux jetons couverts, le retire à ceux qui sortent, et le nettoie quand la zone est supprimée. Le rayon est mesuré sur la grille de la scène (une zone de 10 m reste de 10 m sur une carte à 256 px par case). La déviation d'une grenade déplace bien sa zone.
 - **Passagers des véhicules** (remplace le module Token Attacher, qui n'existe pas en V14). Le ou la MJ pose les jetons des personnages sur un véhicule ou un drone, fait un clic droit sur le véhicule et choisit **Embarquer**. Quand le véhicule avance ou tourne, ses passagers le suivent et gardent leur place à bord, même quand c'est le joueur ou la joueuse qui conduit. Un passager glissé à la main hors du véhicule en descend ; glissé à l'intérieur, il change de place. Le menu du clic droit propose aussi **Faire descendre tous les passagers**, et sur un passager **Descendre du véhicule**. Un avertissement signale plus de personnes à bord que de Places (SR5 p. 465). Un passager supprimé ou envoyé dans une autre scène ne casse rien, et un véhicule supprimé laisse ses passagers à pied. **Limite** : sans MJ connecté, seuls les passagers qui appartiennent au joueur ou à la joueuse qui conduit suivent le véhicule. Les autres restent sur place, avec un message qui le dit, et descendent du véhicule.
-- **Manifeste** : Foundry V14 minimum, vérifié en V14.
+- **Manifeste** : Foundry V14 minimum, vérifié en 14.371.
+- **Manuel 1.2.0** : ses 191 captures sont refaites en Foundry V14, en français comme en anglais.
 - **Essayé en V14** : fiche de personnage, configuration de scène (onglets environnement, bruit, fond magique), modes de vision du système, icônes, couronne du PAN à l'ouverture.
 - **Limites connues** : pas encore éprouvés en V14, la charge explosive, le brouilleur sur une vraie table, et le jeu côté joueur ou joueuse (seul le ou la MJ a été connecté) ; rendu des effets de vision et de la couronne du PAN pas encore jugé à l'œil ; quelques écritures du système utilisent une syntaxe que V14 accepte encore mais retirera en V16 ; le passage complet des gabarits aux Régions viendra avant V16.
 
