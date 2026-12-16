@@ -8,7 +8,7 @@
 | Browser | Chrome, Edge or the Foundry desktop app. Firefox works but is less tested |
 | Languages | English and French, both shipped with the system |
 
-Since 1.2.0, the system requires Foundry V14. A table staying on V13 keeps 1.1.9 (address below); the last V13 versions of the modules are archived, to install by hand.
+Since 1.2.0, the system requires Foundry V14. A table staying on V13 keeps 1.1.9 (address below).
 
 ## Which version to install?
 
